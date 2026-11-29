@@ -1,22 +1,27 @@
 ---
+schema_version: 1
 id: SRC-guldman-naselennye-mesta-1893
-title: "Населенные места Подольской губернии"
+title: "Населенные места Подольской губернии: (алфавитный перечень населенных пунктов губернии, с указанием некоторых справочных о них сведений)"
 creator: "В. К. Гульдман; Подольский губернский статистический комитет"
 date: "1893"
 type: "primary"
-language: "Russian"
+language: "російська"
 url: "https://archive.org/details/guldmanvknaselennyemestapodolskojgub65"
 shelfmark: "Internet Archive: guldmanvknaselennyemestapodolskojgub65"
 access: "open"
 local_copy: "books/guldman-naselennye-mesta-podolskoi-gubernii-1893.pdf"
-last_checked: 2026-10-21
+last_checked: "2026-10-21"
+inspected:
+  - locator: "Друк. с. 590, локальний PDF 601, рядок Копайгородської волості"
+    basis: user_reading
+    note: "Читання користувача засвідчує належність до Могилівського повіту; нижче також збережено читання дванадцяти записів поселень."
 ---
 
 # Населенные места Подольской губернии (1893)
 
-## Coverage and usefulness
+## Охоплення й придатність
 
-An alphabetical directory of settlements in Podolia, with administrative affiliation and selected reference details. Useful for identifying how a settlement was recorded in 1893 and for comparison with later directories. This is Guldman's 1893 edition, not Krylov's 1905 edition.
+Алфавітний довідник «Населені місця Подільської губернії» для пошуку сіл і містечок наприкінці XIX ст. За назвою поселення можна знайти повіт, волость, двори, населення, відстані й адміністративно-судові дільниці. Перевірені місцеві приклади охоплюють Шаргородські Біляни й поселення Копайгородської волості Могилівського повіту. Для ширшої статистики див. [губернський опис 1889 року](guldman-podolia-statistics-1889.md). Для зіставлення з XX ст. шукати окреме видання Крилова 1905 року.
 
 ## Useful locators
 

@@ -29,7 +29,7 @@ inspected:
 
 ## Корисні локатори
 
-- [С. 552–553, кадри n704–n705](https://archive.org/details/podillya_vidomosti/PEV.1863/page/n705/mode/2up). Повідомлення про синагогу й мечеть. Прим. 21 називає польську книжку Пшездзєцького.
+- [С. 552–553, кадри n704–n705](https://archive.org/details/podillya_vidomosti/PEV.1863/page/n705/mode/2up). Повідомлення про синагогу й мечеть. Прим. 21 відсилає до [польського видання Пшездзєцького](przezdziecki-podole-1841.md).
 - [С. 556, кадр n708](https://archive.org/details/podillya_vidomosti/PEV.1863/page/n708/mode/2up). Шаргород після договору 1699 року та загальний опис містечка за османської влади.
 
 ## Пов’язані дослідження

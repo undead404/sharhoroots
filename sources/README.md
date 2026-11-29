@@ -4,6 +4,12 @@ Use this directory for tracked records of external sources worth reusing. Load `
 
 Create a record only when the source is likely to help another research task: for example, a reference work covering several settlements, an archival case with further useful passages, or a publication repeatedly consulted. Do not register every requested URL, search result, citation, or failed retrieval. One-off sources stay in the current task/evidence record unless a concrete reuse reason emerges. Updating an existing reusable record is preferable to another record for a new URL or passage.
 
+## Coverage and discovery
+
+Put searchable coverage in the first body section of each new or substantively revised record. Use known settlements and historical names, relevant historical jurisdictions or wider regions, periods, institutions, subjects, and the source genre. Name supported coverage and mark candidate coverage explicitly. Link a useful bibliography, historiographical survey, catalog, or collection to relevant records already in the repository.
+
+Broad starting points include the [historiographical survey of Sharhorodshchyna](bazhenov-sharhorod-historiography-2014.md), the [Vinnytsia settlement bibliography](vinnytsia-cities-villages-bibliography-2022.md), and the [2014 conference proceedings](sharhorod-conference-2014.md). Use their contents or references to select works for the place, period and subject in question. A source listed in a bibliography can still need a copy or a passage check.
+
 ## Storage and identity
 
 | Location                       | Contents                                                                                |

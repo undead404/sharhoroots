@@ -9,7 +9,7 @@ Find locally relevant facts without turning plausible stories, snippets, or weak
 
 ## Start with existing evidence
 
-Define the place, period, subject, and answer sought. Search relevant `tasks/`, `sources/`, and local `books/` before external work. Read relevant checkpoints and exact passages rather than whole queues or books. Source records and summaries are retrieval aids, not evidence. Reuse inspected documents and accumulated coverage; do not repeat completed searches without a substantive gap or change.
+Define the place, period, subject, and answer sought. Use the [source discovery steps](references/search-procedure.md) before external work. Read relevant checkpoints and exact passages rather than whole queues or books. Source records and summaries are retrieval aids, not evidence. Reuse inspected documents and accumulated coverage; do not repeat completed searches without a substantive gap or change.
 
 A new investigation requires web searches and at least one inspected source document with an exact locator. Search in Ukrainian and the additional languages required by period and subject in the search procedure. If minimum coverage cannot be met, record why the investigation is incomplete. Continue while a concrete route could materially improve the answer; preserve worthwhile independent leads as atomic tasks. Optimize total research and integration effort, not elapsed time.
 
