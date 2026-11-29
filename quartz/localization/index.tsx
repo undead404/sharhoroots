@@ -4,7 +4,8 @@ import { render } from "preact-render-to-string";
 import { fromHtml } from "hast-util-from-html";
 import { toJsxRuntime, type Jsx } from "hast-util-to-jsx-runtime";
 import { visit } from "unist-util-visit";
-import type { Root as MdRoot } from "mdast";
+import type { Root as MdRoot, Text } from "mdast";
+import type { Parent } from "unist";
 import type { ElementContent, Root } from "hast";
 import type { QuartzConfig } from "../cfg";
 import { DefaultFrame, frameRegistry } from "../components/frames";
@@ -13,18 +14,20 @@ import { calloutLabels, tagLabel } from "./uk";
 
 /** Run before Obsidian generates its default English callout headings. */
 export function localizeCallouts(tree: MdRoot): void {
-  visit(tree, "blockquote", (node) => {
-    const paragraph = node.children[0];
-    const first =
-      paragraph?.type === "paragraph" ? paragraph.children[0] : undefined;
-    if (first?.type !== "text") return;
-    first.value = first.value.replace(
-      /^(\[!([\w-]+)(?:\|[^\]]*)?\][+-]?)[\t ]*(?=\n|$)/,
-      (match, directive, type: string) => {
-        const label = calloutLabels[type.toLowerCase()];
-        return label ? `${directive} ${label}` : match;
-      },
-    );
+  // Obsidian Flavored Markdown registers these nodes with the Markdown parser.
+  visit(tree as Parent, "callout", (node) => {
+    const callout = node as Parent & { calloutType: string };
+    if (callout.children[0]?.type === "calloutTitle") return;
+
+    const type = callout.calloutType.split("|", 1)[0].trim().toLowerCase();
+    const label = calloutLabels[type];
+    if (!label) return;
+
+    const title: Text = { type: "text", value: label };
+    callout.children.unshift({
+      type: "calloutTitle",
+      children: [title],
+    } as Parent);
   });
 }
 
@@ -123,8 +126,8 @@ export function applyUkrainianLocalization(
       frame: "ukrainian",
       ...(pageType.name === "TagPage" && generate
         ? {
-            generate: (...args: never[]) =>
-              generate(...args).map((page) => ({
+            generate: async (...args: Parameters<typeof generate>) =>
+              (await generate(...args)).map((page) => ({
                 ...page,
                 title:
                   page.slug === "tags/index"

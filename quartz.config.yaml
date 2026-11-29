@@ -16,6 +16,14 @@ configuration:
     - templates
     - .obsidian
     - "**/*.excalidraw.md"
+  links:
+    markdownLinkResolution: shortest
+    openLinksInNewTab: true
+  contentIndex:
+    enableSiteMap: true
+    enableRSS: true
+  fonts:
+    enabled: false
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -62,14 +70,16 @@ plugins:
         dark: github-dark
       keepBackground: false
     order: 20
+  - source: "@quartz-community/github-flavored-markdown"
+    enabled: true
+    order: 30
   - source: "@quartz-community/obsidian-flavored-markdown"
     enabled: true
     options:
       enableInHtmlEmbed: false
       enableCheckbox: true
-    order: 30
-  - source: "@quartz-community/github-flavored-markdown"
-    enabled: true
+      strictLineBreaks: true
+      blockWrappers: false
     order: 40
   - source: "@quartz-community/table-of-contents"
     enabled: true
@@ -78,28 +88,11 @@ plugins:
       position: right
       priority: 30
       display: desktop-only
-  - source: "@quartz-community/crawl-links"
-    enabled: true
-    options:
-      markdownLinkResolution: shortest
-      openLinksInNewTab: true
-    order: 60
   - source: "@quartz-community/description"
     enabled: true
     order: 70
-  # Core theme typography loads the fonts and supplies sans-serif fallbacks.
-  # The optional fonts plugin overrides those settings with independent defaults.
-  - source: "@quartz-community/quartz-fonts"
-    enabled: false
-  - source: "@quartz-community/remove-draft"
-    enabled: true
   - source: "@quartz-community/alias-redirects"
     enabled: true
-  - source: "@quartz-community/content-index"
-    enabled: true
-    options:
-      enableSiteMap: true
-      enableRSS: true
   - source: "@quartz-community/og-image"
     enabled: true
   - source: "@quartz-community/content-page"
@@ -113,14 +106,6 @@ plugins:
     layout:
       position: left
       priority: 50
-    options:
-      sortFn: >-
-        (a, b) => {
-         const order = { map: 0, author: 1, 'settlement/index': 2, 'registrar/index': 3, 'administrative-division/index': 4 };
-         const first = order[a.slug] ?? Infinity;
-         const second = order[b.slug] ?? Infinity;
-         return first !== second ? first - second : a.displayName.localeCompare(b.displayName, 'uk', { numeric: true, sensitivity: 'base' });
-        }
   - source: "@quartz-community/graph"
     enabled: true
     layout:
@@ -207,8 +192,6 @@ plugins:
         - aliases
       excludedProperties: []
       hidePropertiesView: true
-      delimiters: ---
-      language: yaml
     order: 5
   - source: ./plugins/places-map
     enabled: true

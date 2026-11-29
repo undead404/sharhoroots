@@ -4,7 +4,7 @@ import path from "node:path";
 import type { Element, RootContent } from "hast";
 import { fromHtml } from "hast-util-from-html";
 import { visit } from "unist-util-visit";
-import { tagLabels } from "../quartz/localization/uk";
+import { tagLabel, tagLabels } from "../quartz/localization/uk";
 
 const output = process.argv[2] ?? "public";
 const regression = "registrar/sloboda-sharhorodska-orthodox-marymas";
@@ -75,13 +75,15 @@ for (const slug of new Set([
       assert.notEqual(text(node).trim(), "Figure", `${slug}: figure heading`);
   }
   if (slug === regression) {
-    for (const id of ["template-folder", "template-file"]) {
+    for (const name of ["template-folder", "template-file"]) {
       const template = elements.find(
-        (node) => node.tagName === "template" && node.properties.id === id,
+        (node) =>
+          node.tagName === "template" &&
+          String(node.properties.className).split(",").includes(name),
       );
       assert.ok(
         template?.content?.children.length,
-        `${id}: Explorer template contents`,
+        `${name}: Explorer template contents`,
       );
     }
     const link = elements.find(
@@ -90,7 +92,7 @@ for (const slug of new Set([
         node.properties.href === "../tags/eastern-orthodox",
     );
     assert.ok(
-      link && text(link).includes("Православ’я"),
+      link && text(link) === tagLabel("eastern-orthodox"),
       "Regression tag label/link",
     );
     assert.ok(

@@ -37,8 +37,11 @@ export function removeAllChildren(node: HTMLElement) {
 // way less robust - we only care about our own generated redirects after all.
 const canonicalRegex = /<link rel="canonical" href="([^"]*)">/;
 
-export async function fetchCanonical(url: URL): Promise<Response> {
-  const res = await fetch(`${url}`);
+export async function fetchCanonical(
+  url: URL,
+  init?: RequestInit,
+): Promise<Response> {
+  const res = await fetch(`${url}`, init);
   if (!res.headers.get("content-type")?.startsWith("text/html")) {
     return res;
   }
@@ -50,5 +53,5 @@ export async function fetchCanonical(url: URL): Promise<Response> {
   // should trigger a second fetch (especially when previewing on localhost).
   if (!/<meta\b[^>]*http-equiv=["']?refresh\b/i.test(text)) return res;
   const [_, redirect] = text.match(canonicalRegex) ?? [];
-  return redirect ? fetch(`${new URL(redirect, url)}`) : res;
+  return redirect ? fetch(`${new URL(redirect, url)}`, init) : res;
 }

@@ -18,7 +18,7 @@ test("home and folder indexes keep navigation aliases out of the heading", () =>
   const { data } = matter(fs.readFileSync("content/index.md", "utf8"));
   for (const slug of ["index", "settlement/index"]) {
     const html = render(slug, data);
-    assert.match(html, /<h1 class="article-title">/);
+    assert.match(html, /<h1 class="article-title inline-title">/);
     assert.doesNotMatch(html, /article-aliases|Інші назви/);
   }
 });

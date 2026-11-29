@@ -1,5 +1,5 @@
 import matter from "gray-matter";
-import yaml from "js-yaml";
+import { JSON_SCHEMA, load } from "js-yaml";
 import { schemaOrgTypes } from "../quartz/schemaOrgTypes";
 
 const validSchemaOrgTypes = new Set<string>(schemaOrgTypes);
@@ -11,8 +11,7 @@ export function validateFrontmatter(
   try {
     const { data } = matter(contents, {
       engines: {
-        yaml: (source) =>
-          yaml.load(source, { schema: yaml.JSON_SCHEMA }) as object,
+        yaml: (source) => load(source, { schema: JSON_SCHEMA }) as object,
       },
     });
 

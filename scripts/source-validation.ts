@@ -1,7 +1,7 @@
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { globby } from "globby";
-import yaml from "js-yaml";
+import { JSON_SCHEMA, load } from "js-yaml";
 import { z } from "zod";
 
 const text = z.string().trim().min(1);
@@ -139,7 +139,7 @@ export async function checkSources(
     );
     try {
       if (!match) throw new Error("missing or unclosed YAML frontmatter");
-      const parsed: unknown = yaml.load(match[1], { schema: yaml.JSON_SCHEMA });
+      const parsed: unknown = load(match[1], { schema: JSON_SCHEMA });
       if (!parsed || typeof parsed !== "object" || Array.isArray(parsed))
         throw new Error("frontmatter must be a mapping");
       data = parsed as Record<string, unknown>;

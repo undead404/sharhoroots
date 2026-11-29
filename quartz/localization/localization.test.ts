@@ -21,7 +21,7 @@ import type { BuildCtx } from "../util/ctx";
 import type { PageFrameProps } from "../components/frames";
 import { frameRegistry } from "../components/frames";
 import { formatDate } from "../components/Date";
-import { applyUkrainianLocalization, localizeCallouts } from "./index";
+import { applyUkrainianLocalization } from "./index";
 import { localizeHtml } from "./html";
 import { tagLabel, tagLabels } from "./uk";
 
@@ -30,7 +30,13 @@ function config(): QuartzConfig {
     {
       configuration: { locale: "uk-UA" },
       plugins: {
-        transformers: [ObsidianFlavoredMarkdown(), GitHubFlavoredMarkdown()],
+        transformers: [
+          GitHubFlavoredMarkdown(),
+          ObsidianFlavoredMarkdown({
+            strictLineBreaks: true,
+            blockWrappers: false,
+          }),
+        ],
         filters: [],
         emitters: [],
         pageTypes: [TagPage()],
@@ -80,16 +86,25 @@ test("real regression article uses Ukrainian generated labels with stable refere
   assert.deepEqual(article.data.tags, ["eastern-orthodox", "greek-catholic"]);
 });
 
-test("only automatic callout titles are translated, with folding and metadata preserved", () => {
-  const md = unified().use(remarkParse);
-  const tree = md.parse(
-    "> [!figure]-\n> Зображення\n\n> [!warning|custom]+\n> Текст\n\n> [!figure] Авторський підпис\n> Текст",
+test("only automatic callout titles are translated, with folding and metadata preserved", async () => {
+  const cfg = config();
+  const ctx = { cfg } as BuildCtx;
+  const file = new VFile(
+    "> [!figure]-\n> Зображення\n\n> [!warning|custom]+\n> Текст\n\n> [!figure] Figure\n> Авторський підпис",
   );
-  localizeCallouts(tree);
+  file.data.slug = "example" as never;
+  const md = unified()
+    .use(remarkParse)
+    .use(
+      cfg.plugins.transformers.flatMap((p) => p.markdownPlugins?.(ctx) ?? []),
+    );
+  const tree = await md.run(md.parse(file), file);
   const result = JSON.stringify(tree);
-  assert.match(result, /\[!figure\]- Ілюстрація/);
-  assert.match(result, /\[!warning\|custom\]\+ Застереження/);
-  assert.match(result, /\[!figure\] Авторський підпис/);
+  assert.match(result, /Ілюстрація/);
+  assert.match(result, /Застереження/);
+  assert.match(result, />Figure</);
+  assert.match(result, /"data-callout-fold":true/);
+  assert.match(result, /"data-callout-metadata":"custom"/);
 });
 
 test("tag display labels preserve canonical links and unrelated prose", () => {
@@ -117,7 +132,7 @@ test("every canonical vault tag has a Ukrainian display label", () => {
   }
 });
 
-test("virtual tag pages have localized titles and unchanged routes", () => {
+test("virtual tag pages have localized titles and unchanged routes", async () => {
   const cfg = config();
   const pageType = cfg.plugins.pageTypes!.find((p) => p.name === "TagPage")!;
   const file = new VFile();
@@ -125,7 +140,7 @@ test("virtual tag pages have localized titles and unchanged routes", () => {
     title: "Приклад",
     tags: ["eastern-orthodox", "greek-catholic"],
   } as never;
-  const pages = pageType.generate!({
+  const pages = await pageType.generate!({
     content: [[{ type: "root", children: [] }, file]],
     cfg: cfg.configuration,
   } as never);
@@ -148,6 +163,7 @@ test("frame localizes nested upstream components and preserves map JSON", () => 
       frontmatter: { tags: ["eastern-orthodox"] },
     },
     cfg: { locale: "uk-UA" },
+    allFiles: [{ slug: "tags/eastern-orthodox" }],
   };
   const result = render(
     frameRegistry.get("ukrainian")!.frame.render({
@@ -205,7 +221,7 @@ test("frame preserves upstream Explorer template contents for mobile navigation"
       pageBody: () => h("article", {}),
     } as unknown as PageFrameProps),
   );
-  assert.match(result, /<template id="template-folder"><li/);
-  assert.match(result, /<template id="template-file"><li/);
-  assert.match(result, /class="folder-title"/);
+  assert.match(result, /<template class="template-folder"><li/);
+  assert.match(result, /<template class="template-file"><li/);
+  assert.match(result, /class="[^"]*folder-title/);
 });

@@ -75,6 +75,8 @@ export function localizeHtml(tree: Root): void {
       const first = node.children[0];
       if (first?.type === "text" && first.value === "Footnotes")
         first.value = "Примітки";
+      if (node.properties.dataHeading === "Footnotes")
+        node.properties.dataHeading = "Примітки";
     }
 
     if (node.tagName === "a" && hasClass(node, "tag-link")) {
@@ -87,17 +89,21 @@ export function localizeHtml(tree: Root): void {
       }
     }
 
-    if (
-      node.tagName === "blockquote" &&
-      node.properties.dataCallout === "figure"
-    ) {
+    if (node.tagName === "span" && hasClass(node, "tag-link"))
+      setText(node, tagLabel(text(node)));
+
+    if (node.properties.dataCallout === "figure") {
       const captions: string[] = [];
       visit(node, "element", (child) => {
         if (child.tagName === "em" || child.tagName === "figcaption")
           captions.push(text(child));
       });
-      visit(node, "element", (child) => {
-        if (child.tagName === "img" && !child.properties.alt) {
+      visit(node, "element", (child, _index, parent) => {
+        const filenameAlt =
+          parent?.type === "element" &&
+          hasClass(parent, "image-embed") &&
+          child.properties.alt === parent.properties.src;
+        if (child.tagName === "img" && (!child.properties.alt || filenameAlt)) {
           child.properties.alt = captions[0]?.trim() || "Ілюстрація";
         }
       });

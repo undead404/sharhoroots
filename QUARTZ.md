@@ -1,12 +1,15 @@
 # Quartz maintenance
 
-This site uses Quartz **5.0.0**, based on upstream commit
-`97a2d05f80c4c50534959b1d0d41cc4b3895625e` from the `v5` branch.
+This site uses [Quartz **5.3.1**](https://github.com/jackyzha0/quartz/releases/tag/v5.3.1),
+based on upstream commit `5a740b3ae06569c5d67a911fcd58cb1353db8110`.
 
 - Site settings, plugin options, and layout: `quartz.config.yaml`.
-- Typography uses the core theme settings; the optional fonts plugin is disabled
-  because its independent defaults override the configured fonts.
-- Engine entry point: `quartz.ts`.
+- Frontmatter, draft filtering, link resolution, the sitemap, and RSS use
+  Quartz's built-in processing.
+- Typography uses `configuration.theme`. The separate built-in fonts emitter
+  is disabled to keep that typography path.
+- `quartz.ts` loads the site configuration, defines the Explorer sort order,
+  and registers the site's mobile Explorer script.
 - Community plugins are npm dependencies, pinned by `package-lock.json`.
 - The local map plugin lives in `plugins/places-map`; `npm ci` builds it through
   `prepare`. Its component remains in `quartz/components/PlacesMap.tsx`.
@@ -21,9 +24,9 @@ This site uses Quartz **5.0.0**, based on upstream commit
   package bundles its own locale resources. Current gaps include the Markdown
   converter's `Footnotes`/back-reference defaults, Obsidian's automatic callout
   titles, search messages and SVG title, and graph/breadcrumb accessibility labels.
-  The `figure` image fallback comes from an empty image alt, rather than a literal
-  `Image` string in generated HTML. The adapter uses its existing caption as alt.
-  Explicit callout titles and nonempty image alts are preserved.
+  The adapter supplies a Ukrainian default callout title when the author
+  leaves it blank. For figure images it uses the existing caption when the
+  Markdown renderer supplies an empty alt or falls back to the embed filename.
 - The Ukrainian frame retains the default layout, translating rendered component
   output on the server (including nested tag/folder lists). A small search DOM
   adapter handles dynamic messages and tag suggestions across SPA navigation;
@@ -36,7 +39,8 @@ This site uses Quartz **5.0.0**, based on upstream commit
   Keep permanent moves explicit with status `301`; Cloudflare defaults to `302`.
   Alias HTML intentionally uses `noindex` and must stay out of the sitemap.
 
-Use Node.js 22 or newer and npm 10.9.2 or newer:
+Use Node.js 22.22 or newer and npm 10.9.2 or newer. The `.node-version` file pins
+the build runtime to Node.js 22.23.4.
 
 ```sh
 npm ci
@@ -57,8 +61,7 @@ After a full build, also run `npm run check:localization`. This checks sitemap,
 tag, and error pages, including the regression article
 `/registrar/sloboda-sharhorodska-orthodox-marymas`, for Ukrainian labels, dates,
 HTML language/direction, accessibility labels, and stable tag/footnote identifiers.
-The migration passed all 168 tests and TypeScript checking. Repository-wide
-Prettier validation also reports pre-existing formatting issues outside this
-migration; do not reformat the vault just to clear them.
+Repository-wide Prettier validation also reports pre-existing formatting issues
+outside Quartz. Keep unrelated formatting changes out of an engine upgrade.
 
-Upstream documentation: <https://quartz.jzhao.xyz/migrating>
+[Upstream upgrade notes](https://quartz.jzhao.xyz/upgrading)

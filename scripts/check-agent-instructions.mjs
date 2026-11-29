@@ -2,7 +2,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import { basename, dirname, join, resolve } from "node:path";
 import matter from "gray-matter";
-import yaml from "js-yaml";
+import { load } from "js-yaml";
 import remarkParse from "remark-parse";
 import { unified } from "unified";
 import { visit } from "unist-util-visit";
@@ -64,7 +64,7 @@ for (const file of markdown) {
 
   const config = join(directory, "agents/openai.yaml");
   const codex = existsSync(config)
-    ? yaml.load(readFileSync(config, "utf8"))
+    ? load(readFileSync(config, "utf8"))
     : undefined;
   const openCodeExplicit = data.metadata?.["opencode/autoinvoke"] === "false";
   const codexExplicit = codex?.policy?.allow_implicit_invocation === false;
