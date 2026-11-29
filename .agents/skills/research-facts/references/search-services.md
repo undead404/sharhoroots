@@ -33,7 +33,7 @@ Submit a relevant query and observe results, a scoped zero, or a concrete gate. 
 
 Record the service, search date, exact terms and spelling variants, collection, filters, matching/fuzziness settings, displayed counts, pages inspected, caps and gates in the existing task or returned evidence record. Save stable result/record links and full archival references. Do not store transient access observations as historical evidence in `content/`. Reuse accumulated coverage on resumption; search again when the question, coverage or access materially changes.
 
-Search results are leads. A catalogue entry can establish what the catalogue describes; it does not establish the uninspected case's contents. Keep machine-generated indexes and OCR/HTR distinct from user-confirmed readings. The prohibition on LLM reading of archival images still applies after login: use index text, permitted local OCR/HTR and specific human readings, not browser screenshots of scans for model transcription.
+Search results are leads. A catalogue entry can establish what the catalogue describes; it does not establish the uninspected case's contents. Keep machine-generated indexes and OCR/HTR distinct from user-confirmed readings. After login, follow the [vision rules by script](../../llm-vision/SKILL.md) before opening scan images for reading or verification.
 
 ## Ask the user to run a search
 

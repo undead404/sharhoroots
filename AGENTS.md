@@ -1,6 +1,6 @@
 # Sharhoroots project contract
 
-This Obsidian vault is published with Quartz 4. Its scope is the territory of Sharhorod raion immediately before the 2020 reform. External material belongs only when it directly documents that territory or its inhabitants. External record-keeping institutions whose coverage overlaps it and administrative areas that included it may have articles about that overlap. Proximity or an unrelated external role does not establish local relevance.
+Quartz publishes this Obsidian vault. Its scope is the territory of Sharhorod raion immediately before the 2020 reform. External material belongs only when it directly documents that territory or its inhabitants. External record-keeping institutions whose coverage overlaps it and administrative areas that included it may have articles about that overlap. Proximity or an unrelated external role does not establish local relevance.
 
 Sharhoroots is a genealogy-first local history resource. Settlement pages are the primary research entry points. Keep their accounts of the place and all its inhabitants meaningful on their own and make all known relevant genealogical record categories discoverable directly from the settlement page. Use [content-placement](.agents/skills/content-placement/SKILL.md) to route material among settlements, communities, and institutions and to guide extraction and cross-linking.
 
@@ -17,7 +17,7 @@ Sharhoroots is a genealogy-first local history resource. Settlement pages are th
 
 Preserve nearby Markdown conventions and evidence. Do not edit generated output or Obsidian workspace state. Quartz publishes `content/`; tasks belong in `tasks/`. Use ignored `.agent-work/` for temporary work and `books/` for retained source copies. Do not push Git changes or run `nysh site build` here.
 
-Repository skills in `.agents/skills/` take precedence over global copies. Read their `SKILL.md` directly if omitted from discovery. Resolve repository paths from the root and skill resources from their skill directory. Load only the references triggered by the current operation; routed rules remain mandatory at that point.
+Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omitted from discovery. Use user-installed Nysh skills with the project rules in the Nysh and archival reference above. Resolve repository paths from the root and skill resources from their skill directory. Load only the references triggered by the current operation; routed rules remain mandatory at that point.
 
 | Operation | Load before doing it |
 | --- | --- |
@@ -33,6 +33,7 @@ Repository skills in `.agents/skills/` take precedence over global copies. Read 
 | Edit «Дотичні фонди» | [related-fonds-table](.agents/skills/related-fonds-table/SKILL.md) |
 | Edit «Переписи та ревізії» | [census-revision-table](.agents/skills/census-revision-table/SKILL.md), taking precedence over general cases |
 | Edit general «Дотичні справи» | [related-cases-table](.agents/skills/related-cases-table/SKILL.md) |
+| Build or preview Sharhoroots | [Quartz maintenance](QUARTZ.md) |
 | Find article illustrations | [find-illustration](.agents/skills/find-illustration/SKILL.md) |
 | Run or write any Python | [python-tools](.agents/skills/python-tools/SKILL.md); prefer it for ad hoc processing when existing tools are insufficient |
 | Invoke command workflows or maintain skills/configuration | [Agent setup](.agents/references/agent-setup.md); preserve explicit-only invocation policies |

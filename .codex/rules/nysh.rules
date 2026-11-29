@@ -1,0 +1,14 @@
+# Allow the installed Nysh CLI and the Sharhoroots workspace wrapper.
+prefix_rule(
+    pattern = ["nysh"],
+    decision = "allow",
+    match = ["nysh version", "nysh share vyklyky --json", "nysh update"],
+    not_match = ["uv tool upgrade nyshporka"],
+)
+
+prefix_rule(
+    pattern = ["sh", ["scripts/nysh.sh", "./scripts/nysh.sh"]],
+    decision = "allow",
+    match = ["sh scripts/nysh.sh catalog list", "sh ./scripts/nysh.sh info"],
+    not_match = ["sh scripts/other.sh", "sh -c nysh"],
+)

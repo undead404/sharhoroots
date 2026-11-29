@@ -1,6 +1,6 @@
 # Specialist historical databases: triggers and priorities
 
-This is a reference for the existing `research-facts` and `where-to-dig` workflows. It extends [search-services.md](search-services.md); it does not replace those six services, the local `tasks/`, `sources/`, `books/` checks, Nysh discovery, territorial scope, language rules or evidence standards. Read this routing section, then only the resource sections needed by the question.
+Use this reference when selecting databases in `research-facts` or the user-installed `where-to-dig` workflow. It extends [search-services.md](search-services.md); it does not replace those six services, the local `tasks/`, `sources/`, `books/` checks, Nysh discovery, territorial scope, language rules or evidence standards. Read this routing section, then only the resource sections needed by the question.
 
 ## Select the next useful route
 
@@ -98,9 +98,19 @@ Use the existing bounded access/human handoff workflow. Keep later query-specifi
 
 [Schubert series entry](https://www.etomesto.ru/shubert/).
 
-- **Trigger/value:** a known imperial topographic sheet or settlement variant, especially the Schubert series, warrants a sheet/coordinate lookup. Existing coverage notes and map references are in [where-to-dig-archives.md](../../where-to-dig/references/where-to-dig-archives.md), including Podolia; those are earlier observations, not a new access test.
+- **Trigger/value:** a known imperial topographic sheet or settlement variant, especially the Schubert series, warrants a sheet/coordinate lookup. For earlier coverage observations, including Podolia, see `references/where-to-dig-archives.md` in the [user-installed skill](../../../../NYSH.md#навички-агента).
 - **Search/access:** **transport blocked in this environment**: web retrieval failed and the browser reported a certificate-name error for both `www.etomesto.ru` and `etomesto.ru`. The bare hostname retry did not resolve it. Keep the source eligible when relevant and use a working permitted route or equivalent sheet copy; do not claim a completed query. If access requires overriding a browser warning, hand that action to the user as required by the browser tool, then continue after access is restored.
 - **Overlap/evidence:** avoid reacquiring the same sheet already retained or available through another map host. Coordinates locate an area; historical names/dates still require source inspection under the archival-reading rules.
+
+### Local map leads for Podolia and adjacent areas
+
+These notes retain the previous project observations. Verify the relevant sheet and its source before using it as evidence. Treat missing settlements as a coverage question.
+
+| Map | Coverage and locator |
+|---|---|
+| рукописна «Карта Подольской губернии 1800 года» (підпис Подільського губернського землеміра) | один аркуш: усі села губернії, межі повітів 1800 р. Містечка — знаком із вежею, села — кружком із хрестиком. Скан у дослідницькому обігу; утримувач оригіналу на скані не названий *(звірено 15.11.2026)* |
+| «Генеральная карта Подольской губернии с показанием почтовых и больших проезжих дорог, станций и разстояния между оными верст», 1829 | губернія між атласом 1809 і Шубертом: шляхи, станції, відстані. Internet Archive, `dr_generalnaia-karta-podolskoi-gubernii--s-pokazaniem-pochtovykh-i-bolshikh-p-11233005` (зображення, без PDF) *(звірено 15.11.2026)* |
+| «Карта Бессарабии, Молдавии, Валахии и части земель к оным прилежащих», Військово-топографічне депо, 1817, виправлена 1820 | 4 аркуші, 12 верст у дюймі: усі поселення Бессарабії до колонізації Буджака. Буджак ще з татарськими й ногайськими назвами, колонії лише позначено. Молдавські назви передано на слух («Фузія» — Фузовка Оргіївського пов.). Скан у дослідницькому обігу (шифри бібліотеки К-5716, К-5717 на аркушах) *(звірено 15.11.2026)* |
 
 ## Jewish community history and record discovery
 
@@ -267,7 +277,7 @@ These collections are international and multilingual, with uneven holdings about
 [Catalogue directory](https://www.nbuv.gov.ua/node/554/); [electronic resources](https://www.nbuv.gov.ua/e-resources/).
 
 - **Trigger/value:** Ukrainian local-history bibliography, dissertations, articles, rare books, newspapers, maps or manuscript holdings not found through general scholarly search. Search the relevant catalogue/database, not the website's news search.
-- **Search/access:** **directory/capabilities verified**: the library lists integrated/book/serial catalogues, manuscript and special-collection catalogues, newspaper/map catalogues and scanned card catalogues. Actual catalogue query results were not tested; an old linked instruction URL returned 404. Earlier IRBIS access notes are in the existing [archive reference](../../where-to-dig/references/where-to-dig-archives.md); check the current selected subsystem in the browser.
+- **Search/access:** **directory/capabilities verified**: the library lists integrated/book/serial catalogues, manuscript and special-collection catalogues, newspaper/map catalogues and scanned card catalogues. Actual catalogue query results were not tested; an old linked instruction URL returned 404. Earlier IRBIS access notes are in `references/where-to-dig-archives.md` in the user-installed `where-to-dig` skill; check the current selected subsystem in the browser.
 - **Overlap/evidence:** complements Scholar with Ukrainian and special holdings; catalogue-only records do not imply digitized full text. Preserve catalogue/database and record ID, bibliographic edition, library shelfmark and page. Scanned cards remain subject to the archival-reading restriction.
 
 ## Archival inventories and original references

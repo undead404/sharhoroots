@@ -22,7 +22,7 @@ Run the commands below from the repository root. Always pass `-module-cache-path
    ```
 
    It processes PDFs page-by-page and common ImageIO image formats locally, defaults to `uk-UA`, `ru-RU`, and `pl-PL`, and prints page-labelled text. It disables language correction to avoid silently normalizing names or historical spelling. Use `--languages uk-UA,pl-PL` to narrow the languages or `--dpi 400` for a higher-resolution PDF render when small print is missed.
-3. For cursive or other handwriting, use Nysh HTR under [read-case](../read-case/SKILL.md). Follow that workflow's scope and resource safeguards.
+3. For cursive or other handwriting, use Nysh HTR under [llm-vision](../llm-vision/SKILL.md) and the user-installed `read-case` skill.
 4. If the deliverable is a searchable PDF rather than plain text, use OCRmyPDF/Tesseract:
 
    ```sh

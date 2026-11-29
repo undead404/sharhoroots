@@ -135,9 +135,10 @@
   "scripts": {
     "build": "./quartz/bootstrap-cli.mjs build",
     "build:plugins": "npm --prefix plugins/places-map run build && npm --prefix plugins/article-title run build",
-    "check": "npm run lint:frontmatter && npm run lint:sources && npm test && tsc --noEmit && npx prettier . --check",
+    "check": "npm run lint:frontmatter && npm run lint:sources && npm run lint:agents && npm test && tsc --noEmit && npx prettier . --check",
     "docs": "CHOKIDAR_USEPOLLING=1 ./quartz/bootstrap-cli.mjs build --serve",
     "format": "npx prettier . --write",
+    "lint:agents": "node scripts/check-agent-instructions.mjs",
     "lint:frontmatter": "node --import tsx scripts/check-frontmatter.ts",
     "check:indexing": "node scripts/check-indexing.mjs",
     "check:localization": "node --import tsx scripts/check-localization.ts",

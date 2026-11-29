@@ -33,8 +33,8 @@ Use this skill as a publishing editor: make an article easier to read and unders
 
 ## Boundaries and checks
 
-- Do not perform historical verification or external research. The user's own statements and transcriptions remain established facts unless they marked uncertainty or asked for verification. If the user requests verification, load and follow `@research-facts` rather than treating wording edits as evidence review.
+- Do not perform historical verification or external research. Apply the [root evidence rules](../../../AGENTS.md#language-and-evidence). Preserve the scope of user-supplied facts, the attribution of document assertions, and any uncertainty. If the user requests verification, load and follow `@research-facts` rather than treating wording edits as evidence review.
 - Do not change table data, archival identifiers, source locators, or URLs to make them look more regular. If wording work necessarily touches a specialized table's layout or contents, stop and follow the corresponding table skill before editing; leave non-wording changes for `/edit-meaning`.
-- Keep all authored `content/` reader-facing text in Ukrainian and preserve exact publication titles and literal identifiers. Do not change filenames, routes, unrelated notes, or task files.
+- Keep all authored `content/` reader-facing text in Ukrainian and preserve exact publication titles and literal identifiers. Preserve filenames, routes, and unrelated notes. For encountered links, apply [source policy](../evaluate-external-source/SKILL.md), including its mandatory replacement tasks.
 
 Before finishing, reread each changed passage in context. Confirm the Ukrainian is correct and natural, the description is concise and aligned with the body, and no fact, evidence, structure, link, or degree of certainty has changed. Report the files edited and any meaning issue or ambiguity left for a separate pass.

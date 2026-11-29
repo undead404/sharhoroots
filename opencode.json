@@ -11,7 +11,14 @@
       "git rev-parse *": "allow",
       "npm run check": "allow",
       "npm test": "allow",
+      "nysh *": "allow",
+      "sh scripts/nysh.sh *": "allow",
+      "sh ./scripts/nysh.sh *": "allow",
       "git push *": "deny"
+    },
+    "external_directory": {
+      "~/Documents/Нишпорка": "allow",
+      "~/Documents/Нишпорка/*": "allow"
     }
   }
 }
