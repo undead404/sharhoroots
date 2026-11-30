@@ -50,15 +50,17 @@
     --callout-icon: var(--callout-icon-abstract);
   }
 
-  &[data-callout="info"],
-  &[data-callout="todo"] {
-    --color: #00b8d4;
-    --border: #00b8d444;
-    --bg: #00b8d410;
+  &[data-callout="info"] {
+    --color: var(--secondary);
+    --border: color-mix(in srgb, var(--secondary) 28%, transparent);
+    --bg: var(--highlight);
     --callout-icon: var(--callout-icon-info);
   }
 
   &[data-callout="todo"] {
+    --color: #00b8d4;
+    --border: #00b8d444;
+    --bg: #00b8d410;
     --callout-icon: var(--callout-icon-todo);
   }
 

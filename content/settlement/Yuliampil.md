@@ -12,7 +12,13 @@ tags:
 title: Юліямпіль
 type: Place
 ---
+
+> [!info] Народження, шлюби та смерті
+> [[#Реєстратори|Де шукати метричні книги й актові записи]]
+
 ## Історія
+
+### 1885–1901
 
 > [!quote] ["Волости и важнейшие селения Евр. России, вып. III" (1885)](https://archive.org/details/MostImportantVillagesEuropeanRussia/1885.Vivser_Vyp_3_Gubernii_Malorossiyskie_I_Yugo-Zapadnye_1885/page/n148/mode/2up) — с. 283, № 1506
 > Колишнє власницьке сільце **Юліямпіль**. У складі [[Murafa-volost|Мурафської волости]].

@@ -65,7 +65,7 @@ Give readers a direct route from the settlement page to every known relevant rec
 - Relevant archival fonds and cases.
 - Other sources about the population, households, or families.
 
-Use existing sections and specialized table conventions. Keep settlement-specific entries where useful. When a fuller inventory lives elsewhere, put a descriptive wikilink on the settlement page that names the record category and points to the relevant section where practical. State applicable dates, coverage, subgroups, and gaps when known. A reader should be able to choose the right records without already knowing which historical authority served the settlement. Link back from institutional pages to the settlements within their documented remit. Use existing notes and headings, and avoid empty sections or claims about holdings that are still unknown.
+Use the [settlement article structure](../../references/vault-editing.md#settlement-articles) and specialized table conventions. Keep settlement-specific entries where useful. When a fuller inventory lives elsewhere, put a descriptive wikilink on the settlement page that names the record category and points to the relevant section where practical. State applicable dates, coverage, subgroups, and gaps when known. A reader should be able to choose the right records without already knowing which historical authority served the settlement. Link back from institutional pages to the settlements within their documented remit.
 
 Use these existing pages to test placement decisions.
 
