@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які земельні угоди Ямпільського повіту відображені в нотаріальних справах 1908–1918 років?
 type: ResearchTask
 status: done

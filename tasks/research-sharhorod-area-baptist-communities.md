@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи існували баптистські громади на Шаргородщині у XIX–XXI століттях?"
 type: ResearchTask
 status: queued

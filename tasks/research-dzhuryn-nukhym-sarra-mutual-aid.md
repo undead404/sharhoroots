@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що спогади Горобця розповідають про Нухима й Сарру та взаємодопомогу в Джурині?"
 type: ResearchTask
 status: queued

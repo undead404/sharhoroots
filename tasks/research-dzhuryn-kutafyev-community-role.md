@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Яку роль Віктор Кутаф’єв відігравав у єврейській громаді Джурина?"
 type: ResearchTask
 status: done

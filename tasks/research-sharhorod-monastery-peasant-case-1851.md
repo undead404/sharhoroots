@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що встановлює справа про Соколовську та монастирського наглядача у 1851–1852 роках?"
 type: ResearchTask
 status: blocked

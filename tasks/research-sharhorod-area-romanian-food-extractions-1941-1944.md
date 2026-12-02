@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як вилучення продовольства й податки впливали на господарства Шаргородщини у 1941–1944 роках?"
 type: ResearchTask
 status: queued

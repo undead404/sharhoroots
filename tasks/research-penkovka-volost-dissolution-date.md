@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які джерела підтверджують припинення Пеньківської волості та чи можна уточнити дату 1923 року?
 type: ResearchTask
 status: done

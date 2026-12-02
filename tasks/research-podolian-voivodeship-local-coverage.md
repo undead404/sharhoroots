@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Яка частина Шаргородщини належала до Подільського воєводства?"
 type: ResearchTask
 status: queued

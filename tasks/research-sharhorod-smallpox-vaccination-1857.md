@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Що рапорти за 1857 рік встановлюють про щеплення проти віспи у Шаргороді та названих місцевих парафіях?"
 type: ResearchTask
 status: queued

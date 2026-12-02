@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Як була реалізована пропозиція вшанування Миколи Попова в Джурині?"
 type: ResearchTask
 status: queued

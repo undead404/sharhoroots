@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що джерела засвідчують про участь Олександра Горобця в математичних олімпіадах 1965 року?"
 type: ResearchTask
 status: queued

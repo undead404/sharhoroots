@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи зберігався Тульчинський район як адміністративна одиниця у 1931–1961 роках?"
 type: ResearchTask
 status: done

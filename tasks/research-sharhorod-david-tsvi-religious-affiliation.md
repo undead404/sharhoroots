@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Чи був шаргородський рабин Давид Цві хасидом або противником хасидизму?"
 type: ResearchTask
 status: queued

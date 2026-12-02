@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Якими були статус, центр і початковий склад Вінницької області у 1932 році?
 type: ResearchTask
 status: done

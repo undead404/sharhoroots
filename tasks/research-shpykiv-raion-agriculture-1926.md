@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які показники характеризують сільське господарство Шпиківського району у виданні 1926 року?
 type: ResearchTask
 status: done

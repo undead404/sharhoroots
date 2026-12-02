@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Що містять ревізькі казки євреїв Ямпільського й Могилівського повітів 1816–1818 років?
 type: ResearchTask
 status: done

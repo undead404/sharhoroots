@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що документовано про народження й раннє життя Герша Іцковича Будкера в Мурафі?"
 type: ResearchTask
 status: done

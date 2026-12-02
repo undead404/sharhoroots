@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що джерела розповідають про джуринського підлітка-книголюба Елю?"
 type: ResearchTask
 status: queued

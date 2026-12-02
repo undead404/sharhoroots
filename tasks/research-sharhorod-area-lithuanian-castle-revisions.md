@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Що ревізії замків 1545 і 1552 років повідомляють про цільову територію?"
 type: ResearchTask
 status: queued

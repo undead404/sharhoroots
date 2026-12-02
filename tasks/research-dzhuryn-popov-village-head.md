@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Коли Миколу Попова обрали головою сільради Джурина?"
 type: ResearchTask
 status: queued

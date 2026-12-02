@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Як у Джурині представили книгу «Родинна колиска — Джурин» 27 грудня 2008 року?"
 type: ResearchTask
 status: queued

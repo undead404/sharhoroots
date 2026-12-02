@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Яку медичну допомогу отримували застраховані мешканці Шаргородського району у 1930–1931 роках?"
 type: ResearchTask
 status: queued

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи засвідчене антиєврейське насильство на Шаргородщині під час козацьких виступів 1591–1647 років?"
 type: ResearchTask
 status: queued

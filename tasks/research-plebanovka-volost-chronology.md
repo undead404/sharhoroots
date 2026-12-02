@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які джерела підтверджують хронологію Плебанівської волості?
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що засвідчує меморіальна дошка Аркадію Добровольському в Клекотині?"
 type: ResearchTask
 status: done

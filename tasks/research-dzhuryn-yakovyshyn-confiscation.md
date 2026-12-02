@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що відомо про конфіскацію майна родини А. Й. Яковишина в Джурині?"
 type: ResearchTask
 status: queued

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: До якого повіту належала Рахно-Лісівська волость за документами 1912–1913 років?
 type: ResearchTask
 status: blocked

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які райони й поселення входили до Вінницької округи та як змінювався її склад?
 type: ResearchTask
 status: done

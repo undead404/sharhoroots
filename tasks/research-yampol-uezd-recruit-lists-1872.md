@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які поселення й особисті відомості охоплюють списки рекрутів Ямпільського повіту 1872 року?
 type: ResearchTask
 status: blocked

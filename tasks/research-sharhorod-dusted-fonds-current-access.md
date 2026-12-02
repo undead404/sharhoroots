@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Який фактичний доступ до задустованих фондів Шаргородського району?
 type: ResearchTask
 status: blocked

@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що книга Горобця та інші свідчення розповідають про джуринську бабу Лапайку?"
 type: ResearchTask
 status: queued

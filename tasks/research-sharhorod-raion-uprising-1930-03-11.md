@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Що документ від 11 березня 1930 року засвідчує про повстання в селах Шаргородського району?"
 type: ResearchTask
 status: blocked

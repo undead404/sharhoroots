@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Які споруди Джурина документовано пов’язані з керівництвом Миколи Попова?"
 type: ResearchTask
 status: done

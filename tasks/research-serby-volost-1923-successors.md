@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які одиниці успадкували поселення Сербівської волості 1923 року?
 type: ResearchTask
 status: no_result

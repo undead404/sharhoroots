@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які адміністративні одиниці стали наступниками Шаргородського району у 2020 році?
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які поселення довідник 1885 року відносить до Плебанівської волості?
 type: ResearchTask
 status: done

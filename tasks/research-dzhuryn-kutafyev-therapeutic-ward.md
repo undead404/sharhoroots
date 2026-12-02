@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Як Віктор Кутаф’єв організував терапевтичне відділення в Джурині?"
 type: ResearchTask
 status: queued

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи була на Шаргородщині стала мусульманська громада у 1672–1699 роках?"
 type: ResearchTask
 status: queued

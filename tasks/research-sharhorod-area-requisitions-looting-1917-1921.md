@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Що відомо про реквізиції та грабунки на Шаргородщині у 1917–1921 роках?"
 type: ResearchTask
 status: queued

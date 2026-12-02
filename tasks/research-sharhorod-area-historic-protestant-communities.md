@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи існували лютеранські або реформатські громади на Шаргородщині до 1917 року?"
 type: ResearchTask
 status: queued

@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Коли В. Смалюх очолював лікарню Джурина?"
 type: ResearchTask
 status: blocked

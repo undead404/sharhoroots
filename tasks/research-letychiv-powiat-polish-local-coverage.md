@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які поселення Шаргородщини входили до Летичівського повіту за польської влади?"
 type: ResearchTask
 status: queued

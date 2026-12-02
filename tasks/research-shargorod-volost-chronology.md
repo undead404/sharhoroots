@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які джерела встановлюють часові межі Шаргородської волості?
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як і коли припинилася греко-католицька парафіяльна мережа на Шаргородщині?"
 type: ResearchTask
 status: queued

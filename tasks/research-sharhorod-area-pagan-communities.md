@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи документовані язичницькі культові осередки на території Шаргородщини?"
 type: ResearchTask
 status: queued

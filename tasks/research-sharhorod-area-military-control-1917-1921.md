@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як змінювався військовий контроль над Шаргородщиною у 1917–1921 роках?"
 type: ResearchTask
 status: queued

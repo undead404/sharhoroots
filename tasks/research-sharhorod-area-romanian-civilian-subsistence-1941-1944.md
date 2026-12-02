@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як цивільні мешканці Шаргородщини забезпечували себе їжею у 1941–1944 роках?"
 type: ResearchTask
 status: queued

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Хто здійснював окупаційну владу в поселеннях Шаргородщини у 1941–1944 роках?"
 type: ResearchTask
 status: queued

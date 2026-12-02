@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як греко-католицька парафіяльна мережа стала переважною на Шаргородщині?"
 type: ResearchTask
 status: queued

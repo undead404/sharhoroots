@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Коли помер шаргородський рабин Авраам бен Меїр: 1744 чи 1760 року?"
 type: ResearchTask
 status: queued

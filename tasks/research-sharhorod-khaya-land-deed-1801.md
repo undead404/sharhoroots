@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що встановлює документ княгині Любомирської для Хаї про ділянку в Шаргороді 1801 року?"
 type: ResearchTask
 status: blocked

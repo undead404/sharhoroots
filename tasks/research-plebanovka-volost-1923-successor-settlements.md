@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: До яких сільрад за районуванням 1923 року віднесено поселення зі списку Плебанівської волості?
 type: ResearchTask
 status: done

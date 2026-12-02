@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Яку дорогу Соснівка—Жмеринка будували в’язні Шаргородського гетто?"
 type: ResearchTask
 status: queued

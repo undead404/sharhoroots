@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи зачепили гайдамацькі виступи 1750 року поселення Шаргородщини?"
 type: ResearchTask
 status: queued

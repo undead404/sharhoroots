@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Яким рішенням змінили волосний поділ між Каришковом і Копайгородом?
 type: ResearchTask
 status: queued

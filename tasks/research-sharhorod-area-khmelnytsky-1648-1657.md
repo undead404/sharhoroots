@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як Хмельниччина та гетьманування Богдана Хмельницького позначилися на Шаргородщині?"
 type: ResearchTask
 status: queued

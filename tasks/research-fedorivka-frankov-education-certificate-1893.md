@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Яку освіту засвідчувало свідоцтво Метрофана Франкова з Федорівки від 20 липня 1893 року?"
 type: ResearchTask
 status: done

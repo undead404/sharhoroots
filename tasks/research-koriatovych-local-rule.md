@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які акти влади Коріатовичів документовані на території майбутнього Шаргородського району?"
 type: ResearchTask
 status: queued

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Встановити, які поселення Каришківської волості пов’язані з колишнім Шаргородським районом
 type: ResearchTask
 status: done

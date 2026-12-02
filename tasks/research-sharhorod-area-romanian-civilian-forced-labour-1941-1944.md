@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як залучали до примусової праці цивільних мешканців Шаргородщини поза гетто?"
 type: ResearchTask
 status: queued

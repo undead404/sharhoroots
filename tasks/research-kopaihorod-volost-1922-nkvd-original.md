@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Як перевірити відсутність Копайгородської волості в Могилівському переліку збірника НКВС 1922 року?
 type: ResearchTask
 status: queued

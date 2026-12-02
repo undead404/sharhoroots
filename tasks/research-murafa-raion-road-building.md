@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Що відомо про шляхове будівництво в Мурафському районі у 1928–1929 роках?
 type: ResearchTask
 status: blocked

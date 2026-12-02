@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Кому й на яких умовах надавало кредит Шаргородське позико-ощадне товариство у 1925–1927 роках?"
 type: ResearchTask
 status: queued

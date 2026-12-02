@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що встановлює справа про заповіт архімандрита Гавриїла Строчевського?"
 type: ResearchTask
 status: done

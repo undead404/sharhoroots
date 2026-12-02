@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які поселення входили до Тульчинського району за районуванням 1923 року?"
 type: ResearchTask
 status: done

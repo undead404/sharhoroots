@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Чи можна встановити повний склад Лозівської волості за окремим адміністративним переліком?
 type: ResearchTask
 status: blocked

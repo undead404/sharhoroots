@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Чи називають повідомлення про загиблих військовослужбовців мешканців Шаргородського району?
 type: ResearchTask
 status: done

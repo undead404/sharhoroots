@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що справа ДАХмО 315-1-6432 встановлює про утримання хлопчика Онуфрія в Шаргородському монастирі?"
 type: ResearchTask
 status: queued

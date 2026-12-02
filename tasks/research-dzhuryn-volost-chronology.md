@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Встановити, коли Джуринська волость зникла з адміністративних переліків
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Встановити післявоєнну хронологію Джуринського району до ліквідації 1959 року
 type: ResearchTask
 status: done

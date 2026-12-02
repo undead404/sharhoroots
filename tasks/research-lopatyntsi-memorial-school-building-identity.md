@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Чи був будинок управителя в Лопатинцях тією самою будівлею, де жив Михайло Коцюбинський?"
 type: ResearchTask
 status: queued

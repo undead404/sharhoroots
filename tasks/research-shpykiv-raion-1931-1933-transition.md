@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Як змінилися підпорядкування й територія району після ліквідації 1931 року та відновлення 1933-го?
 type: ResearchTask
 status: done

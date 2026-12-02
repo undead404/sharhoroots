@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які поселення охоплюють посімейні списки Пеньківської волості 1874 року?
 type: ResearchTask
 status: done

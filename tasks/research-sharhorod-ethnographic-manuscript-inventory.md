@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які етнографічні рукописи лабораторії ВДПУ документують поселення Шаргородщини?"
 type: ResearchTask
 status: queued

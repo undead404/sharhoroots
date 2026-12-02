@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Коли й на якій підставі Шаргород перейшов із Ямпільського до Могилівського повіту?"
 type: ResearchTask
 status: done

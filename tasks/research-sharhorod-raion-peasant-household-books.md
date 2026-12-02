@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які села й господарства охоплюють головні книги Шаргородського району за 1927–1928 роки?
 type: ResearchTask
 status: blocked

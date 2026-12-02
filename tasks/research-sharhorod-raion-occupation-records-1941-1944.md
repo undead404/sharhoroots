@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Що документують фонди окупаційних установ Шаргородського району 1941–1944 років?
 type: ResearchTask
 status: done

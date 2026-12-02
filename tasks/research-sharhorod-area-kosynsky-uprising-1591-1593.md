@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи мало повстання Косинського місцеві наслідки на Шаргородщині?"
 type: ResearchTask
 status: queued

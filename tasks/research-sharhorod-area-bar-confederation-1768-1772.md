@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як Барська конфедерація позначилася на Шаргородщині у 1768–1772 роках?"
 type: ResearchTask
 status: queued

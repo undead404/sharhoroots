@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як відбувся перехід Шаргородщини під російську владу 1793 року?"
 type: ResearchTask
 status: queued

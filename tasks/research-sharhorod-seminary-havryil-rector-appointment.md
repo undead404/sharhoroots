@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Коли архімандрит Гаврило став ректором Шаргородської семінарії?"
 type: ResearchTask
 status: queued

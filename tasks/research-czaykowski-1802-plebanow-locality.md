@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Яке поселення назване в записі Чайковських 1802 року?"
 type: ResearchTask
 status: queued

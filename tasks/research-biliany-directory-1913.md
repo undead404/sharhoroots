@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Які Біляни описані на с. 1023 довідника 1913 року та які дані мають зв’язок із територією проєкту?"
 type: ResearchTask
 status: queued

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Встановити перелік волостей Могилівського повіту Подільської губернії у збірнику 1922 року
 type: ResearchTask
 status: done

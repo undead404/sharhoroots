@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Який будинок у Стрільниках пов’язаний із перебуванням Михайла Коцюбинського?"
 type: ResearchTask
 status: done

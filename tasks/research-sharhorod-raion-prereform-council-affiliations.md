@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Яким радам підпорядковувалися поселення Шаргородського району перед реформою 2020 року?"
 type: ResearchTask
 status: done

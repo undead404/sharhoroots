@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Встановити перелік волосних правлінь Могилівського повіту за 1913 рік
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які датовані татарські набіги засвідчені в межах колишнього Шаргородського району?"
 type: ResearchTask
 status: queued

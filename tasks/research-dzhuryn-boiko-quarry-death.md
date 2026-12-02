@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що відомо про загибель молодого Бойка в джуринській штольні?"
 type: ResearchTask
 status: queued

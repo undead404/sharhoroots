@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як співвідноситься Тульчинський район, заснований 1923 року, з районом 2020 року?"
 type: ResearchTask
 status: done

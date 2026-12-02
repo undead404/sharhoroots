@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Що опис 1799 року встановлює про господарство Шаргорода та його передмість?"
 type: ResearchTask
 status: queued

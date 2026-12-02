@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Що збереглося про роботу Ямпільської повітової комісії з виборів до Українських Установчих зборів?
 type: ResearchTask
 status: blocked

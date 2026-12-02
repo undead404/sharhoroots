@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як працювали школи Шаргородщини під румунською окупацією?"
 type: ResearchTask
 status: queued

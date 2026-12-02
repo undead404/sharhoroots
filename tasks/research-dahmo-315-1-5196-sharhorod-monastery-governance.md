@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що справа ДАХмО 315-1-5196 встановлює про кризу управління Шаргородським монастирем?"
 type: ResearchTask
 status: queued

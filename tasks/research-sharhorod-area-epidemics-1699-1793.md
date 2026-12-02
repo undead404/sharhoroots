@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які епідемії документовані на Шаргородщині у 1699–1793 роках?"
 type: ResearchTask
 status: queued

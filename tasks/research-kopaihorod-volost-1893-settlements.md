@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які поселення Копайгородської волості засвідчує довідник 1893 року?
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Що виборчі справи Джуринського району засвідчують про місцеве представництво у 1928–1929 роках?
 type: ResearchTask
 status: blocked

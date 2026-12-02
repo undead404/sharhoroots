@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що інтерв’ю та твори Іллі Рудяка встановлюють про його дитинство й родину в Джурині?"
 type: ResearchTask
 status: queued

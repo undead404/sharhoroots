@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Якою була культурна діяльність Івана Олійника в Джурині й Сапіжанці та його подальші місцеві зв’язки?"
 type: ResearchTask
 status: queued

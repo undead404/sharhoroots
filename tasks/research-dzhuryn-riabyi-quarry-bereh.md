@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Як робота Миколи Рябого в Джурині пов’язана з романом «Берег»?"
 type: ResearchTask
 status: done

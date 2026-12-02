@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Чи стосується справа ЦДАВО-2-8-3906 нагородження мешканців Шаргородського району?
 type: ResearchTask
 status: blocked

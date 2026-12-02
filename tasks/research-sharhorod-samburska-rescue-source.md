@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Яке придатне джерело засвідчує допомогу Ані Самбурської родині Забарка?"
 type: ResearchTask
 status: queued

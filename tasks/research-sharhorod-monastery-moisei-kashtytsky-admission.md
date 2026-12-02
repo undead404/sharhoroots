@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Чим завершилося можливе прохання Мойсея Каштицького про послушництво в Шаргородському монастирі?"
 type: ResearchTask
 status: queued

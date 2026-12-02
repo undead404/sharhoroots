@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які епізоди насильства між християнськими конфесіями документовані на Шаргородщині у 1596–1793 роках?"
 type: ResearchTask
 status: queued

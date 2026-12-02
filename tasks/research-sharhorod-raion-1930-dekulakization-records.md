@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Що документи 1930 року встановлюють про розкуркулення в Шаргородському районі?
 type: ResearchTask
 status: blocked

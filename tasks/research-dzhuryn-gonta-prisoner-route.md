@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Чи засвідчене провезення полоненого Івана Гонти через Джурин?"
 type: ResearchTask
 status: queued

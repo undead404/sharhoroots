@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Яке джерело підтверджує співавторство Смалюх і Кривицького у свідоцтві SU1797883A1?"
 type: ResearchTask
 status: queued

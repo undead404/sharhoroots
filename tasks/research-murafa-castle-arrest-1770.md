@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що встановлюють акти 529–530 за 1770 рік про затримання Лейби в мурафському замку?"
 type: ResearchTask
 status: queued

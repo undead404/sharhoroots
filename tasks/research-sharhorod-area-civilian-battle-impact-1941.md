@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Яких безпосередніх наслідків бойових дій 1941 року зазнали цивільні поселення Шаргородщини?"
 type: ResearchTask
 status: queued

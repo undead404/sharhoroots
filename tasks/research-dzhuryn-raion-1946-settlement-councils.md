@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Встановити поселення у сільрадах Джуринського району 1946 року
 type: ResearchTask
 status: done

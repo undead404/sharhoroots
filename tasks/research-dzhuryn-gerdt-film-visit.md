@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Коли Зиновій Гердт відвідав Джурин у зв’язку зі зйомками фільму «Я Иван, ты Абрам»?"
 type: ResearchTask
 status: queued

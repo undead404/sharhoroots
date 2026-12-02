@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Коли й за яких обставин Миколу Попова звільнили з керівництва колгоспом у Джурині?"
 type: ResearchTask
 status: queued

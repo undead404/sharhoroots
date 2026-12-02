@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Ким були І. Ш. Вольман і С. Ш. Тульчинський, пов’язані зі зверненнями громади Шаргорода 1949 року?"
 type: ResearchTask
 status: queued

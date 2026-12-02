@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: До якої округи й губернії належав Шпиківський район 1923 року?
 type: ResearchTask
 status: done

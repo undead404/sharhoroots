@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як змінювалися статус і підпорядкування Жмеринського району після 1923 року?"
 type: ResearchTask
 status: done

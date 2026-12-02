@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Яким був повітовий склад Подільської губернії після усталення поділу 1804 року?
 type: ResearchTask
 status: blocked

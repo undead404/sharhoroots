@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "На чому ґрунтується версія про народження Джозефа Конрада в Малій Деребчинці?"
 type: ResearchTask
 status: done

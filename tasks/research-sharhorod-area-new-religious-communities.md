@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи існували на Шаргородщині громади нових релігійних рухів у 1991–2026 роках?"
 type: ResearchTask
 status: queued

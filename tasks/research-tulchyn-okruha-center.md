@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Яке місто було центром Тульчинської округи?"
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Який склад благочинних округів Могилівського повіту встановлюють справи 1860–1861 років?
 type: ResearchTask
 status: blocked

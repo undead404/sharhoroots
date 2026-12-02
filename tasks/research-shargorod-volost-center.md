@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Де містилося правління Шаргородської волості?
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи існували громади Свідків Єгови на Шаргородщині у XX–XXI століттях?"
 type: ResearchTask
 status: queued

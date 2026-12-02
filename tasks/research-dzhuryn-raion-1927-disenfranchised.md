@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: З'ясувати, кого позбавляли виборчих прав у Джуринському районі 1927 року
 type: ResearchTask
 status: blocked

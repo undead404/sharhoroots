@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як змінювалися власники Шаргородського маєтку у 1699–1793 роках?"
 type: ResearchTask
 status: queued

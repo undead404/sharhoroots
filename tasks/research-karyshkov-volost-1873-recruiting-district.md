@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Перевірити зв’язок Каришківської волості з призовною дільницею у справі 1873 року
 type: ResearchTask
 status: done

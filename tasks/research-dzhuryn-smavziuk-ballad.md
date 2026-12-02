@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Якою була джуринська балада про Смавзюка та де збереглися її слова й музика?"
 type: ResearchTask
 status: queued

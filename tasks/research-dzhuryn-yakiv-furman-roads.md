@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Коли Яків Маркович Фурман керував шляховим управлінням і які місцеві роботи з ним пов’язані?"
 type: ResearchTask
 status: queued

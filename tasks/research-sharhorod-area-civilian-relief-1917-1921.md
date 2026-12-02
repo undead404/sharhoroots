@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Яку допомогу отримували постраждалі від війни мешканці Шаргородщини у 1917–1921 роках?"
 type: ResearchTask
 status: queued

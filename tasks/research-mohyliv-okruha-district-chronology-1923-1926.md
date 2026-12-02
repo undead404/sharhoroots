@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як змінювався склад районів Могилівської округи у 1923–1926 роках?"
 type: ResearchTask
 status: done

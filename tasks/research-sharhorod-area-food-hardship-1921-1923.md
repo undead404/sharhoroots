@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як продовольча скрута 1921–1923 років позначилася на мешканцях Шаргородщини?"
 type: ResearchTask
 status: queued

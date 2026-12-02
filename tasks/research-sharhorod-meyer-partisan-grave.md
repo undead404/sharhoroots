@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Хто похований у Шаргороді під ім’ям командира партизанського загону О. Т. Меєра?"
 type: ResearchTask
 status: blocked

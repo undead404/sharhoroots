@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Як працювала бібліотека Тодосії Гончарук і яке читацьке коло описане на Причепилівці?"
 type: ResearchTask
 status: queued

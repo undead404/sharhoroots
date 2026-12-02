@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Який місцевий вплив мали козацькі повстання 1625–1630 років?"
 type: ResearchTask
 status: queued

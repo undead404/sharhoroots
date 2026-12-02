@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Що справа 1873–1875 років засвідчує про Шаргородську волость?
 type: ResearchTask
 status: done

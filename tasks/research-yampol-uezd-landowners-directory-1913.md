@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які великі землевласники території проєкту зазначені в ямпільському переліку довідника 1913 року?"
 type: ResearchTask
 status: queued

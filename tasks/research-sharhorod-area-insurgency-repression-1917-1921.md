@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які місцеві повстанські виступи та їх придушення засвідчені на Шаргородщині у 1917–1921 роках?"
 type: ResearchTask
 status: queued

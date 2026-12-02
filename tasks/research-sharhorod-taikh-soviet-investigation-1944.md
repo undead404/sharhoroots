@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Чим завершилося радянське слідство проти Меїра Тайха 1944 року?"
 type: ResearchTask
 status: queued

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Кого охоплювали списки допомоги військовим і родинам мобілізованих у Пеньківській волості 1914–1915 років?
 type: ResearchTask
 status: blocked

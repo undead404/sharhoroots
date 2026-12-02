@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які громади й заявники фігурують у проханнях про зернову позику в Ямпільському повіті 1884–1891 років?
 type: ResearchTask
 status: blocked

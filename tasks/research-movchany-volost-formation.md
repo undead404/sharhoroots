@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Коли утворилася Мовчанська волость Ямпільського повіту?"
 type: ResearchTask
 status: queued

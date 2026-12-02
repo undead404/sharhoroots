@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Встановити хронологію існування Тиврівського району
 type: ResearchTask
 status: done

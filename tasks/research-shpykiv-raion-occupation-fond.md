@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які документи зберігає фонд Шпиківської районної управи окупаційного періоду?
 type: ResearchTask
 status: done

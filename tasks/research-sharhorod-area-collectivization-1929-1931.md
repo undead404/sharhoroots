@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як змінювалася участь селян Шаргородщини в колгоспах у 1929–1931 роках?"
 type: ResearchTask
 status: queued

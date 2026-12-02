@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: Знайти документ про смерть Софрона Твердохліба
 type: ResearchTask
 status: blocked

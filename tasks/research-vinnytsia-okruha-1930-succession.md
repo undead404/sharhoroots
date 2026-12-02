@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: До яких одиниць перейшла територія Вінницької округи після її ліквідації?
 type: ResearchTask
 status: done

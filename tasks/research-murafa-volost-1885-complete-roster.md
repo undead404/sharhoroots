@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Чи повний перелік поселень Мурафської волости за 1885 рік?
 type: ResearchTask
 status: done

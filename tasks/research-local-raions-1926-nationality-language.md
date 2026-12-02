@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Яким був національний і мовний склад трьох районів Шаргородщини за переписом 1926 року?"
 type: ResearchTask
 status: done

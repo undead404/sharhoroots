@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Перелік карток місцевих рад і делегатів Джуринського району за 1927 рік
 type: ResearchTask
 status: done

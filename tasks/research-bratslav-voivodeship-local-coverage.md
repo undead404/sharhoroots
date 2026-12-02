@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які землі Шаргородщини належали до Брацлавського воєводства та його повітів?"
 type: ResearchTask
 status: queued

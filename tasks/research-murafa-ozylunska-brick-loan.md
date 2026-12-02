@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Ким була мурафська графиня Дзикунська (Дзеконська)?"
 type: ResearchTask
 status: done

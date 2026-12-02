@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як повстання Верлана 1734 року позначилося на поселеннях Шаргородщини?"
 type: ResearchTask
 status: queued

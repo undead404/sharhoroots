@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Встановити поселення з трьох волостей, включені до Джуринського району 1923 року
 type: ResearchTask
 status: done

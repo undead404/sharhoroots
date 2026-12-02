@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Чи був Анатолій Кривицький чоловіком Наталі Смалюх?"
 type: ResearchTask
 status: done

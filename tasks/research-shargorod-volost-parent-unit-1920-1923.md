@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: До якого повіту належала Шаргородська волость у 1920–1923 роках?
 type: ResearchTask
 status: done

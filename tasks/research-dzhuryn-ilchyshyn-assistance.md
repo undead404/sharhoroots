@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що встановлює свідчення Єфима про допомогу родини Ільчишиних у Джурині?"
 type: ResearchTask
 status: queued

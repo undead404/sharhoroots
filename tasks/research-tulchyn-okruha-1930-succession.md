@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які одиниці успадкували територію Тульчинської округи після її ліквідації?"
 type: ResearchTask
 status: done

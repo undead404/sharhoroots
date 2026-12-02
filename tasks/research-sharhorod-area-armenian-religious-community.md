@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи існувала вірменська релігійна громада на Шаргородщині до XX століття?"
 type: ResearchTask
 status: queued

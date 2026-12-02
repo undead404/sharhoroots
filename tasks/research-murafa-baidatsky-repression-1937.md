@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що джерела встановлюють про репресованих Байдацьких Мурафи та навколишніх сіл?"
 type: ResearchTask
 status: queued

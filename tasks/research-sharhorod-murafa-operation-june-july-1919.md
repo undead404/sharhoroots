@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як відбувався наступ на Шаргород і Мурафу 29 червня — 1 липня 1919 року?"
 type: ResearchTask
 status: queued

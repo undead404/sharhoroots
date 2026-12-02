@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що відомо про джуринську історію дочки Варварки Закревської та Володі?"
 type: ResearchTask
 status: queued

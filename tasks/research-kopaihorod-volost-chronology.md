@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Коли Копайгородська волость існувала як окрема одиниця?
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що встановлюють акти 1769–1770 років про мурафський орендний спір Лейбовичів?"
 type: ResearchTask
 status: queued

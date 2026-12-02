@@ -1,7 +1,8 @@
 ---
+article_value: high
 title: Перевірити склад Могилівського повіту за виданням 1905 року
 type: ResearchTask
-status: blocked
+status: queued
 created: 2026-10-14
 targets:
   - content/administrative-division/Mogilev-uezd.md

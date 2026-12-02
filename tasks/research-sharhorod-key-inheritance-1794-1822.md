@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як переходили права на Шаргородський ключ у родині Сосновських і Любомирських у 1794–1822 роках?"
 type: ResearchTask
 status: queued

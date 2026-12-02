@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що відомо про загибель джуринянина Тимофія Макаровича на фронті?"
 type: ResearchTask
 status: queued

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи зачепили повстання 1637–1638 років поселення Шаргородщини?"
 type: ResearchTask
 status: queued

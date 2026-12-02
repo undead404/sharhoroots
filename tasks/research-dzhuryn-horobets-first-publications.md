@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Як у джуринський шкільний період почалася літературна й журналістська робота Олександра Горобця?"
 type: ResearchTask
 status: queued

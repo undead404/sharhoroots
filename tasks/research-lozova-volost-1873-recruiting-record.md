@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Звірити відомості про Лозівську волость у призовній справі 1873–1875 років
 type: ResearchTask
 status: done

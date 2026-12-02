@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Де знайти оригінальну сторінку збірника 1922 року зі згадкою про Шаргородську волость?"
 type: ResearchTask
 status: queued

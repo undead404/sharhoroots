@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що встановлює справа 1803 року про ієродиякона Афанасія та його майно?"
 type: ResearchTask
 status: done

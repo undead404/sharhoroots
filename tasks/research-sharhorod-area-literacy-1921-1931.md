@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Наскільки доступним був лікнеп для дорослих на Шаргородщині у 1921–1931 роках?"
 type: ResearchTask
 status: queued

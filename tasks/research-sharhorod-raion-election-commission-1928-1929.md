@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Що матеріали районної виборчої комісії засвідчують про виборчу роботу в Шаргородському районі?
 type: ResearchTask
 status: blocked

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Чи належала Рахно-Лісівська волость до Жмеринського повіту в 1921–1923 роках?
 type: ResearchTask
 status: done

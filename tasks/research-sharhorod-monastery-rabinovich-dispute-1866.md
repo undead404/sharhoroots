@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "У чому полягала справа Мошка Рабиновича із Шаргородським монастирем?"
 type: ResearchTask
 status: done

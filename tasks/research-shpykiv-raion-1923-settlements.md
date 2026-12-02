@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які поселення увійшли до Шпиківського району під час районування 1923 року?
 type: ResearchTask
 status: done

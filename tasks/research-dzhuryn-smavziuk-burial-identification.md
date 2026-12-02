@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Як установили та перенесли місце поховання Леонтія Смавзюка в Джурині?"
 type: ResearchTask
 status: queued

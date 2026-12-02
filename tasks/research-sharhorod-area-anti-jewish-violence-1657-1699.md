@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Яке насильство проти євреїв цільової території документоване в добу Руїни 1657–1699 років?"
 type: ResearchTask
 status: queued

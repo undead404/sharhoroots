@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Якими були підпорядкування й центр Тульчинського району 1923 року?"
 type: ResearchTask
 status: done

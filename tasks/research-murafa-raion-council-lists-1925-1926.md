@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Чим пояснюється відмінність між переліками сільрад Мурафського району 1925 і 1926 років?
 type: ResearchTask
 status: done

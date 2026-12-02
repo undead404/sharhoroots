@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Що відомо про органи влади Шаргородської волості у 1918–1921 роках?
 type: ResearchTask
 status: blocked

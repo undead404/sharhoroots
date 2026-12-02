@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Яку повоєнну будівельну роботу техніка описує шаргородський газетний нарис 1946 року?"
 type: ResearchTask
 status: queued

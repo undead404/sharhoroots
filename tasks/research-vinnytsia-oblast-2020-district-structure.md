@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які райони утворили у Вінницькій області під час реформи 2020 року?
 type: ResearchTask
 status: done

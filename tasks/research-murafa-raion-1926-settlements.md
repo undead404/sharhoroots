@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які поселення обліковував перепис 1926 року в Мурафському районі?
 type: ResearchTask
 status: done

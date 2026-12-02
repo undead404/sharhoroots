@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які випадки міжхристиянського насильства документовані на Шаргородщині у 1991–2026 роках?"
 type: ResearchTask
 status: queued

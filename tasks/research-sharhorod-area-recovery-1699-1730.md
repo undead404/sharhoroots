@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як відновлювалися поселення Шаргородщини після 1699 року?"
 type: ResearchTask
 status: queued

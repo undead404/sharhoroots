@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що джерела встановлюють про джуринський зв’язок Нечипора Стародуба та його долю під Базаром?"
 type: ResearchTask
 status: queued

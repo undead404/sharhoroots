@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які каральні дії окупаційних установ проти цивільних документовані на Шаргородщині у 1941–1944 роках?"
 type: ResearchTask
 status: queued

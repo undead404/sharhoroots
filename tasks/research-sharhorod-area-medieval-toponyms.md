@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які поселення цільової території засвідчено в джерелах XIV–XVI століть до 1569 року?"
 type: ResearchTask
 status: queued

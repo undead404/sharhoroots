@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Де були Верхняки та як вони пов’язані з виникненням Мурафи?"
 type: ResearchTask
 status: queued

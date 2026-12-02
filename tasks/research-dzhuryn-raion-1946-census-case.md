@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Який облік населення Джуринського району документує справа ДАВіО-Р2355-4-202?"
 type: ResearchTask
 status: queued

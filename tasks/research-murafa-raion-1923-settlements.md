@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які поселення можна пов’язати з утворенням Мурафського району 1923 року?
 type: ResearchTask
 status: done

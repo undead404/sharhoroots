@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що засвідчує квит 1768 року про розрахунок мурафського кагалу на 500 злотих?"
 type: ResearchTask
 status: queued

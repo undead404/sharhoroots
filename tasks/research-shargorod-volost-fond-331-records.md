@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які генеалогічно корисні відомості містить фонд Шаргородського волосного правління?
 type: ResearchTask
 status: done

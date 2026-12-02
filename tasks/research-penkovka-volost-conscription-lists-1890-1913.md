@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які поселення й особисті відомості охоплюють призовні списки Пеньківської волості 1890–1913 років?
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як хлібозаготівлі 1928–1931 років впливали на господарства Шаргородщини?"
 type: ResearchTask
 status: queued

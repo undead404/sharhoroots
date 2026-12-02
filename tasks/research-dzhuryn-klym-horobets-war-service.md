@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що відомо про військову службу й повернення до Джурина Клима Горобця?"
 type: ResearchTask
 status: queued

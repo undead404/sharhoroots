@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Які Біляни названі в записах Ґавліцьких і Шарковських 1802 року?"
 type: ResearchTask
 status: queued

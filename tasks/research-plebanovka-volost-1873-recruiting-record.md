@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Перевірити відомості про Плебанівську волость у призовній справі 1873–1875 років
 type: ResearchTask
 status: done

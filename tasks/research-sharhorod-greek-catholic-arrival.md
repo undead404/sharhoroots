@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як греко-католицькі парафії з’явилися на Шаргородщині?"
 type: ResearchTask
 status: queued

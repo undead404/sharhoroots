@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "До яких Білян належать записи без уточнення у дворянському списку 1835 року?"
 type: ResearchTask
 status: queued

@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що відомо про Миколу Іллінського — Тимка Любистка та його діяльність у Джурині?"
 type: ResearchTask
 status: queued

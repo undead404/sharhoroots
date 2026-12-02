@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Які поселення перелічені під Каришківською волостю у виданні 1885 року?
 type: ResearchTask
 status: done

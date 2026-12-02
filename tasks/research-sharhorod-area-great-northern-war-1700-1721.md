@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи зачепила Північна війна поселення Шаргородщини?"
 type: ResearchTask
 status: queued

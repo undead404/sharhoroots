@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як змінилися межі Тульчинського району у 1962–1965 роках?"
 type: ResearchTask
 status: done

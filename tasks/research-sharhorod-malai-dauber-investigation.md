@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Чи відбулося розслідування обстрілу групи Герша Малая й Макса Даубера в липні 1943 року?"
 type: ResearchTask
 status: queued

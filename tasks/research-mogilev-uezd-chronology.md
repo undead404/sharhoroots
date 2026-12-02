@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Встановити правові часові межі Могилівського повіту
 type: ResearchTask
 status: done

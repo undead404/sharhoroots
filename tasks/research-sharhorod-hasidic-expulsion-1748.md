@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що джерела повідомляють про вигнання Яакова Йосефа з Шаргорода 1748 року?"
 type: ResearchTask
 status: done

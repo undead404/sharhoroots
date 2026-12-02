@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Кого з працівників Шаргородської райспоживспілки репресували у 1936–1938 роках?"
 type: ResearchTask
 status: queued

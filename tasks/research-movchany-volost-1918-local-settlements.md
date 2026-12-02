@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Які поселення колишнього Шаргородського району належали до Мовчанської волості у 1918 році?"
 type: ResearchTask
 status: queued

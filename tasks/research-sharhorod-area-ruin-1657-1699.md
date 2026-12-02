@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Як Шаргородщина пережила Руїну 1657–1699 років?"
 type: ResearchTask
 status: queued

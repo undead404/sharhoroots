@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: Встановити склад Джуринського району за сільрадами при утворенні 1946 року
 type: ResearchTask
 status: done

@@ -1,4 +1,5 @@
 ---
+article_value: high
 title: "Чи документоване насильство проти євреїв Шаргородщини під час Коліївщини 1768 року?"
 type: ResearchTask
 status: queued

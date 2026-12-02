@@ -1,4 +1,5 @@
 ---
+article_value: low
 title: "Що судові документи встановлюють про післявоєнне засудження Макса Розенштрауха?"
 type: ResearchTask
 status: queued
