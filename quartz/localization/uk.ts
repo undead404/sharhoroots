@@ -19,6 +19,7 @@ export const tagLabels: Record<string, string> = {
   town: "містечко",
   uezd: "повіт",
   village: "село",
+  voivodeship: "воєводство",
   volost: "волость",
 };
 
