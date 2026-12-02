@@ -5,7 +5,7 @@ status: queued
 created: 2026-11-30
 targets:
   - content/administrative-division/Zhmerynka-povit.md
-  - content/administrative-division/Kopaihorod-volost.md
+  - content/administrative-division/Kopaigorod-volost.md
   - content/administrative-division/Molchany-volost.md
   - content/administrative-division/Penkovka-volost.md
   - content/administrative-division/Krasnoye-volost.md

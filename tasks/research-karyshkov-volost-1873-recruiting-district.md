@@ -4,7 +4,7 @@ type: ResearchTask
 status: done
 created: 2026-10-14
 targets:
-  - content/administrative-division/Karyshkov-volost.md
+  - content/administrative-division/Kopaigorod-volost.md
 ---
 
 # Перевірити зв’язок Каришківської волості з призовною дільницею у справі 1873 року

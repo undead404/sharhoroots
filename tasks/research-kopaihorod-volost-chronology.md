@@ -4,7 +4,7 @@ type: ResearchTask
 status: done
 created: 2026-10-14
 targets:
-  - content/administrative-division/Kopaihorod-volost.md
+  - content/administrative-division/Kopaigorod-volost.md
 ---
 
 # Коли Копайгородська волость існувала як окрема одиниця?

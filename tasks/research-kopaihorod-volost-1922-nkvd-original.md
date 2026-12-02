@@ -4,7 +4,7 @@ type: ResearchTask
 status: queued
 created: 2026-11-30
 targets:
-  - content/administrative-division/Kopaihorod-volost.md
+  - content/administrative-division/Kopaigorod-volost.md
 ---
 
 # Як перевірити відсутність Копайгородської волості в Могилівському переліку збірника НКВС 1922 року?
