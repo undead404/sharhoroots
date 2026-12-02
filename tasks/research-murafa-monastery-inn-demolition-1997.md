@@ -7,7 +7,7 @@ targets:
   - content/registrar/Stara-Murafa-judaic.md
   - content/registrar/Nova-Murafa-judaic.md
   - content/settlement/Murafa.md
-  - content/registrar/Murafa-catholic.md
+  - content/organization/Murafa-catholic-monastery.md
 ---
 
 # Який заїзд біля монастиря Мурафи знесли 1997 року?

@@ -4,7 +4,7 @@ type: ResearchTask
 status: queued
 created: 2026-11-12
 targets:
-  - content/registrar/Murafa-catholic.md
+  - content/organization/Murafa-catholic-monastery.md
 ---
 
 # Що встановлює акт 549 за 1770 рік про затримання втікача у володінні мурафських домініканців?

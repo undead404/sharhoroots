@@ -4,7 +4,7 @@ type: ResearchTask
 status: done
 created: 2026-11-12
 targets:
-  - content/registrar/Murafa-catholic.md
+  - content/organization/Murafa-catholic-monastery.md
   - content/settlement/Holynchyntsi.md
 ---
 

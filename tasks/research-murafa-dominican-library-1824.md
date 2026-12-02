@@ -4,7 +4,7 @@ type: ResearchTask
 status: queued
 created: 2026-11-13
 targets:
-  - content/registrar/Murafa-catholic.md
+  - content/organization/Murafa-catholic-monastery.md
 ---
 
 # Яким був склад бібліотеки мурафських домініканців за візитацією 1824 року?

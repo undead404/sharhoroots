@@ -4,7 +4,7 @@ type: ResearchTask
 status: queued
 created: 2026-11-13
 targets:
-  - content/registrar/Murafa-catholic.md
+  - content/organization/Murafa-catholic-monastery.md
 ---
 
 # Чому описи мурафського монастиря 1859 і 1866 років називають різну кількість кімнат?
