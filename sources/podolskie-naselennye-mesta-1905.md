@@ -1,22 +1,44 @@
 ---
+schema_version: 1
 id: SRC-podolskie-naselennye-mesta-1905
 title: "Населенные места Подольской губернии"
 creator: "А. П. Крылов; Подольский губернский статистический комитет"
 date: "1905"
 type: "primary"
 language: "Russian"
-url: "https://familio.org/knowledge-base/catalogs/podolsk1893"
-shelfmark: ""
+url: "https://omeka.nibu.kyiv.ua/s/nibu/item/311"
+shelfmark: "НІБУ, 9(с2) К85"
 access: "open"
 local_copy: "books/2787d70693e6d2cd44bbc97134ce30c18a131e00.pdf"
-last_checked: 2026-10-14
+last_checked: "2026-12-02"
+artifacts:
+  - path: books/krylov-podolsk-1905-commons.djvu
+    kind: copy
+    locator: "556 кадрів. Розділ Могилівського повіту вцілів частково"
+    provenance: "Вікісховище, файл «Населенныя места Подольской губернии 1905.djvu»"
+  - path: sources/texts/podolskie-naselennye-mesta-1905/mogilev-and-index-commons-ocr.txt
+    kind: ocr
+    locator: "DjVu, кадри 443–477 (доступні сторінки Могилівського повіту) та 540–556 (алфавітний покажчик)"
+    provenance: "Кадри локально відтворено через DjVuLibre 3.5.30. Розпізнаний текст зібрано за порядком кадрів без виправлень"
+    engine: "Tesseract 5.5.4, rus, PSM 3"
+    status: unverified
+inspected:
+  - locator: "НІБУ, друк. с. III–IV, 445, 450, 463, 468, 474, 481"
+    basis: source_text
+    note: "Попередня звірка зображень, зафіксована в завданні про склад Могилівського повіту. На с. 450 рубрика № 3, на с. 463 рубрика № 9 і запис про Біляни-Шаргородські"
+  - locator: "Вікісховище, DjVu, кадри 442–443, 466–467, 470–471, 540–556"
+    basis: machine_only
+    note: "Локальний OCR виявив ті самі три розриви друкованої пагінації в Могилівському розділі та алфавітний покажчик з посиланнями на частину пропущених сторінок"
+  - locator: "НБУВ, ч. 2, PDF-стор. 213–214, 237–238, 241–242"
+    basis: machine_only
+    note: "Локальний OCR колонтитулів і зіставлення початків тексту з Вікісховищем виявили переходи друк. с. 436 → 445, 468 → 471 і 474 → 477"
 ---
 
 # Населенные места Подольской губернии
 
-## Coverage and usefulness
+## Чинний стан і межі опрацювання
 
-Administrative and settlement reference for Podolia. Useful for checking which volost a named settlement was grouped under in the 1905 index.
+Поселення Подільської губернії згруповано за повітами й волостями. Для Могилівського повіту доступні сторінки з Копайгородською волостю і записом про Біляни-Шаргородські під Сербянською волостю. У копіях НІБУ, Вікісховища та в другій частині НБУВ пропущено друк. с. 437–444, 469–470 і 475–476. Алфавітний покажчик дає додаткові локатори для пошуку назв. [Завдання та межі висновків](../tasks/research-mogilev-uezd-1905-roster.md).
 
 ## Useful locators
 
@@ -26,9 +48,13 @@ Administrative and settlement reference for Podolia. Useful for checking which v
 - Yampol uyezd → Murafa volost → «Деребчин»: [Familio digital index](https://familio.org/knowledge-base/catalogs/podolsk1893?level1=c87604b0-1eeb-454b-b45b-cd2b4564c59f&page-group=1&page-records=1&level2=f67a5a9b-ea3b-411e-8491-dbb1a7058a50). The index groups Derebchyn under Murafa volost; the original printed page has not been verified.
 - Yampol uyezd → Rozhnyatovka volost → «Джурин»: [Familio digital index](https://familio.org/knowledge-base/catalogs/podolsk1893?level1=c87604b0-1eeb-454b-b45b-cd2b4564c59f&level2=f90af2da-6d4d-436d-8d27-ae84a42683ae). The index places the settlement under Rozhnyatovka volost; the original printed page and displayed population/household values were not verified.
 
-## Access and local copy
+## Доступ і примірники
 
-- Bibliographic record: [National Library of Ukraine catalog](https://irbis-nbuv.gov.ua/ulib/item/ukr0000027144), *Населенные места Подольской губернии*, A. P. Krylov, Kamianets-Podilskyi, 1905, VIII, 538 pages. A user-provided scan is retained at `books/2787d70693e6d2cd44bbc97134ce30c18a131e00.pdf` (542 PDF pages); its cover, preface, and printed pp. 450 and 463 have been inspected. The scan reaches printed p. 562, which differs from the catalog's extent, and does not contain a continuous copy of the Mogilev section: the page sequence jumps from printed p. 436 to 445, p. 468 to 471, and p. 474 to 477. The missing pages are needed to establish the complete section and its volost headings. The Familio index is a separate locator and does not replace those pages.
+- [Скан НІБУ](https://omeka.nibu.kyiv.ua/s/nibu/item/311), 542 PDF-сторінки. Ідентифікатор файла збігається з попередньою локальною копією, де переглянуто обкладинку, передмову та окремі сторінки Могилівського повіту. Публічний файл відновлено за тією ж локальною адресою 2026-12-02. Попередня звірка зафіксувала друк. с. 562 у скані. Каталог НІБУ подає [554] с.
+- [Скан Вікісховища](https://commons.wikimedia.org/wiki/File:Населенныя_места_Подольской_губернии_1905.djvu), 556 кадрів. У межах Могилівського повіту кадри 442–443 відповідають переходу від друк. с. 436 до 445, кадри 466–467 — від с. 468 до 471, кадри 470–471 — від с. 474 до 477. Цифрові копії мають однакові прогалини в цій частині. Кадри 540–556 містять алфавітний покажчик поселень із друкованими локаторами.
+- [Запис НБУВ](https://irbis-nbuv.gov.ua/ulib/item/ukr0000027144) подає VIII, 538 с. і містить описову примітку «Фрагмент книги (до 221 с.)». За посиланням [«ч. 2»](https://irbis-nbuv.gov.ua/E_LIB/PDF/ukr0012699-2.pdf) доступний окремий PDF на 328 сторінок. У ньому PDF-стор. 213–214 відповідають друк. с. 436 і 445, PDF-стор. 237–238 — друк. с. 468 і 471, PDF-стор. 241–242 — друк. с. 474 і 477.
+- [Перелік раритетів К-ПНУ](https://library.kpnu.edu.ua/?p=30) описує примірник 1905 року на 563 с. Повнота потрібного розділу у фізичних примірниках потребує перевірки.
+- Покажчик Familio збережено в локаторах як пошукову зачіпку. Його укладацькі дані виключені редакційною політикою. Розбіжність щодо Копайгородської волості фіксує [завдання](../tasks/research-mogilev-uezd-1905-roster.md).
 
 ## Citation
 
