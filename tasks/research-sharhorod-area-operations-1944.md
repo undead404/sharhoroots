@@ -1,5 +1,5 @@
 ---
-high
+article_value: high
 title: "Які війська й якими маршрутами пройшли Шаргородщиною під час бойових дій 1944 року?"
 type: ResearchTask
 status: queued
