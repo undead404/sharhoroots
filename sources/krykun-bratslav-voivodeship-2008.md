@@ -4,7 +4,7 @@ id: SRC-krykun-bratslav-2008
 title: "Микола Крикун — Брацлавське воєводство у XVI–XVIII століттях"
 type: secondary
 url: "https://history.org.ua/LiberUA/978-966-8197-52-9/978-966-8197-52-9.pdf"
-last_checked: "2026-11-15"
+last_checked: "2026-12-02"
 local_copy: books/krykun-bratslav-voivodeship-2008.pdf
 artifacts:
   - path: sources/texts/krykun-bratslav-voivodeship-2008/pdf-014-017.txt
@@ -16,6 +16,9 @@ inspected:
   - locator: "С. 12–15; PDF 14–17"
     basis: machine_only
     note: "Прочитано опис кордонів і оцінку карт Боплана в текстовому шарі; самі карти й акти не перевірені"
+  - locator: "С. 21–25, 191–192, 220, 237, 241–242, 257–258, 273; PDF 23–27, 193–194, 222, 239, 243–244, 259–260, 275"
+    basis: machine_only
+    note: "Текстовий шар розділу про повітовий поділ та виписок про Деребчин, Мурафу й Голинчинці. Звірено посилання автора на подимний реєстр 1629 року і комісарський реєстр 1678 року; оригінали окремо не читалися."
 ---
 
 ## Чинний стан: кордони
