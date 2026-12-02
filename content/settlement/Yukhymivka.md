@@ -2,6 +2,7 @@
 aliases:
   - Юхимівка
   - Єфимівка
+  - Йоахімівка
 containedInPlace: Жмеринський район
 coordinates:
   - 48.843151

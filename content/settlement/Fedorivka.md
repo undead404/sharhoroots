@@ -1,6 +1,7 @@
 ---
 aliases:
   - Федорівка
+  - Теодорівка
 containedInPlace: Жмеринський район
 coordinates:
   - 48.8729348

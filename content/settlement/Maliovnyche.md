@@ -2,6 +2,7 @@
 aliases:
   - Мальовниче
   - Пацьорова
+  - Пацюра
 containedInPlace: Жмеринський район
 coordinates:
   - 48.78513
