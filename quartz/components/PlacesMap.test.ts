@@ -68,3 +68,39 @@ test("map places have crawlable, escaped links without running JavaScript", () =
     "",
   );
 });
+
+test("map data marks places defunct by tag or dissolution date", () => {
+  const examples = [
+    { title: "A", tags: ["defunct"] },
+    { title: "B", dissolutionDate: 1923 },
+    { title: "C", dissolutionDate: 0 },
+    { title: "D", tags: ["other"] },
+  ];
+  const props = {
+    fileData: { slug: "map", frontmatter: { isMapPage: true } },
+    allFiles: examples.map((example) => ({
+      slug: `settlement/${example.title.toLowerCase()}`,
+      frontmatter: { type: "Place", coordinates: [48.8, 28.2], ...example },
+    })),
+  } as unknown as QuartzComponentProps;
+  const html = renderToString(PlacesMap()(props));
+  const data = elements(fromHtml(html)).find(
+    (node) => node.properties.id === "map-data",
+  )!;
+  const places: { isDefunct: boolean; dissolutionDate: number | null }[] =
+    JSON.parse(
+      data.children.map((node) => ("value" in node ? node.value : "")).join(""),
+    );
+  assert.deepEqual(
+    places.map(({ isDefunct, dissolutionDate }) => [
+      isDefunct,
+      dissolutionDate,
+    ]),
+    [
+      [true, null],
+      [true, 1923],
+      [true, 0],
+      [false, null],
+    ],
+  );
+});
