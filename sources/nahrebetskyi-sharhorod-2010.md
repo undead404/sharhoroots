@@ -8,7 +8,7 @@ type: secondary
 language: "російська"
 url: "https://library.vn.ua/downloads/nagrebeczkij-a.-shargorod.pdf"
 local_copy: "books/nahrebetskyi-sharhorod-2010.pdf"
-last_checked: "2026-11-27"
+last_checked: "2026-12-03"
 artifacts:
   - path: sources/texts/nahrebetskyi-sharhorod-2010/p26-rabbis-text.txt
     kind: extracted_text
@@ -71,6 +71,9 @@ artifacts:
     provenance: "2026-11-23 вилучено наявний текстовий шар локальної PDF-копії командою pdftotext -layout; оригінальні форми й сторонні символи збережено"
     status: source_text
 inspected:
+  - locator: "С. 22 / PDF 22, другий абзац"
+    basis: source_text
+    note: "Звірено текстовий шар наявної PDF-копії. Автор повідомляє, що 1595 року під час нападу козаків під проводом Наливайка в синагозі сховалася вся громада. При цьому твердженні не наведено першоджерела, імен чи числа потерпілих."
   - locator: "С. 22 та 175–178 / однойменні PDF-сторінки, підземелля та початок опису синагоги"
     basis: source_text
     note: "2026-11-27 прочитано локальний текстовий шар. На с. 22 згадано підвали, таємні ходи й приміщення для полонених, без обмірів або локалізації. Окремий детальний опис склепінчастого підвалу й сходів до засипаних підземель на с. 175–177 належить будинку Клари. Опис синагоги починається на с. 178."
