@@ -10,7 +10,7 @@ url: "https://omeka.nibu.kyiv.ua/s/nibu/item/311"
 shelfmark: "НІБУ, 9(с2) К85"
 access: "open"
 local_copy: "books/2787d70693e6d2cd44bbc97134ce30c18a131e00.pdf"
-last_checked: "2026-12-02"
+last_checked: "2026-12-03"
 artifacts:
   - path: books/krylov-podolsk-1905-commons.djvu
     kind: copy
@@ -23,6 +23,9 @@ artifacts:
     engine: "Tesseract 5.5.4, rus, PSM 3"
     status: unverified
 inspected:
+  - locator: "НІБУ, друк. с. 418–421 (PDF с. 412–415), Ямпільський повіт, рубрика № 7"
+    basis: machine_only
+    note: "Локальний Tesseract 5.5.4, rus: заголовок Пеньківської волості й Андріївка на с. 418, Гута-Мовчанська на с. 419, Лука-Мовчанська, Мовчани й Пасинки на с. 420. На с. 421 назва Телелинців розпізнана з помилками. Імена й числа в уривку не звірено."
   - locator: "НІБУ, друк. с. III–IV, 445, 450, 463, 468, 474, 481"
     basis: source_text
     note: "Попередня звірка зображень, зафіксована в завданні про склад Могилівського повіту. На с. 450 рубрика № 3, на с. 463 рубрика № 9 і запис про Біляни-Шаргородські"
