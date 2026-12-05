@@ -7,7 +7,7 @@ date: "2007"
 type: secondary
 language: "англійський переклад Моше Девере з івриту"
 url: "https://jewishgen.org/yizkor/Suceava/Suceava.html"
-last_checked: "2026-11-16"
+last_checked: "2026-12-04"
 inspected:
   - locator: "Сімха Вайсбух, «Shargorod», с. 110–115: вступ, «The epidemic», «Internal organization», початок «The orphanage as a cultural center»"
     basis: source_text
@@ -24,6 +24,9 @@ inspected:
   - locator: "«The Story of Natanel (Wax) Amit», початковий абзац — імена батьків; с. 497–498, від прибуття до Шаргорода до опису дорожнього табору"
     basis: source_text
     note: "Прочитано HTML-переклад про родину Міни й Міло Вакс, господаря Арона Ґедалії, роботу батьків за 30 км на схід від Шаргорода, дітей у таборі, солом’яну підстилку й харчування. Точної назви табору та календарної дати немає."
+  - locator: "Сімха Вайсбух, «Djurin», с. 127, вступ і «The local Jews»"
+    basis: source_text
+    note: "Англійський переклад повідомляє про часткове руйнування цукроварні під час бомбардування та його наслідки для заробітку місцевих євреїв. Дата нальоту та частина, що його здійснила, не названі."
 ---
 
 # Книга пам’яті євреїв Сучави та околиць
@@ -41,3 +44,4 @@ inspected:
 - [С. 116–117](https://jewishgen.org/yizkor/Suceava/suc110.html): Сімха Вайсбух, дорожній епізод у підрозділі про примусову працю. Назви в перекладі: Murafa-Ierusinca, S. Koenig, A. Weitman, Tubin. Не відновлювати за останнім словом непідтверджену назву місцевості.
 - [С. 493, 497–498](https://www.jewishgen.org/yizkor/Suceava/suc486.html): Соломон Сульхінер і Натанель Вакс-Аміт про власний досвід. У першого — Murafa-Yafimovka, Kalokotina, Fischler; у другого — неназваний табір на схід від Шаргорода. Це не доводить, що вони описують той самий табір або відтинок дороги.
 - Зіставлення дат і маршрутів та розміщення висновків — у [завданні про дорожні роботи](../tasks/research-sharhorod-ghetto-forced-road-labour.md).
+- [С. 127](https://www.jewishgen.org/yizkor/suceava/suc127.html): Сімха Вайсбух про пошкодження джуринської цукроварні. Зіставлення з іншими свідченнями — у [завданні про цивільні наслідки бойових дій 1941 року](../tasks/research-sharhorod-area-civilian-battle-impact-1941.md).
