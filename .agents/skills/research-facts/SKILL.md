@@ -24,6 +24,7 @@ A new investigation requires web searches and at least one inspected source docu
 | Settlement, fond, explicitly requested surname, Nysh work, or archival scans | [Nysh and archival rules](references/nysh-archival.md); local checks precede `shepit.poshuk`; specialist operations require their named skills |
 | Late-imperial towns, market towns, burgher communities, or volost relationships | [Historical administration](references/historical-administration.md), including the 1875 law lead |
 | Resume, hand off, compact, delegate, defer retry, or change direction | [Continuity](references/continuity.md); delegate only when available and permitted |
+| In `start-task`, findings raise a material source conflict, uncertain identity, or difficult placement across articles | [Independent evidence review pilot](references/continuity.md#independent-evidence-review-pilot) |
 | Evaluate findings/inferences, draft the answer, or apply evidence | [Evidence and application](references/evidence-and-application.md), including negative-evidence limits and target discovery |
 | Create, select, resume, update, or close a task | [Task lifecycle and completion](references/task-lifecycle.md); create new notes through [create-research-task](../create-research-task/SKILL.md) |
 | Evaluate external sources or encounter potentially excluded article links | [evaluate-external-source](../evaluate-external-source/SKILL.md); mandatory replacement tasks override ordinary reader-value/follow-up gates, including reuse-only work |
