@@ -4,6 +4,18 @@ import { schemaOrgTypes } from "../quartz/schemaOrgTypes";
 
 const validSchemaOrgTypes = new Set<string>(schemaOrgTypes);
 
+export type ContentEntityType = (typeof schemaOrgTypes)[number];
+
+export function isContentEntityType(
+  value: unknown,
+): value is ContentEntityType {
+  return typeof value === "string" && validSchemaOrgTypes.has(value);
+}
+
+export function parseContentYaml(source: string): unknown {
+  return load(source, { schema: JSON_SCHEMA });
+}
+
 export function validateFrontmatter(
   filePath: string,
   contents: string,
@@ -11,7 +23,7 @@ export function validateFrontmatter(
   try {
     const { data } = matter(contents, {
       engines: {
-        yaml: (source) => load(source, { schema: JSON_SCHEMA }) as object,
+        yaml: (source) => parseContentYaml(source) as object,
       },
     });
 
@@ -19,7 +31,7 @@ export function validateFrontmatter(
     if (typeof data.title !== "string" || data.title.trim() === "") {
       errors.push("title must be a nonempty string");
     }
-    if (typeof data.type !== "string" || !validSchemaOrgTypes.has(data.type)) {
+    if (!isContentEntityType(data.type)) {
       errors.push(
         `type must be a supported Schema.org type (${schemaOrgTypes.join(", ")})`,
       );

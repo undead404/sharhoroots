@@ -10,4 +10,4 @@ if ! command -v node >/dev/null 2>&1; then
 	exit 127
 fi
 
-lint-staged
+npm run lint:content-schema -- --staged && lint-staged

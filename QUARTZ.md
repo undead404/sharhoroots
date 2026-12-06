@@ -73,3 +73,44 @@ Repository-wide Prettier validation also reports pre-existing formatting issues
 outside Quartz. Keep unrelated formatting changes out of an engine upgrade.
 
 [Upstream upgrade notes](https://quartz.jzhao.xyz/upgrading)
+
+## Content schema validation
+
+The [schema registry](scripts/content-schemas.ts) maps supported frontmatter
+types to structural rules. The `sections` array lists H2 headings in canonical
+order. Set `required: true` for mandatory entries. The schema controls arbitrary
+H2s, uniqueness, section content, heading hierarchy, and forbidden headings.
+To add a schema, register its type in [the vault's type list](quartz/schemaOrgTypes.ts)
+if needed and add an entry to the registry. A schema can supply a `validate`
+function that accepts the authored Markdown AST and returns violations with
+messages and optional source lines. Add focused fixtures for the new rules.
+
+Only `AdministrativeArea` currently has a schema. The
+[administrative area guide](ADMINISTRATIVE-AREAS.md) defines its five optional H2
+headings and the editorial rules for their contents. Validation reads
+the authored Markdown AST. Editors verify topical placement, archival sorting,
+chronology, and historical claims against sources.
+
+| Command                                            | Scope and file version                                                                                                                                         |
+| -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run lint:content-schema -- --changed`         | Default. Working-tree versions of staged or unstaged additions, modifications, and renames, plus untracked Markdown under `content/` that Git does not ignore. |
+| `npm run lint:content-schema -- FILE [FILE...]`    | Working-tree versions of the specified Markdown files under `content/`.                                                                                        |
+| `npm run lint:content-schema -- --staged`          | Index blobs for staged additions, modifications, and renames.                                                                                                  |
+| `npm run lint:content-schema -- --range BASE HEAD` | Blobs from `HEAD` (or the supplied end revision) selected by comparing the two Git trees.                                                                      |
+| `npm run lint:content-schema -- --all`             | Explicit audit of all working-tree Markdown under `content/`, including legacy articles.                                                                       |
+
+Every mode is scoped to Markdown under `content/`. Explicit paths must stay
+inside that directory, and working-tree checks skip symlink targets outside it.
+Each selected file is checked in full. Deletions are skipped in changed-file
+modes, and rename diagnostics use the destination path. If a type declaration
+becomes unreadable or unsupported, the check uses the relevant prior Git
+version to determine whether the file previously had a registered type. If Git
+cannot identify the old path of a rename, the destination appears as an addition.
+An unreadable addition fails the type check, so a rename cannot evade validation
+by breaking its frontmatter. An explicit correction to another supported entity
+type uses that type's current schema, if registered.
+
+`npm run check` includes the working-tree check. The Husky pre-commit hook
+checks the index before running lint-staged and blocks the commit on a schema
+error. Untouched legacy violations appear in the audit without blocking
+changed-file checks.
