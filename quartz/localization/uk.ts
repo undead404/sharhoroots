@@ -11,6 +11,7 @@ export const tagLabels: Record<string, string> = {
   hamlet: "присілок",
   judaism: "юдаїзм",
   khutir: "хутір",
+  lutheranism: "лютеранство",
   monastery: "монастир",
   oblast: "область",
   orthodox: "православ’я",
