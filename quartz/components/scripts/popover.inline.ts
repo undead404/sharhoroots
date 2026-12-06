@@ -140,7 +140,9 @@ function clearActivePopover() {
 
 function setupPopovers() {
   const links = [
-    ...document.querySelectorAll("a.internal"),
+    ...document.querySelectorAll(
+      "a.internal:not([data-footnote-ref], [data-footnote-backref])",
+    ),
   ] as HTMLAnchorElement[];
   for (const link of links) {
     link.addEventListener("mouseenter", mouseEnterHandler);

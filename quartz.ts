@@ -8,6 +8,10 @@ import { componentRegistry } from "./quartz/components/registry";
 import localizationScript from "./quartz/localization/ui.inline";
 // @ts-ignore: Quartz bundles inline scripts as text.
 import mobileExplorerScript from "./quartz/components/scripts/mobileExplorer.inline";
+// @ts-ignore: Quartz bundles inline scripts and styles as text.
+import footnotePreviewScript from "./quartz/components/scripts/footnotePreview.inline";
+// @ts-ignore: Quartz bundles inline scripts and styles as text.
+import footnotePreviewStyle from "./quartz/components/styles/footnotePreview.scss";
 
 type ExplorerNode = { slug: string; displayName: string };
 
@@ -42,6 +46,19 @@ config.plugins.transformers.push({
     js: [
       {
         script: mobileExplorerScript,
+        loadTime: "afterDOMReady",
+        contentType: "inline",
+      },
+    ],
+  }),
+});
+config.plugins.transformers.push({
+  name: "SharhorootsFootnotePreviews",
+  externalResources: () => ({
+    css: [{ inline: true, content: footnotePreviewStyle }],
+    js: [
+      {
+        script: footnotePreviewScript,
         loadTime: "afterDOMReady",
         contentType: "inline",
       },

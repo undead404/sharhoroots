@@ -9,7 +9,11 @@ based on upstream commit `5a740b3ae06569c5d67a911fcd58cb1353db8110`.
 - Typography uses `configuration.theme`. The separate built-in fonts emitter
   is disabled to keep that typography path.
 - `quartz.ts` loads the site configuration, defines the Explorer sort order,
-  and registers the site's mobile Explorer script.
+  and registers the site's mobile Explorer and footnote preview resources.
+- The footnote preview reads the current document's `data-footnote-ref` and
+  `data-footnotes` markup, including IDs scoped by Quartz for transclusions.
+  When updating Quartz or the Markdown converter, verify those attributes and
+  the `prenav` / `nav` events used to manage the preview.
 - Community plugins are npm dependencies, pinned by `package-lock.json`.
 - The local map plugin lives in `plugins/places-map`; `npm ci` builds it through
   `prepare`. Its component remains in `quartz/components/PlacesMap.tsx`.
