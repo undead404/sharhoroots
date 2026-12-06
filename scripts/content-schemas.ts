@@ -1,36 +1,36 @@
-import type { Root } from "mdast";
-import type { ContentEntityType } from "./frontmatter-validation";
-
-export interface SchemaViolation {
-  line?: number;
-  message: string;
-}
+const sharedSections = [
+  "Дотичні фонди",
+  "Дотичні справи",
+  "Історія",
+  "Посилання та література",
+];
+const territoryHeading = "Територія";
 
 export interface ContentSchema {
-  // The array also defines the canonical relative order.
-  sections: readonly { heading: string; required?: boolean }[];
-  allowOtherSections: boolean;
-  uniqueSections: boolean;
-  requireSectionContent?: boolean;
-  enforceHeadingHierarchy?: boolean;
-  forbiddenHeadings?: readonly string[];
-  validate?: (tree: Root) => readonly SchemaViolation[];
+  readonly sections: readonly string[];
+  readonly requiredSections?: readonly string[];
 }
 
-export const contentSchemas: Partial<Record<ContentEntityType, ContentSchema>> =
-  {
-    AdministrativeArea: {
+// Keys are the first directory below content/. Sections are in canonical order.
+export const contentSchemas: ReadonlyMap<string, ContentSchema> = new Map([
+  [
+    "administrative-division",
+    { sections: ["Переписи та ревізії", ...sharedSections] },
+  ],
+  ["organization", { sections: sharedSections }],
+  [
+    "registrar",
+    {
       sections: [
-        { heading: "Переписи та ревізії" },
-        { heading: "Дотичні фонди" },
-        { heading: "Дотичні справи" },
-        { heading: "Історія" },
-        { heading: "Посилання та література" },
+        territoryHeading,
+        "Метричні книги",
+        "Актові записи (РАЦС)",
+        "Сповідні розписи",
+        "Переписи та ревізії",
+        "Погосподарські книги",
+        ...sharedSections,
       ],
-      allowOtherSections: false,
-      uniqueSections: true,
-      requireSectionContent: true,
-      enforceHeadingHierarchy: true,
-      forbiddenHeadings: ["Примітки"],
+      requiredSections: [territoryHeading],
     },
-  };
+  ],
+]);

@@ -76,20 +76,30 @@ outside Quartz. Keep unrelated formatting changes out of an engine upgrade.
 
 ## Content schema validation
 
-The [schema registry](scripts/content-schemas.ts) maps supported frontmatter
-types to structural rules. The `sections` array lists H2 headings in canonical
-order. Set `required: true` for mandatory entries. The schema controls arbitrary
-H2s, uniqueness, section content, heading hierarchy, and forbidden headings.
-To add a schema, register its type in [the vault's type list](quartz/schemaOrgTypes.ts)
-if needed and add an entry to the registry. A schema can supply a `validate`
-function that accepts the authored Markdown AST and returns violations with
-messages and optional source lines. Add focused fixtures for the new rules.
+The [schema registry](scripts/content-schemas.ts) maps the first directory
+segment below `content/` to its ordered H2 whitelist. Nested files inherit that
+directory's schema. Root-level content files, `settlement/`, and other unregistered
+directories are outside this validator's scope. YAML `type` describes the entity
+and is checked separately by `npm run lint:frontmatter`.
 
-Only `AdministrativeArea` currently has a schema. The
-[administrative area guide](ADMINISTRATIVE-AREAS.md) defines its five optional H2
-headings and the editorial rules for their contents. Validation reads
-the authored Markdown AST. Editors verify topical placement, archival sorting,
-chronology, and historical claims against sources.
+| Directory under `content/` | H2 headings in order                                                                                                                                                                                  | Contributor guide                               |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
+| `administrative-division/` | Переписи та ревізії → Дотичні фонди → Дотичні справи → Історія → Посилання та література                                                                                                              | [Administrative areas](ADMINISTRATIVE-AREAS.md) |
+| `organization/`            | Дотичні фонди → Дотичні справи → Історія → Посилання та література                                                                                                                                    | [Organizations](ORGANIZATIONS.md)               |
+| `registrar/`               | **Територія** (required) → Метричні книги → Актові записи (РАЦС) → Сповідні розписи → Переписи та ревізії → Погосподарські книги → Дотичні фонди → Дотичні справи → Історія → Посилання та література | [Registrars](REGISTRARS.md)                     |
+
+Use the table as an ordering reference. Headings are optional unless marked
+required. Each H2 that appears must match the listed heading, appear once, and
+contain meaningful content directly or in subsections. Introductory content may
+precede the first H2. A file in `registrar/` must include a nonempty `Територія`
+as its first H2. Subsections can use arbitrary names and successive heading
+levels within an H2. Quartz generates `Примітки` from Markdown footnotes.
+
+The validator reads the authored Markdown AST and reports violations. Editors
+apply the [shared editorial principles](EDITORIAL.md#структура-статей), including
+historical chronology, factual accuracy, source relevance, and entity identity.
+To add a schema, register its directory and ordered `sections`, list mandatory
+headings in `requiredSections`, and add focused fixtures.
 
 | Command                                            | Scope and file version                                                                                                                                         |
 | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -101,16 +111,13 @@ chronology, and historical claims against sources.
 
 Every mode is scoped to Markdown under `content/`. Explicit paths must stay
 inside that directory, and working-tree checks skip symlink targets outside it.
-Each selected file is checked in full. Deletions are skipped in changed-file
-modes, and rename diagnostics use the destination path. If a type declaration
-becomes unreadable or unsupported, the check uses the relevant prior Git
-version to determine whether the file previously had a registered type. If Git
-cannot identify the old path of a rename, the destination appears as an addition.
-An unreadable addition fails the type check, so a rename cannot evade validation
-by breaking its frontmatter. An explicit correction to another supported entity
-type uses that type's current schema, if registered.
+Each selected file is checked in full under its destination directory's schema.
+Changed-file modes skip deletions. A move into an unregistered directory falls
+outside editorial validation. Editorial validation still checks the parsed body
+when frontmatter is missing, malformed, or declares an unsupported type.
 
 `npm run check` includes the working-tree check. The Husky pre-commit hook
 checks the index before running lint-staged and blocks the commit on a schema
-error. Untouched legacy violations appear in the audit without blocking
-changed-file checks.
+error. The `--range` mode checks committed changes in automated environments.
+Untouched legacy violations appear in the read-only audit. The working-tree,
+index, and Git-range checks enforce the full structure of each selected article.

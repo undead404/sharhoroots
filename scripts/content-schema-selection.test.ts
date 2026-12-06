@@ -19,9 +19,9 @@ const loader = import.meta.resolve("tsx");
 const frontmatter = "---\ntitle: Приклад\ntype: AdministrativeArea\n---\n";
 const valid = frontmatter + "## Історія\n\nІсторичний виклад.\n";
 const invalid = frontmatter + "## Інше\n\nІсторичний виклад.\n";
-const article = "content/Приклад [1].md";
+const article = "content/organization/Приклад [1].md";
 
-function repository(t: TestContext) {
+function repository(t: TestContext, commandDirectory = ".") {
   const cwd = mkdtempSync(path.join(tmpdir(), "sharhoroots-schema-"));
   t.after(() => rmSync(cwd, { recursive: true, force: true }));
   const git = (...args: string[]) =>
@@ -35,7 +35,9 @@ function repository(t: TestContext) {
   git("config", "user.name", "Content schema tests");
   git("config", "user.email", "schema@example.test");
   git("config", "commit.gpgsign", "false");
-  mkdirSync(path.join(cwd, "content"));
+  for (const directory of ["organization", "registrar", "settlement"]) {
+    mkdirSync(path.join(cwd, "content", directory), { recursive: true });
+  }
 
   return {
     git,
@@ -59,7 +61,7 @@ function repository(t: TestContext) {
         process.execPath,
         ["--import", loader, script, ...args],
         {
-          cwd,
+          cwd: path.join(cwd, commandDirectory),
           encoding: "utf8",
         },
       );
@@ -73,46 +75,43 @@ function repository(t: TestContext) {
 
 test("changed-file validation skips untouched legacy violations and checks the whole edited file", (t) => {
   const repo = repository(t);
-  const legacy = "content/legacy.md";
-  repo.write(legacy, invalid);
+  const legacy = "content/registrar/legacy.md";
+  const legacyViolation =
+    /content\/registrar\/legacy\.md \[registrar\] Missing required H2 section «Територія»/;
+  const inventory = "## Актові записи (РАЦС)\n\nОпис.\n";
+  repo.write(legacy, frontmatter + inventory);
   repo.write(article, valid);
   repo.commit();
 
   repo.write(article, valid + "\nУточнення.\n");
-  assert.match(repo.check(0), /Checked 1 entities/);
-  assert.match(
-    repo.check(1, "--all"),
-    /content\/legacy\.md:5 .*Unrecognized H2/,
-  );
-  assert.match(repo.check(0, article), /Checked 1 entities/);
+  assert.match(repo.check(0), /Checked 1 files/);
+  assert.match(repo.check(1, "--all"), legacyViolation);
+  assert.match(repo.check(1, legacy), legacyViolation);
+  assert.match(repo.check(0, article), /Checked 1 files/);
 
-  repo.write(legacy, invalid + "\nУточнення.\n");
-  assert.match(
-    repo.check(1, "--changed"),
-    /content\/legacy\.md:5 .*Unrecognized H2/,
-  );
+  repo.write(legacy, frontmatter + inventory + "\nУточнення.\n");
+  assert.match(repo.check(1, "--changed"), legacyViolation);
+  repo.git("add", "--", legacy);
+  assert.match(repo.check(1, "--staged"), legacyViolation);
+  repo.write(legacy, frontmatter + "## Територія\n\nГромада.\n\n" + inventory);
+  assert.match(repo.check(0, "--changed"), /Checked 2 files/);
   repo.remove(legacy);
-  assert.match(repo.check(0, "--changed"), /Checked 1 entities/);
+  assert.match(repo.check(0, "--changed"), /Checked 1 files/);
 });
 
-test("untracked invalid files are selected before staging and on the first commit", (t) => {
+test("an untracked file is validated before staging and on the first commit", (t) => {
   const repo = repository(t);
   repo.write(article, invalid);
-  assert.match(
-    repo.check(1, "--changed"),
-    /Приклад \[1\]\.md:5 .*Unrecognized H2/,
-  );
-  assert.match(repo.check(0, "--staged"), /Checked 0 entities/);
+  const violation = /Приклад \[1\]\.md:5 \[organization\] Unrecognized H2/;
+  assert.match(repo.check(1, "--changed"), violation);
+  assert.match(repo.check(0, "--staged"), /Checked 0 files/);
 
   repo.git("add", "--", article);
-  assert.match(
-    repo.check(1, "--staged"),
-    /Приклад \[1\]\.md:5 .*Unrecognized H2/,
-  );
+  assert.match(repo.check(1, "--staged"), violation);
 
   const head = repo.commit();
   const emptyTree = repo.git("hash-object", "-t", "tree", "/dev/null").trim();
-  assert.match(repo.check(1, "--range", emptyTree, head), /Unrecognized H2/);
+  assert.match(repo.check(1, "--range", emptyTree, head), violation);
 });
 
 test("staged validation and working-tree validation read different versions", (t) => {
@@ -123,93 +122,83 @@ test("staged validation and working-tree validation read different versions", (t
   repo.git("add", "--", article);
   repo.write(article, invalid);
 
-  assert.match(repo.check(0, "--staged"), /Checked 1 entities/);
+  assert.match(repo.check(0, "--staged"), /Checked 1 files/);
   assert.match(repo.check(1, "--changed"), /Unrecognized H2/);
 
   repo.git("add", "--", article);
   repo.write(article, valid);
   assert.match(repo.check(1, "--staged"), /Unrecognized H2/);
-  assert.match(repo.check(0, "--changed"), /Checked 1 entities/);
+  assert.match(repo.check(0, "--changed"), /Checked 1 files/);
   repo.remove(article);
   assert.match(repo.check(1, "--staged"), /Unrecognized H2/);
-  assert.match(repo.check(0, "--changed"), /Checked 0 entities/);
+  assert.match(repo.check(0, "--changed"), /Checked 0 files/);
   repo.git("add", "-u");
-  assert.match(repo.check(0, "--staged"), /Checked 0 entities/);
+  assert.match(repo.check(0, "--staged"), /Checked 0 files/);
 });
 
-test("staged and committed renames validate the destination and preserve prior type information", (t) => {
+test("working, staged, and committed moves apply the destination directory schema", (t) => {
   const repo = repository(t);
-  const renamed = "content/перейменовано.md";
-  const body = Array.from(
-    { length: 20 },
-    (_, index) => `Рядок тексту ${index}.\n`,
-  ).join("");
-  repo.write(article, invalid + body);
+  const registrar = "content/registrar/джерело.md";
+  const settlement = "content/settlement/перейменовано.md";
+  repo.write(
+    registrar,
+    frontmatter + "## Територія\n\nГромада.\n\n## Метричні книги\n\nОпис.\n",
+  );
   const base = repo.commit();
-  repo.git("mv", "--", article, renamed);
+  assert.match(repo.check(0, registrar), /Checked 1 files/);
+  repo.git("mv", "--", registrar, article);
 
-  const unrecognized = /content\/перейменовано\.md:5 .*Unrecognized H2/;
+  const unrecognized =
+    /content\/organization\/.*:9 \[organization\] Unrecognized H2 heading «Метричні книги»/;
   assert.match(repo.check(1, "--staged"), unrecognized);
   assert.match(repo.check(1, "--changed"), unrecognized);
   const renamedCommit = repo.commit();
   assert.match(repo.check(1, "--range", base, renamedCommit), unrecognized);
 
-  repo.write(
-    renamed,
-    (invalid + body).replace("AdministrativeArea", "[AdministrativeArea"),
-  );
-  assert.match(repo.check(1, renamed), /Cannot resolve.*Fix malformed YAML/);
-  const malformedCommit = repo.commit();
+  repo.git("mv", "--", article, settlement);
+  assert.match(repo.check(0, "--staged"), /Checked 0 files/);
+  assert.match(repo.check(0, "--changed"), /Checked 0 files/);
+  const settlementCommit = repo.commit();
   assert.match(
-    repo.check(1, "--range", base, malformedCommit),
-    /Cannot resolve.*Fix malformed YAML/,
+    repo.check(0, "--range", renamedCommit, settlementCommit),
+    /Checked 0 files/,
   );
 });
 
-test("rejects a malformed worktree type and allows a valid staged type correction", (t) => {
-  const repo = repository(t);
-  repo.write(article, valid);
-  repo.git("add", "--", article);
-  repo.write(article, valid.replace("AdministrativeArea", "null"));
-  assert.match(repo.check(1, "--changed"), /Cannot resolve the type/);
-  assert.match(repo.check(0, "--staged"), /Checked 1 entities/);
-  repo.write(article, valid);
-  repo.commit();
-
-  repo.write(article, invalid.replace("AdministrativeArea", "Place"));
-  repo.git("add", "--", article);
-  assert.match(repo.check(0, "--staged"), /Checked 0 entities/);
+test("selects the same schema from a nested working directory", (t) => {
+  const repo = repository(t, "content/organization");
+  repo.write(article, invalid);
+  const violation =
+    /content\/organization\/Приклад \[1\]\.md:5 \[organization\] Unrecognized H2/;
+  assert.match(repo.check(1, "Приклад [1].md"), violation);
+  assert.match(repo.check(1, "--changed"), violation);
 });
 
 test("range validation ignores both local edits and untouched invalid legacy files", (t) => {
   const repo = repository(t);
   repo.write(article, valid);
-  repo.write("content/legacy.md", invalid);
+  repo.write("content/registrar/legacy.md", invalid);
   const base = repo.commit();
   repo.write(article, valid + "\nУточнення.\n");
   const head = repo.commit();
   repo.write(article, invalid);
 
-  assert.match(repo.check(0, "--range", base, head), /Checked 1 entities/);
+  assert.match(repo.check(0, "--range", base, head), /Checked 1 files/);
   assert.match(repo.check(1, "--changed"), /Unrecognized H2/);
 });
 
-test("an unreadable addition fails even when Git cannot match it to a deletion", (t) => {
+test("malformed YAML does not mask structural violations on newly added files", (t) => {
   const repo = repository(t);
-  const replacement = "content/replacement.md";
+  const replacement = "content/registrar/replacement.md";
   repo.write(article, valid);
   const base = repo.commit();
   repo.remove(article);
-  repo.write(replacement, "---\ntype: [\n---\n");
-  assert.match(
-    repo.check(1, "--changed"),
-    /content\/replacement\.md:.*\[Unresolved type\]/,
-  );
+  repo.write(replacement, "---\ntype: [\n---\n\n## Парафія\n\nТекст.\n");
+  const violation =
+    /content\/registrar\/replacement\.md:5 \[registrar\] Unrecognized H2/;
+  assert.match(repo.check(1, "--changed"), violation);
   const head = repo.commit();
-  assert.match(
-    repo.check(1, "--range", base, head),
-    /content\/replacement\.md:.*\[Unresolved type\]/,
-  );
+  assert.match(repo.check(1, "--range", base, head), violation);
 });
 
 test("every mode limits schema validation to Markdown under content/", (t) => {
@@ -217,18 +206,18 @@ test("every mode limits schema validation to Markdown under content/", (t) => {
   const outside = "outside.md";
   repo.write(outside, invalid);
   repo.write("content/ignored.txt", invalid);
-  assert.match(repo.check(0, "--changed"), /Checked 0 entities/);
+  assert.match(repo.check(0, "--changed"), /Checked 0 files/);
 
   repo.git("add", "--", outside, "content/ignored.txt");
-  assert.match(repo.check(0, "--staged"), /Checked 0 entities/);
-  assert.match(repo.check(0, "--all"), /Checked 0 entities/);
+  assert.match(repo.check(0, "--staged"), /Checked 0 files/);
+  assert.match(repo.check(0, "--all"), /Checked 0 files/);
   assert.match(repo.check(1, outside), /Specify Markdown files under content/);
 
   const base = repo.commit();
   repo.write(outside, invalid + "\nІнший виклад.\n");
   repo.git("add", "--", outside);
   const head = repo.commit();
-  assert.match(repo.check(0, "--range", base, head), /Checked 0 entities/);
+  assert.match(repo.check(0, "--range", base, head), /Checked 0 files/);
 
   repo.git("mv", "--", outside, article);
   assert.match(
@@ -237,15 +226,15 @@ test("every mode limits schema validation to Markdown under content/", (t) => {
   );
   repo.commit();
   repo.git("mv", "--", article, outside);
-  assert.match(repo.check(0, "--staged"), /Checked 0 entities/);
+  assert.match(repo.check(0, "--staged"), /Checked 0 files/);
 });
 
 test("does not open files reached through a directory symlink outside content/", (t) => {
   const repo = repository(t);
   repo.linkDirectory("content/linked", "notes");
   repo.write("notes/outside.md", invalid);
-  assert.match(repo.check(0, "--all"), /Checked 0 entities/);
-  assert.match(repo.check(0, "--changed"), /Checked 0 entities/);
+  assert.match(repo.check(0, "--all"), /Checked 0 files/);
+  assert.match(repo.check(0, "--changed"), /Checked 0 files/);
   assert.match(
     repo.check(1, "content/linked/outside.md"),
     /Path resolves outside content/,

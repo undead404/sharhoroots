@@ -20,12 +20,12 @@ function linesFromGit(output: string): string[] {
   return output.split("\0").slice(0, -1);
 }
 
-function changes(cwd: string, revisions: string[]): Map<string, string> {
-  const records = linesFromGit(
+function changes(cwd: string, revisions: string[]): string[] {
+  return linesFromGit(
     git(
       [
         "diff",
-        "--name-status",
+        "--name-only",
         "-z",
         "--find-renames",
         "--diff-filter=ACMRT",
@@ -36,14 +36,6 @@ function changes(cwd: string, revisions: string[]): Map<string, string> {
       cwd,
     ),
   );
-  const files = new Map<string, string>();
-  for (let index = 0; index < records.length; ) {
-    const status = records[index++];
-    const from = records[index++];
-    const to = /^[RC]/.test(status) ? records[index++] : from;
-    files.set(to, from);
-  }
-  return files;
 }
 
 function isContentMarkdown(file: string): boolean {
@@ -61,29 +53,6 @@ function headRevision(cwd: string): string | undefined {
     if ((error as { status?: number }).status === 1) return undefined;
     throw error;
   }
-}
-
-function treeFile(
-  cwd: string,
-  revision: string,
-  file: string,
-): string | undefined {
-  const entry = git(
-    ["--literal-pathspecs", "ls-tree", "-z", revision, "--", file],
-    cwd,
-  );
-  if (!entry.startsWith("100") && !entry.startsWith("120000 "))
-    return undefined;
-  return git(["show", `${revision}:${file}`], cwd);
-}
-
-function indexFile(cwd: string, file: string): string | undefined {
-  const entries = linesFromGit(
-    git(["--literal-pathspecs", "ls-files", "--stage", "-z", "--", file], cwd),
-  );
-  if (!entries.some((entry) => /^[0-9]+ [0-9a-f]+ 0\t/.test(entry)))
-    return undefined;
-  return git(["show", `:0:${file}`], cwd);
 }
 
 function workingFile(
@@ -129,7 +98,6 @@ function run(args: string[]) {
   );
   let files: string[];
   let readCurrent: (file: string) => string | undefined;
-  let readPrevious: (file: string) => Iterable<string>;
 
   if (mode === "--range") {
     const resolveTree = (ref: string) =>
@@ -139,42 +107,12 @@ function run(args: string[]) {
       ).trim();
     const base = resolveTree(args[1]);
     const head = resolveTree(args[2]);
-    const committed = changes(cwd, [base, head]);
-    files = [...committed.keys()];
+    files = changes(cwd, [base, head]);
     readCurrent = (file) => git(["show", `${head}:${file}`], cwd);
-    readPrevious = function* (file) {
-      const oldPath = committed.get(file) ?? file;
-      if (!isContentMarkdown(oldPath)) return;
-      const previous = treeFile(cwd, base, oldPath);
-      if (previous !== undefined) yield previous;
-    };
   } else {
-    const head = headRevision(cwd);
-    const staged = changes(cwd, ["--cached"]);
-    const working =
-      mode === "--staged"
-        ? new Map<string, string>()
-        : changes(cwd, head ? [head] : []);
-    readPrevious = function* (file) {
-      if (mode !== "--staged") {
-        const indexed = indexFile(cwd, file);
-        if (indexed !== undefined) yield indexed;
-      }
-      if (!head) return;
-      for (const oldPath of new Set([
-        file,
-        working.get(file),
-        staged.get(file),
-      ])) {
-        if (oldPath === undefined || !isContentMarkdown(oldPath)) continue;
-        const previous = treeFile(cwd, head, oldPath);
-        if (previous !== undefined) yield previous;
-      }
-    };
-
     readCurrent = (file) => workingFile(file, cwd, explicit);
     if (mode === "--staged") {
-      files = [...staged.keys()];
+      files = changes(cwd, ["--cached"]);
       readCurrent = (file) => git(["show", `:0:${file}`], cwd);
     } else if (mode === "--all") {
       const directory = lstatSync(path.join(cwd, "content"), {
@@ -193,6 +131,9 @@ function run(args: string[]) {
         throw new Error("Specify Markdown files under content/.");
       }
     } else {
+      const head = headRevision(cwd);
+      const staged = changes(cwd, ["--cached"]);
+      const working = changes(cwd, head ? [head] : []);
       const untracked = linesFromGit(
         git(
           [
@@ -206,33 +147,27 @@ function run(args: string[]) {
           cwd,
         ),
       );
-      files = [...staged.keys(), ...working.keys(), ...untracked];
+      files = [...staged, ...working, ...untracked];
     }
   }
 
   let checked = 0;
-  const invalidFiles = [];
-  const errors = [];
+  let invalidFiles = 0;
+  const errors: string[] = [];
   for (const file of [...new Set(files.filter(isContentMarkdown))].sort()) {
     const contents = readCurrent(file);
     if (contents === undefined) continue;
-    const result = validateContentSchema(file, contents, () =>
-      readPrevious(file),
-    );
-    if (result.type) checked++;
-    const fileErrors =
-      mode !== "--all" && result.unresolved
-        ? [result.unresolved]
-        : result.errors;
-    if (fileErrors.length) invalidFiles.push(file);
-    errors.push(...fileErrors);
+    const result = validateContentSchema(file, contents);
+    if (result.directory) checked++;
+    if (result.errors.length) invalidFiles++;
+    errors.push(...result.errors);
   }
 
-  console.log(`Checked ${checked} entities with registered content schemas.`);
+  console.log(`Checked ${checked} files with registered editorial schemas.`);
   if (errors.length) {
     console.error(errors.join("\n"));
     console.error(
-      `${errors.length} structural violations in ${invalidFiles.length} files.`,
+      `${errors.length} structural violations in ${invalidFiles} files.`,
     );
     process.exitCode = 1;
   }

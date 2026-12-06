@@ -3,21 +3,11 @@ import { ObsidianFlavoredMarkdown } from "@quartz-community/obsidian-flavored-ma
 import type { BuildCtx } from "@quartz-community/types";
 import type { RootContent } from "hast";
 import { fromHtml } from "hast-util-from-html";
-import { YAMLException } from "js-yaml";
 import type { Heading, Nodes, Root } from "mdast";
 import remarkFrontmatter from "remark-frontmatter";
 import remarkParse from "remark-parse";
 import { unified } from "unified";
-import {
-  contentSchemas,
-  type ContentSchema,
-  type SchemaViolation,
-} from "./content-schemas";
-import {
-  isContentEntityType,
-  parseContentYaml,
-  type ContentEntityType,
-} from "./frontmatter-validation";
+import { contentSchemas, type ContentSchema } from "./content-schemas";
 
 // Only parse authored Markdown. These syntax plugins can be initialized without a
 // site context. Their rendering transforms are never run.
@@ -44,38 +34,6 @@ type MarkdownNode =
   | Nodes
   | { type: "comment" | "inlineMath" | "tag"; value: string }
   | { type: "wikilink"; value: string; alias: string };
-
-function resolveType(
-  tree: Root,
-): { type: ContentEntityType } | SchemaViolation {
-  const frontmatter = tree.children[0];
-  if (frontmatter?.type !== "yaml") {
-    return {
-      line: 1,
-      message: "Add a closed YAML frontmatter block with a supported type.",
-    };
-  }
-
-  const line = frontmatter.position?.start.line ?? 1;
-  try {
-    const data = parseContentYaml(frontmatter.value);
-    const type =
-      data && typeof data === "object" && "type" in data
-        ? data.type
-        : undefined;
-    if (isContentEntityType(type)) return { type };
-    return {
-      line,
-      message: "Set the frontmatter type to a supported Schema.org type.",
-    };
-  } catch (error) {
-    if (!(error instanceof YAMLException)) throw error;
-    return {
-      line: error.mark ? line + 1 + error.mark.line : line,
-      message: `Fix malformed YAML frontmatter (${error.reason}).`,
-    };
-  }
-}
 
 function htmlText(node: RootContent): string {
   if (node.type === "text") return node.value;
@@ -164,10 +122,9 @@ function* articleBlocks(nodes: readonly Nodes[]): Generator<Nodes> {
 
 function validateSections(
   tree: Root,
-  schema: ContentSchema,
-): SchemaViolation[] {
-  const errors: SchemaViolation[] = [];
-  const order = schema.sections.map(({ heading }) => heading);
+  { sections: order, requiredSections = [] }: ContentSchema,
+) {
+  const errors: { line?: number; message: string }[] = [];
   const orderLabel = order.map((heading) => `«${heading}»`).join(" → ");
   const seen = new Set<string>();
   let lastOrderedIndex = -1;
@@ -178,11 +135,11 @@ function validateSections(
   const report = (heading: Heading, message: string) =>
     errors.push({ line: heading.position?.start.line, message });
   const finishSection = () => {
-    if (schema.requireSectionContent && section && !section.hasContent) {
-      report(
-        section.heading,
-        `Empty section «${section.name}». Add content or omit the section.`,
-      );
+    if (section && !section.hasContent) {
+      const guidance = requiredSections.includes(section.name)
+        ? "Add content to this required section."
+        : "Add content or omit the section.";
+      report(section.heading, `Empty section «${section.name}». ${guidance}`);
     }
   };
 
@@ -197,7 +154,7 @@ function validateSections(
       continue;
     }
     const name = headingText(node).trim();
-    const forbidden = schema.forbiddenHeadings?.includes(name);
+    const forbidden = name === "Примітки";
     if (forbidden) {
       report(
         node,
@@ -205,15 +162,12 @@ function validateSections(
       );
     }
     if (node.depth > 2) {
-      if (schema.enforceHeadingHierarchy && !section) {
+      if (!section) {
         report(
           node,
           `H${node.depth} heading «${name}» must be inside an H2 section.`,
         );
-      } else if (
-        schema.enforceHeadingHierarchy &&
-        node.depth > previousDepth + 1
-      ) {
+      } else if (node.depth > previousDepth + 1) {
         report(
           node,
           `H${node.depth} heading «${name}» skips a heading level. Use H${previousDepth + 1} or add its parent heading.`,
@@ -228,13 +182,13 @@ function validateSections(
     previousDepth = 2;
 
     const index = order.indexOf(name);
-    if (index < 0 && !schema.allowOtherSections && !forbidden) {
+    if (index < 0 && !forbidden) {
       report(
         node,
         `Unrecognized H2 heading «${name}». Use an allowed section in this order: ${orderLabel}.`,
       );
     }
-    if (schema.uniqueSections && seen.has(name)) {
+    if (seen.has(name)) {
       report(node, `Duplicate H2 heading «${name}». Combine the two sections.`);
     }
     seen.add(name);
@@ -248,57 +202,31 @@ function validateSections(
   }
   finishSection();
 
-  for (const { heading, required } of schema.sections) {
-    if (required && !seen.has(heading)) {
+  for (const heading of requiredSections) {
+    if (!seen.has(heading)) {
       errors.push({ message: `Missing required H2 section «${heading}».` });
     }
   }
-  errors.push(...(schema.validate?.(tree) ?? []));
   return errors;
 }
 
 export function validateContentSchema(
+  // The CLI supplies a repository-relative path with forward slashes.
   file: string,
   contents: string,
-  previousContents: () => Iterable<string> = () => [],
-): { type?: ContentEntityType; errors: string[]; unresolved?: string } {
-  const tree = parser.parse(contents);
-  const current = resolveType(tree);
-  const result = (type: ContentEntityType, violations: SchemaViolation[]) => ({
-    type,
-    errors: violations.map(
+): { directory?: string; errors: string[] } {
+  const [root, directory, ...rest] = file.split("/");
+  if (root !== "content" || rest.length === 0 || !file.endsWith(".md")) {
+    return { errors: [] };
+  }
+  const schema = contentSchemas.get(directory);
+  if (!schema) return { errors: [] };
+
+  return {
+    directory,
+    errors: validateSections(parser.parse(contents), schema).map(
       ({ line, message }) =>
-        `${file}${line === undefined ? "" : `:${line}`} [${type}] ${message}`,
+        `${file}${line === undefined ? "" : `:${line}`} [${directory}] ${message}`,
     ),
-  });
-
-  if ("type" in current) {
-    const schema = contentSchemas[current.type];
-    return schema
-      ? result(current.type, validateSections(tree, schema))
-      : { errors: [] };
-  }
-
-  let knownPreviousType = false;
-  for (const previous of previousContents()) {
-    const prior = resolveType(parser.parse(previous));
-    if (!("type" in prior)) continue;
-    knownPreviousType = true;
-    if (contentSchemas[prior.type]) {
-      return result(prior.type, [
-        {
-          ...current,
-          message: `Cannot resolve the type of this previously registered entity. ${current.message}`,
-        },
-      ]);
-    }
-  }
-
-  // A deletion plus an unreadable addition may be a rename Git could not match.
-  return knownPreviousType
-    ? { errors: [] }
-    : {
-        errors: [],
-        unresolved: `${file}:${current.line ?? 1} [Unresolved type] ${current.message}`,
-      };
+  };
 }

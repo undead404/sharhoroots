@@ -43,8 +43,8 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 | Invoke command workflows or maintain skills/configuration | [Agent setup](.agents/references/agent-setup.md); preserve explicit-only invocation policies |
 | Run tooling or finish an edit | [Verification rules](.agents/references/verification.md); use focused checks for Markdown-only changes |
 
-Before creating or editing an article with `type: AdministrativeArea`, read the [administrative area guide](ADMINISTRATIVE-AREAS.md) and apply its archive table sort orders with the table skills above.
+Before creating or editing a file in `content/administrative-division/`, `content/organization/`, or `content/registrar/`, read the [shared editorial rules](EDITORIAL.md#структура-статей) and the [guide and section order for its directory](QUARTZ.md#content-schema-validation). YAML `type` continues to describe the entity.
 
-Before completing a content edit, run `npm run lint:content-schema -- --changed` or pass the edited Markdown paths explicitly. Resolve every structural violation in an edited entity with a registered schema. See [validation commands](QUARTZ.md#content-schema-validation).
+Before completing a content edit, run `npm run lint:content-schema -- --changed` or pass the edited Markdown paths explicitly. Resolve every structural violation in each file you edited in a registered directory.
 
 For more than three enumerated items, use a list or table in vault text and replies.

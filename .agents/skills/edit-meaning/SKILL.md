@@ -39,23 +39,15 @@ Use this skill for a meaning-focused editorial pass, not for a general language 
 
 ## Recommended sections
 
-Assess these sections according to the article's entity type and established material; they are editorial prompts, not a checklist for empty headings. Keep useful existing thematic sections and create other sections when material needs a clearer home.
+Apply the applicable [directory guide and canonical section order](../../../QUARTZ.md#content-schema-validation) in registered directories. Use the [shared editorial rules](../../../EDITORIAL.md#структура-статей) for chronological history, archival discovery, and preservation during restructuring. For settlement articles, follow the [settlement structure](../../references/vault-editing.md#settlement-articles).
 
-- **`## Історія`** — organize strictly in ascending chronological order, from the subject's supported beginning through its supported dissolution or present. Apply this order both to subsections and to events within them; do not group events by theme when that causes jumps backward in time. Include concise events and relevant people at the dates of their documented actions, appearances, or milestones. Subsection headings must begin with a supported year or year range, preferably as precise as the evidence allows; when only a broader period is known, use an explicitly approximate year/range or a century/century range. Place undated material approximately in the sequence using established context or supported relative order, and state the uncertainty without inventing a date. If its position cannot be narrowed further, keep it with the broadest supported period and explicitly say that its date and relative position are unknown; do not manufacture chronological precision. Do not imply a known founding, dissolution, continuity, or endpoint without support.
-- **`## Адміністративний поділ`** — for administrative areas, use this to describe a single snapshot of subdivision (if any) or known included settlements; also date this. Put changes and transitions over time in `## Історія`, not here. Do not invent boundaries or settlement membership.
 - **`## Реєстратори`** — on settlement pages, list documented religious and civil registrars before the census and archival sections. Use Markdown bullets with wikilinks labelled by institution name.
   - For a religious registrar, begin with the community in the dative, such as `православним` or `католикам`, followed by ` – `, the locality if different, and the linked institution name. Group multiple registrars for one community under its label using nested bullets.
   - List each civil registrar as a separate bullet.
   - Keep citations with the entries they support, and state documented periods and limits of coverage where relevant.
-- **`## Переписи та ревізії`** — assess for settlements and administrative areas when relevant census or tax-revision records/data are established. Whenever creating or editing this section or its table, load and follow `@census-revision-table`.
-- **`## Дотичні фонди`** — use for relevant archival fonds. Whenever creating or editing its table, load and follow `@related-fonds-table`.
-- **`## Дотичні справи`** — use for relevant individual archival cases other than census/revision listings. Whenever creating or editing its table, load and follow `@related-cases-table`. The specialized census/revision convention takes precedence for census and tax-revision tables.
-- **`## Парафія`** — for a place of worship, identify the settlements it served when supported; preserve changes in coverage with their dates/qualifications when known.
-- **`## Територія`** — assess for territorial coverage when neither `Парафія` nor `Адміністративний поділ` applies, such as relevant registrar/institution articles.
-- On parish and other religious registrar pages, assess for **`## Метричні книги`**. For places of worship, assess for **`## Сповідні розписи`**. On civil authority and council pages, assess the relevant civil acts and any other documented records of that body. Let the subject and known holdings guide the choice of sections.
 - On settlement pages, check that dated administrative affiliations remain discoverable and that each known applicable genealogical record category has a direct route from the page. Use [content-placement](../content-placement/SKILL.md) to decide when a local table or a descriptive link to an institutional inventory serves readers.
 
-Do not add a blank or placeholder section merely to satisfy this list. If useful material is absent, create a research task only when there is a worthwhile, concrete, non-duplicate, answerable question grounded in an actual clue. An absent section alone is not evidence that a record or fact exists.
+Create a research task for a missing section only when there is a worthwhile, concrete, non-duplicate question grounded in an actual clue.
 
 ## Research-gap tasks
 
