@@ -9,10 +9,10 @@ Read the [Source credibility and replacement policy](references/credibility-poli
 
 ## Identify the item
 
-- Reuse relevant evidence in `tasks/` and source records in `sources/`, plus local copies in `books/`. An existing citation, retained copy, or source record is not proof of eligibility.
+- Reuse relevant evidence in `tasks/` and `sources/`, including already-inspected passages in `books/`. An existing citation, retained copy, or source record is not proof of eligibility.
 - Identify the supplied URL, actual hostname, redirects when known, publication identity, language, and publication date. Match exact hostnames and their subdomains, not substrings in URL paths or query strings. Recognize mirrored or translated copies of the same excluded publication; a different host or language does not rehabilitate it.
 - Distinguish the publication date from the period described, access date, upload date, and original document date. Do not guess an unknown date. Domain exclusions apply regardless of publication language or date; the Russian-language cutoff applies on every domain. An unresolved date matters to eligibility when the language/date exclusion could apply, not to unrelated publications.
-- Inspect only what is needed for the current decision. Follow the archival-reading restrictions in `AGENTS.md`; never send Cyrillic or Latin handwritten scans to an LLM for verification. This workflow does not authorize a new download, OCR/HTR run, paid service, or bulk audit by itself.
+- For a fresh lookup, retrieval, or source inspection, follow the [research authorization rules](../../../AGENTS.md#research-authorization) and the archival-reading restrictions. If the supplied and recorded evidence leaves eligibility or an exception unresolved, record the uncertainty and follow the replacement-task handoff below.
 
 ## Establish any document exception
 

@@ -5,6 +5,8 @@ description: "Extract local OCR from scanned PDFs/images or make printed scans s
 
 # Local OCR workflow
 
+Check [research authorization](../../../AGENTS.md#research-authorization) before running recognition, including on local or attached scans.
+
 Keep source material on this machine for local OCR/HTR. Do not upload documents to a remote OCR service. Load [llm-vision](../llm-vision/SKILL.md) for vision routing and the user-transcription handoff when OCR/HTR reaches its limit.
 
 ## Swift cache location
@@ -38,7 +40,7 @@ Run the commands below from the repository root. Always pass `-module-cache-path
 - Preserve PDF page numbers. The Vision utility labels pages starting at 1; a printed page number may differ.
 - The utility emits recognized lines in approximate top-to-bottom order. It is not a table/layout reconstruction tool; use local tools to recover structure where possible. Follow `llm-vision` when columns, tables, marginalia, or ambiguous reading order remain unresolved.
 - General OCR is not specialist handwriting recognition. For cursive archival records, use local HTR suited to that script and period when available; do not present generic OCR or a fluent model guess as a faithful transcription.
-- Reuse existing OCR/HTR for the exact passage or make a bounded attempt with a suitable engine before requesting a user reading. Follow the specific handoff in `llm-vision`; report the exact executable or local path that could not run if tooling is unavailable.
+- Follow the user-reading handoff in `llm-vision`. If authorized tooling is unavailable, report the exact executable or local path that could not run.
 - Do not run OCR over an entire archive when a few representative pages can establish whether the engine/language works.
 
 ## Local helper tools

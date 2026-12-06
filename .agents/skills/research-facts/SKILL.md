@@ -7,11 +7,13 @@ description: "Research and verify historical or genealogical claims about the pr
 
 Find locally relevant facts without turning plausible stories, snippets, or weak citations into history. “Proved” means supported by inspectable evidence, not absolute certainty. The root contract governs scope, Ukrainian prose, trusted user readings, user-supplied facts, publication privacy, and archival reading. A confirmed transcription establishes the reading, not the truth of the document's assertions. Search-language requirements do not override source eligibility.
 
+Apply the [research authorization rules](../../../AGENTS.md#research-authorization) before starting a new lookup or source inspection. When asked to edit, apply evidence, or queue a lead, reuse supplied or already-recorded material within that request.
+
 ## Start with existing evidence
 
 Define the place, period, subject, and answer sought. When working from a task note, use its [scope and follow-up rules](references/task-lifecycle.md#scope-and-follow-ups) before choosing the next research step. Use the [source discovery steps](references/search-procedure.md) before external work. Read relevant checkpoints and exact passages rather than whole queues or books. Source records and summaries are retrieval aids, not evidence. Reuse inspected documents and accumulated coverage; do not repeat completed searches without a substantive gap or change.
 
-A new investigation requires web searches and at least one inspected source document with an exact locator. Search in Ukrainian and the additional languages required by period and subject in the search procedure. If minimum coverage cannot be met, record why the investigation is incomplete. Continue while a concrete route could materially improve the answer; preserve worthwhile independent leads as atomic tasks. Optimize total research and integration effort, not elapsed time.
+A new investigation requires web searches and at least one inspected source document with an exact locator. Search in Ukrainian and the additional languages required by period and subject in the search procedure. Keep to any narrower source or method the user requested and report the resulting coverage. If the ordinary minimum cannot be met, record the limit. Continue while a concrete route could materially improve the answer; preserve worthwhile independent leads as atomic tasks. Optimize total research and integration effort, not elapsed time.
 
 ## Load details at the point of use
 

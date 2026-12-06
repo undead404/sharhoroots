@@ -3,6 +3,8 @@ description: Find and begin or resume an unfinished research task
 agent: build
 ---
 
+An explicit `start-task` request authorizes the research steps needed for the selected task in this chat. Continue within its question and completion criterion without seeking per-call confirmation, including after a retry or resumption. Queue independent questions for a separate pickup under the [research authorization rules](../../AGENTS.md#research-authorization).
+
 Load and follow the `@research-facts` skill.
 
 ## 1. Select the task
@@ -21,7 +23,7 @@ Use the selected task’s question and completion criterion to apply the [scope 
 
 When maintaining task metadata:
 
-- Set `retry_ready: true` only after confirming and recording that a technical cause was resolved or an essential dependency became available. Recheck before resuming; clear the flag on transition to `in_progress` or if the condition no longer holds. If an automatic candidate cannot proceed, update its checkpoint and eligibility metadata, then rerun the script.
+- Set `retry_ready: true` only after confirming and recording that a technical cause was resolved or an essential dependency became available. Recheck before resuming; clear the flag on transition to `in_progress` or if the condition no longer holds. If an automatic candidate cannot proceed during selection, update its checkpoint and eligibility metadata, then rerun the script. Once research begins, stop at the selected task’s outcome.
 - Reopen an exhausted search only with a documented materially different or newly available research route; an explicit task argument alone does not establish one.
 - Preserve `article_value` on existing tasks unless the user explicitly requests a change. The selector treats an absent value as `normal`. For new tasks, follow [create-research-task](../../.agents/skills/create-research-task/SKILL.md).
 

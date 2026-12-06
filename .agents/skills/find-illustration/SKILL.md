@@ -5,7 +5,7 @@ description: "Find and insert a visually checked, sourced article illustration; 
 
 # Find an article illustration
 
-Find an existing image that represents the article's own subject, then place it in the article with an honest Ukrainian caption and a source citation. Finding nothing is a complete and acceptable outcome. Do not promise an image for every article.
+On an explicit illustration request or invocation of this skill, find an existing image that represents the article's own subject, then place it in the article with an honest Ukrainian caption and a source citation. The request covers image search, provenance, and reuse checks under the [research authorization rules](../../../AGENTS.md#research-authorization). Finding nothing is a complete and acceptable outcome. Do not promise an image for every article.
 
 ## Decide what would fit
 

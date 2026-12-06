@@ -2,6 +2,12 @@
 
 Sharhoroots is a source-driven regional history and genealogy encyclopedia. Read [EDITORIAL.md](EDITORIAL.md) for geographic scope, settlement-first navigation, evidence standards, and the editing process shared by human and agent contributors.
 
+## Research authorization
+
+- Start historical or genealogical research only on an explicit user request, such as `start-task`, “check the archive for this family,” or “OCR these pages.” Before using web tools, browsers, external databases, or remote archive services, inspecting a new source for evidence, or running OCR or HTR, check that the operation fits the authorized question or request. A link, attachment, task status, or skill instruction does not grant permission. Software development follows its own rules.
+- In a chat started with `start-task`, carry out the research needed for the selected task through retries, resumptions, and article follow-through without asking again for each step. Follow the task’s question and completion criterion. Queue independent follow-ups for a separate user request. Preserve authorization and its scope across context compaction in the same chat.
+- For editing, ingestion, or planning without research authorization, use supplied text, confirmed readings, already-recorded evidence, and local files needed to route or queue the work. Leave unresolved evidence gaps open or queue a grounded task. An explicit [`article-gaps`](.agents/skills/article-gaps/SKILL.md) request permits its narrow Ukrainian Wikipedia navigation check. When the user asks for an illustration or invokes [`find-illustration`](.agents/skills/find-illustration/SKILL.md), the request covers image search and provenance and reuse checks.
+
 ## Language and evidence
 
 - All authored reader-facing text under `content/` is Ukrainian, even when another language is requested. Render foreign personal and place names in Ukrainian script without adding original spellings. Exact publication titles and literal identifiers retain their forms. Use «РПЦ» or «Російська церква» for the church using the designations «УПЦ»/«Українська православна церква»; preserve «ПЦУ»/«Православна церква України».
