@@ -13,6 +13,8 @@ For placement involving Jewish people, communities, records, institutions, or Ju
 
 Identify the historical subject, period, and scope of each event or source and inspect plausible existing pages. Use the ethnicity or religion of the people mentioned to guide placement when it materially shapes the documented subject. For records, assess the creator, its jurisdiction at the time, and the population actually covered. Distinguish the creator from the current custodian. A document may support different findings on different pages.
 
+Check the dated finding against each candidate article’s [historical time limits](../../../EDITORIAL.md#часові-межі-статті) before placing it. Use the dates of the article’s actual subject, checking the frontmatter and cited history. Route material outside those limits to an existing article about its own historical subject when one fits.
+
 Settlement pages (`content/settlement/`) cover the whole place and all its inhabitants across its documented history. Keep the following in the settlement account.
 
 - Geography, place names, landownership, territorial development, and dated administrative affiliations.

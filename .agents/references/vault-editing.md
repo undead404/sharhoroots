@@ -26,4 +26,4 @@ Read before editing articles under `content/`. These are detailed applications o
 - Use ignored `.agent-work/` as a disposable playground for exploratory scripts, downloads, and output.
 - When an article's published path changes, update `content/_redirects` and internal links in the same change.
 - For publication paths and generated output, see [Quartz maintenance](../../QUARTZ.md).
-- When choosing where information belongs, cross-referencing, or assessing extraction/merging, load and follow `.agents/skills/content-placement/SKILL.md`.
+- When adding or substantively revising historical information, check the article’s [historical time limits](../../EDITORIAL.md#часові-межі-статті). When choosing where information belongs, cross-referencing, or assessing extraction/merging, load and follow `.agents/skills/content-placement/SKILL.md`.
