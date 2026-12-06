@@ -24,6 +24,15 @@ const expectedSections = {
     "Погосподарські книги",
     ...sharedSections,
   ],
+  settlement: [
+    "Реєстратори",
+    "Адміністративна належність",
+    "Переписи та ревізії",
+    "Історія",
+    "Дотичні фонди",
+    "Дотичні справи",
+    "Посилання та література",
+  ],
 };
 
 const introductions = {
@@ -36,7 +45,7 @@ const validBodies = {
   "several optional sections in order": withSections(
     "Дотичні фонди",
     "Дотичні справи",
-    "Історія",
+    "Посилання та література",
   ),
   "arbitrary subsections and nested levels":
     "## Історія\n\n### Місцеві відомості\n\n#### Документ\n\nТекст.\n\n### Інший підрозділ\n\nТекст.\n",
@@ -56,7 +65,7 @@ const validBodies = {
   "headings in footnote definitions":
     "## Історія\n\nТекст.[^архів]\n\n[^архів]: Джерело.\n\n    ## Примітки\n",
   "Setext and formatted ATX headings":
-    "Дотичні справи\n---------------\n\nТекст.\n\n## **Історія** ##\n\nТекст.\n",
+    "Історія\n-------\n\nТекст.\n\n## **Посилання та література** ##\n\nТекст.\n",
   "headings inside HTML and Obsidian comments":
     "## Історія\n\n<!--\n## Вибори\n-->\n\n%%\n#### Заголовок\n%%\n\nТекст.\n",
 };
@@ -75,8 +84,8 @@ const invalidBodies = {
     /Duplicate H2.*«Історія»/,
   ],
   "wrong relative order": [
-    withSections("Історія", "Дотичні справи"),
-    /«Дотичні справи» is out of order.*precede «Історія»/,
+    withSections("Посилання та література", "Історія"),
+    /«Історія» is out of order.*precede «Посилання та література»/,
   ],
   "empty section": ["## Історія\n\n", /Empty section «Історія»/],
   "only comments and headings": [
@@ -198,6 +207,8 @@ for (const [directory, sections] of Object.entries(expectedSections)) {
       "Територія реєстрації",
       "Територія",
       "Адміністративний поділ",
+      "Адміністративна належність",
+      "Реєстратори",
       "Метричні книги",
       "Актові записи (РАЦС)",
       "Сповідні розписи",
@@ -208,6 +219,11 @@ for (const [directory, sections] of Object.entries(expectedSections)) {
       "Викладачі",
       "Архітектура",
       "Господарство",
+      "Географія",
+      "Походження назви",
+      "Кладовища",
+      "Див. також",
+      "Спільноти місцевих",
     ].filter((heading) => !sections.includes(heading))) {
       const { errors } = validateContentSchema(
         file,
@@ -226,10 +242,9 @@ test("reports the line in the source, including frontmatter", () => {
   );
 });
 
-test("skips root files, settlements, and unregistered directories", () => {
+test("skips root files and unregistered directories", () => {
   for (const file of [
     "content/index.md",
-    "content/settlement/example.md",
     "content/archive/example.md",
     "content/registrar-old/example.md",
     "content/constructor/registrar/example.md",
@@ -241,6 +256,48 @@ test("skips root files, settlements, and unregistered directories", () => {
       { errors: [] },
     );
   }
+});
+
+test("only settlements place history before related fonds and cases", () => {
+  for (const directory of Object.keys(expectedSections)) {
+    const file = `content/${directory}/example.md`;
+    const prefix = directory === "registrar" ? ["Територія"] : [];
+    for (const archivalHeading of ["Дотичні фонди", "Дотичні справи"]) {
+      const [first, second] =
+        directory === "settlement"
+          ? [archivalHeading, "Історія"]
+          : ["Історія", archivalHeading];
+      const { errors } = validateContentSchema(
+        file,
+        frontmatter + withSections(...prefix, first, second),
+      );
+      assert.equal(errors.length, 1);
+      assert.ok(
+        errors[0].includes(
+          `Section «${second}» is out of order. It must precede «${first}».`,
+        ),
+      );
+    }
+  }
+});
+
+test("settlement rejects the other directories' archival order with all sections present", () => {
+  const file = "content/settlement/example.md";
+  const body = withSections(
+    "Реєстратори",
+    "Адміністративна належність",
+    "Переписи та ревізії",
+    "Дотичні фонди",
+    "Дотичні справи",
+    "Історія",
+    "Посилання та література",
+  );
+  const { errors } = validateContentSchema(file, frontmatter + body);
+  assert.equal(errors.length, 1);
+  assert.match(
+    errors[0],
+    /Section «Історія» is out of order\. It must precede «Дотичні справи»/,
+  );
 });
 
 test("the containing directory determines the schema for the same semantic type", () => {

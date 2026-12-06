@@ -75,11 +75,13 @@ function repository(t: TestContext, commandDirectory = ".") {
 
 test("changed-file validation skips untouched legacy violations and checks the whole edited file", (t) => {
   const repo = repository(t);
-  const legacy = "content/registrar/legacy.md";
+  const legacy = "content/settlement/legacy.md";
   const legacyViolation =
-    /content\/registrar\/legacy\.md \[registrar\] Missing required H2 section «Територія»/;
-  const inventory = "## Актові записи (РАЦС)\n\nОпис.\n";
-  repo.write(legacy, frontmatter + inventory);
+    /content\/settlement\/legacy\.md:9 \[settlement\] Section «Реєстратори» is out of order/;
+  const history = "## Історія\n\nІсторичний виклад.\n\n";
+  const registrars = "## Реєстратори\n\nГромада.\n\n";
+  const legacyContents = frontmatter + history + registrars;
+  repo.write(legacy, legacyContents);
   repo.write(article, valid);
   repo.commit();
 
@@ -89,24 +91,26 @@ test("changed-file validation skips untouched legacy violations and checks the w
   assert.match(repo.check(1, legacy), legacyViolation);
   assert.match(repo.check(0, article), /Checked 1 files/);
 
-  repo.write(legacy, frontmatter + inventory + "\nУточнення.\n");
+  repo.write(legacy, legacyContents + "Уточнення.\n");
   assert.match(repo.check(1, "--changed"), legacyViolation);
   repo.git("add", "--", legacy);
   assert.match(repo.check(1, "--staged"), legacyViolation);
-  repo.write(legacy, frontmatter + "## Територія\n\nГромада.\n\n" + inventory);
+  repo.write(legacy, frontmatter + registrars + history);
   assert.match(repo.check(0, "--changed"), /Checked 2 files/);
   repo.remove(legacy);
   assert.match(repo.check(0, "--changed"), /Checked 1 files/);
 });
 
-test("an untracked file is validated before staging and on the first commit", (t) => {
+test("an untracked settlement is validated before staging and on the first commit", (t) => {
   const repo = repository(t);
-  repo.write(article, invalid);
-  const violation = /Приклад \[1\]\.md:5 \[organization\] Unrecognized H2/;
+  const settlement = "content/settlement/Приклад [1].md";
+  repo.write(settlement, frontmatter + "## Кладовища\n\nІсторичний виклад.\n");
+  const violation =
+    /Приклад \[1\]\.md:5 \[settlement\] Unrecognized H2 heading «Кладовища»/;
   assert.match(repo.check(1, "--changed"), violation);
   assert.match(repo.check(0, "--staged"), /Checked 0 files/);
 
-  repo.git("add", "--", article);
+  repo.git("add", "--", settlement);
   assert.match(repo.check(1, "--staged"), violation);
 
   const head = repo.commit();
@@ -156,12 +160,14 @@ test("working, staged, and committed moves apply the destination directory schem
   assert.match(repo.check(1, "--range", base, renamedCommit), unrecognized);
 
   repo.git("mv", "--", article, settlement);
-  assert.match(repo.check(0, "--staged"), /Checked 0 files/);
-  assert.match(repo.check(0, "--changed"), /Checked 0 files/);
+  const settlementViolation =
+    /content\/settlement\/.*:5 \[settlement\] Unrecognized H2 heading «Територія»/;
+  assert.match(repo.check(1, "--staged"), settlementViolation);
+  assert.match(repo.check(1, "--changed"), settlementViolation);
   const settlementCommit = repo.commit();
   assert.match(
-    repo.check(0, "--range", renamedCommit, settlementCommit),
-    /Checked 0 files/,
+    repo.check(1, "--range", renamedCommit, settlementCommit),
+    settlementViolation,
   );
 });
 

@@ -33,4 +33,18 @@ export const contentSchemas: ReadonlyMap<string, ContentSchema> = new Map([
       requiredSections: [territoryHeading],
     },
   ],
+  [
+    "settlement",
+    {
+      sections: [
+        "Реєстратори",
+        "Адміністративна належність",
+        "Переписи та ревізії",
+        "Історія",
+        "Дотичні фонди",
+        "Дотичні справи",
+        "Посилання та література",
+      ],
+    },
+  ],
 ]);

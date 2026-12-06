@@ -43,7 +43,7 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 | Invoke command workflows or maintain skills/configuration | [Agent setup](.agents/references/agent-setup.md); preserve explicit-only invocation policies |
 | Run tooling or finish an edit | [Verification rules](.agents/references/verification.md); use focused checks for Markdown-only changes |
 
-Before creating or editing a file in `content/administrative-division/`, `content/organization/`, or `content/registrar/`, read the [shared editorial rules](EDITORIAL.md#структура-статей) and the [guide and section order for its directory](QUARTZ.md#content-schema-validation). YAML `type` continues to describe the entity.
+Before creating or editing a file in a [registered content directory](QUARTZ.md#content-schema-validation), read its guide and section order and the [shared editorial rules](EDITORIAL.md#структура-статей). YAML `type` describes the entity.
 
 Before completing a content edit, run `npm run lint:content-schema -- --changed` or pass the edited Markdown paths explicitly. Resolve every structural violation in each file you edited in a registered directory.
 

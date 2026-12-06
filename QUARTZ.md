@@ -78,22 +78,26 @@ outside Quartz. Keep unrelated formatting changes out of an engine upgrade.
 
 The [schema registry](scripts/content-schemas.ts) maps the first directory
 segment below `content/` to its ordered H2 whitelist. Nested files inherit that
-directory's schema. Root-level content files, `settlement/`, and other unregistered
-directories are outside this validator's scope. YAML `type` describes the entity
-and is checked separately by `npm run lint:frontmatter`.
+directory's schema. Root-level content files and unregistered directories are
+outside this validator's scope. YAML `type` describes the entity and is checked
+separately by `npm run lint:frontmatter`.
 
 | Directory under `content/` | H2 headings in order                                                                                                                                                                                  | Contributor guide                               |
 | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
 | `administrative-division/` | Переписи та ревізії → Дотичні фонди → Дотичні справи → Історія → Посилання та література                                                                                                              | [Administrative areas](ADMINISTRATIVE-AREAS.md) |
 | `organization/`            | Дотичні фонди → Дотичні справи → Історія → Посилання та література                                                                                                                                    | [Organizations](ORGANIZATIONS.md)               |
 | `registrar/`               | **Територія** (required) → Метричні книги → Актові записи (РАЦС) → Сповідні розписи → Переписи та ревізії → Погосподарські книги → Дотичні фонди → Дотичні справи → Історія → Посилання та література | [Registrars](REGISTRARS.md)                     |
+| `settlement/`              | Реєстратори → Адміністративна належність → Переписи та ревізії → Історія → Дотичні фонди → Дотичні справи → Посилання та література                                                                   | [Settlements](SETTLEMENTS.md)                   |
 
 Use the table as an ordering reference. Headings are optional unless marked
-required. Each H2 that appears must match the listed heading, appear once, and
-contain meaningful content directly or in subsections. Introductory content may
-precede the first H2. A file in `registrar/` must include a nonempty `Територія`
-as its first H2. Subsections can use arbitrary names and successive heading
-levels within an H2. Quartz generates `Примітки` from Markdown footnotes.
+required. The settlement schema places `Історія` before both `Дотичні фонди`
+and `Дотичні справи`. The other registered directories place `Історія` after
+those archival sections. Each H2 that appears must match the listed heading,
+appear once, and contain meaningful content directly or in subsections.
+Introductory content may precede the first H2. A file in `registrar/` must
+include a nonempty `Територія` as its first H2. Subsections can use arbitrary
+names and successive heading levels within an H2. Quartz generates `Примітки`
+from Markdown footnotes.
 
 The validator reads the authored Markdown AST and reports violations. Editors
 apply the [shared editorial principles](EDITORIAL.md#структура-статей), including
