@@ -61,6 +61,35 @@ for (const slug of new Set([
     if (node.properties.id === "footnote-label")
       assert.equal(text(node).trim(), "Примітки", `${slug}: footnote heading`);
     if (
+      node.tagName === "section" &&
+      node.properties.dataFootnotes !== undefined
+    ) {
+      const disclosure = node.children.find(
+        (child): child is Element =>
+          child.type === "element" && child.tagName === "details",
+      );
+      assert.ok(disclosure, `${slug}: footnote disclosure`);
+      assert.ok(!disclosure.properties.open, `${slug}: footnotes start closed`);
+      const [summary, ...rest] = disclosure.children;
+      assert.ok(
+        summary?.type === "element" && summary.tagName === "summary",
+        `${slug}: footnote summary`,
+      );
+      const list = rest.find(
+        (child): child is Element =>
+          child.type === "element" && child.tagName === "ol",
+      );
+      const count = list?.children.filter(
+        (child) => child.type === "element" && child.tagName === "li",
+      ).length;
+      assert.ok(count, `${slug}: rendered footnotes`);
+      assert.equal(
+        text(summary),
+        `Примітки (${count})`,
+        `${slug}: footnote count`,
+      );
+    }
+    if (
       node.tagName === "a" &&
       String(node.properties.className).includes("tag-link")
     ) {

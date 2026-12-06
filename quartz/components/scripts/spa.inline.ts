@@ -126,18 +126,58 @@ function savedScroll(): number | undefined {
   return typeof y === "number" ? y : undefined;
 }
 
-/** Scrolls to where the current entry was left, else to its `#heading`, else to the top. */
+function fragmentTarget(hash = window.location.hash): HTMLElement | null {
+  if (!hash) return null;
+  const id = hash.slice(1);
+  try {
+    return document.getElementById(decodeURIComponent(id));
+  } catch {
+    return document.getElementById(id);
+  }
+}
+
+function footnoteDisclosure(target: HTMLElement | null) {
+  return target
+    ?.closest("section[data-footnotes]")
+    ?.querySelector<HTMLDetailsElement>(":scope > details.footnote-disclosure");
+}
+
+function revealFootnoteTarget(target: HTMLElement | null): HTMLElement | null {
+  const disclosure = footnoteDisclosure(target);
+  if (!target || !disclosure) return null;
+  disclosure.open = true;
+  if (!disclosure.contains(target)) return disclosure.querySelector("summary");
+
+  // Rich footnotes can themselves contain details elements with fragment targets.
+  for (
+    let parent = target.parentElement;
+    parent && parent !== disclosure;
+    parent = parent.parentElement
+  ) {
+    if (parent instanceof HTMLDetailsElement) parent.open = true;
+  }
+  return target;
+}
+
+function scrollToFragment(hash: string) {
+  const target = fragmentTarget(hash);
+  (revealFootnoteTarget(target) ?? target)?.scrollIntoView();
+}
+
+/** Restore footnote anchors, saved positions, or ordinary fragments in that order. */
 function restoreScroll() {
   const y = savedScroll();
+  const target = fragmentTarget();
+  const footnote = revealFootnoteTarget(target);
+  if (footnote) {
+    footnote.scrollIntoView({ behavior: "instant" });
+    return;
+  }
   if (y !== undefined) {
     window.scrollTo({ top: y, behavior: "instant" });
     return;
   }
-  const hash = window.location.hash;
-  const el = hash
-    ? document.getElementById(decodeURIComponent(hash.substring(1)))
-    : null;
-  if (el) el.scrollIntoView({ behavior: "instant" });
+  if (target) target.scrollIntoView({ behavior: "instant" });
   else window.scrollTo({ top: 0, behavior: "instant" });
 }
 
@@ -220,10 +260,7 @@ async function _navigate(url: URL, isBack: boolean = false) {
   if (isBack) {
     restoreScroll();
   } else if (url.hash) {
-    const el = document.getElementById(
-      decodeURIComponent(url.hash.substring(1)),
-    );
-    el?.scrollIntoView();
+    scrollToFragment(url.hash);
   } else {
     window.scrollTo({ top: 0 });
   }
@@ -284,10 +321,7 @@ function createRouter() {
         // Save where the reader was, then add the entry, then jump: Back returns here.
         saveScroll();
         pushEntry(url);
-        const el = document.getElementById(
-          decodeURIComponent(url.hash.substring(1)),
-        );
-        el?.scrollIntoView();
+        scrollToFragment(url.hash);
         return;
       }
 
@@ -310,6 +344,13 @@ function createRouter() {
       navigate(new URL(window.location.toString()), true);
     });
 
+    window.addEventListener("hashchange", () => {
+      if (window.location.pathname !== renderedPath) return;
+      const target = fragmentTarget();
+      if (footnoteDisclosure(target)?.open === false)
+        revealFootnoteTarget(target)?.scrollIntoView({ behavior: "instant" });
+    });
+
     // Record the position as the reader scrolls, so that Forward (and Back to an
     // entry left without a link) also lands where the reader was.
     window.addEventListener(
@@ -329,6 +370,10 @@ function createRouter() {
     });
     shownKey = entryKey();
     if (savedScroll() !== undefined) restoreScroll();
+    else
+      revealFootnoteTarget(fragmentTarget())?.scrollIntoView({
+        behavior: "instant",
+      });
   }
 
   return new (class Router {

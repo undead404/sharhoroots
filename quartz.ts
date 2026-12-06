@@ -4,14 +4,19 @@ import {
 } from "./quartz/plugins/loader/config-loader";
 import { applyUkrainianLocalization } from "./quartz/localization";
 import { componentRegistry } from "./quartz/components/registry";
+import { collapseFootnotes } from "./quartz/components/footnoteDisclosure";
 // @ts-ignore: Quartz bundles inline scripts as text.
 import localizationScript from "./quartz/localization/ui.inline";
 // @ts-ignore: Quartz bundles inline scripts as text.
 import mobileExplorerScript from "./quartz/components/scripts/mobileExplorer.inline";
+// @ts-ignore: Quartz bundles inline scripts as text.
+import footnoteDisclosureScript from "./quartz/components/scripts/footnoteDisclosure.inline";
 // @ts-ignore: Quartz bundles inline scripts and styles as text.
 import footnotePreviewScript from "./quartz/components/scripts/footnotePreview.inline";
 // @ts-ignore: Quartz bundles inline scripts and styles as text.
 import footnotePreviewStyle from "./quartz/components/styles/footnotePreview.scss";
+// @ts-ignore: Quartz bundles styles as text.
+import footnoteDisclosureStyle from "./quartz/components/styles/footnoteDisclosure.scss";
 
 type ExplorerNode = { slug: string; displayName: string };
 
@@ -53,16 +58,18 @@ config.plugins.transformers.push({
   }),
 });
 config.plugins.transformers.push({
-  name: "SharhorootsFootnotePreviews",
+  name: "SharhorootsFootnotes",
+  renderTransforms: () => ({ after: [collapseFootnotes] }),
   externalResources: () => ({
-    css: [{ inline: true, content: footnotePreviewStyle }],
-    js: [
-      {
-        script: footnotePreviewScript,
-        loadTime: "afterDOMReady",
-        contentType: "inline",
-      },
+    css: [
+      { inline: true, content: footnotePreviewStyle },
+      { inline: true, content: footnoteDisclosureStyle },
     ],
+    js: [footnotePreviewScript, footnoteDisclosureScript].map((script) => ({
+      script,
+      loadTime: "afterDOMReady",
+      contentType: "inline",
+    })),
   }),
 });
 export default config;

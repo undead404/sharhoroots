@@ -27,7 +27,9 @@ export function footnoteTarget(
     // A literal percent sign can also be part of an HTML ID.
   }
   const target = doc.getElementById(id);
-  return target?.matches("section[data-footnotes] > ol > li")
+  return target?.matches(
+    "section[data-footnotes] > ol > li, section[data-footnotes] > details.footnote-disclosure > ol > li",
+  )
     ? (target as HTMLLIElement)
     : null;
 }

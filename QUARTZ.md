@@ -9,7 +9,10 @@ based on upstream commit `5a740b3ae06569c5d67a911fcd58cb1353db8110`.
 - Typography uses `configuration.theme`. The separate built-in fonts emitter
   is disabled to keep that typography path.
 - `quartz.ts` loads the site configuration, defines the Explorer sort order,
-  and registers the site's mobile Explorer and footnote preview resources.
+  and registers the site's mobile Explorer and footnote resources.
+- The footnote disclosure wraps the generated ordered list at render time,
+  after Quartz scopes transcluded IDs. The SPA router reveals it before scrolling
+  to a footnote fragment. The original note content is present in the emitted HTML.
 - The footnote preview reads the current document's `data-footnote-ref` and
   `data-footnotes` markup, including IDs scoped by Quartz for transclusions.
   When updating Quartz or the Markdown converter, verify those attributes and
@@ -64,7 +67,8 @@ This checks local output; verify HTTP status codes and headers after deployment.
 After a full build, also run `npm run check:localization`. This checks sitemap,
 tag, and error pages, including the regression article
 `/registrar/sloboda-sharhorodska-orthodox-marymas`, for Ukrainian labels, dates,
-HTML language/direction, accessibility labels, and stable tag/footnote identifiers.
+HTML language/direction, accessibility labels, footnote disclosures, and stable
+tag/footnote identifiers.
 Repository-wide Prettier validation also reports pre-existing formatting issues
 outside Quartz. Keep unrelated formatting changes out of an engine upgrade.
 

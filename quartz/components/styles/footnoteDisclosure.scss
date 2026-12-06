@@ -1,0 +1,63 @@
+.footnotes:has(> .footnote-disclosure) > h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.footnote-disclosure > summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding-block: 0.5rem;
+  color: var(--dark);
+  font-family: var(--headerFont);
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &::before {
+    content: "";
+    width: 0.4em;
+    height: 0.4em;
+    flex: none;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(-45deg);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--secondary);
+    outline-offset: 2px;
+  }
+
+  > .footnote-count {
+    color: var(--darkgray);
+    font-family: var(--bodyFont);
+    font-size: 0.875rem;
+    font-weight: normal;
+  }
+}
+
+.footnote-disclosure[open] > summary::before {
+  transform: translateY(-0.1em) rotate(45deg);
+}
+
+@media print {
+  .footnote-disclosure::details-content {
+    content-visibility: visible;
+  }
+
+  .footnote-disclosure > summary::before {
+    display: none;
+  }
+}

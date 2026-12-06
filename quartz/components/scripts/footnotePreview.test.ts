@@ -3,15 +3,17 @@ import test from "node:test";
 import { footnoteTarget } from "./footnotePreview";
 
 const page = "https://example.org/settlement/murafa?edition=1";
-const footnote = {
-  matches: (selector: string): boolean =>
-    selector === "section[data-footnotes] > ol > li",
-};
+const listItem = (path: string) => ({
+  matches: (selector: string) => selector.split(", ").includes(path),
+});
+const footnote = listItem(
+  "section[data-footnotes] > details.footnote-disclosure > ol > li",
+);
 const other = { matches: () => false };
 const targets = new Map([
   ["user-content-fn-архів", footnote],
   ["embed--user-content-fn-архів", { ...footnote }],
-  ["note-with-%", { ...footnote }],
+  ["note-with-%", listItem("section[data-footnotes] > ol > li")],
   ["unrelated-id", other],
 ]);
 
