@@ -70,6 +70,10 @@ type: PlaceOfWorship
 
 На 31 грудня на рахунку Новомурафської опікунської ради виявилося 142 р. 77 к. ([П.Є.В. (1867) № 19](https://archive.org/details/podillya_vidomosti/PEV.1867/page/652/mode/2up)).
 
+### 1868
+
+29 серпня дяк Фавст Саліковський виключений зі списків як померлий ([П.Є.В. (1868) № 20](https://archive.org/details/podillya_vidomosti/PEV.1868/page/387/mode/2up)).
+
 ### 1877
 
 Дерев'яну церкву закрили.
