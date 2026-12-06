@@ -15,7 +15,7 @@ For document reading, choose the route by script:
 ## Read source text
 
 - Reuse an existing document text layer or transcription when available.
-- For Cyrillic or Latin printed material, use local OCR under [local-ocr](../local-ocr/SKILL.md). Apple Vision OCR is a local recognition engine, not LLM vision.
+- For Cyrillic or Latin printed material, use local OCR under [local-ocr](../local-ocr/SKILL.md).
 - For Cyrillic or Latin handwritten documents, use Nysh HTR under the user-installed `read-case` skill and the [Nysh and archival rules](../research-facts/references/nysh-archival.md). Follow that workflow's scope and resource safeguards. For other scripts, suitable OCR/HTR may also be used alongside the permitted vision route.
 - For other scripts, use suitable OCR/HTR or permitted vision; if unresolved, seek an existing transcription or a competent reader. Do not ask the user to transcribe other scripts.
 
