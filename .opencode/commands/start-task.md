@@ -17,7 +17,7 @@ The script is the sole authority for automatic selection order, eligibility, and
 
 ## 2. Continue the selected task
 
-Follow the next-action guidance and checkpoint returned by the script under `research-facts`. Read linked evidence before continuing; do not start a new research pass when the returned action is article follow-through.
+Use the selected task’s question and completion criterion to apply the [scope and follow-up rules](../../.agents/skills/research-facts/references/task-lifecycle.md#scope-and-follow-ups). Follow the next-action guidance and checkpoint returned by the script, and read linked evidence before continuing. When the returned action is article follow-through, reuse the evidence already collected.
 
 When maintaining task metadata:
 
@@ -29,4 +29,4 @@ When maintaining task metadata:
 
 - Treat `targets` as a working list, not a limit. Before article follow-through, search `content/` for relevant existing articles and expand `targets` with repository-relative paths that findings inform.
 - Before setting `status: done`, account for every supported local-person mention and finding in destination articles. If valuable findings lack a suitable existing article, keep `status: found` and report the needed placement.
-- In the final report, summarize the task selected, status transition, progress made, linked articles updated, and any remaining blockers.
+- In the final report, summarize the selected task, status transition, progress, articles updated, follow-up task links, and any remaining blockers.

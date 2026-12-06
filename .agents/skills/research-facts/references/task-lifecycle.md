@@ -2,6 +2,12 @@
 
 Read when creating, selecting, resuming, updating, or closing a research task. These conventions also define the evidence record for standalone research.
 
+## Scope and follow-ups
+
+- Use `## Питання` and `## Критерій завершення` to bound the investigation. Choose searches, source inspection, verification, and delegated work that can materially help answer the question or resolve an essential dependency. Use `targets` to route findings to articles.
+- Account for every article-worthy finding supported by the evidence already inspected, including incidental facts. Apply what the evidence supports to the relevant existing articles under [Evidence and application](evidence-and-application.md), even if it also raises a question for later research.
+- For each distinct, worthwhile question outside the selected task, use [create-research-task](../../create-research-task/SKILL.md) to queue one follow-up from the clue already in hand. Include its source and exact locator when available, what remains uncertain, and the articles an answer would inform. Link the new or matching existing task from `## Поточний стан`, then continue the selected task. Leave the follow-up investigation for a separate pickup. The selected task’s completion depends on its own question and article follow-through.
+
 ## Atomic task convention
 
 - A task is one answerable research question with one completion outcome. It may require several sources and may target multiple articles, but it is not a list of independent questions or edits.
@@ -23,6 +29,6 @@ Read when creating, selecting, resuming, updating, or closing a research task. T
 - A task marked `found` has evidence recorded but supported local-person mentions and other article-worthy findings have not yet been applied; a task marked `done` has those mentions and findings applied and records why other supported findings failing the reader-value gate were kept out of public prose; a task marked `deferred` names the dependency, a timezone-explicit `not_before`, and the retry's timing basis; a task marked `blocked` names the essential dependency and why it matters without a known retry time; a task marked `no_result` records the bounded search, limits, and why no supported finding or useful inference emerged without implying nonexistence; a task marked `fail` records the technical error that stopped work and is not presented as a research result.
 - Target article prose added or revised from findings includes appropriate Obsidian wikilinks to relevant existing notes and bolds the article title at its natural first mention.
 - Before applying findings, check all new or revised reader-facing text in `content/` for Ukrainian wording and Ukrainian-script rendering of foreign personal and place names; retain another language only in exact publication titles.
-- Each worthwhile unanswered follow-up discovered during research has a non-duplicative, atomic task note.
+- The checkpoint links each worthwhile out-of-scope question to its own queued task or a matching existing task.
 - Names, dates, places, and quoted wording in research records have not been silently normalized or inferred; reader-facing text in `content/` follows the Ukrainian-language and name-rendering rules in the root contract.
 - The Ukrainian prose does not state more than the evidence supports.
