@@ -149,6 +149,7 @@
     "quartz": "./quartz/bootstrap-cli.mjs",
     "test": "tsx --test",
     "lint:sources": "node --import tsx scripts/check-sources.ts",
+    "task:check-new": "node --import tsx scripts/check-new-task.ts",
     "task:find": "node --import tsx scripts/find-task.ts",
     "task:next": "node --import tsx scripts/find-task.ts"
   },

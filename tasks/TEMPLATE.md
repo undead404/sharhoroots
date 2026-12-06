@@ -3,15 +3,15 @@ title: "[Одне вузьке питання]"
 type: ResearchTask
 status: queued
 created: YYYY-MM-DD
-# Необов’язково: article_value: high | normal | low; без поля — normal.
-# Підставу очікуваної цінності для статей запишіть у «Навіщо це».
-# article_value: high
+# Для нового завдання виберіть high, normal або low за навичкою create-research-task.
+article_value:
 # Для fail / blocked: лише після підтвердженого усунення перешкоди.
 # Підтвердження запишіть у «Поточний стан»; при відновленні роботи приберіть поле.
 # retry_ready: true
 # Для відомого строку повторної спроби: status: deferred і обов’язковий not_before.
 # Час абсолютний, з UTC-зсувом для цієї дати.
 # not_before: "2026-11-22T20:15:00+02:00"
+# Якщо статей ще не визначено, запишіть targets: [].
 targets:
   - content/path/to/article.md
   # Додайте сюди інші статті, яких стосуються результати.

@@ -23,7 +23,7 @@ When maintaining task metadata:
 
 - Set `retry_ready: true` only after confirming and recording that a technical cause was resolved or an essential dependency became available. Recheck before resuming; clear the flag on transition to `in_progress` or if the condition no longer holds. If an automatic candidate cannot proceed, update its checkpoint and eligibility metadata, then rerun the script.
 - Reopen an exhausted search only with a documented materially different or newly available research route; an explicit task argument alone does not establish one.
-- Use optional `article_value` to describe expected article value, with the reason in `## Навіщо це`: `high` for resolving a consequential claim, replacing an excluded source, or adding a substantive documented local person or event; `low` for a minor contextual addition; otherwise `normal`. Do not bulk-rank the backlog.
+- Preserve `article_value` on existing tasks unless the user explicitly requests a change. The selector treats an absent value as `normal`. For new tasks, follow [create-research-task](../../.agents/skills/create-research-task/SKILL.md).
 
 ## 3. Article follow-through and completion
 
