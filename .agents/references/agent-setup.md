@@ -16,3 +16,11 @@ Read when invoking a command workflow or maintaining agent configuration and ski
   - Codex: `.codex/config.toml` sets sandbox defaults. [Nysh execution rules](../../.codex/rules/nysh.rules) cover the CLI and project wrapper in a trusted project session.
   - Antigravity: native terminal sandbox and tool execution policies control access.
   - Do not push Git changes from any agent.
+
+## Historical roles
+
+The portable [coordination workflow](research-editorial-workflow.md) governs scope, handoff and integration. Codex discovers project agents in `.codex/agents/` in a trusted session. Invoke `historical_researcher` or `historical_editor` by name and start without parent conversation history when the client supports it. Verify role identity from runtime lifecycle records. Use a fresh session if the existing chat has captured its agent definitions.
+
+Both roles explicitly load their own skill. Their TOML disables the automatic skill instructions block. Shared project instructions and parent permissions still apply. Role write boundaries are instructions checked against the diff. Keep role rules in the named skills and portable reference.
+
+For other clients, share the same evidence and editorial records. An equivalent delegated role must perform substantive agent work. Report the pending phase when the client lacks that capability.

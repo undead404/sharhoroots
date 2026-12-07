@@ -173,19 +173,19 @@ export function getNextStepGuidance(
 ): string {
   switch (task.status) {
     case "in_progress":
-      return "Read the current-state checkpoint and linked evidence first, then continue the unresolved next step under research-facts.";
+      return "Read the checkpoint and linked evidence, then delegate the unresolved research or editorial phase.";
     case "deferred":
       return isDueDeferred
         ? "Due retry: read the checkpoint and make one bounded check of the named dependency. If available, change to in_progress, remove not_before, and continue. If still unavailable with a new concrete retry time, update not_before. If no justified retry time, change to blocked."
         : `Deferred until ${task.notBefore}. Before this instant, skip without probing.`;
     case "queued":
-      return "Change status to in_progress and begin research under research-facts.";
+      return "Confirm research can begin, change status to in_progress, and invoke the historical researcher.";
     case "fail":
       return "Inspect the recorded technical failure; retry only after addressing or working around it, and change to in_progress when work can proceed.";
     case "no_result":
       return "Review the exhausted search and try again only through a materially different or newly available research route; change to in_progress when proceeding.";
     case "found":
-      return "Apply and disposition the recorded findings in target articles according to research-facts; this is follow-through, not a new research pass.";
+      return "Invoke the historical editor to review and disposition the recorded findings. The parent validates and integrates the result.";
     case "blocked":
       return "Resume only if its named essential dependency is now available; otherwise skip and report the blocker.";
     case "done":

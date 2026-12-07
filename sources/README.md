@@ -2,7 +2,7 @@
 
 Use this directory for tracked records of external sources worth reusing. Load `.agents/skills/manage-sources/SKILL.md` when creating or maintaining a record, copy reference, retained text, or inspection entry. Check existing records and local copies before searching or downloading again.
 
-Create a record only when the source is likely to help another research task: for example, a reference work covering several settlements, an archival case with further useful passages, or a publication repeatedly consulted. Do not register every requested URL, search result, citation, or failed retrieval. One-off sources stay in the current task/evidence record unless a concrete reuse reason emerges. Updating an existing reusable record is preferable to another record for a new URL or passage.
+Create a record only when the source is likely to help another research task: for example, a reference work covering several settlements, an archival case with further useful passages, or a publication repeatedly consulted. Do not register every requested URL, search result, citation, or failed retrieval. Mention one-off sources in the current task or standalone answer. Keep tracked records safe for public GitHub access. Updating an existing reusable record is preferable to another record for a new URL or passage.
 
 ## Coverage and discovery
 
@@ -17,7 +17,7 @@ Broad starting points include the [historiographical survey of Sharhorodshchyna]
 | `sources/<stable-slug>.md`     | Source identity, retrieval details, current coverage, passage locators and limits       |
 | `sources/texts/<stable-slug>/` | Intentionally retained, shareable transcriptions and useful machine texts               |
 | `books/` (ignored)             | Local PDFs, scans, publications and large derived texts                                 |
-| `tasks/`                       | Research questions, searches, interpretations, application history and operational logs |
+| `tasks/`                       | Article-related research, findings and sidenotes, searches, interpretations and application history |
 | `.agent-work/` (ignored)       | Disposable downloads, renders, OCR experiments and reports                              |
 
 Usually use one record per identifiable edition, article, archival case, or catalog. Match bibliographic identity, shelfmark and URLs before creating another record. Preserve existing IDs and paths. Substantial passage records may remain children of an identified source using `parent: SRC-…`. Do not merge different editions, translations, or a catalog and its described work merely because they concern the same subject.
@@ -28,11 +28,7 @@ Existing tracked `.txt` paths remain valid; moving them is optional and requires
 
 ### Language convention
 
-Write authored record prose, headings, descriptive labels, coverage summaries, provenance explanations, and inspection limits in Ukrainian. Preserve exact publication titles, bibliographic/source spellings of names and institutions, quotations, and raw transcriptions in their original languages when useful for identification, searching, or verification. For example, a human-readable `language` value can be `французька`; an existing language code such as `fra` remains data.
-
-Keep schema keys, enum values (`primary`, `unverified`, etc.), engine/model names, identifiers, URLs, paths, and machine-required syntax unchanged. Unlike published `content/`, research records may retain original-language names and wording for verification. Do not translate or normalize text artifacts as part of this convention.
-
-Apply this to new records and substantively revised passages; translating untouched legacy material is not required before using a source. These are editorial rules: the structural validator does not determine language or attempt to translate mixed source material.
+Use the language that best serves the record. Ukrainian is a useful default for shared prose. Preserve exact source titles, spellings, quotations, and raw transcriptions in their original forms when useful for verification. Keep schema keys, enum values, identifiers, paths and machine-required syntax unchanged.
 
 ### Fields
 
@@ -67,7 +63,7 @@ Every artifact requires `path`, `kind`, `locator`, and `provenance`. Kinds: `cop
 
 Use repository-relative paths under `sources/` or `books/`. Absolute paths are supported for existing local specialist workspaces; they are local-only references. A `copy` belongs in `books/` or an external local workspace. Do not register `.agent-work/` files as durable artifacts. Tracked texts under `sources/` must exist and have one owning record; other records may refer to the owner. Keep provenance in metadata and raw text unchanged.
 
-Each `inspected` entry requires `locator`, `basis` (`source_text`, `user_reading`, `catalog`, `machine_only`), and `note` describing scope and relevant limits. An entry records the supplied inspection history; schema validation cannot verify it. Do not assign a whole-source verification flag. A catalog establishes its own description, and machine output remains machine output. User-provided readings are established as readings with exactly the uncertainty the user expressed; they do not establish the historical truth of the document's assertions. Use the existing `note` and body sections for reading provenance and source reliability limits, and the task/evidence record for claim-specific confidence and publication privacy decisions. No additional schema or database is needed; do not copy private details into tracked records to explain an omission.
+Each `inspected` entry requires `locator`, `basis` (`source_text`, `user_reading`, `catalog`, `machine_only`), and `note` describing scope and relevant limits. An entry records the supplied inspection history; schema validation cannot verify it. Do not assign a whole-source verification flag. A catalog establishes its own description, and machine output remains machine output. User-provided readings are established as readings with exactly the uncertainty the user expressed; they do not establish the historical truth of the document's assertions. Use the existing `note` and body sections for reading provenance and source reliability limits, and the task/evidence record for claim-specific confidence and editorial decisions. No additional schema or database is needed; do not copy private details into tracked records to explain an omission.
 
 `local_copy` remains supported for the primary local copy; use `artifacts` for additional copies and retained texts with passage-level provenance. Do not duplicate the primary copy in both fields. Neither field requires redownloading or asserts availability on every checkout. Preserve old operational or superseded material explicitly as history until it can be moved safely to the relevant task; keep a concise current summary above it. A source record is a retrieval aid, not a substitute for inspecting and citing underlying evidence.
 

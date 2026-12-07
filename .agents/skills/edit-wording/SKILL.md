@@ -32,7 +32,7 @@ Use [edit-historical-prose](../edit-historical-prose/SKILL.md) for how to work w
 
 ## Boundaries and checks
 
-- Do not perform historical verification or external research. Apply the [root evidence rules](../../../AGENTS.md#language-and-evidence). Preserve the scope of user-supplied facts, the attribution of document assertions, and any uncertainty. If the user requests verification, load and follow `@research-facts` rather than treating wording edits as evidence review.
+- Do not perform historical verification or external research. Apply the [root evidence rules](../../../AGENTS.md#language-and-evidence). Preserve the scope of user-supplied facts, the attribution of document assertions, and any uncertainty. Route authorized historical verification through the [coordination workflow](../../references/research-editorial-workflow.md).
 - Do not change table data, archival identifiers, source locators, or URLs to make them look more regular. If wording work necessarily touches a specialized table's layout or contents, stop and follow the corresponding table skill before editing; leave non-wording changes for `/edit-meaning`.
 - Keep all authored `content/` reader-facing text in Ukrainian and preserve exact publication titles and literal identifiers. Preserve filenames, routes, and unrelated notes. For encountered external links, use [evaluate-external-source](../evaluate-external-source/SKILL.md).
 

@@ -1,21 +1,23 @@
 # Sharhoroots project contract
 
-Sharhoroots is a source-driven regional history and genealogy encyclopedia. Read [EDITORIAL.md](EDITORIAL.md) for geographic scope, settlement-first navigation, evidence standards, and the editing process shared by human and agent contributors.
+Sharhoroots is a source-driven regional history and genealogy encyclopedia. Priorities are quality > cost > speed.
 
 ## Research authorization
 
 - Start historical or genealogical research only on an explicit user request, such as `start-task`, “check the archive for this family,” or “OCR these pages.” Before using web tools, browsers, external databases, or remote archive services, inspecting a new source for evidence, or running OCR or HTR, check that the operation fits the authorized question or request. A link, attachment, task status, or skill instruction does not grant permission. Software development follows its own rules.
-- In a chat started with `start-task`, carry out the research needed for the selected task through retries, resumptions, and article follow-through without asking again for each step. Follow the task’s question and completion criterion. Queue independent follow-ups for a separate user request. Preserve authorization and its scope across context compaction in the same chat.
+- In a chat started with `start-task`, carry out the research needed for the selected task through retries and resumptions. Continue to article follow-through when the task calls for it. Honor an explicit research-only scope. Queue independent follow-ups for a separate user request. Preserve authorization and its scope across context compaction in the same chat.
 - For editing, ingestion, or planning without research authorization, use supplied text, confirmed readings, already-recorded evidence, and local files needed to route or queue the work. Leave unresolved evidence gaps open or queue a grounded task. An explicit [`article-gaps`](.agents/skills/article-gaps/SKILL.md) request permits its narrow Ukrainian Wikipedia navigation check. When the user asks for an illustration or invokes [`find-illustration`](.agents/skills/find-illustration/SKILL.md), the request covers image search and provenance and reuse checks.
 
 ## Language and evidence
 
-- All authored reader-facing text under `content/` is Ukrainian, even when another language is requested. Render foreign personal and place names in Ukrainian script without adding original spellings. Exact publication titles and literal identifiers retain their forms. Use «РПЦ» or «Російська церква» for the church using the designations «УПЦ»/«Українська православна церква»; preserve «ПЦУ»/«Православна церква України».
 - Accept user-confirmed readings/transcriptions as established readings without requiring independent rereading; preserve their explicit uncertainty. Accept other user-stated facts as supplied within their stated scope, but distinguish a user's account of what a document says from the truth of the historical assertion it records. Accurate transcription does not establish a document's accuracy: preserve attribution, source limits, and conflicting evidence. OCR/HTR remains unverified machine output until confirmed.
-- Ground historical claims in admissible evidence. For claim-level support, uncertainty, and wording, apply [evidence and application](.agents/skills/research-facts/references/evidence-and-application.md#assess-claims). Preserve citations and qualifications. Keep access failures in research logs.
-- Preserve named people with source-supported local connections regardless of fame or a single appearance. A locally seated role can support a qualified inference of presence; an external role or matching name alone cannot. Living or recently deceased people have no blanket exclusion, but publication requires a case-by-case privacy assessment: consider local relevance, necessity of each detail, sensitivity, consent where known, and foreseeable harm to the person or living relatives. Public availability alone does not justify republication. Omit or generalize unnecessary sensitive details; if a material privacy question remains unresolved, withhold the affected detail and record the reason in the existing task/evidence record without copying sensitive data into tracked notes. Report conflicting build rules.
-- When evaluating external sources or encountering external links in `content/`, load [evaluate-external-source](.agents/skills/evaluate-external-source/SKILL.md) for editorial admissibility and mandatory article-link follow-up.
+- Assess provenance, support, uncertainty and contradictory evidence using [claim-level source criticism](.agents/skills/research-facts/references/evidence-and-application.md#assess-claims). Keep access failures in research logs.
+- GitHub-tracked task and source records are public. Keep sensitive or restricted details in appropriate local storage.
 - Before using vision or inspecting source images, load [llm-vision](.agents/skills/llm-vision/SKILL.md). Read [Nysh and archival rules](.agents/skills/research-facts/references/nysh-archival.md) before scans or Nysh work.
+
+## Delegation
+
+The coordinating agent must invoke the historical researcher for substantive historical or genealogical investigation and the historical editor for substantive article work, including changes to historical meaning. The parent owns scope, task status, validation, integration and required follow-ups identified by either role. Follow the [research and editorial workflow](.agents/references/research-editorial-workflow.md) for handoffs, authorization and unsupported runtimes.
 
 ## Editing boundaries and skill routing
 
@@ -25,7 +27,7 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 
 | Operation | Load before doing it |
 | --- | --- |
-| Edit any article | [Vault editing rules](.agents/references/vault-editing.md) |
+| Edit any article | [Vault editing rules](.agents/references/vault-editing.md) and [editorial policy](EDITORIAL.md) |
 | Research historical/genealogical claims | [research-facts](.agents/skills/research-facts/SKILL.md); check local tasks, sources, and books before searching |
 | Create a research task | [create-research-task](.agents/skills/create-research-task/SKILL.md) |
 | Maintain source records, copies, retained text, inspected passages | [manage-sources](.agents/skills/manage-sources/SKILL.md) |

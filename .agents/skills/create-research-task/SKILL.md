@@ -5,7 +5,7 @@ description: "Create one focused, non-duplicate task in tasks/ from a vetted res
 
 # Create a research-task note
 
-Turn an already-vetted research question or follow-up lead into a task note in the repository-root `tasks/` directory. The calling workflow decides whether the lead is worthwhile and supplies its basis; this skill handles task-note creation, not gap triage or substantive research.
+Turn an already-vetted research question or follow-up lead into a task note in the repository-root `tasks/` directory. The calling workflow identifies a plausible change to an article under `content/` and decides whether the lead is worthwhile and supplies its basis; this skill handles task-note creation, not gap triage or substantive research.
 
 ## Workflow
 
@@ -13,7 +13,7 @@ Turn an already-vetted research question or follow-up lead into a task note in t
 2. **Check the convention and queue.** Read `tasks/TEMPLATE.md`. Search `tasks/` by question, evidence, and intended outcome in every status. For ordinary tasks, report the matching note when it covers the same question and outcome. For mandatory article-link follow-ups, apply the [status and coverage rules](../research-facts/references/task-lifecycle.md#mandatory-article-link-follow-ups) before deciding whether a new note is needed.
 3. **Keep the task atomic.** It must ask one independently answerable research question with one expected outcome. It may target multiple articles if the same answer would genuinely inform each. Do not combine independent questions or split one question into separate tasks merely because several articles are affected. If the input contains several independent candidates, handle each separately.
 4. **Resolve the priority before writing.** Use the user's explicit `article_value` when supplied. Otherwise apply the [defaults](#article-value-defaults).
-5. **Create the note from the template.** Use a concise question-shaped title and a unique descriptive `research-*.md` kebab-case filename. Preserve the template's sections and instructions. Set `type: ResearchTask`, `status: queued`, today's date, the resolved `article_value`, and `targets` as a YAML sequence of all applicable repository-relative article paths. Use an empty sequence if no article is in scope.
+5. **Create the note from the template.** Use a concise question-shaped title and a unique descriptive `research-*.md` kebab-case filename. Preserve the template's sections and instructions. Set `type: ResearchTask`, `status: queued`, today's date, the resolved `article_value`, and `targets` as a YAML sequence of all applicable repository-relative article paths. Use an empty sequence when an article outcome is plausible and the specific destination is still unknown.
 6. **Record the lead honestly.** State why the question matters, identify the exact passage, evidence, or observation that prompted it, and preserve any uncertainty. List only plausible search terms, source types, collections, or local notes, clearly as leads rather than evidence. Do not claim that a source was inspected unless the supplied record says it was. Keep research-process logs empty except for applicable template guidance/placeholders; creating a task does not mean research has started.
 7. **Set one completion condition.** Under `## Критерій завершення`, state one verifiable outcome that answers the question or records the limits of what the identified sources can establish. Do not set a status other than `queued` for a newly created task.
 8. **Verify and report.** Run `npm run task:check-new -- tasks/research-<name>.md` on each new note and resolve any validation error before reporting success. Check the filename, other frontmatter, target paths, atomicity, duplicate scan, preserved uncertainty, and completion condition. Report each created task path and question, and any matching existing task instead of a new note. Do not edit target articles or other tasks as part of this skill.
@@ -34,4 +34,4 @@ If no category clearly applies, ask the user which priority to use. Wait for the
 - Do not decide whether an editorial gap is worthwhile; follow the calling skill's relevance and value criteria.
 - Do not research the question, verify source leads, create source records, or treat a catalog description or search result as inspected source evidence.
 - Route existing tasks back to the caller with their status and next action. Task creation leaves existing notes unchanged.
-- Do not create a task whose only outcome is wording improvement, filling a blank section, or generic “more research.”
+- Keep standalone investigations without a plausible article change outside the task queue. Avoid creating tasks for wording improvements, blank sections or unbounded research.

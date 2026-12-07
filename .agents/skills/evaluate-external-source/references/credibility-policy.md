@@ -9,7 +9,7 @@ The following publications are editorially excluded, regardless of author, insti
 - Publications on `velikie.org`, including its subdomains.
 - Anything published in Russian on or after **2014-02-20**, on any domain.
 
-Domain exclusions apply regardless of language or date. Mirrors and translations of an excluded publication inherit the exclusion. Russian-language searches remain permitted.
+Domain exclusions apply regardless of language or date. Mirrors and translations of an excluded publication inherit the exclusion. Russian-language searches remain permitted. When an eligible publication merely repeats an excluded source’s unsupported assertion, use the repetition as a lead. Assess an identifiable underlying document separately.
 
 ## Historical-document exception
 
