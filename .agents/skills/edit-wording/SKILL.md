@@ -9,7 +9,7 @@ metadata:
 
 When creating or revising quotations, source citations, footnotes, or author/editor notes, load and follow `../citations-and-notes/SKILL.md`. This includes paraphrasing evidence and moving cited passages; stay within this workflow’s editing scope.
 
-Use this skill as a publishing editor: make an article easier to read and understand for genealogists, historians, and local-lore researchers. Improve expression, not the article's underlying meaning or organization.
+Use [edit-historical-prose](../edit-historical-prose/SKILL.md) for how to work with Ukrainian prose. This command is a wording pass within the scope below.
 
 ## Scope
 
@@ -19,7 +19,6 @@ Use this skill as a publishing editor: make an article easier to read and unders
 
 ## Editorial standard
 
-- Check whether the prose is easy to read and understand, flows coherently, and meets the expectations of the intended audience. Prefer direct, economical, idiomatic Ukrainian while retaining necessary historical precision and context.
 - Correct Ukrainian spelling, grammar, punctuation, agreement, word choice, and awkward or ambiguous phrasing. Apply the repository's `content/` language rule: authored reader-facing text is Ukrainian; foreign personal and place names are rendered in Ukrainian script; another language remains only in the exact title of an actual publication. Translate or summarize other foreign-language source wording rather than reproducing it.
 - Preserve every substantive proposition, name, date, relationship, attribution, citation, link, and useful qualification. Do not silently cut, add, rearrange, or relocate factual content. Do not turn an inference, possibility, oral tradition, or source-limited statement into an established fact.
 - Never make a statement stronger, broader, more precise, or more certain than before. Keep qualifiers such as *можливо* and *ймовірно* when they carry evidential meaning. If the intended meaning cannot be determined safely from the text and context, preserve the passage and report the ambiguity instead of resolving it by guesswork.
