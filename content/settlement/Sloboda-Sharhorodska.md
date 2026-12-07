@@ -12,9 +12,25 @@ tags:
 title: Слобода-Шаргородська
 type: Place
 ---
+## Реєстратори
 
-> [!info] Народження, шлюби та смерті
-> [[#Реєстратори|Де шукати метричні книги й актові записи]]
+- православним:
+  - [[Sloboda-Sharhorodska-orthodox-Marymas|Церква Різдва Богородиці]] (південна частина)
+  - [[Sloboda-Sharhorodska-orthodox-Trinity|Церква Святої Трійці]] (північна частина)
+- католикам – [[Sharhorod-catholic|Костел Святого Флоріана]]
+
+## Переписи та ревізії
+
+| Роки | Архівна справа   | Посилання                                                                                                                                                                                                                                           | Примітка                                                     |
+| ---- | -------------- | --------- | -------- |
+| 1834 | ДАВіО-177-1-1137 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oROcCNpeCULiv6k38N2G-e8NTg7iFIwu?usp=drive_link)                                                                                                                         | Підшивка, див. 692, 704, 819. Ревізька казка, однодворці     |
+| 1843 | ДАВіО-177-1-1167 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1CuWo_svPy0edS3CjEOwMLcV6KcRcROPy?usp=drive_link)                                                                                                                         | Підшивка, див. 591, 672. Ревізькі казки неосілих однодворців |
+| 1844 | ДАВіО-177-1-1169 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/177/1/1169), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/16T5YbwqSADFUUb1899UQmWnEji2ALULg?usp=drive_link) | Підшивка, див. 645. Додаткові РК однодворців                 |
+| 1854 | ДАВіО-177-1-1185 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1kGTm02jtrrDquMNSMkbWN9t_MRQ0oZ48?usp=drive_link)                                                                                                                         | Підшивка, див. 1209. Однодворці                              |
+| 1858 | ДАВіО-177-1-1197 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1rNNwVKDbpkb2GSRZiD8fBMhqi54UTCW5?usp=drive_link)                                                                                                                         | Підшивка, див. 590. Ревізька казка, селяни                   |
+| 1858 | ДАВіО-177-1-1199 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1hXL5rKyJQwOI9sa8gpCujAV6G_ka1uDt?usp=drive_link)                                                                                                                         | Підшивка, див. 553. Ревізькі казки, військові                |
+| 1881 | ДАВіО-331-1-4 |  | Подвірний список с. Слободи-Шаргородської; 105 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
+| 1888 | ДАВіО-331-1-17 |  | Посімейний список с. Слободи-Шаргородської; 107 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
 
 ## Історія
 
@@ -206,6 +222,12 @@ type: Place
 
 [^sloboda-nahrebetskyi-lozova-p241]: Анатолій Нагребецький. [*Лозова – моя річка і рідне село*](https://library.vn.ua/elbooks/kray/nagrebeczkij-lozova-moya-richka-i-ridne-selo.pdf#page=241). Вінниця: Меркьюрі-Поділля, 2025. С. 241, абзац про збори селян.
 
+### 1941 — початок окупації
+
+Повоєнне районне зведення датує початок окупації **Слободи-Шаргородської** 20 липня.[^davio-r4422-1-42-occupation]
+
+[^davio-r4422-1-42-occupation]: ДАВіО, ф. Р-4422, оп. 1, спр. 42, [післявоєнне районне зведення](https://inspector.duckarchive.com/archives/%D0%94%D0%90%D0%92%D1%96%D0%9E/%D0%A04422/1/42), с. 3, № 24 «Слобода Шаргородська», кадр `00005.JPG`.
+
 ### 1944 — загибель Петра Ковтуна в Івашківцях
 
 За розповідями очевидців, які навів Анатолій Нагребецький, мешканець **Слободи-Шаргородської** Петро Ковтун загинув від пострілу німецького солдата під час [[Ivashkivtsi#1944 — загибель мешканців і пожежа під час бою|бою в Івашківцях]] 18 березня 1944 року. У книжці його названо цивільним, який ішов із радянськими солдатами й мав кулемет.[^sloboda-kovtun-1944]
@@ -223,26 +245,6 @@ type: Place
 За історичним нарисом Шаргорода, передрукованим на сайті «Бекет», **1949 року** шаргородський колгосп «Червоний орач» об’єднався з двома іншими в колгосп ім. Куйбишева. Правління об’єднаного господарства розмістилося у Слободі-Шаргородській. Два інші господарства нарис не називає; історію «Червоного орача» та межі встановленої наступності викладено у [[Sharhorod#1920-ті — колгосп «Червоний орач»|статті про Шаргород]].[^sloboda-kolkhoz-beket-1949]
 
 [^sloboda-kolkhoz-beket-1949]: [Шаргород](https://beket.com.ua/vinnickaja/shargorod/). «Бекет», історичний нарис, абзац «За четверту п’ятирічку». Рішення про об’єднання окремо не наведено.
-
-## Реєстратори
-
-- православним:
-  - [[Sloboda-Sharhorodska-orthodox-Marymas|Церква Різдва Богородиці]] (південна частина)
-  - [[Sloboda-Sharhorodska-orthodox-Trinity|Церква Святої Трійці]] (північна частина)
-- католикам – [[Sharhorod-catholic|Костел Святого Флоріана]]
-
-## Переписи та ревізії
-
-| Роки | Архівна справа   | Посилання                                                                                                                                                                                                                                           | Примітка                                                     |
-| ---- | -------------- | --------- | -------- |
-| 1834 | ДАВіО-177-1-1137 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oROcCNpeCULiv6k38N2G-e8NTg7iFIwu?usp=drive_link)                                                                                                                         | Підшивка, див. 692, 704, 819. Ревізька казка, однодворці     |
-| 1843 | ДАВіО-177-1-1167 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1CuWo_svPy0edS3CjEOwMLcV6KcRcROPy?usp=drive_link)                                                                                                                         | Підшивка, див. 591, 672. Ревізькі казки неосілих однодворців |
-| 1844 | ДАВіО-177-1-1169 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/177/1/1169), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/16T5YbwqSADFUUb1899UQmWnEji2ALULg?usp=drive_link) | Підшивка, див. 645. Додаткові РК однодворців                 |
-| 1854 | ДАВіО-177-1-1185 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1kGTm02jtrrDquMNSMkbWN9t_MRQ0oZ48?usp=drive_link)                                                                                                                         | Підшивка, див. 1209. Однодворці                              |
-| 1858 | ДАВіО-177-1-1197 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1rNNwVKDbpkb2GSRZiD8fBMhqi54UTCW5?usp=drive_link)                                                                                                                         | Підшивка, див. 590. Ревізька казка, селяни                   |
-| 1858 | ДАВіО-177-1-1199 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1hXL5rKyJQwOI9sa8gpCujAV6G_ka1uDt?usp=drive_link)                                                                                                                         | Підшивка, див. 553. Ревізькі казки, військові                |
-| 1881 | ДАВіО-331-1-4 |  | Подвірний список с. Слободи-Шаргородської; 105 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
-| 1888 | ДАВіО-331-1-17 |  | Посімейний список с. Слободи-Шаргородської; 107 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
 
 ## Дотичні справи
 
