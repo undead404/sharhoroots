@@ -1147,11 +1147,17 @@ type: Place
 
 Енциклопедія USHMM подає інше датування: визволення гетто Червоною армією 19 березня після короткого кровопролитного бою. Отже, ці виклади розходяться щодо дня вступу регулярних військ; самі вони не дозволяють установити поіменний склад керівництва партизанського загону.[^murafa-liberation-ushmm]
 
+Повоєнне зведення Шаргородського району датує вступ Червоної армії 19 березня в окремих записах під назвами «Мурафа» і «Стара Мурафа».[^davio-1944-murafa] Совінформбюро повідомило про зайняття Мурафи у зведенні за 19 березня. Там назву подано без уточнення частини поселення.[^sovinformburo-1944-mar19]
+
 У матеріалі Яд Вашем про Сару Вайнберґ також сказано про визволення партизанами: її родина перебувала в Мурафі від листопада 1941 року до березня 1944-го. У розповіді названі її батьки Цві та Міна, сестри Єгудіт і Малка та брат Йосеф; після визволення родина повернулася до Сучави в травні. Керівників загону цей матеріал не називає.[^murafa-liberation-weinberg]
 
 [^murafa-liberation-kostiner]: Меїр Костінер. [«Murafa»](https://www.jewishgen.org/yizkor/suceava/suc120.html) // *Sefer Yehudei Suceava (Shotz) vekehilot hasviva*. За ред. Бенціона Фукса та редакційної колегії. Ізраїль, 2007. С. 126, підрозділ про опір і визволення; англійський переклад Моше Девере на JewishGen. Це пізніший виклад за спогадами та архівними матеріалами, а не бойовий звіт.
 
 [^murafa-liberation-ushmm]: Овідіу Крянґе. «Murafa» // [*The United States Holocaust Memorial Museum Encyclopedia of Camps and Ghettos, 1933–1945. Volume III: Camps and Ghettos under European Regimes Aligned with Nazi Germany*](https://polejeanmoulin.com/resources/USHMM-Encyclopedia-Camps-Ghettos-Vol-III-2.pdf). Редактор тому Джозеф Р. Вайт. Indiana University Press, 2018. С. 722, абзац про репатріацію та визволення.
+
+[^davio-1944-murafa]: ДАВіО, ф. Р-4422, оп. 1, спр. 42, [післявоєнне зведення Шаргородського району](https://inspector.duckarchive.com/archives/%D0%94%D0%90%D0%92%D1%96%D0%9E/%D0%A04422/1/42). С. 3, № 16 «Мурафа», кадр `00005.JPG`, і с. 4, № 26 «Стара Мурафа», кадр `00006.JPG`.
+
+[^sovinformburo-1944-mar19]: Совінформбюро. [Оперативне зведення за 19 березня 1944 року](https://docs.historyrussia.org/ru/nodes/220038-operativnaya-svodka-za-19-marta-1944-goda), цифрова копія. *Сообщения Советского Информбюро*, т. 6. Москва, 1944, с. 137.
 
 [^murafa-liberation-weinberg]: Яд Вашем. [«Sarah Weinberg: Member of Hashomer Hatzair at the "Ilania" Children's Village»](https://wwv.yadvashem.org/yv/en/exhibitions/childrens-survivors-homes/weinberg-adar.asp), виставка *Children's Homes for Holocaust Survivors*. Абзац про перебування родини в Мурафі та повернення до Сучави; імена членів родини — також у попередніх абзацах про депортацію та хворобу Міни.
 
