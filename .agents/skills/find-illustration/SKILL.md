@@ -17,7 +17,7 @@ On an explicit illustration request or invocation of this skill, find an existin
 
 ## Search and evaluate
 
-For image-source eligibility, provenance claims, and potentially excluded article links, load and follow [evaluate-external-source](../evaluate-external-source/SKILL.md). Its mandatory replacement-task requirement takes precedence over the ordinary no-image/no-follow-up stopping rules below.
+For image-source admissibility and encountered article links, use [evaluate-external-source](../evaluate-external-source/SKILL.md). Assess the image's provenance and suitability in this workflow.
 
 1. Search the web in Ukrainian, using established name variants and location qualifiers to disambiguate. Use further languages appropriate to the image period and subject under [the search language rules](../research-facts/references/search-procedure.md). Search by the desired scene as well as the entity name. Consider relevant image repositories, local publications, photographers' galleries, and accessible community/institutional pages; search results and captions are leads, not automatic acceptance.
 2. Inspect the source page or publication and the actual image. For PDFs, use the PDF skill and inspect the relevant illustrations rather than relying on captions alone. Check that extraction yields the photograph itself, not a mask, blank asset, thumbnail, or an unrelated neighbouring image. Inspect the final extracted/cropped file too. Keep exploratory downloads and extractions in `.agent-work/`.
@@ -46,7 +46,7 @@ For image-source eligibility, provenance claims, and potentially excluded articl
   > _Точний опис зображеного. Автор і дата, якщо встановлені. [Джерело](https://example.org/source), с. 123. Ліцензія та відомості про обрізання, якщо застосовні._
   ```
 
-  This is a format example, not text or a URL to copy. Supply real source details only. Caption the actual scene and its evidential limits in Ukrainian. Do not call a mill a village panorama, a modern photograph a historical view, or a publication year the date a photograph was taken. Preserve uncertainty; omit unknown details or state that they are unknown when relevant. Cite the source directly next to the image, with a printed/PDF page distinction where necessary. Do not use Russian-language Wikipedia.
+  This is a format example, not text or a URL to copy. Supply real source details only. Caption the actual scene and its evidential limits in Ukrainian. Do not call a mill a village panorama, a modern photograph a historical view, or a publication year the date a photograph was taken. Preserve uncertainty; omit unknown details or state that they are unknown when relevant. Cite the source directly next to the image, with a printed/PDF page distinction where necessary.
 
 - If replacing an existing lead figure, replace that figure without duplicating it or silently deleting its citation; preserve unrelated illustrations and prose. If the original remains useful in an existing relevant section, it may remain there with its own caption and citation.
 - Preserve frontmatter. Load `content-frontmatter` only if a frontmatter edit is actually needed. Do not add image metadata or unrelated historical claims as a side effect.

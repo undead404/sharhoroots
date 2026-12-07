@@ -1,8 +1,6 @@
-# Source credibility and replacement policy
+# Editorial admissibility and article-link policy
 
-Read whenever evaluating a source or encountering a potentially excluded article link, including editorial-only work.
-
-The following publications have zero credibility as sources, regardless of author, institutional affiliation, apparent quality, or agreement with other accounts:
+The following publications are editorially excluded, regardless of author, institutional affiliation, apparent quality, or agreement with other accounts.
 
 - Publications on `ru.wikipedia.org`, including its subdomains.
 - Publications on any hostname in the `.ru` or `.su` zones.
@@ -11,8 +9,18 @@ The following publications have zero credibility as sources, regardless of autho
 - Publications on `velikie.org`, including its subdomains.
 - Anything published in Russian on or after **2014-02-20**, on any domain.
 
-**Sole exception:** unchanged textual historical documents at least **75 years old** may be used and cited, especially scans (PDF, JPEG, and similar formats); faithful, unaltered transcriptions also qualify. Age is measured from the original document's date to the date of use, not its upload date or the period described. Establish and record the original's identity, age, locator, and reproduction fidelity under the archival-reading rules. The host's commentary gains no credibility from this exception. Everything else from these resources is a hint for further research only, never evidence. Mirroring or translating excluded material does not restore credibility; Russian-language searches remain permitted.
+Domain exclusions apply regardless of language or date. Mirrors and translations of an excluded publication inherit the exclusion. Russian-language searches remain permitted.
 
-**Mandatory replacement tasks on encounter:** during any work, links encountered in `content/` under this policy must be scheduled for replacement through `create-research-task`, unless the document exception is established and recorded. This includes citations, navigation, tables, and image credits, even during editorial work. Unresolved publication dates or exceptions require verification/replacement tasks. A matching existing task satisfies scheduling. Do not waive this as a low-value gap or out-of-scope wording issue, silently delete supported information, or substitute an uninspected source. This does not require a vault-wide audit on every task.
+## Historical-document exception
 
-For the evaluation procedure, evidence records, and replacement-task handoff, load and follow [evaluate-external-source](../SKILL.md) whenever evaluating an external source or encountering a potentially excluded link. These mandatory rules apply even when that skill has not yet been loaded.
+The sole exception allows unchanged textual historical documents at least **75 years old** to be used and cited at the established locator. Scans are preferred, and faithful, unaltered transcriptions also qualify. Measure age from the original document's date to the date of use. Establish the original's identity, age, locator, and reproduction fidelity under the [document exception procedure](../SKILL.md#establish-any-document-exception). The host's own text remains excluded. Use excluded material as a research lead only.
+
+## Wikipedia
+
+Wikipedia editorial content is ineligible as historical or genealogical evidence. For Wikipedia navigation, use a confirmed Ukrainian-language page for the same entity only when no relevant local article exists.
+
+## Mandatory scheduling on encounter
+
+For external links in `content/` that are excluded for their use, or whose eligibility or document exception remains unresolved, follow the [task handoff](../SKILL.md#hand-off-encountered-article-links), including during editorial-only work. This applies across link functions, including citations, bibliography, navigation, tables, links to resources discussed in the text, and image credits. A recorded exception covers only the qualifying document at the established locator. Schedule verification of eligibility or the exception where that could resolve the use, or seek a replacement or another evidence-based editorial resolution. Ordinary reader-value, wording-only, and no-follow-up rules do not waive this obligation. Apply it to links encountered within the work in scope.
+
+Use [evaluate-external-source](../SKILL.md) to apply this policy and handle the result.

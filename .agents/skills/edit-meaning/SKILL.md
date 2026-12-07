@@ -52,7 +52,7 @@ Create a research task for a missing section only when there is a worthwhile, co
 ## Research-gap tasks
 
 - Create tasks only for meaningful unanswered historical/genealogical questions that could improve the article and have a concrete clue or plausible source lead. Do not create a task just to improve wording, fill an empty heading, or ask generically for more information. Do not conduct the research as part of this pass.
-- For each worthwhile candidate, load and follow `create-research-task`. Supply the concrete article passage or other clue, the unanswered question, plausible leads, preserved uncertainty, and the target article path. Do not modify or reopen an existing task; report a duplicate instead. A task is a lead, not a finding.
+- For each worthwhile candidate, load and follow `create-research-task`. Supply the concrete article passage or other clue, the unanswered question, plausible leads, preserved uncertainty, and the target article path. Use that skill's queue check before creating a note.
 
 ## Frontmatter, language, and structural boundaries
 

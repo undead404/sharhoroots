@@ -1,51 +1,52 @@
 ---
 name: evaluate-external-source
-description: "Evaluate source eligibility, historical-document exceptions, and mandatory replacement tasks."
+description: "Determine editorial admissibility, historical-document exceptions, and mandatory follow-up for article links."
 ---
 
 # Evaluate an external source
 
-Read the [Source credibility and replacement policy](references/credibility-policy.md) before evaluating any source or potentially excluded article link. It is the single source of truth for exclusions, the age threshold, and mandatory replacement scheduling. Apply it to the exact item and passage being used. This skill determines eligibility under that policy; passing it does not establish a claim's truth or replace normal source criticism and document inspection under `research-facts`.
+Read the [editorial admissibility and article-link policy](references/credibility-policy.md). Apply it to the exact item, passage, and use. For historical support, apply [claim-level source criticism](../research-facts/references/evidence-and-application.md#assess-claims) to the admissible evidence.
 
-## Identify the item
+## Identify the item and its use
 
-- Reuse relevant evidence in `tasks/` and `sources/`, including already-inspected passages in `books/`. An existing citation, retained copy, or source record is not proof of eligibility.
-- Identify the supplied URL, actual hostname, redirects when known, publication identity, language, and publication date. Match exact hostnames and their subdomains, not substrings in URL paths or query strings. Recognize mirrored or translated copies of the same excluded publication; a different host or language does not rehabilitate it.
-- Distinguish the publication date from the period described, access date, upload date, and original document date. Do not guess an unknown date. Domain exclusions apply regardless of publication language or date; the Russian-language cutoff applies on every domain. An unresolved date matters to eligibility when the language/date exclusion could apply, not to unrelated publications.
-- For a fresh lookup, retrieval, or source inspection, follow the [research authorization rules](../../../AGENTS.md#research-authorization) and the archival-reading restrictions. If the supplied and recorded evidence leaves eligibility or an exception unresolved, record the uncertainty and follow the replacement-task handoff below.
+- Start with supplied and already-recorded evidence, including inspected passages. Before any new lookup, retrieval, or inspection, apply the [research authorization rules](../../../AGENTS.md#research-authorization) and, where applicable, the [Nysh and archival rules](../research-facts/references/nysh-archival.md).
+- Identify the linked item and its publication, actual hostname and known redirects, language, and publication date as needed to apply the policy. Match hostnames or subdomains at dot boundaries. Distinguish publication from the original document date, period described, upload, and access dates. One established exclusion is sufficient. Missing information matters when it could change the decision, such as an unknown publication date for Russian-language material on an otherwise eligible domain.
+- Determine what the reader uses the link for. Apply the policy to each use if they overlap.
+
+| Use | What to assess |
+| --- | --- |
+| Evidentiary citation | The exact claim and supporting passage. This includes claims in captions, tables, and notes. |
+| Bibliographic reference | The identity of the work or edition. Use bibliographic details for identification. If readers are also asked to rely on its contents, assess that use as evidence. |
+| Navigation or access | The intended destination and function, such as finding a document or reaching an entity's page. Apply the policy's Wikipedia rule where relevant. |
+| Resource discussed as the subject | Identify the item accurately, such as by its exact title. Assess any link to the item under the same policy and assess claims about it separately, including claims about its authorship, contents, or influence. |
 
 ## Establish any document exception
 
-For material from an excluded resource, check whether the relevant passage is an unchanged reproduction of a textual historical document meeting the age threshold in [the credibility policy](references/credibility-policy.md).
+When an excluded resource supplies a potentially qualifying document, identify the original, its creator when known, its original date, and the exact page, folio, entry, or other locator. If the date is approximate, the whole possible range must meet the age threshold for the age condition to be established. If the range falls entirely short, the exception fails. A range that straddles the threshold leaves it unresolved.
 
-- Identify the original document, its creator when known, original date, and precise page, folio, entry, or other locator. Calculate age at the date of use from the original date. If only a year or date range is known, accept the age condition only when the whole possible range meets the threshold; otherwise leave it unresolved.
-- Prefer scans such as PDFs or JPEGs; faithful, unaltered textual transcriptions also qualify. Establish the basis for reproduction fidelity from the document and available provenance, within the permitted reading methods. A host's unsupported claim of authenticity does not establish this. Reuse established user readings within their stated scope; do not demand independent corroboration of them.
-- Separate the original text from modern introductions, captions, annotations, summaries, interpretations, and authenticity claims. Those additions remain hints only. A scan format alone does not qualify a modern text, unrelated image, or altered reproduction.
-- Record the basis and limits for the exception at the exact passage used. Prefer an archival or other credible copy when available. Unknown age, identity, or fidelity means the exception remains unresolved.
+- Establish fidelity for the passage from the reproduction and available provenance, using permitted reading methods. Prefer an archival or other credible copy when available. A host's unsupported authenticity claim or machine-only OCR/HTR cannot establish the exception. A modern translation is a lead to the underlying document. Apply the exception to a qualifying original-language reproduction. Reuse user-confirmed readings within their stated scope and preserve their uncertainties. For a translation prepared for an article, establish the exception on the underlying text and identify the translation through [citations-and-notes](../citations-and-notes/SKILL.md).
+- A faithful partial reproduction can qualify for the identifiable passage it preserves. Establish enough context to identify and date the original, locate the excerpt, and tell where it begins and ends. Gaps in context that prevent this or prevent judging fidelity leave the exception unresolved. Record other missing context as a limit on the claims the excerpt can support.
+- Distinguish the original from introductions, captions, notes, summaries, and other editorial additions. Evaluate an intact passage separately if these additions are clearly distinguishable. Known changes to the text of the passage, such as silent modernization or rewriting, defeat fidelity for that reproduction. A scan's file format alone establishes neither age nor fidelity.
 
-## Record and use the decision
+## Decide and use the result
 
-Record the URL, item/passage locator, exclusion or eligibility basis, relevant dates, exception evidence, and remaining uncertainty in the existing task/evidence record. For reusable source-specific metadata, follow `../manage-sources/SKILL.md`; do not introduce new frontmatter fields or a separate decision registry. A brief resolved decision needs no standalone task or source record unless another workflow requires one. Keep process details outside `content/`.
+| Outcome | Action |
+| --- | --- |
+| Admissible for the stated use | Use it for that function. Assess historical claims separately. |
+| Document exception established | Cite the qualifying document at the established locator. Keep host commentary and other passages outside that decision. |
+| Confirmed exclusion for this use | The applicable rule is established and the exception is inapplicable or ruled out. Use excluded material only as a lead. |
+| Eligibility unresolved | A fact needed to apply the policy remains unknown. Keep the item as a lead pending verification. |
+| Document exception unresolved | The exclusion is established and a potentially qualifying document still lacks necessary proof of identity, age, locator, or fidelity. Keep the item as a lead pending verification. |
 
-Use one of these outcomes in ordinary prose:
-
-- **Not excluded by this policy:** continue normal source evaluation; this is not a reliability endorsement.
-- **Document exception established:** the original textual document may be used and cited at the inspected locator; follow `../citations-and-notes/SKILL.md`. Do not extend approval to other passages or the host's commentary.
-- **Hint only:** use names, dates, search terms, archival references, and candidate sources to pursue eligible underlying evidence. Do not cite the excluded material as proof or promote its assertions into article facts.
-- **Unresolved eligibility or exception:** preserve the uncertainty and treat the item only as a hint until resolved. Do not imply inspection or eligibility from a search snippet or existing citation.
+Record the link or item, passage, relevant basis, and material limits in the existing task or evidence notes when needed to explain or reuse the decision. Record the basis and scope of an established exception where it can be checked again. For reusable source-specific facts, use the existing records through [manage-sources](../manage-sources/SKILL.md). Routine decisions need no separate assessment note. Keep process details outside `content/`.
 
 ## Hand off encountered article links
 
-When a link encountered in `content/` is excluded or unresolved under the policy, and the document exception has not been established, load `../create-research-task/SKILL.md`. Scheduling is mandatory even during editorial work and does not require completing replacement research in the current assignment.
+For links requiring mandatory scheduling under the policy, use [create-research-task](../create-research-task/SKILL.md), which routes existing matches through the [article-link task lifecycle](../research-facts/references/task-lifecycle.md#mandatory-article-link-follow-ups). Scheduling does not authorize research, source retrieval, or article edits.
 
-Supply the task workflow with:
+Supply the exact URL, encountered article paths and local locators, the affected function or claim, the exclusion or precise uncertainty, and plausible leads from the evidence already in hand. Group occurrences when one answer resolves them. Define one question and a verifiable outcome:
 
-- The exact URL and all affected article paths encountered in scope.
-- The passage/claim or link function requiring a replacement, with its local heading or footnote identifier when available.
-- The exclusion reason and any unresolved date or document-exception question.
-- One focused question seeking a credible replacement for that claim or function, plus plausible source leads clearly labelled as leads.
-- A completion condition requiring a verified credible replacement or an explicit, evidence-based editorial resolution, with article application tracked through the normal task states.
+- When resolving eligibility or a plausible exception could settle the use, make the question about the missing fact and require a recorded admissibility decision. If the item still needs replacement after verification, assess what remains under the same scheduling rule.
+- For confirmed exclusion, or when verification is unlikely to resolve the use, make the question about admissible evidence for the claim or an admissible alternative for the link's function. Allow a documented editorial resolution based on the evidence, such as qualifying a fact or retiring a link whose function is already covered.
 
-Use the existing template and semantic duplicate check across every status. Report a matching task instead of creating, reopening, or editing it. Group occurrences only when the same research answer resolves them. The ordinary low-value-gap, wording-only, and no-image/no-follow-up gates do not waive this requirement.
-
-Keep existing citations traceable until a verified replacement or explicit editorial resolution is applied. Do not silently delete facts or substitute an uninspected source. Report the eligibility decision, its material limits, and any created or matching replacement-task paths. Do not claim a vault-wide audit when only encountered links were evaluated.
+Keep the existing citation traceable until an authorized, supported disposition is applied. Report the decision and material limits, the task path or existing match, and any still-pending action. Use the [regression scenarios](references/regression-scenarios.md) when changing these instructions.

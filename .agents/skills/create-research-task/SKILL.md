@@ -10,7 +10,7 @@ Turn an already-vetted research question or follow-up lead into a task note in t
 ## Workflow
 
 1. **Resolve the task input.** Use the supplied research question, concrete clue or evidence, uncertainty, plausible leads, and target article paths. Do not invent missing facts, sources, article targets, or research already performed. Ask for clarification if the question or intended outcome is too ambiguous to write responsibly.
-2. **Check the convention and queue.** Read `tasks/TEMPLATE.md`. Search `tasks/` for semantic duplicates in every status; do not rely on filenames alone. If an existing task covers the question, do not create, edit, or reopen a task. Report the matching path and stop for that candidate.
+2. **Check the convention and queue.** Read `tasks/TEMPLATE.md`. Search `tasks/` by question, evidence, and intended outcome in every status. For ordinary tasks, report the matching note when it covers the same question and outcome. For mandatory article-link follow-ups, apply the [status and coverage rules](../research-facts/references/task-lifecycle.md#mandatory-article-link-follow-ups) before deciding whether a new note is needed.
 3. **Keep the task atomic.** It must ask one independently answerable research question with one expected outcome. It may target multiple articles if the same answer would genuinely inform each. Do not combine independent questions or split one question into separate tasks merely because several articles are affected. If the input contains several independent candidates, handle each separately.
 4. **Resolve the priority before writing.** Use the user's explicit `article_value` when supplied. Otherwise apply the [defaults](#article-value-defaults).
 5. **Create the note from the template.** Use a concise question-shaped title and a unique descriptive `research-*.md` kebab-case filename. Preserve the template's sections and instructions. Set `type: ResearchTask`, `status: queued`, today's date, the resolved `article_value`, and `targets` as a YAML sequence of all applicable repository-relative article paths. Use an empty sequence if no article is in scope.
@@ -20,7 +20,7 @@ Turn an already-vetted research question or follow-up lead into a task note in t
 
 ## Article value defaults
 
-Classify the main subject of the question and expected result. For source replacement, classify the claim being checked.
+Classify the main subject of the question and expected result. For article-link follow-up, classify the claim or subject the link serves.
 
 - `high` for a loosely bounded local area such as Шаргородщина or Шаргородський ключ, or a named area such as Мурафський район or Шпиківський район whose boundaries in the period being researched substantially overlap the pre-2020 Sharhorod raion.
 - `normal` for one or more explicitly named settlements or smaller places such as farms, factories, or buildings.
@@ -30,9 +30,8 @@ If no category clearly applies, ask the user which priority to use. Wait for the
 
 ## Boundaries
 
-- Accept mandatory source-replacement inputs from [evaluate-external-source](../evaluate-external-source/SKILL.md) under the [credibility policy](../evaluate-external-source/references/credibility-policy.md). These are evidence-replacement questions even when the encountered link serves navigation; the wording-only exclusion below does not waive them. Preserve the supplied eligibility decision and uncertainty without starting substantive research here.
-
+- Accept mandatory article-link follow-ups from [evaluate-external-source](../evaluate-external-source/SKILL.md). Preserve the stated decision, uncertainty, and whether the task seeks verification or an alternative. A question that resolves a required link use is in scope, including for a navigation link.
 - Do not decide whether an editorial gap is worthwhile; follow the calling skill's relevance and value criteria.
 - Do not research the question, verify source leads, create source records, or treat a catalog description or search result as inspected source evidence.
-- Do not change the status or contents of an existing task, even if it is blocked, completed, or marked `no_result`.
+- Route existing tasks back to the caller with their status and next action. Task creation leaves existing notes unchanged.
 - Do not create a task whose only outcome is wording improvement, filling a blank section, or generic “more research.”

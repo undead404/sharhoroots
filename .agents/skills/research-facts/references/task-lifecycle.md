@@ -17,10 +17,25 @@ Read when creating, selecting, resuming, updating, or closing a research task. T
 - Reuse local source copies and recorded search coverage when available. Batch useful human search/retrieval requests under step 6; do not repeat an unanswered request without a substantive change, and do not let nonessential access failures stall the research.
 - When applying findings, add Obsidian wikilinks to relevant existing notes and bold the target article's title at its natural first mention. Do not create links to nonexistent notes or add irrelevant links merely to increase link count.
 
+## Mandatory article-link follow-ups
+
+Apply this section when [create-research-task](../../create-research-task/SKILL.md) finds an existing note for a link that requires scheduling. Compare its question, recorded outcome, and evidence with the current article passage and link function. The same URL can serve different uses. One answer may cover several occurrences without requiring several investigations.
+
+| Existing status | Action |
+| --- | --- |
+| `queued`, `in_progress`, `deferred`, `blocked`, or `fail` | Reuse a task that covers the unresolved work. Report its status and any dependency or retry condition. Respect the existing time and retry gates. |
+| `found` | Reuse the recorded findings for article follow-through if they cover the use. If application is outside the current scope, report the existing task and pending application. |
+| `done` | Verify the recorded disposition against the current article. If a usable resolution was never applied or the citation was reintroduced, apply or restore the recorded resolution when authorized. If application has to wait and task maintenance is authorized, restore `found` when verified findings await application and record the reason. If the note lacks a usable resolution for the same question, report the incorrect closure for correction under the ordinary lifecycle. |
+| `no_result` | Reuse the recorded attempts and limits. With a materially different or newly available route, hand off resumption of the existing task under the normal authorization rules. Otherwise report the unresolved disposition and consider an evidence-based editorial resolution within scope. |
+
+Queue a new note for a distinct question that existing work leaves uncovered. Keep applicable existing findings and attempts linked. If the current scope prevents the needed task maintenance or article application, report the existing path and the specific pending action. An exhausted search or a completed task with unapplied findings does not resolve the link.
+
+For follow-through, record and verify the disposition in the current article. This can be an eligibility or exception decision that justifies retaining the link, an admissible replacement for the claim or link function, or a supported editorial qualification or removal. A link-only resolution can be a finding for `found` and `done` under the same lifecycle.
+
 ## Completion check
 
 - Target discovery has been checked against the actual findings and existing articles, even if `targets` was initially empty. Each valuable finding has a recorded destination and verified application or existing coverage, or a specific justified exclusion. A valuable finding awaiting a suitable destination keeps the task `found`; an empty target list never makes completion automatic.
-- Each historical or genealogical assertion derived from research has a reference that supports that specific assertion. User-confirmed readings do not require independent rereading; retain their stated uncertainty and distinguish reading confidence from the historical reliability of the recorded assertion.
+- Each historical or genealogical assertion derived from research has a reference that supports that specific assertion under [claim-level source criticism](evidence-and-application.md#assess-claims).
 - Each research-derived article finding is locally relevant and supported. User-supplied facts are accepted within their stated scope under the root contract; a document's assertion is not established as historical truth merely because its transcription is trusted. Named people with a source-supported connection to the target territory are not excluded as low-value or insufficiently notable; external people without such a connection are not made local by their name alone.
 - Publication of details about living or recently deceased people has passed the root contract's case-by-case privacy assessment. Record omission, generalization, or withholding decisions in the existing evidence section without reproducing sensitive data. These justified exclusions satisfy the disposition requirement for completion; unresolved research or article placement still follows the status rules above.
 - Negative evidence is stated only at the scope the source supports; absence from a list is not turned into proof of non-occurrence, continued status, or unchanged boundaries without an exhaustive, identity-matched comparison and consideration of alternatives.
