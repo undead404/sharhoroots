@@ -8,7 +8,7 @@ type: primary
 language: "румунська"
 url: "https://dspace.bcucluj.ro/handle/123456789/149482"
 local_copy: books/carp-cartea-neagra-1947-vol-3.pdf
-last_checked: "2026-11-16"
+last_checked: "2026-12-08"
 artifacts:
   - path: sources/texts/carp-sharhorod-massacre-1942/doc177-p337-339-ocr.txt
     kind: ocr
@@ -17,6 +17,9 @@ artifacts:
     engine: unknown
     status: unverified
 inspected:
+  - locator: "С. 338 / PDF 350, від повідомлення за 20 березня до розмов із претором і начальником поста"
+    basis: machine_only
+    note: "2026-12-08 повторно прочитано локальний OCR. У ньому названі Дінделеган, машинне ILIUȚA, 1LIE CIORTUZ і serg. major FLORIAN та описано передавання наказу. Паралельно опублікована форма Florian і датування 20 березня 1942 року є у Плоскаріу за тим самим спогадом. Крянґе окремо подає службові ролі, але повний перебіг наказу не відтворює."
   - locator: "Документ №177, «MASACRU LA ȘARGOROD», с. 337–339 / PDF 349–351"
     basis: machine_only
     note: "Опрацьовано лише текстовий OCR-шар. Скани LLM не переглядав; власні імена й пошкоджений рядок дати на с. 339 не вважаються підтвердженим читанням."
@@ -41,3 +44,4 @@ inspected:
 
 - [Перевірка твердження про відсутність убивств](../tasks/research-sharhorod-ghetto-violence-survival.md).
 - [Окремий епізод у продовженні записки](../tasks/research-sharhorod-teich-seventh-shooting.md).
+- [Місцеві управи й жандармерія, зіставлення посад і дат](../tasks/research-sharhorod-area-romanian-local-rule-1941-1944.md#шаргородська-претура-і-жандармерія).
