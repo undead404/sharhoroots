@@ -9,7 +9,7 @@ language: польська
 url: https://repozytorium.ur.edu.pl/bitstreams/9234f7f0-95f3-4e7a-89c7-0d753dba3f4c/download
 local_copy: books/lorens-bazylianie-2014.pdf
 access: open
-last_checked: "2026-11-16"
+last_checked: "2026-12-08"
 artifacts:
   - path: sources/texts/lorens-bazylianie-2014/school-origins-source-text.txt
     kind: extracted_text
@@ -17,6 +17,9 @@ artifacts:
     provenance: "Наявний текстовий шар PDF із репозитарію Ряшівського університету; вибірка через pdftotext -layout, без виправлення тексту"
     status: source_text
 inspected:
+  - locator: "С. 113–114, 124, 187, 239 (PDF 114–115, 125, 188, 240)"
+    basis: source_text
+    note: "Перевірено текстовий шар. Суперечка щодо душпастирства базиліан у Шаргороді та Жовкві й декрет 1769 року; перелік жертв 1768 року; передання церкви 1749 року; згадка візитації 1782 року про парафію в Шаргороді. Цитовані документи окремо не опрацьовано."
   - locator: "С. 187, прим. 9; с. 315, прим. 32–34"
     basis: source_text
     note: "Опрацювання текстового шару 2026-10-21 за попереднім записом; первинні акти окремо не перевірено"
@@ -46,3 +49,4 @@ inspected:
 
 - [Фундація монастиря](../tasks/research-sharhorod-basilian-monastery-foundation-date.md).
 - [Початок школи](../tasks/research-sharhorod-basilian-school-origins.md).
+- [Суперечка щодо душпастирства й перевірка повідомлень про насильство XVIII століття](../tasks/research-sharhorod-christian-violence-1596-1793.md#xviii-століття).
