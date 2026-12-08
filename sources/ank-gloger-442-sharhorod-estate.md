@@ -36,9 +36,10 @@ inspected:
 - [С. 348, кадр 298](https://www.szukajwarchiwach.gov.pl/skan/-/skan/bc7c70a499826a51ad6fe4f9cda868433e43c2600d148cf2f89d561dc159d404). Кінець сумарію. HTR дає згадку про розпорядження або застереження для дому Замойських від 1 липня 1691 року та старі посилання на документи ординації. Чинного відповідника шифрів не встановлено.
 - [Кадр 352](https://www.szukajwarchiwach.gov.pl/skan/-/skan/13749912d183770215ab653c22e83e2e08f925b48a2dffd44bf2d1f7592288e5), [353](https://www.szukajwarchiwach.gov.pl/skan/-/skan/04965cd1d04d65f1e40ec823d5526c530e06c2d5457050448d4910e221e5dd70), [354](https://www.szukajwarchiwach.gov.pl/skan/-/skan/fd36fc82a9c5fe25451ac909647a7286c385866b637f355b82a033482cc53d5b), [355](https://www.szukajwarchiwach.gov.pl/skan/-/skan/713cd25c03e9ffa88b9a93b270359949432b6be29b409b8e46679b3817b995f5). Переліки маєтків та їхніх посесорів, список із Шаргородом, обкладинка з машинним читанням `Informationes … Tractus Szarogrod…`. Надійної дати в цих кадрах не встановлено.
 
-Адам Перлаковський описує склад справи й подає сторінки сумарію та переліку доходів Шаргородського маєтку 1717–1718 років. [*Krakowski Rocznik Archiwalny*, т. 15, 2009, с. 81, прим. 19](https://kra.ank.gov.pl/wp-content/uploads/2021/06/Krakowski-Rocznik-Archiwalny-15_2009.pdf#page=82).
+Адам Перлаковський описує склад справи й локалізує `Compendium intrat ukraińskich poddniestrskich włości szarogrodzkiej między r. 1717 i rokiem 1718` на с. **357–361**. У локальній вибірці HTR кадр 298 відповідає с. 348. За кадрами 299–300 без надійної пагінації наступним доступним у цій вибірці є кадр 306 з написом `380` у HTR. Відповідність між с. 357–361 і кадрами галереї не встановлено. Зміст самого реєстру доходів не прочитано. [*Krakowski Rocznik Archiwalny*, т. 15, 2009, с. 81, прим. 19](https://kra.ank.gov.pl/wp-content/uploads/2021/06/Krakowski-Rocznik-Archiwalny-15_2009.pdf#page=82).
 
 ## Пов’язані дослідження
 
 - [Насильство проти євреїв Шаргородщини у 1657–1699 роках](../tasks/research-sharhorod-area-anti-jewish-violence-1657-1699.md).
 - [Володіння маєтками Шаргородщини у 1699–1793 роках](../tasks/research-sharhorod-area-estate-ownership-1699-1793.md).
+- [Селянські повинності Шаргородщини у 1699–1793 роках](../tasks/research-sharhorod-area-peasant-obligations-1699-1793.md).
