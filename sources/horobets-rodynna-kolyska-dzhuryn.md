@@ -9,7 +9,7 @@ language: "українська"
 url: "https://library.vn.ua/elbooks/kray/gorobecz-o-rodinna-koliska.pdf"
 local_copy: "books/gorobecz-o-rodinna-koliska.pdf"
 access: open
-last_checked: "2026-12-04"
+last_checked: "2026-12-08"
 artifacts:
   - path: books/gorobecz-o-rodinna-koliska.ocr.txt
     kind: ocr
@@ -18,6 +18,9 @@ artifacts:
     engine: "Apple Vision"
     status: unverified
 inspected:
+  - locator: "Друк. с. 74–75, PDF-стор. 41, «В’язні джуринського гетто»"
+    basis: machine_only
+    note: "Машинний текст розвороту зіставлено зі змістом наданого форумного тексту, рядки 46–60. Лідія Трактірщик згадує картоплю з поля, а Давид Барштейн — обмін їжі на речі та горохове борошно. Це ті самі свідчення у двох публікаціях. Первісних інтерв’ю або людської звірки розвороту немає."
   - locator: "Каталожна картка ВОУНБ «Горобець О. Родинна колиска – Джурин»"
     basis: catalog
     note: "Каталог зазначає обох авторів і вихідні дані 2008 р. Ролі уточнює машинне читання титульних сторінок."

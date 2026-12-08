@@ -9,7 +9,7 @@ language: "українська"
 url: "https://library.vn.ua/elbooks/kray/nagrebeczkij-lozova-moya-richka-i-ridne-selo.pdf"
 local_copy: "books/nahrebetskyi-lozova-2025.pdf"
 access: open
-last_checked: "2026-12-06"
+last_checked: "2026-12-08"
 artifacts:
   - path: sources/texts/nahrebetskyi-lozova-2025/pp330-382-386-excerpts.txt
     kind: extracted_text
@@ -17,6 +17,9 @@ artifacts:
     provenance: "Вибірка без виправлень із текстового шару PDF, отриманого з сайту Вінницької обласної бібліотеки; pdftotext -layout"
     status: source_text
 inspected:
+  - locator: "С. 249–255 / PDF-стор. 249–255, розділ «Окупація»"
+    basis: source_text
+    note: "С. 251 і 254 дають різні повідомлення про плату за роботу. Абзац на с. 251 має близькі текстові паралелі в книжках про Зведенівку та Пеньківку Мурафську. На с. 254 описано зерно, принесене додому з току. На с. 255 згадані прохання про продовольчу допомогу й відмови без цитат, дат чи шифрів."
   - locator: "С. 174–177 / відповідні PDF-сторінки"
     basis: source_text
     note: "На с. 174–176 розповідь про обшуки й заготівлі 1930 року приписано Ганні Білінській. Текст майже дослівно збігається з розповіддю, приписаною Генефі Синдик у виданні 2008 року, с. 210–211. На с. 177 наведено районні тоннажі за статистичним довідником."
