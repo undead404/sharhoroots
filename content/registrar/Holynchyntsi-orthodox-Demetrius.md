@@ -15,9 +15,47 @@ type: PlaceOfWorship
 > ![[Pasted image 20260803174857.png]]
 > *Церква Святого Дмитра 1866 року. [Zruchno.Travel](https://zruchno.travel/ObjectEntity/ObjectEntity?idCrm=ba1cfbae-0bb8-1cc2-5518-59146196bd43&lang=ua)*
 
-## Парафія
+## Територія
 
 - [[Holynchyntsi|Голинчинці]]
+
+## Метричні книги
+
+| Роки            | Архівна справа    | Посилання                                                                                                 | Примітка |
+| --------------- | ----------------- | --------------------------------------------------------------------------------------------------------- | -------- |
+| 1796            | ДАХмО-315-1-6679  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926675) | Підшивка |
+| 1798            | ДАХмО-315-1-6735  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929549) | Підшивка |
+| 1800            | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778) | Підшивка |
+| 1806            | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643) | Підшивка |
+| 1807            | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757) | Підшивка |
+| 1811            | ДАХмО-315-1-6945  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669) | Підшивка |
+| 1812            | ДАХмО-315-1-6961  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799) | Підшивка |
+| 1816            | ДАХмО-315-1-7021  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709) | Підшивка |
+| 1822-1843       | ДАХмО-315-1-7138  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115085959) |          |
+| 1851            | ДАХмО-315-1-8159  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324297) | Підшивка |
+| 1862            | ДАХмО-315-1-8587  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8587)                                      | Підшивка |
+| 1863            | ДАХмО-315-2-322   | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/2/322)                                       | Підшивка |
+| 1872            | ДАХмО-315-1-11835 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478513) | Підшивка |
+| 1893            | ДАВіО-904-26-124  |                                                                                                           |          |
+| 1896            | ДАВіО-904-26-137  |                                                                                                           |          |
+| 1897            | ДАВіО-904-26-140  |                                                                                                           |          |
+| 1898            | ДАВіО-904-26-142  |                                                                                                           |          |
+| 1899            | ДАВіО-904-26-155  |                                                                                                           |          |
+| 1904-1910       | ДАВіО-904-26-185  |                                                                                                           |          |
+| 1911, 1914-1920 | ДАВіО-904-26-222  |                                                                                                           |          |
+
+## Сповідні розписи
+
+| Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
+| ---- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1812 | ДАВіО-800-1-16   | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oct4gf1XmEPfJl18FGyTtt-OL4ivEVMD?usp=drive_link), ДАВіО - Synology                                   | Підшивка |
+| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
+| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
+| 1825 | ДАХмО-315-1-7257 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862) | Підшивка |
+| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083867) | Підшивка |
+| 1831 | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086147) | Підшивка |
+| 1859 | ДАХмО-315-1-8469 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8469), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459655) | Підшивка |
+| 1861 | ДАХмО-315-1-8563 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8563), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459870) | Підшивка |
 
 ## Історія
 
@@ -78,42 +116,20 @@ type: PlaceOfWorship
 >
 > В парафії існує церковно-парафіяльна школа від 1868 р., відкрита священником Діонісієм Сумневичем; розміщена вона в окремій новій будівлі.
 
-## Метричні книги
+### 2022–2024 — перехід до ПЦУ й повернення храму
 
-| Роки            | Архівна справа    | Посилання                                                                                                 | Примітка |
-| --------------- | ----------------- | --------------------------------------------------------------------------------------------------------- | -------- |
-| 1796            | ДАХмО-315-1-6679  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926675) | Підшивка |
-| 1798            | ДАХмО-315-1-6735  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929549) | Підшивка |
-| 1800            | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778) | Підшивка |
-| 1806            | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643) | Підшивка |
-| 1807            | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757) | Підшивка |
-| 1811            | ДАХмО-315-1-6945  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669) | Підшивка |
-| 1812            | ДАХмО-315-1-6961  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799) | Підшивка |
-| 1816            | ДАХмО-315-1-7021  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709) | Підшивка |
-| 1822-1843       | ДАХмО-315-1-7138  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115085959) |          |
-| 1851            | ДАХмО-315-1-8159  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324297) | Підшивка |
-| 1862            | ДАХмО-315-1-8587  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8587)                                      | Підшивка |
-| 1863            | ДАХмО-315-2-322   | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/2/322)                                       | Підшивка |
-| 1872            | ДАХмО-315-1-11835 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478513) | Підшивка |
-| 1893            | ДАВіО-904-26-124  |                                                                                                           |          |
-| 1896            | ДАВіО-904-26-137  |                                                                                                           |          |
-| 1897            | ДАВіО-904-26-140  |                                                                                                           |          |
-| 1898            | ДАВіО-904-26-142  |                                                                                                           |          |
-| 1899            | ДАВіО-904-26-155  |                                                                                                           |          |
-| 1904-1910       | ДАВіО-904-26-185  |                                                                                                           |          |
-| 1911, 1914-1920 | ДАВіО-904-26-222  |                                                                                                           |          |
+У 2022 році громада храму Святого Димитрія змінила підлеглість із Російської православної церкви на ПЦУ. У переліку РІСУ перехід датовано 21 травня. Вінницька ОВА внесла громаду до переліку тих, що розпочали зміну підлеглості. У Єдиному державному реєстрі її пізніша назва вказує підлеглість Вінницько-Тульчинській єпархії ПЦУ.[^holynchyntsi-risu-2022][^holynchyntsi-ova-254][^holynchyntsi-edr-41374870]
 
-## Сповідні розписи
-
-| Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
-| ---- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1812 | ДАВіО-800-1-16   | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oct4gf1XmEPfJl18FGyTtt-OL4ivEVMD?usp=drive_link), ДАВіО - Synology                                   | Підшивка |
-| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
-| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
-| 1825 | ДАХмО-315-1-7257 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862) | Підшивка |
-| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083867) | Підшивка |
-| 1831 | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086147) | Підшивка |
-| 1859 | ДАХмО-315-1-8469 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8469), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459655) | Підшивка |
-| 1861 | ДАХмО-315-1-8563 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8563), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459870) | Підшивка |
+25 квітня 2024 року Вінницька ОВА видала наказ про повернення храму у власність громади ПЦУ й доручила передати будівлю за актом приймання-передачі.[^holynchyntsi-ova-274] У річному звіті адміністрація зарахувала храм до повернутих у 2024 році.[^holynchyntsi-ova-report-2024]
 
 [^topohrafichnyi-opys-1799-207]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 207.
+
+[^holynchyntsi-risu-2022]: [«Геть від МП: динаміка переходів громад від УПЦ МП до ПЦУ»](https://risu.ua/get-vid-mp-dinamika-perehodiv-gromad-vid-upc-mp-do-pcu_n129108). РІСУ, перелік переходів 2022 року, «Вінницька», № 32.
+
+[^holynchyntsi-ova-254]: Вінницька обласна військова адміністрація. [Перелік релігійних організацій, які розпочали процедуру зміни підлеглості](https://www.vin.gov.ua/bilshe/579-perelik-relihiinykh-orhanizatsii), вступ і № 254.
+
+[^holynchyntsi-edr-41374870]: [Відомості ЄДР про громаду Святого Димитрія в Голинчинцях](https://opendatabot.ua/c/41374870), ЄДРПОУ 41374870, відомості у витягу від 7 жовтня 2026 року та рядок зміни назви.
+
+[^holynchyntsi-ova-274]: Вінницька обласна військова адміністрація. [Наказ № 274 від 25 квітня 2024 року «Про повернення культової будівлі»](https://www.vin.gov.ua/oda/normatyvno-pravovi-dokumenty/931-nakazy-nachalnyka-oblasnoi-viiskovoi-administratsii-za-2024-rik/62412-nakaz-274-vid-25-kvitnia-2024-roku), п. 1–2.
+
+[^holynchyntsi-ova-report-2024]: Вінницька обласна військова адміністрація. [Звіт про стан та тенденції розвитку релігійної ситуації та державно-церковних відносин Вінницької області за 2024 рік](https://vin.gov.ua/images/doc/vin/upr-nacion-relig/Publichna_inf/nabory/zvity_reg/2024.pdf#page=10), PDF-с. 10, «Майнове забезпечення», остання позиція в переліку восьми храмів.

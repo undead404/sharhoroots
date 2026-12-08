@@ -11,9 +11,45 @@ tags:
 title: Церква Різдва Богородиці (Рахни-Лісові)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
 
 - [[Rakhny-Lisovi|Рахни-Лісові]]
+
+## Метричні книги
+
+| Роки             | Архівна справа    | Посилання                                                                                                                                                                                                                                           | Примітка             |
+| ---------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
+| 1750-1792        | ЦДІАК-224-1-1067  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52145/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110143437)                                                             |                      |
+| 1776-1794        | ЦДІАК-224-1-1068  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52146/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110142575)                                                             |                      |
+| 1793-1798        | ЦДІАК-224-1-1064  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52142/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110143820)                                                             |                      |
+| 1796             | ДАХмО-315-1-6690  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6690), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929517)                                                                     | Підшивка             |
+| 1797             | ДАХмО-315-1-6717  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6717), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926690)                                                                     | Підшивка             |
+| 1798             | ДАХмО-315-1-6737  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6737), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929756)                                                                     | Підшивка             |
+| 1800             | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                                                                                           | Підшивка             |
+| 1806             | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                                                                                           | Підшивка             |
+| 1807             | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                                                                                           | Підшивка             |
+| 1811             | ДАХмО-315-1-6945  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                                                                                           | Підшивка             |
+| 1812             | ДАХмО-315-1-6961  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                                                                                           | Підшивка             |
+| 1816             | ДАХмО-315-1-7021  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                                                                                           | Підшивка             |
+| 1841             | ДАХмО-315-1-7537  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115312248)                                                                                                                                           | Підшивка             |
+| 1848             | ДАВіО-800-1-8а    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/11gb2DBliFduJCvcQarGfBN2OfFlx7B7O?usp=drive_link)                                                                                                                         | Підшивка             |
+| 1851             | ДАХмО-315-1-8159  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324297)                                                                                                                                           | Підшивка             |
+| 1853             | ДАХмО-315-1-8249  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459767)                                                                                                                                           | Підшивка             |
+| 1865             | ДАХмО-315-1-8684  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8684), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459831)                                                                     | Підшивка             |
+| 1877             | ДАХмО-315-1-12133 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478470)                                                                                                                                           |                      |
+| 1906             | ДАХмО-315-1-12700 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119744433)                                                                                                                                           |                      |
+| 1910, 1914, 1917 | ДАВіО-904-26-219  | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/219), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1uOo0wxXaILJrlpa6sZJgJflCsjokSP4R?usp=drive_link) | 1914 лише народження |
+
+## Сповідні розписи
+
+| Роки      | Архівна справа   | Посилання                                                                                                                                                                       | Примітка                     |
+| --------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| 1812      | ДАВіО-800-1-16   | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oct4gf1XmEPfJl18FGyTtt-OL4ivEVMD?usp=drive_link), ДАВіО - Synology                                   | Підшивка                     |
+| 1820      | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка                     |
+| 1823      | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка                     |
+| 1827      | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083867) | Підшивка                     |
+| 1831      | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086147) | Підшивка                     |
+| 1859      | ДАХмО-315-1-8469 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8469), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459655) | Підшивка                     |
 
 ## Історія
 
@@ -64,50 +100,26 @@ type: PlaceOfWorship
 
 Церкву зруйновано.
 
-### 1991
+### Кінець XX століття — будівництво храму
 
-Почалося будівництво нового храму російської православної церкви.
+Анатолій Нагребецький у підписі до фотографії датує спорудження церкви Різдва Богородиці 1988 роком.[^nahrebetskyi-rakhny-p465-nativity] Священник Станіслав Береза згадував, що будівництво храму почалося 1992 року, коли він прибув до Рахнів-Лісових.[^rakhny-bereza-2011] Час спорудження нинішнього храму потребує уточнення.
 
-### 2007
+### 2011–2013 — зміна підлеглості й спір за користування храмом
 
-Будівництво церкви завершено.
+Священник Станіслав Береза розповідав, що на зборах 24 вересня 2011 року громада парафії Різдва Богородиці оголосила про перехід від Російської православної церкви до Київського патріархату. За його словами, протокол зборів підписали майже півтори тисячі парафіян.[^rakhny-bereza-2011] Священник РПЦ Сергій Смей, призначений до села після зборів, подавав інший перебіг події. За його словами, близько 180 присутніх прийшли, щоб відновити богослужіння в зачиненому храмі, а Береза оголосив про власний перехід і закликав людей піти за ним.[^rakhny-smei-2011]
 
-### 2018
+Восени 2011 року, за словами Смея, його громада відправляла богослужіння в колишній лікарні.[^rakhny-smei-2011] У приміщенні її колишнього пологового відділення облаштували храм Воздвиження Хреста Господнього, престол якого, за Нагребецьким, освятили 16 січня 2013 року.[^nahrebetskyi-rakhny-p464-cross]
 
-О. Станіслав вкупі з громадою перейшов до Православної церкви України.
+У Єдиному державному реєстрі 4 березня 2013 року зазначено як дату реєстрації місцевої громади Київського патріархату, в тодішній назві якої згадано Успіння Богородиці.[^rakhny-edr-38409833] У червні 2013 року опублікований виклад звіту Міністерства культури фіксував спір між громадами Російської православної церкви й Київського патріархату за користування храмом у Рахнах-Лісових.[^rakhny-ministry-2013-p7] У витягу з ЄДР від 27 травня 2025 року в назві громади з тим самим кодом зазначено Різдво Богородиці й належність до ПЦУ.[^rakhny-edr-38409833]
 
-## Метричні книги
+[^nahrebetskyi-rakhny-p465-nativity]: Анатолій Нагребецький. [*Рахни-Лісові — яблунева перлина Поділля*](https://library.vn.ua/downloads/nagrebeczkij-a.-raxni-lisovi.pdf#page=465). Вінниця: ПП Балюк І. Б., 2014. С. 465, підпис до фотографії церкви Різдва Богородиці.
 
-| Роки             | Архівна справа    | Посилання                                                                                                                                                                                                                                           | Примітка             |
-| ---------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
-| 1750-1792        | ЦДІАК-224-1-1067  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52145/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110143437)                                                             |                      |
-| 1776-1794        | ЦДІАК-224-1-1068  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52146/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110142575)                                                             |                      |
-| 1793-1798        | ЦДІАК-224-1-1064  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52142/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110143820)                                                             |                      |
-| 1796             | ДАХмО-315-1-6690  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6690), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929517)                                                                     | Підшивка             |
-| 1797             | ДАХмО-315-1-6717  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6717), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926690)                                                                     | Підшивка             |
-| 1798             | ДАХмО-315-1-6737  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6737), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929756)                                                                     | Підшивка             |
-| 1800             | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                                                                                           | Підшивка             |
-| 1806             | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                                                                                           | Підшивка             |
-| 1807             | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                                                                                           | Підшивка             |
-| 1811             | ДАХмО-315-1-6945  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                                                                                           | Підшивка             |
-| 1812             | ДАХмО-315-1-6961  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                                                                                           | Підшивка             |
-| 1816             | ДАХмО-315-1-7021  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                                                                                           | Підшивка             |
-| 1841             | ДАХмО-315-1-7537  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115312248)                                                                                                                                           | Підшивка             |
-| 1848             | ДАВіО-800-1-8а    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/11gb2DBliFduJCvcQarGfBN2OfFlx7B7O?usp=drive_link)                                                                                                                         | Підшивка             |
-| 1851             | ДАХмО-315-1-8159  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324297)                                                                                                                                           | Підшивка             |
-| 1853             | ДАХмО-315-1-8249  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459767)                                                                                                                                           | Підшивка             |
-| 1865             | ДАХмО-315-1-8684  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8684), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459831)                                                                     | Підшивка             |
-| 1877             | ДАХмО-315-1-12133 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478470)                                                                                                                                           |                      |
-| 1906             | ДАХмО-315-1-12700 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119744433)                                                                                                                                           |                      |
-| 1910, 1914, 1917 | ДАВіО-904-26-219  | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/219), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1uOo0wxXaILJrlpa6sZJgJflCsjokSP4R?usp=drive_link) | 1914 лише народження |
+[^rakhny-bereza-2011]: Володимир Яцульчак. [«Вінниччина: інтерв’ю зі священиком, який перейшов до Київського Патріархату з Московського»](https://www.religion.in.ua/zmi/ukrainian_zmi/13240-vinnichchina-intervyu-zi-svyashhenikom-yakij-perejshov-do-kiyivskogo-patriarxatu-z-moskovskogo.html). «Релігія в Україні», 25 листопада 2011 року, відповіді Станіслава Берези про приїзд до села та збори 24 вересня.
 
-## Сповідні розписи
+[^rakhny-smei-2011]: [«Духовний біль Рахнів: частина пастви пішла за священиком у “Київський патріархат”»](https://risu.ua/duhovniy-bil-rahniv-chastina-pastvi-pishla-za-svyashchenikom-u-kijivskiy-patriarhat_n51686). РІСУ, 25 жовтня 2011 року, вступ і відповіді Сергія Смея на запитання «Як віряни сприйняли звістку…» та «Де зараз відбуваються богослужіння…».
 
-| Роки      | Архівна справа   | Посилання                                                                                                                                                                       | Примітка                     |
-| --------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
-| 1812      | ДАВіО-800-1-16   | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oct4gf1XmEPfJl18FGyTtt-OL4ivEVMD?usp=drive_link), ДАВіО - Synology                                   | Підшивка                     |
-| 1820      | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка                     |
-| 1823      | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка                     |
-| 1827      | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083867) | Підшивка                     |
-| 1831      | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086147) | Підшивка                     |
-| 1859      | ДАХмО-315-1-8469 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8469), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459655) | Підшивка                     |
+[^nahrebetskyi-rakhny-p464-cross]: Анатолій Нагребецький. [*Рахни-Лісові — яблунева перлина Поділля*](https://library.vn.ua/downloads/nagrebeczkij-a.-raxni-lisovi.pdf#page=464). Вінниця: ПП Балюк І. Б., 2014. С. 464, абзац про другий православний храм, с. 468–469, підписи до фотографій освячення.
+
+[^rakhny-ministry-2013-p7]: [«Про стан і тенденції розвитку релігійної ситуації та державно-конфесійних відносин в Україні»](https://upload.wikimedia.org/wikipedia/commons/f/f7/Ks_25_13.pdf#page=7), короткий виклад інформаційного звіту Міністерства культури України. «Кримська світлиця», № 25, 21 червня 2013 року. С. 7, останній абзац під «1. Протистояння на ґрунті майнових та земельних питань».
+
+[^rakhny-edr-38409833]: [Відомості ЄДР про православну громаду Рахнів-Лісових](https://opendatabot.ua/c/38409833), ЄДРПОУ 38409833, «Реєстраційні дані», відомості за витягом від 27 травня 2025 року та рядок зміни назви.

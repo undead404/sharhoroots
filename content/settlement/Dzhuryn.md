@@ -712,6 +712,18 @@ type: Place
 [^dzhuryn-marker-2021-ujcu]: Об’єднана єврейська община України. [Повідомлення про встановлення пам’ятного знака на єврейському кладовищі Джурина](https://t.me/UJCUkraine/376), 22 червня 2021 року, повідомлення № 376, заключний абзац про виконавця й фінансову підтримку.
 [^dzhuryn-marker-2021-jewishgen]: [«Cemetery»](https://sites.google.com/jewishgen.org/dzhuryn/cemetery), сайт *Dzhuryn* на JewishGen, оновлення: березень 2026 року, розділи «Monument» і «Dzhuryn Cemetery Monument Erected in 2021». Використано текстове відтворення напису на знаку.
 
+### 2023–2026 — православні громади й храми
+
+У 2023 році громада [[Dzhuryn-orthodox-Marymas|храму Різдва Богородиці]] перейшла до ПЦУ. У липні 2025 року Вінницька ОВА видала наказ про повернення храму у власність цієї громади.[^dzhuryn-ova-2025][^dzhuryn-ova-388]
+
+За повідомленням Могилів-Подільської єпархії Російської православної церкви, її громада в Джурині залишилася без постійного храму у 2023 році. 31 серпня 2026 року митрополит Агапіт освятив для неї новий храм Покрови Богородиці.[^dzhuryn-eparchy-2026]
+
+[^dzhuryn-ova-2025]: Вінницька обласна військова адміністрація. [Повідомлення від 8 вересня 2025 року](https://vin.gov.ua/upravlinnia-u-spravakh-natsionalnostei-ta-relihii/72339-proiekt-hope-for-life-ukraine-dopomoha-likarni-424), два абзаци про Джурин після згадки про Бар.
+
+[^dzhuryn-ova-388]: Вінницька обласна військова адміністрація. [Наказ № 388 від 15 липня 2025 року «Про повернення культової будівлі»](https://osite.vin.gov.ua/oda/normatyvno-pravovi-dokumenty/995-nakazy-nachalnyka-oblasnoi-viiskovoi-administratsii-za-2025-rik/71453-nakaz-388-vid-15-lypnia-2025-roku), п. 1–3.
+
+[^dzhuryn-eparchy-2026]: Могилів-Подільська єпархія Російської церкви. [«Митрополит Агапіт звершив освячення нового храму для громади, яка залишилась без постійного місця молитви»](https://moh-pod.church.ua/2026/08/31/mitropolit-agapit-zvershiv-osvyachennya-novogo-xramu-dlya-gromadi-yaka-zalishilas-bez-postijnogo-miscya-molitvi/), 31 серпня 2026 року, перші два абзаци.
+
 ### Датування не встановлено — забудова за керівництва Миколи Попова
 
 <span id="забудова-за-керівництва-миколи-попова"></span>

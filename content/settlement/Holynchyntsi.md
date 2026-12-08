@@ -169,6 +169,14 @@ type: Place
 
 [^holynchyntsi-horobets-2020]: Олександр Горобець, [«Синьожупанники заволоділи подільським хутором»](https://blog.liga.net/user/ogorobets/article/37494), ЛІГА.Блоги, 22 липня 2020 року, передостанній змістовий абзац із переліком місць лікування.
 
+### 2022–2024 — зміна підлеглості православної громади
+
+У 2022 році громада [[Holynchyntsi-orthodox-Demetrius|храму Святого Димитрія]] перейшла до ПЦУ.[^holynchyntsi-risu-2022] 25 квітня 2024 року Вінницька ОВА видала наказ про повернення храму у власність цієї громади.[^holynchyntsi-ova-274]
+
+[^holynchyntsi-risu-2022]: [«Геть від МП: динаміка переходів громад від УПЦ МП до ПЦУ»](https://risu.ua/get-vid-mp-dinamika-perehodiv-gromad-vid-upc-mp-do-pcu_n129108). РІСУ, перелік переходів 2022 року, «Вінницька», № 32.
+
+[^holynchyntsi-ova-274]: Вінницька обласна військова адміністрація. [Наказ № 274 від 25 квітня 2024 року «Про повернення культової будівлі»](https://www.vin.gov.ua/oda/normatyvno-pravovi-dokumenty/931-nakazy-nachalnyka-oblasnoi-viiskovoi-administratsii-za-2024-rik/62412-nakaz-274-vid-25-kvitnia-2024-roku), п. 1–2.
+
 ## Дотичні справи
 
 | Час       | Архівна справа    | Назва                                                                                                                                                                                  | Посилання                                                                                                 | Примітка |
