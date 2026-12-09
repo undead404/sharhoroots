@@ -8,7 +8,7 @@ type: secondary
 language: "російська"
 url: "https://library.vn.ua/downloads/nagrebeczkij-a.-shargorod.pdf"
 local_copy: "books/nahrebetskyi-sharhorod-2010.pdf"
-last_checked: "2026-12-03"
+last_checked: "2026-12-09"
 artifacts:
   - path: sources/texts/nahrebetskyi-sharhorod-2010/p26-rabbis-text.txt
     kind: extracted_text
@@ -71,6 +71,9 @@ artifacts:
     provenance: "2026-11-23 вилучено наявний текстовий шар локальної PDF-копії командою pdftotext -layout; оригінальні форми й сторонні символи збережено"
     status: source_text
 inspected:
+  - locator: "С. 89–91 / PDF 89–91, зокрема абзац від «В течение 1942-1944 гг.» на с. 90"
+    basis: source_text
+    note: "Звірено локальний текстовий шар і вебкопію. У зведеному описі праці в’язнів гетто названо дороги Мурафа—Ярошенка і Соснівка—Жмеринка у 1942–1944 роках. Другий напрямок не має окремої дати, уточнення назви чи посилання на першоджерело в цьому абзаці."
   - locator: "С. 22 / PDF 22, другий абзац"
     basis: source_text
     note: "Звірено текстовий шар наявної PDF-копії. Автор повідомляє, що 1595 року під час нападу козаків під проводом Наливайка в синагозі сховалася вся громада. При цьому твердженні не наведено першоджерела, імен чи числа потерпілих."
