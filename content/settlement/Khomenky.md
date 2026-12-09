@@ -66,6 +66,12 @@ type: Place
 
 [^topohrafichnyi-opys-1799-224]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 224.
 
+### 1821–1823 — продаж Хоменок
+
+За викладом Евеліни Скрабач-Нейман, 21 січня 1821 року в Києві Генрик Любомирський продав Хоменки Теодорові Собанському за 50 тисяч срібних рублів. Купчу уклали до [[Sharhorod#1817–1822 — уступка синам і поділ маєтностей|поділу маєтностей між Генриком і Фридериком Любомирськими]]. Введення Собанського у володіння датовано 21 лютого 1823 року.[^skrabacz-nejman-170-352]
+
+[^skrabacz-nejman-170-352]: Евеліна Скрабач-Нейман. [*Szlachta powiatu mohylowskiego guberni podolskiej w latach 1795-1849. Uwarstwienie majątkowe*](https://bip.upjp2.edu.pl/nauka/postepowania-doktorskie/dyscyplina-historia/rozprawa-doktorska-mgr-lic-ewelina-skrabacz-nejman-4.html?preview=1&version_id=2). Дисертація, Папський університет Івана Павла II у Кракові, 2025. С. 170, прим. 352. Купча й інтромісія за викладом авторки. ДАВіО, ф. 479, оп. 1, спр. 54, арк. 1048–1050 і 1054–1055 відповідно.
+
 ### 1828
 
 На 1828 рік не подали документів на підтвердження шляхетства такі шляхтичі ([ДАВіО-177-1-1208_63](https://drive.google.com/drive/folders/1LhoU8GZGUHFLwNG5ZJfIfTVZZkXDf5jj?usp=drive_link)):
