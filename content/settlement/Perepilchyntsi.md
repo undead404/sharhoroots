@@ -38,6 +38,8 @@ type: Place
 У подимних реєстрах 1629, 1650 і 1661 років він подає Перепільчинці серед поселень [[Letychiv-powiat|Летичівського повіту]]. Подимний реєстр 1661 року також згадує Леонтівку, яку дослідник локалізує біля Перепільчинців і [[Plebanivka|Плебанівки]].[^krykun-letychiv-p280][^krykun-leontivka]
 
 [^krykun-letychiv-p280]: Микола Крикун. [*Подільське воєводство у XV–XVIII століттях: Статті і матеріали*](https://history.org.ua/LiberUA/978-617-607-064-1/978-617-607-064-1.pdf#page=282). Львів, 2011. С. 280.
+Крикун ототожнює з **Перепільчинцями** назву Перепілчинчі з [[Kamianets-eyalet#Близько 1681 року — адміністративний поділ і податковий облік|османського дефтеру]] близько 1681 року.[^krykun-letychiv-p280]
+
 [^jablonowski-podole-170]: Александер Яблоновський (упоряд.). [*Polska XVI wieku pod względem geograficzno-statystycznym. T. 8, Ziemie Ruskie. Wołyń i Podole*](https://pbio.akademia.mil.pl/wp-content/scans/usb4/Partia_11_EKSPORTOWE/03_PDF/27299_2_T8.pdf#page=307) // *Źródła dziejowe*, т. XIX. Варшава, 1889. С. 170 (PDF-сторінка 307), рядок між Курилівцями й Кужелевою.
 [^krykun-leontivka]: Микола Крикун. [*Подільське воєводство у XV–XVIII століттях: Статті і матеріали*](https://history.org.ua/LiberUA/978-617-607-064-1/978-617-607-064-1.pdf#page=272). Львів, 2011. С. 270, гасло «Леонтівка».
 
