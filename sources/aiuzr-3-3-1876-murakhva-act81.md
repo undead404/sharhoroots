@@ -1,9 +1,11 @@
 ---
+schema_version: 1
 id: SRC-aiuzr-3-3-1876-murakhva-act81
+parent: SRC-ayuzr-3-3-1876
 title: "Позов про Мурахву 1735 року: акт LXXXI"
 type: primary
 url: "https://history.org.ua/LiberUA/e_dzherela_of_SW_Russia_ch3_t3/e_dzherela_of_SW_Russia_ch3_t3.pdf"
-last_checked: 2026-11-14
+last_checked: "2026-11-14"
 ---
 
 # Позов про Мурахву 1735 року: акт LXXXI
