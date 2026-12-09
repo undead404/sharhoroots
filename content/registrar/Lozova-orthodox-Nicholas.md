@@ -12,15 +12,58 @@ tags:
 title: Церква Святого Миколая (Лозова)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Lozova|Лозова]] (північна частина)
+
+## Метричні книги
+
+| Роки      | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
+| --------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929501)                                                                       | Підшивка |
+| 1799      | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929552) | Підшивка |
+| 1802      | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929781) | Підшивка |
+| 1831      | ДАХмО-315-1-7354 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086145)                                                                       | Підшивка |
+| 1835      | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                     | Підшивка |
+| 1848      | ДАВіО-513-1-220а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1b6FEx_g4qQ5mxRKfahIg1QC-GcVl6hPJ?usp=drive_link)                                                     | Підшивка |
+| 1870-1880 | ДАВіО-904-26-34  |                                                                                                                                                                                 |          |
+| 1887-1897 | ДАВіО-904-26-92  |                                                                                                                                                                                 |          |
+| 1898-1911 | ДАВіО-904-26-169 |                                                                                                                                                                                 |          |
+| 1912-1921 | ДАВіО-904-26-231 |                                                                                                                                                                                 |          |
+
+## Сповідні розписи
+
+| Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
+| ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
+| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
+| 1861 | ДАХмО-315-1-8560  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8560), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459694)  | Підшивка |
+| 1862 | ДАХмО-315-1-8589  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8589)                                                                                                             | Підшивка |
+| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
+| 1883 | ДАХмО-315-1-12345 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/12345), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119741267) | Підшивка |
+
+## Дотичні справи
+
+| Час       | Архівна справа    | Назва                                                                                                           | Посилання                                                                                                 |
+| --------- | ----------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| 1870      | ДАХмО-315-1-10254 | Справа про відновлення меж церковних парафій села Лозової Могилівського повіту                                  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119337764) |
+| 1873-1875 | ДАХмО-315-1-10894 | Справа про втручання в селянські справи виконувача обов'язків дяка Озеранського.                                | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478637) |
+| 1907-1908 | ДАХмО-315-1-11413 | Справа про зрубування церковного лісу священником церкви с. Лозової Могилівського повіту Кульчицьким Ф.         | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478372) |
+| 1909-1910 | ДАХмО-315-1-11429 | Справа про вимагання грошей з селян села Лозової Могилівського повіту за здійснення обрядів дяком Гербужовським | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119479097) |
 
 ## Історія
 
 ### Датування храму
 
 У примітці Юрія Легуна до опису 1799 року зіставлено дві дати: за В. Побуґ-Ґурським, храм фундувала княгиня Любомирська 1752 року; за кліровими відомостями 1809 року, його побудовано 1744 року (ДАХмО, ф. 315, оп. 1, спр. 6901, арк. 52). Дата 1752 року наведена також у цитованому нижче довіднику 1901 року.[^lehun-2025-lozova-church]
+
+### Шаргородське намісництво
+
+У реконструкції церковної мережі другої половини XVIII століття Богуміл Шади відносить греко-католицьку церкву Святого Миколая в Лозовій до Шаргородського намісництва Львівської єпархії.[^szady-2010-lozova]
 
 ### 1799
 
@@ -79,41 +122,5 @@ type: PlaceOfWorship
 
 Дяком був Феофіл Гербужовський [ДАХмО-315-1-11429].
 
-## Метричні книги
-
-| Роки      | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
-| --------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929501)                                                                       | Підшивка |
-| 1799      | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929552) | Підшивка |
-| 1802      | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929781) | Підшивка |
-| 1831      | ДАХмО-315-1-7354 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086145)                                                                       | Підшивка |
-| 1835      | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                     | Підшивка |
-| 1848      | ДАВіО-513-1-220а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1b6FEx_g4qQ5mxRKfahIg1QC-GcVl6hPJ?usp=drive_link)                                                     | Підшивка |
-| 1870-1880 | ДАВіО-904-26-34  |                                                                                                                                                                                 |          |
-| 1887-1897 | ДАВіО-904-26-92  |                                                                                                                                                                                 |          |
-| 1898-1911 | ДАВіО-904-26-169 |                                                                                                                                                                                 |          |
-| 1912-1921 | ДАВіО-904-26-231 |                                                                                                                                                                                 |          |
-
-## Сповідні розписи
-
-| Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
-| ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
-| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
-| 1861 | ДАХмО-315-1-8560  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8560), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459694)  | Підшивка |
-| 1862 | ДАХмО-315-1-8589  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8589)                                                                                                             | Підшивка |
-| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
-| 1883 | ДАХмО-315-1-12345 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/12345), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119741267) | Підшивка |
-
-## Дотичні справи
-
-| Час       | Архівна справа    | Назва                                                                                                           | Посилання                                                                                                 |
-| --------- | ----------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| 1870      | ДАХмО-315-1-10254 | Справа про відновлення меж церковних парафій села Лозової Могилівського повіту                                  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119337764) |
-| 1873-1875 | ДАХмО-315-1-10894 | Справа про втручання в селянські справи виконувача обов'язків дяка Озеранського.                                | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478637) |
-| 1907-1908 | ДАХмО-315-1-11413 | Справа про зрубування церковного лісу священником церкви с. Лозової Могилівського повіту Кульчицьким Ф.         | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478372) |
-| 1909-1910 | ДАХмО-315-1-11429 | Справа про вимагання грошей з селян села Лозової Могилівського повіту за здійснення обрядів дяком Гербужовським | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119479097) |
-
 [^lehun-2025-lozova-church]: [Топографічний опис Подільської губернії кінця XVIII ст. Літинський, Могилівський, Ольгопільський, Балтський повіти](https://davio.gov.ua/page/publikaciyi_2025_roku) / за ред. Ю. В. Легуна. Вінниця: ТВОРИ, 2025. 696 с., іл. ISBN 978-617-552-804-4. С. 236–237, опис Лозової, складений 1799 року; примітка Юрія Легуна про датування храму; у примітці також посилання на: Побуґ-Ґурський В. *Powiat Mohylowski w gubernii Podolskiej: opis geograficzno-historyczny wszystich miast i miasteczek, wsi, przysiołków, futorów, słowem zaludnionych miejscowości w tym powiecie, z dodaniem odpowiednych dokumentów*. Краків, 1902. 347 с. С. 179.
+[^szady-2010-lozova]: Богуміл Шади. [*Geografia struktur religijnych i wyznaniowych w Koronie w II połowie XVIII w.*](https://www.academia.edu/6466617/Geografia_struktur_religijnych_i_wyznaniowych_w_Koronie_w_II_po%C5%82owie_XVIII_w). Люблін, Видавництво Люблінського католицького університету, 2010. ISBN 978-83-7702-095-1. Додаток, с. 495, Лозова біля Шаргорода. Шади покликається на Вітольда Колбука, с. 229, та реєстр Барського крилосу у виданні Ігоря Скочиляса, с. 38.

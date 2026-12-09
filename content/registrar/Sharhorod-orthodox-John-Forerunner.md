@@ -21,7 +21,9 @@ type: PlaceOfWorship
 > ![[Pasted image 20260803153611.png]]
 > *Церква Іоана Предтечі 1700 р. в місті Шаргород Вінницької області. [Пам’ятки України на фото першої третини ХХ ст.](https://www.facebook.com/pamytky?__cft__[0]=AZbI3zb53P0ennAsARPfyYB1TYpi3AL4dlDEZ4EiuFVILdbztl0RKTWDwg_TnaMIWyfB5kBHgQ326KKYj9hiK8j01P50o_V0ggjmVS-A46fcTUaISZvNjA9qYb5eXZI93cGcbCHcO6LTrd3SluhYgyel&__tn__=-UC%2CP-R)*
 
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Sharhorod|Шаргород]]
 - [[Yurydyka|Юридика-Шаргородська]]
@@ -40,6 +42,52 @@ type: PlaceOfWorship
 - [[Kropyvnia|Коропівня]]
 - [[Borivske|Хутір Борівського]]
 
+## Метричні книги
+
+| Роки      | Архівна справа   | Посилання                                                                                                                                                                                | Примітка               |
+| --------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+| 1749-1759 | ЦДІАК-224-1-1431 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52509/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110648177)  |                        |
+| 1760-1784 | ЦДІАК-224-2-191  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/119205/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110650928) |                        |
+| 1787-1796 | ЦДІАК-224-1-1435 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52513/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110169786)  |                        |
+| 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929501)                                                                                | Шлюб, смерть. Підшивка |
+| 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                                | Підшивка               |
+| 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                                | Підшивка               |
+| 1807      | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                                | Підшивка               |
+| 1811      | ДАХмО-315-1-6945 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                                | Підшивка               |
+| 1812      | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                                | Підшивка               |
+| 1816      | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                                | Підшивка               |
+| 1835      | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                              | Підшивка               |
+| 1859      | ДАХмО-315-1-8468 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8468), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459641)          | Підшивка               |
+| 1862-1868 | ДАВіО-904-26-15  |                                                                                                                                                                                          |                        |
+| 1869-1873 | ДАВіО-904-26-29  |                                                                                                                                                                                          |                        |
+| 1893-1897 | ДАВіО-904-26-122 |                                                                                                                                                                                          |                        |
+| 1898-1900 | ДАВіО-904-26-150 |                                                                                                                                                                                          |                        |
+| 1901-1904 | ДАВіО-904-26-162 |                                                                                                                                                                                          |                        |
+| 1905-1907 | ДАВіО-904-26-187 |                                                                                                                                                                                          |                        |
+| 1911-1915 | ДАВіО-904-26-220 |                                                                                                                                                                                          |                        |
+
+## Сповідні розписи
+
+| Роки | Архівна справа    | Посилання                                                                                                                                                                       | Примітка |
+| :--- | :---------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------- |
+| 1820 | ДАХмО-315-1-7071  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
+| 1823 | ДАХмО-315-1-7195  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
+| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862) | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848) | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120) | Підшивка |
+| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273) | Підшивка |
+| 1853 | ДАХмО-315-1-8295  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8295), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459512) | Підшивка |
+| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818)                                   | Підшивка |
+
+## Дотичні справи
+
+<span id="інші-дотичні-справи"></span>
+
+| Час       | Архівна справа   | Назва                                                                                                                    | Посилання                                                                                                                                                                                                            | Примітка                                           |
+| --------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| 1798-1799 | ДАХмО-315-1-1093 | Справа про перехід з православного віросповідання в католицизм мешканця м. Шаргорода Ямпільського повіту Басистого Якова | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118773582)                                                                                                            |                                                    |
+| 1845-1859 | ДАХмО-315-1-1274 | Справа про перехід парафіян с. Шаргородки Могилівського повіту з православного віросповідання в католицьке.              | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=105809317), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118774063) | Маслівка, Ковбасна, Козлівка, хутір Волошиновський |
+
 ## Історія
 
 Функціонувала як греко-католицька парафія до 1794–1795 років, після чого внаслідок ліквідації унії на Поділлі була переведена в юрисдикцію Подільської духовної консисторії Російської православної церкви.
@@ -49,6 +97,14 @@ type: PlaceOfWorship
 За дослідженням Беати Лоренс, актом від 13 січня 1749 року, підписаним у Львові, Станіслав Любомирський передав базиліанам із [[Kalynivka|Калинівки]] муровану парафіяльну церкву Івана Предтечі з притулком при ній. Актами 1751–1754 років ченцям надали також будинок навпроти церкви для проживання. Осередок спочатку був місією, згодом — монастирем із колегіумом для світської молоді. Фундаційний акт Любомирського від 12 листопада 1752 року підпорядковував Калинівський монастир [[Sharhorod-basilian-monastery#1748–1754|Шаргородському]]; отже, ця дата стосується оформлення монастирського осередку, а не спорудження самої церкви ([*Bazylianie prowincji koronnej w latach 1743–1780*, 2014, с. 187, прим. 9](https://repozytorium.ur.edu.pl/bitstreams/9234f7f0-95f3-4e7a-89c7-0d753dba3f4c/download)).
 
 Наведений нижче опис 1901 року називає інший рік передання церкви базиліанам — 1740-й. Це датування відрізняється від дати акта 1749 року, наведеної Лоренс; чи йдеться про різні етапи передання, не встановлено.
+
+### 1765 — василіанська парафія
+
+За Беатою Лоренс, 1765 року парафія при церкві Івана Предтечі, якою опікувалися [[Sharhorod-basilian-monastery#1765 — міська парафія|василіани]], налічувала 392 вірних.[^lorens-sharhorod-parish-1765]
+
+### Шаргородське намісництво
+
+Богуміл Шади у реконструкції церковної мережі другої половини XVIII століття відносить греко-католицьку церкву Івана Предтечі до Шаргородського намісництва.[^szady-2010-sharhorod]
 
 ### 1796
 
@@ -129,48 +185,6 @@ type: PlaceOfWorship
 
 Знищена у 1936 році.
 
-## Метричні книги
-
-| Роки      | Архівна справа   | Посилання                                                                                                                                                                                | Примітка               |
-| --------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
-| 1749-1759 | ЦДІАК-224-1-1431 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52509/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110648177)  |                        |
-| 1760-1784 | ЦДІАК-224-2-191  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/119205/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110650928) |                        |
-| 1787-1796 | ЦДІАК-224-1-1435 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52513/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110169786)  |                        |
-| 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929501)                                                                                | Шлюб, смерть. Підшивка |
-| 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                                | Підшивка               |
-| 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                                | Підшивка               |
-| 1807      | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                                | Підшивка               |
-| 1811      | ДАХмО-315-1-6945 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                                | Підшивка               |
-| 1812      | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                                | Підшивка               |
-| 1816      | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                                | Підшивка               |
-| 1835      | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                              | Підшивка               |
-| 1859      | ДАХмО-315-1-8468 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8468), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459641)          | Підшивка               |
-| 1862-1868 | ДАВіО-904-26-15  |                                                                                                                                                                                          |                        |
-| 1869-1873 | ДАВіО-904-26-29  |                                                                                                                                                                                          |                        |
-| 1893-1897 | ДАВіО-904-26-122 |                                                                                                                                                                                          |                        |
-| 1898-1900 | ДАВіО-904-26-150 |                                                                                                                                                                                          |                        |
-| 1901-1904 | ДАВіО-904-26-162 |                                                                                                                                                                                          |                        |
-| 1905-1907 | ДАВіО-904-26-187 |                                                                                                                                                                                          |                        |
-| 1911-1915 | ДАВіО-904-26-220 |                                                                                                                                                                                          |                        |
-
-## Сповідні розписи
-
-| Роки | Архівна справа    | Посилання                                                                                                                                                                       | Примітка |
-| :--- | :---------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------- |
-| 1820 | ДАХмО-315-1-7071  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
-| 1823 | ДАХмО-315-1-7195  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
-| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862) | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848) | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120) | Підшивка |
-| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273) | Підшивка |
-| 1853 | ДАХмО-315-1-8295  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8295), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459512) | Підшивка |
-| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818)                                   | Підшивка |
-
-## Інші дотичні справи
-
-| Час       | Архівна справа   | Назва                                                                                                                    | Посилання                                                                                                                                                                                                            | Примітки                                           |
-| --------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| 1798-1799 | ДАХмО-315-1-1093 | Справа про перехід з православного віросповідання в католицизм мешканця м. Шаргорода Ямпільського повіту Басистого Якова | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118773582)                                                                                                            |                                                    |
-| 1845-1859 | ДАХмО-315-1-1274 | Справа про перехід парафіян с. Шаргородки Могилівського повіту з православного віросповідання в католицьке.              | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=105809317), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118774063) | Маслівка, Ковбасна, Козлівка, хутір Волошиновський |
-
 [^opys-1799-218-221]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 218–221.
+[^lorens-sharhorod-parish-1765]: Беата Лоренс. [*Bazylianie prowincji koronnej w latach 1743–1780*](https://repozytorium.ur.edu.pl/bitstreams/9234f7f0-95f3-4e7a-89c7-0d753dba3f4c/download). Ряшів, Видавництво Ряшівського університету, 2014. С. 239 (PDF 240), прим. 25. За посиланням Лоренс, Оссолінеум, рук. 7212/III, арк. 74.
+[^szady-2010-sharhorod]: Богуміл Шади. [*Geografia struktur religijnych i wyznaniowych w Koronie w II połowie XVIII w.*](https://www.academia.edu/6466617/Geografia_struktur_religijnych_i_wyznaniowych_w_Koronie_w_II_po%C5%82owie_XVIII_w). Люблін, Видавництво Люблінського католицького університету, 2010. ISBN 978-83-7702-095-1. Додаток, с. 655, містечко Шаргород.

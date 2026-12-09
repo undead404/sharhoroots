@@ -9,10 +9,13 @@ targets:
   - content/registrar/Dzhuryn-orthodox-Marymas.md
   - content/registrar/Holynchyntsi-orthodox-Demetrius.md
   - content/registrar/Khomenky-orthodox-Mary-Conception.md
+  - content/registrar/Lozova-orthodox-Nicholas.md
+  - content/registrar/Pokutyne-orthodox-Michael.md
   - content/registrar/Rakhny-Lisovi-orthodox-Marymas.md
   - content/settlement/Holynchyntsi.md
   - content/settlement/Khomenky.md
   - content/settlement/Lozova.md
+  - content/settlement/Pokutyne.md
   - content/settlement/Rakhny-Lisovi.md
   - content/settlement/Travna.md
 ---
@@ -44,6 +47,9 @@ targets:
 | [Церква Різдва Богородиці, Рахни-Лісові](../content/registrar/Rakhny-Lisovi-orthodox-Marymas.md) | Підрозділ 1901 року. Пожежа, спорудження церкви, священники й школи |
 | [Голинчинці](../content/settlement/Holynchyntsi.md), [Хоменки](../content/settlement/Khomenky.md), [Рахни-Лісові](../content/settlement/Rakhny-Lisovi.md) | Підрозділи 1901 року. Витяги з поселенських описів |
 | [Лозова](../content/settlement/Lozova.md#1901) | Розташування села, населення парафії та заняття селян. [Переглядач видання](https://vivaldi.nlr.ru/bx000034745/view/) на домені `.ru` без локатора потрібного уривка. Потрібна звірка за сторінкою в примірнику НІБУ. |
+| [Церква Святого Миколая, Лозова](../content/registrar/Lozova-orthodox-Nicholas.md#1901) | Опис парафії, фундації, переходу 1796 року, будівель і школи. Покликання на Вікіпедію супроводжує уривок. [С. 707, PDF 735](https://omeka.nibu.kyiv.ua/files/original/9ee8e43960b6c32928414a518130b61374301f38.pdf#page=735) відсилає до опису № 905. Потрібно звірити сам опис і встановити друковану та PDF-сторінки. |
+| [Церква Святого Михаїла, Покутине](../content/registrar/Pokutyne-orthodox-Michael.md#1832) | Підняття дерев’яного храму на кам’яний фундамент. Чинний виклад дає 1832 рік, два машинні читання [с. 1046, PDF 1074, № 1369](https://omeka.nibu.kyiv.ua/files/original/9ee8e43960b6c32928414a518130b61374301f38.pdf#page=1074) дають 1882. Потрібно звірити цифри зі сканом і встановити, чи ця сторінка підтверджує датування. |
+| [Покутине](../content/settlement/Pokutyne.md#1901--опис-села) | У викладі опису села наведено 23 версти до станції «Рахни», машинне читання [тієї самої сторінки](https://omeka.nibu.kyiv.ua/files/original/9ee8e43960b6c32928414a518130b61374301f38.pdf#page=1074) дає 28. Потрібно звірити цифри зі сканом. |
 | [Травна](../content/settlement/Travna.md#1901) | Цитата про колишнє укріплення Мурафи й передмістя. [Бібліографічне посилання на Вікіпедію](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D1%8B_%D0%B8_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8) використано при цитаті. |
 
 Попереднє [завдання про джуринське міністерське училище](research-dzhuryn-school-1881-source.md) встановило сторінки 1042–1043 для твердження про школу. Воно охоплює окреме твердження й дає локатор розділу про Джурин.

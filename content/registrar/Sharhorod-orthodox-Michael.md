@@ -11,15 +11,11 @@ tags:
 title: Церква Архістратига Михаїла (Шаргород)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Sharhorod|Шаргород]]
-
-## Історія
-
-За виданням "[Приходы и церкви Подольской епархии (1901)](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D1%8B_%D0%B8_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8)", з розділу про [[Sharhorod-orthodox-John-Forerunner|Церкву Івана Предтечі (Шаргород)]]:
-> Крім головного престолу, присвяченого св. Іоанну Предтечі, є ще придільний, присвячений св. Архистратигу Михаїлу, на пам'ять про минулу в XVIII ст. [[Sharhorod-orthodox-Michael|Св.-Михайлівську церкву]].
-> ...на погості колишньої Св.-Михайлівської церкви – гостинний дім, також кам'яний, критий черепицею;..
 
 ## Метричні книги
 
@@ -28,3 +24,16 @@ type: PlaceOfWorship
 | 1729-1774 | ЦДІАК-224-1-1430 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52508/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110011284) |          |
 | 1773-1786 | ЦДІАК-224-1-1433 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52511/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110032751) |          |
 | 1787-1795 | ЦДІАК-224-1-1434 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52512/), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=110170356)   |          |
+
+## Історія
+
+### Шаргородське намісництво
+
+У реконструкції церковної мережі другої половини XVIII століття Богуміл Шади відносить греко-католицьку Михайлівську церкву в містечку Шаргороді до Шаргородського намісництва.[^szady-2010-sharhorod]
+
+### 1901
+
+Довідник 1901 року повідомляє, що в [[Sharhorod-orthodox-John-Forerunner#1901|церкві Івана Предтечі]] був бічний престол, присвячений архістратигові Михаїлу на згадку про Михайлівську церкву, яка існувала у XVIII столітті. На погості колишньої церкви тоді стояв кам’яний гостинний дім під черепичним дахом.[^parish-1901-sharhorod-733]
+
+[^szady-2010-sharhorod]: Богуміл Шади. [*Geografia struktur religijnych i wyznaniowych w Koronie w II połowie XVIII w.*](https://www.academia.edu/6466617/Geografia_struktur_religijnych_i_wyznaniowych_w_Koronie_w_II_po%C5%82owie_XVIII_w). Люблін, Видавництво Люблінського католицького університету, 2010. ISBN 978-83-7702-095-1. Додаток, с. 655, містечко Шаргород.
+[^parish-1901-sharhorod-733]: [*Приходы и церкви Подольской епархии*](https://omeka.nibu.kyiv.ua/files/original/9ee8e43960b6c32928414a518130b61374301f38.pdf#page=761) / за ред. Юхима Сіцінського. Кам’янець-Подільський, друкарня С. П. Кіржацького, 1901. Вип. 9 праць Подільського єпархіального історико-статистичного комітету. С. 733 (PDF 761), опис Івано-Предтеченського храму в Шаргороді.

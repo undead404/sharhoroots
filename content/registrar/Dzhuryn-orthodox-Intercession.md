@@ -11,17 +11,69 @@ tags:
 title: Церква Покрови Богородиці (Джурин)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Dzhuryn|Джурин]] (власне містечко)
 
 На 1863 рік мала приписну [[Dzhuryn-orthodox-Marymas|Церкву Різдва Богородиці]].
+
+## Метричні книги
+
+| Роки      | Архівна справа    | Посилання                                                                                                                                                                               | Примітка   |
+| --------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| 1748-1782 | ЦДІАК-224-1-311   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51379/)                                                                                                              |            |
+| 1770-1796 | ЦДІАК-224-1-379   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51456/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=004810515) | Народження |
+| 1791-1794 | ЦДІАК-224-1-310   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51378/)                                                                                                              |            |
+| 1791-1822 | ЦДІАК-224-1-313   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51381/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=004810519) | Смерть     |
+| 1791-1796 | ЦДІАК-224-1-315   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51383/)                                                                                                              | Народження |
+| 1796      | ДАХмО-315-1-6679  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926675)                                                                               | Підшивка   |
+| 1797-1822 | ЦДІАК-224-1-314   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51382/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=004810520) | Народження |
+| 1798      | ДАХмО-315-1-6735  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929549)                                                                               | Підшивка   |
+| 1800      | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                               | Підшивка   |
+| 1806      | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                               | Підшивка   |
+| 1807      | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                               | Підшивка   |
+| 1811      | ДАХмО-315-1-6945  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                               | Підшивка   |
+| 1812      | ДАХмО-315-1-6961  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                               | Підшивка   |
+| 1816      | ДАХмО-315-1-7021  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                               | Підшивка   |
+| 1822-1850 | ДАХмО-315-1-7132  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115010586)                                                                               |            |
+| 1851-1858 | ДАХмО-315-1-8174  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115627463)                                                                               |            |
+| 1855      | ДАХмО-315-1-8325  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459530)                                                                               | Підшивка   |
+| 1862      | ДАХмО-315-1-8585  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8585)                                                                                                                    | Підшивка   |
+| 1864-1865 | ДАХмО-315-1-8684  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8684), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459831)         | Підшивка   |
+| 1872      | ДАХмО-315-1-11834 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11834), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478878)        | Підшивка   |
+| 1893-1903 | ДАВіО-904-26-124  |                                                                                                                                                                                         |            |
+| 1911-1914 | ДАВіО-904-26-167  |                                                                                                                                                                                         |            |
+
+## Сповідні розписи
+
+| Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
+| ---- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
+| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
+| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083867) | Підшивка |
+| 1831 | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086147) | Підшивка |
+| 1861 | ДАХмО-315-1-8563 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8563), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459870) | Підшивка |
+
+## Дотичні справи
+
+| Час       | Архівна справа    | Назва                                                                                                  | Посилання                                                                                                 |
+| :-------- | :---------------- | :----------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- |
+| 1850-1851 | ДАХмО-315-1-2596  | Справа про крадіжку з церкви с. Джурин Ямпільського повіту                                             | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118892915) |
+| 1855-1856 | ДАХмО-315-1-5428  | Справа про завдання побоїв священником м. Джурина Крупським тисяцькому Крушинському                    | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119161149) |
+| 1863      | ДАХмО-196-1-13681 | Справа про спірні будинок і землі, що належать церкві села Джурина, відторгнуті поміщиками Собанськими | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=125670320) |
+| 1887-1890 | ДАХмО-315-1-11670 | Книга запису витрат грошових сум по церкві м. Джурина Ямпільського повіту за 1887-1890 роки            | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119643638) |
 
 ## Історія
 
 ### 1764
 
 Збудована дерев'яна церква ([Приходы и церкви Подольской епархии (1901)](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D1%8B_%D0%B8_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8)).
+
+### Ярузький деканат і патронат Потоцького
+
+У реконструкції церковної мережі другої половини XVIII століття Богуміл Шади відносить греко-католицьку Покровську церкву Джурина до Ярузького деканату Києво-Віленської митрополичої єпархії. Патроном храму він називає Теодора Потоцького.[^szady-2010-dzhuryn-pokrova]
 
 ### 1799
 
@@ -82,48 +134,4 @@ type: PlaceOfWorship
 
 Нинішня однойменна церква належить до російської православної церкви.
 
-## Метричні книги
-
-| Роки      | Архівна справа    | Посилання                                                                                                                                                                               | Примітка   |
-| --------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| 1748-1782 | ЦДІАК-224-1-311   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51379/)                                                                                                              |            |
-| 1770-1796 | ЦДІАК-224-1-379   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51456/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=004810515) | Народження |
-| 1791-1794 | ЦДІАК-224-1-310   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51378/)                                                                                                              |            |
-| 1791-1822 | ЦДІАК-224-1-313   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51381/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=004810519) | Смерть     |
-| 1791-1796 | ЦДІАК-224-1-315   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51383/)                                                                                                              | Народження |
-| 1796      | ДАХмО-315-1-6679  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926675)                                                                               | Підшивка   |
-| 1797-1822 | ЦДІАК-224-1-314   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51382/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=004810520) | Народження |
-| 1798      | ДАХмО-315-1-6735  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929549)                                                                               | Підшивка   |
-| 1800      | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                               | Підшивка   |
-| 1806      | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                               | Підшивка   |
-| 1807      | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                               | Підшивка   |
-| 1811      | ДАХмО-315-1-6945  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                               | Підшивка   |
-| 1812      | ДАХмО-315-1-6961  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                               | Підшивка   |
-| 1816      | ДАХмО-315-1-7021  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                               | Підшивка   |
-| 1822-1850 | ДАХмО-315-1-7132  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115010586)                                                                               |            |
-| 1851-1858 | ДАХмО-315-1-8174  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115627463)                                                                               |            |
-| 1855      | ДАХмО-315-1-8325  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459530)                                                                               | Підшивка   |
-| 1862      | ДАХмО-315-1-8585  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8585)                                                                                                                    | Підшивка   |
-| 1864-1865 | ДАХмО-315-1-8684  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8684), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459831)         | Підшивка   |
-| 1872      | ДАХмО-315-1-11834 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11834), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478878)        | Підшивка   |
-| 1893-1903 | ДАВіО-904-26-124  |                                                                                                                                                                                         |            |
-| 1911-1914 | ДАВіО-904-26-167  |                                                                                                                                                                                         |            |
-
-## Сповідні розписи
-
-| Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
-| ---- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
-| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
-| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083867) | Підшивка |
-| 1831 | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086147) | Підшивка |
-| 1861 | ДАХмО-315-1-8563 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8563), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459870) | Підшивка |
-
-## Дотичні справи
-
-| Час       | Архівна справа    | Назва                                                                                                  | Посилання                                                                                                 |
-| :-------- | :---------------- | :----------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- |
-| 1850-1851 | ДАХмО-315-1-2596  | Справа про крадіжку з церкви с. Джурин Ямпільського повіту                                             | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118892915) |
-| 1855-1856 | ДАХмО-315-1-5428  | Справа про завдання побоїв священником м. Джурина Крупським тисяцькому Крушинському                    | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119161149) |
-| 1863      | ДАХмО-196-1-13681 | Справа про спірні будинок і землі, що належать церкві села Джурина, відторгнуті поміщиками Собанськими | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=125670320) |
-| 1887-1890 | ДАХмО-315-1-11670 | Книга запису витрат грошових сум по церкві м. Джурина Ямпільського повіту за 1887-1890 роки            | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119643638) |
+[^szady-2010-dzhuryn-pokrova]: Богуміл Шади. [*Geografia struktur religijnych i wyznaniowych w Koronie w II połowie XVIII w.*](https://www.academia.edu/6466617/Geografia_struktur_religijnych_i_wyznaniowych_w_Koronie_w_II_po%C5%82owie_XVIII_w). Люблін, Видавництво Люблінського католицького університету, 2010. ISBN 978-83-7702-095-1. Додаток, с. 370, Покровська церква Джурина (Чурилова). Шади покликається на Вітольда Колбука, с. 105, і видання обліку 1782 року Маріана Радвана, с. 46.
