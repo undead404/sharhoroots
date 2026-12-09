@@ -13,6 +13,8 @@ targets:
   - content/registrar/Pokutyne-orthodox-Michael.md
   - content/registrar/Rakhny-Lisovi-orthodox-Marymas.md
   - content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md
+  - content/settlement/Budne.md
+  - content/settlement/Derebchyn.md
   - content/settlement/Holynchyntsi.md
   - content/settlement/Hrelivka.md
   - content/settlement/Khomenky.md
@@ -48,6 +50,8 @@ targets:
 | [Церква Святого Димитрія, Голинчинці](../content/registrar/Holynchyntsi-orthodox-Demetrius.md) | Підрозділи 1866, 1868, 1873, 1883 і 1901 років. Храм, причтові будинки й школа |
 | [Церква Зачаття Святої Анни, Хоменки](../content/registrar/Khomenky-orthodox-Mary-Conception.md) | Підрозділи 1830, 1843, 1867, 1868 і 1901 років. Два храми, школа й цитований опис |
 | [Церква Різдва Богородиці, Рахни-Лісові](../content/registrar/Rakhny-Lisovi-orthodox-Marymas.md) | Підрозділ 1901 року. Пожежа, спорудження церкви, священники й школи |
+| [Будне](../content/settlement/Budne.md#1901) | Поселенський опис, зокрема маєток Р. О. Гловацького та заняття мешканців |
+| [Деребчин](../content/settlement/Derebchyn.md#1901) | Поселенський опис, зокрема цукровий завод, Рахни-Лісові як найближча станція, маєток Масів і зайнятість мешканців |
 | [Голинчинці](../content/settlement/Holynchyntsi.md), [Хоменки](../content/settlement/Khomenky.md), [Рахни-Лісові](../content/settlement/Rakhny-Lisovi.md) | Підрозділи 1901 року. Витяги з поселенських описів |
 | [Лозова](../content/settlement/Lozova.md#1901) | Розташування села, населення парафії та заняття селян. [Переглядач видання](https://vivaldi.nlr.ru/bx000034745/view/) на домені `.ru` без локатора потрібного уривка. Потрібна звірка за сторінкою в примірнику НІБУ. |
 | [Церква Святого Миколая, Лозова](../content/registrar/Lozova-orthodox-Nicholas.md#1901) | Покликання на Вікіпедію ще супроводжує уривок про парафію, фундацію, будівлі та школу. [С. 723–724, PDF 751–752](https://omeka.nibu.kyiv.ua/files/original/9ee8e43960b6c32928414a518130b61374301f38.pdf#page=751), опис № 905. Перехід 1796 року й переробку престолу вже викладено з прямим посиланням на с. 724 у межах [окремого дослідження](research-sharhorod-greek-catholic-suppression.md). У решті уривка, зокрема в чисельності парафіян, потрібна звірка. На с. 723 Tesseract прочитав 498 чоловіків, наявний переклад дає 493. |
