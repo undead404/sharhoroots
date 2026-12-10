@@ -1,0 +1,26 @@
+{
+  "htid": "njp.32101066745363",
+  "schemaVersion": "https://schemas.hathitrust.org/EF_Schema_v_3.0",
+  "dataDateCreated": 20200124,
+  "excerpts": [
+    {
+      "seq": "00000112",
+      "body": {
+        "tokenPosCount": {
+          "106": {
+            "UNK": 1
+          },
+          "Жмеринский": {
+            "UNK": 1
+          },
+          "Жмеринка": {
+            "UNK": 1
+          },
+          "Копай-Городская": {
+            "UNK": 1
+          }
+        }
+      }
+    }
+  ]
+}
