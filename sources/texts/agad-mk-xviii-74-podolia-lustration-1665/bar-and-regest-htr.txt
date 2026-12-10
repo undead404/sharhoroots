@@ -1,0 +1,577 @@
+Неперевірене машинне розпізнавання. Nysh 0.53.1, ppocr, skryba_pp_v3.safetensors.
+AGAD, MK XVIII, 74 (1/4/0/8/74), копія люстрації 1665 року.
+У блоці кожного кадру збережено вихідний текст; заголовки з іменами файлів додано для навігації.
+
+=== 1_4_0_7_74_0350.txt ===
+ora tempora y osadzone będą y zosadzanych będą pozytkibrac,
+P. P. Dzierzawcy a Lustracya przyszłatał prędko nie nastąpi
+aby od dawney tasy podtug dawnych Kwitow Xwarte dupa
+wnosit do Starbu Rzepltey co Rok na Swiątki do Rawy
+Kazdy tey WSi Dzierzawca
+Starostwo Barskie
+Possessorem Starostwa tego iest J.W. Jm Pan Stanistaw z Poto
+ka na Podhaycach Potocki Wojewoda Orakowski Hetman
+W. X. Dolinski, Grodecki Mosciaki, Medycki, Robczycki Ra
+donski Starosta. Za Przywileiem Krola Imci Jana Xazimie
+rza Juris Advitaliti po Janie Wyhowskim niegdy Wojewodzie
+Xiowskim, iako perduellionisreo de data Varsavia W. XX. Men
+sis Januari Anno Domini M. DCLXV. mitosciwie otrzyma=
+nym do Ktorego to Starostwa, podtugtez Przywileiu Krola
+Inci zwyz Specyfikowanego, nalezy Miasto Bar, z Miastecz
+Jami Deraznia Mezyrowem, Jołuszkowem y ze Wsiami
+Derazna Xalinska, takze ze Wsiami Czemeryskiemi, Hoto=
+zince, Wołkowince, Popowce Petrawce, Michałowa, Bucznie
+Mrozowce, y ze wszytkiemi Wsiami zdawna do Miasta Barz
+nalezącemi.
+Opisanie Starostwa tego Barskiego, Prowentow,
+y dochodow z Lustracyi Anni AC16. co Stowo w
+Stowo w Sobie brzmi
+Starostwo Barskie
+Tego Starostwa Possessorem JW. Jm Pan Stanistaw Zotkiew
+Ski Wojewoda Kyowski lat temu trzy przychodzą Ktorego od
+dawania Starostwa Jmci Inwentarziest Skarbowy, z Skarbu
+do tey Lustracyi iest podany ręką Urodzonego Pana Stani=
+stawa Piekarskiego Podstarosciego Barskiego Setory imieniem
+Jmci od Stug Skarbowych Starostwo to odbierał podpisany
+y zapieczętowany, nie mogło się z Woytow Watmanow Urzę
+dnixowy Pisarzow Prowentowych przed Nami postawionych
+nad to iako w Inwentarzu podano, więcey pożyt kow wtym
+
+=== 1_4_0_7_74_0351.txt ===
+33
+62.
+Starostwie wymaczac, y owszem za Spustoszeniem przez Tatary
+Mizirowa Miasteczka, y Mankowice Wsi, uyma niemała po=
+zytkow przez one Sługi Skarbowe połozonych pokazwie sie
+Ktoremu Miasteczku y ze Wsią Stoboda do Lat Czterech da=
+na, zas teraz powszytkich Wsiach do Starostwa, wielkie
+Szkody Xoracy do Wołoch w Kupach wielkich przychodzący
+y morderstwa prawie Poganskie poczynili, z kąd takze Uy=
+ma y urodzaie w Folwarkk Barskim na Summę 240.
+gl A 5. połozone są Ktore tu wtych Kraiach zwłaszezana
+tym Miescie y Starstwie Ukrainskim, gdzie Starosta
+Kazdy a tym więcey Jm Pan Hetman Wielki wiele Ludzi
+dla bespieczenstwa y snadnieyszego usłuzenia Rzeplteyy
+I KrMei y Zadzierzenia mieysca tego y obrony tych Kraiow
+wedle przemozenia chowac, y sam osobąswą przemieszki
+wacrzęsto zwykł, ten się nie Kładzie w Barskim Folwarku
+gdyz tez iest taki, iz nad wychowanie wszytkiego, nie tylko
+nie zbędzienie ale z in szego dosiągac potrzeba, a w Folwarku
+Derazinskim, Ktorego takze Szacunek polozono na
+ge10 aby tak uezynic miał podobienstwa nie masz, y owszem
+dosyc przystoynie Kładąc on na  700. potozylismy. Powoto
+wszezyzna Ktorey w trzecim Roku Ciz Pisarze Skarbowi Kła=
+dli, ta iz nie iest powinna tylko w Roku czwartym y tak iąbrac
+maią więc y Stawy w trzecim Roku ciz połozyli, Sctore sięaz
+dy zupetne trzy lata przestoią na czwarty Rok Spuszezaią y
+dopiero w czwartym Roku złowione Zastawiią defaleowa
+wszy tocoerronee na trzy lata wedleich taxy dywidowane iz
+sięma na cztery własnie extendowac, tedy teraz znaydniemy
+tak z Inwentarza ich, do Skarbu Xoronnego podanego, iakotez
+y z Jnkwizycyi urzędnikow, Watmanow y Poddanych Staro
+Stwa tego przez Nas uczynioney, iz Starostwo to exeludowacoszy
+Urodzaie Ktore onikładli, y iako się wyzey mianowało uezyni
+na Rok Złotych 8595, a wytrąciwszy na budynek Złotych
+1000, Ktore na Xazdy Role Jm Pan Starosta przybudowac
+podług Jnwentarza powinien iakosz y teraz zastalismy
+wiellą gromade Kamienia z gory Kowanego do murowania
+
+=== 1_4_0_7_74_0352.txt ===
+y inszych materyi do budowania stuzących takzena Podsta
+rosciego Urzędniki y na Straz y na Spiegi Złotych 1500.
+Restant Złotych 6095, od Ktorych przychodzi Twarty
+wnosie do Skarbu Rzepltey co rok na Swiątki f1219.
+Delacye Starostwa tego, Miasto Bar
+Mieszczanie Miasta tego przy odprawowaniu Lustracyi
+produkowali przed Nami Przywileiow Kilka na wolnosi swe
+sobie od S.p. Krolow przeszłych nadane pierwszy od Krola
+S.p. Zygmunta Pierwszego, Krolowey PeymCi Sp. Bonie Stu=
+zący, gdzie Krol Jmc sławney pamięci Zygmunt pieroszy
+po wykupnie mieysc tych, na Ktorych teraz Bariest fun
+dowany z ryk Odrowązowskich daie Konsens na budowa
+nie Zamku Barskiego y osadzenie Miasta na nowym ko
+rzeniu Krolowey JeymCi S.p. Boniededata Cracovia Fe
+ria tertia post Festum Andrea Apostoli Anno 1538,
+drugi od tegoz Krola Jmci takzena Osade Miasta Baru
+wszelakiego Narodu Ludziom, Ramana et Ruthenorum
+fidei Judæis et Armensis słuzący, gdzie tez Miastu temu
+Prawo Maydeburskie, Woyta, Jarmarki, Targi y pewne
+Myta, iakobrac odczegomiały, takze wolnosc na onczas
+do lat pewnych naznacza. Co Staroscie na onczas Bar
+skiemu Alberto Starzechowski Succamerario Leopoliensi
+Capitaneo Drohieensi, do wykonania zlecic raczył de data
+Cracovia in Conventu Gnali feria quinta Ginerum Anno
+1540. Nadto pokazali specyalny Przywiley, gdzie Rzym
+skiey Religij Ludzi Krol Jmc S.p. August od Panszezyn
+wszelakich wolnemiczyni, de data Vilna Feria Sesta
+post Luciam Anno Domini 1552. Item ukazaliod tegoz
+Krola Jmci S.p. Augusta Przywiley na osadzenie WsiMło
+chonow, y na wy kopanie Stawu su pozyt ku Mieyskiemu
+czego oboyga są do tych czas in usu et possessione, de data
+Varsavia penultima Xbri
+Anno Domini 1571. Item
+pokazali od tegoz Trola Imci S.p. Augusta Przywiley, Kto
+rym ich od Myt wszelakich, Czopowego y Sosow y Poborow
+
+=== 1_4_0_7_74_0353.txt ===
+335
+63.
+perpetuistemporibus wSzytkich cujuscung Sint fidei wolne
+mi czyni ratione cujus, drzewa, Kamienia y coby Kolwiek do Obro
+ny Tamku Barskiego nalezało, nosic, pomagac powinni, de
+Data Lublini in Conventione Regni 19 8. Julij Anno 1566.
+Item od tegoz Krola Sp. Augusta pokazali Przywiley, gdzie
+im warzenia Piio w Browarach, Winnicach y Stodowniach
+swych włamych Kurzenia gorzałek porpetuis temporibus
+takze miodow Szycenia y Szynkowania tego wszytkiego po
+zwala, takie od Krzywd wszelakich iezeli by iakie od Szlachty
+mieli, bronic Staroscie Barskiemu nakazuie, do tego aby ich
+insza
+na zadną ex pedycyą tylko przeciwko Nieprzyiacielowi nie
+wyciągano, a gdzieby Ktory z rozkazania Z Miasta z Staros
+przeciwko Nieprzyiacielowi nie Stawiłsię, tedy nie inaczey
+ma bydz Xarany, od Starosty tylko wię zieniem takim gdzie
+uczenwi Ludzie a nie Złoczynce pokutuią, tak długo pokiby
+dię Starosta z expedycyi tey dła ktorey by on byl wwięzieniu
+zatrzymany niewrocił, a wyszedłszy z więzienia Gusłodi Car
+ceris nec cuipiam alteri quidquam dare aut Solvere tenebi
+a Carcere, Takze Rzeznikow Mieyskich aby na Zamkowa
+robotę przez Zapłaty Słuszney niewyciągano, gdyz wzglo
+dem Podatkow ktore quotannisdo Zamku oddaią tego
+nie powinni
+Takze dziesięcin żadnychani Powołowszczyzn aby nie da
+wali wyiąwszy Miasto Ruskie y Ceremiskie, Ktorzy dan
+Miodową oddaia czego Miasto Lackie według Przywileiu
+nie powinno de data in Conuentime Regni feria Sta postfe
+Stum S. Andrea Apostoli proxima Anno 1556. Item po
+kazali przed Nami od S.p. Krola Imci Stefana de data in
+Conventione Torunij I. XXI. Ibris. Anno X576, inkorpora
+cyg̨ y ziednoczenie Miast tych wszytkich trzech, Lackiego,
+Ruskiego y Czeremiskiego, czego wszytkiego Approbdcye tak
+od S.p. Krola Jmci Stefana iako y od Xrola Imci dzisieyszego
+przed Nami produxowali, ktore Prawa wszytkie tak Miastu
+Lackiemu iako y Czeremiskiemu y Zydom rowno słuzą gdyz
+
+=== 1_4_0_7_74_0354.txt ===
+Praw inszych nie maia, a rownych przy Podatkach wolnosci Za
+Zywaį znimi
+Rzeznicy Barscy.
+Rzeznicy Miasta tego produkowali przed Nami Prawo nwcie, Ktore
+maią na budowanie Jatek iprzod od Jm Pana Woiewody Kijowskie=
+go Starosty na tenczas Barskiego nadane g od Raycow pozwo
+lone a patym od Krola Imci Konfirmowane Ktorego Artykułow
+iest Kilka. 1.
+Aby mieysce było iatek w Lackim Miescie naznaczone y tam
+Zbudowane, gdzie indziey zeby inszych niebyło.
+11. Aby Zydowie Miesa nie przedawali w Rynku, tylko u Szkoły
+Zydowskiey, do tego aby ich była pewna liczba, mianowicie No 6.
+a ktore się Mięso nie zdarzy, abyie tylko Owierciami a niesztu=
+kami przedawali pod winą grzywien trzydziesci, toties quoties
+by się Tydzi wazyli oco forum przed Panem Starostą wzgłędem
+czego powinnibęda Zydzi oddawac na Kazdy Rok do Cechu
+Kamien Łoju.
+I11. Aby im wolno iatki swoie ieden drugiemu przedawac.
+IV. Aay Ruskiey Religij Cechmistrzem zaden nie był.
+V. Aby Klasztornych iatek tak w Lackim iako y w Ruskim
+Miescie zadney niebyło podwiną wyzeymianowana
+VI. Mięsa Zadne aby niebyły przedawane na niezwykłych
+mieyscach takze aby od expedycyi woiennych liberi Zostawali:
+wzg̨ledem czego Bram y muniti mieyskich gdzie imnalezą
+strzedz y bronic powinni, insze wolnosci w Przywileiu wyzey
+mianowane Szerzey. Kos itą Sigismundus I1. Datum
+Varsavia WXO. Mensis Juni Anno Domini MO1S.
+Ztych mianowanych w Przywileiu Artykułow, wniektorych
+ieszcze sie im niedosyc stalo, to iest nie pokazano ani wymie
+rzono mieysc, ni Jatki, Xtore porozumiawszy sie Urząd
+Jm Pana Staroscin Z Mieszczkiem ukaza y winszych
+takze w Ktoreyby się im ieszcze nie dosyc stało officere ma
+ią aby Prawu ich nadanemu dosyc się Stało y onego aby
+zazywali.
+ambrowica
+
+=== 1_4_0_7_74_0355.txt ===
+Dąmbrowica Miasto.
+64.
+Aprzy tym Mieszczanie Miasta tegoz produkowali Nam Przy
+wiley Krola Imci dzisieyszego de Data Varsavia in Comitijs Rni,
+XXI. Marti Anno M DCXV. w Ktorym Im Krol Ime nadawac
+raczy Prawo Maydeburskie, wyminąc ich z Jurisdykeyi Urzędni
+kow Wszelakich Ziemskich, a przytym im wolnosci ad Annos
+20. immediate sese sequer w ktorey iuz osiadtosci iest citra
+vel ultra No 250. pozwalac raczy, a post expirationem Annonum
+20. Telonea Foralia, Pontalia, aggeralia in omnibus similiter
+solvent, quemadmodum alia Civitates et Oppida in Capnea
+tu Barensi existen solvere consveverunt, Jnsuperexcubias
+Civiles nocturnas perpetuis temporibus ex pedire ac ingruente
+aliqua necessitate Reipublica omnes et Singuli Oppidani una
+cum Capitaneo Barensi protempore existen bene armisin
+structi, Castris adesse, et incursionibus hostium Reqni et
+Reipublica propugnaculo esse tenebuntur etc: Datum ut
+Supra. Na to Miasteczka y Woytostwo wnim będące pro
+dukował przed Nami Urodzon y Pan Stanistew Trzebucho
+wSki Prawo dczywotnie, Za Przywileiem Krola Imci, wSto.
+rym dotozono mutego Jz non prius bona et Advocatia
+prafata de manibus Successorum ipsius redimentur, donec
+Summa ex Taxatione Commissariorum proa dificio
+cjusdem Advocatia expensa fuerit restituta, de data
+Varsavia in Comitys Regni K. 22. Marty Anno 1615.
+Przy odprawowannu Lustracyi Dąmbrowice, opowiedział
+się przed Nami z Prawem swoim Kreori Mytsko Were.
+szczatynski suo et aliorum Karedum Villa W
+owce nomine, ze in illorum fundo hareditario Villa pra
+fata Wołodyowce, to Miasto Dąmbrowica iest sundowa
+ne, oco in foro fori partem czyni
+Joltuszkow Miasteczko
+Mieszczanie Miasteczka tego produkowali przed Nami.
+Przywiley S.p. Krola Zygmunta pierwszego, de data Cracovia
+in Vigilia Sancta Catharina Virginis, Anno 1545. Kctory
+
+=== 1_4_0_7_74_0356.txt ===
+338
+potym Sp. Krol Stefan de data Varsavia in Comitijs Regni ze
+3a Martij Anno 1581. Takze Krol Jme dzisieyszy Pan Nosz
+Mitosciwy de data Varsavia in Comitijs Regni t 15. Julij
+Anno 1601. confirmowali Miasteczku temnu, na Prawo Mag=
+deburskie wedtug Zwyczaiu in szych Miastn dane.
+Woytostwo Barskie
+D
+Tego Woytostwa Possessorem J W. Jm Pan Stanistaw Zotkiewski
+Wojewoda Kijowski, Starosta Barski za Prawem swym do
+Ktorego nalezy, Wies Komorowce. A przytym opowiedanosie
+Imieniem Szlachetney Pani Anny Kotomnicki Nieboszczyka
+Fłoryana Kotomnickiego Woyta Barskiego Corki, iz na tym
+Woytostwie na Summę tatą, iaka będzie ex Taxatione Com
+missariorum naznaczona, oco ma Sprawę przed Krolem
+Smcią ex Actoratu Jm Pana Wojewody ex appellatione albo
+Remissione P.P. Kommissarzow.
+WoytoStwo Joltuszkowskie
+Tego Woytostwa Possessorem JmPan Mikołay Takimowski
+na Ktore opowiedział się miec Summe, na to Prawa swego na
+tenczas nie ukazał, dla tego ze Przywileie wszytkie na to
+Słuzące zostawił u Dworu Krola Imci do Sprawy Ktorą ma
+z Jm Panem Starostą Barskim Actorem Commissyi zstę po
+wania z tego Starostwa per Appellationem albo remissionem
+Conmissariorum do Xrola Prci
+Woytostwo Derazinskie
+Woytostwa tego Possessorem Pan Marcin albo Maurycy Wre=
+czki na ktore ukazał Prawo dozywotnie y Przywiley tak na
+Woytostwo iako yna Summę taka iaca ex taxatione Com
+missariorum naznaczone będzie od Krola Imzci dzisieyszega
+w ktorym Przywileiu Libertates Jego te Specifice połozono
+Habebit auiem Possessor præterea ipse et posteri sui Advocati
+Agros, Pratapascua et Piscina Lucum, ita uti Capnei moderno
+in circuitu fuerit ei designatum.
+Item in Oppido aream pro adificanda domo, tum adjunctis
+fundis, qui a Capneo moderno illi tradetur, Braxatorium
+quoq liberam etiam absą pensione mensuram in Molendinis
+ejusdem Oppidi molendini facultate, tum et multarum
+quarum uis nomine, tertium quemuis grossum et Sareptam
+cum additamento ubi ipse delegerit, et Capitaneus assensus
+
+=== 1_4_0_7_74_0357.txt ===
+35
+65.
+fuerit. Liberumquoq ipsi orit uinum adustum cremare, ratione
+cuius Advocatia Capneum in quamuis expeditionem ipsa
+Eques cum Comite itidem Equite bene instructus et armatus
+comitari tenebitur ete: Datum Varsavia in Conventione Gniak
+4. Aprilis Anno 1598. Aprzy tym pokazali tez Przywiley
+Mieszczanis Derazinsy na Prawo Magdeburskie od Krola
+Jmci Sobie nadany, de data Varsavia W. 9. Aprilis Anno 1614
+Woytostwo Ceremiskie
+Woytem Miasta tego Urodzony Pan Jan Ozygatka zKata=
+rzyną Zawęczką na Ktore Woytostwo pokcazali Prawo dozywo
+tnie od Krola Imci dzisieyszego, ca a dieta conditione non
+prius post obitum eonundem Konjugum, dispositio eusdem
+Advocatia ad dispositionem Nostram perveniet, donec Sum
+ma ex taxa Commissariorum legitime perueniens cjusdem
+Successoribus Anno Domini Od3. Ktoragosą in usu et posses
+sibne
+Woytostwo Miedzirowskie
+P.
+Pan Jan Zezwilkowski z Małzonkąswoią Fedorą ukazali
+Prawo dozywotnie od Krola Imci Summa zapisana taka
+iaka ex taxatione Commissariorum wniesłonabędzie cum
+Conditione iednak wyprawienia iednego Konnego z Star
+Stą Barskim.
+.
+Stawy Starostwa Barskiego wedtug
+opisania Zustracyi Anni 1569.
+K
+Staw przed Miastem na Rzece Rowie, Ktorego niądy nie przes
+dawano, ani spuszaczano, iedno ga tylko Starostowie cuswey
+potrzebie uzywali, a Ju temuz tez tak z relacyi Pana Admi
+nistratora, iakotez z Inkwizycyi Naszeycomperimus, iz
+go te trzy Miasta Packie Ruskie, Ceremiskie wolno uzywa=
+ią, za towieniem ryb włokiem y Szakiem ktore przed Na
+mi pokazowale, Trafia się tez to zimie zebywa z niego
+pulbeczek dwa a naywięcey trzy ryby duckowey.
+Stawy dwa przy Kotussowce Miasteczku ieden zowi
+Truchanowski Xtory w Czwartym vokuczynizspiestem
+1330 wyrachawawszy trzeciįczęsc Facit R11O.
+Drugi Staw zowią Tchorzewski Ktory z spustem in to Zto
+czyni 150. wyrachowawszy trzeciączez̨c Facit  50.
+
+=== 1_4_0_7_74_0358.txt ===
+Staw w Nowosieleach na rzece Wołku czyni zspustem in
+Anno tto  74. wyrachowawszy trzecįczese narok Facit
+21 20.
+Stawy dwa wderazni ze trzech uczynione na Rzece
+Wotku ezynią z Spustem 450. wyrachowawszy trzew
+częsc na rok czynią  150.
+Staw Sobodecti narzece Rowczu z spustemczyni na
+Rok in Anno tto 80 wyrachowawszy na roktrzecu
+Częsc czyni na Rok
+26.„ 20.
+Staw w Manikowcach na rzece Rowie czyni in Anno
+tto.  200 wyrachowawszy trzeciączęsc uczyni na Rok
+66.„ 20.
+Opisanie Prowentow Woytostwa podtug Lu=
+Htracyi Anni A69 Barskiego
+Tego Woytostwa iest Possessor Piotr Kotomnicki y defero
+wał przed Nami Pan Administrator iz do niego trzyma
+Wies Komorowce, Sctora iest w Inwentarzu Matyasza
+Makolina y nalezata do Zamzu za Starosty Starzechow
+skiego, w tey Wiose iest na ten czas Ludzi ciągłych y Swo=
+bodnych 16. Ktorzy ieszcze zadnych Podatkow nie daia
+ratione Libertatis chyba robiądwa dni wtydzien.
+Dziesięcinę pszczelną Storykolwiek tylko ma pszezoty
+tedy daią w trzecim roku
+Dziesięcinc z Wieprzow takze wtrzecim roku
+Powołowrzezyinę tez wtrzecim roka
+Podymnega y Puskarczyzney po groszy 4.
+Mtynect tez tam iest z ktorego idą do Zamkudwie
+Mierze, a on trzecią bierze.
+Stawtez iest na Ktorym ten Młynik uczynizSpustem
+w Czwartym Roku 160.
+Są tez zeszcze y trzy Stawkci niewidkiea czwarty sy=
+samsobie
+pią. Folwarczek teztamoy swoy, ktory wym pługiem
+odrabia, urodzi się Zboza wszelakiego Xop Sto
+Juxta vero Lutratienem Anni 1636 expeditam
+Starostwo toz Barskie za Possessyi JW. Jm Pana Sta
+nistawa Koniecpolskiego niegdy Wdy Sandomirskiego
+
+=== 1_4_0_7_74_0359.txt ===
+341.
+66.
+Hetmana W. Polnego Koron: otaxowane było W Prowent Skarbowy
+na
+.7083.„ h.„ 5.
+Teraz po spustoszeniu iako nie mal wszytkiey Rusi takosobli
+wie Wdztwa Podolskiego y tamtey Ziemie pogotowiu y Staro.
+stwo Barskie spustoszec musiato, bogo zaden Nieprzyiaciel
+Kozak, Tatarzyn y Zotnierz Koronny przechodzący nie
+minie y minąenie moze. Więc y Opryszki albo Lewense kto
+rzy w tych Fraiach grassiią ustawicznie rozboiami się bawią
+do handlow Kupiectw y gospodarstwa wielkie przeszkody-
+czynią. Oczym pilnąsmy z Dozorcow y Mieszezan Barskich
+uczynili Inkwizycyą Zaczym poniewaz takowe w Gospodar
+skim porządku impedimenta, przezco y Xarczmy y Arendy
+tak iako przedtym fruktyfikowac nie moga tedy do zmniey
+szenia przeszłych Lat uczynioney taxy Starostwa tego
+Barskiego przystą pie Nam przyszło, a zatymy Zwarty po
+rachowawszy tedy Arendę z Miasta Baru Młynow y Stawow
+Cżynszow y Folwarkow, ktorena ten czas mogły y na potym
+mogą bydz deductis expensis Szacuiemy y wynosiemy ta
+na K3500.
+Postanowiaiąc aby ad feliciora tempora Jm Pan Starosta
+teraznieyszy y na potym będący od tey Summyna kazdy
+Rok do Rawyna Swiątki płacit y wnosił
+Xwarty Starey
+1 700.
+Kwarty Nowey . 700.
+Zwarty Oboiey 40O.
+Z takową iednak Fondycyą iz gdy będą pacata Reipublicą
+tempora, y to Starostwo przyidzie do swoiey perfeceyi y osa
+dzonebędzie ze Prowenta takowez iako dawnych Lat wy
+bierane z niego będą a Lustracya tak prędiko przyszła nie
+nastąpi, tedy od taxy przeszłych Lustracyi to iest Anni
+M 636. Za Skarbową intimacyą consignatią będzie powinc
+Jm Pan Possessor na tenczas z Starostwa Barskiego Kwartę
+na Swiątki płacic do Skarby do Rawy.
+Notandum iz to Starostwo Barskie nie lezy za niedobrym
+/:lasy tak nazywaią: ale wbok Niedoboru od Polesia y od
+Wothynia strong̨iest przyległe.
+Dzierza
+
+=== 1_4_0_7_74_0367.txt ===
+349
+Regestr Dobr J E=Kr Mci Wgjewodztwa Podo=
+skiego Lustrowanych in Anno 166S.
+Starostwo Kamienieckie y Latyczowskie - -  Folio. 1.
+Wies Dtuzek do Starostwa Kamienieckiego. . - - - „ 2.
+Wies Hrynczuk      codem
+Wies Paskowica.
+Dzierzawa Smotrycz
+Wies Rudka.
+Trychowce
+c
+3.
+-  4
+„ Cedem
+—„
+Olexynce - - - - - - - .  . . - - - „ cadem
+Stryczkow
+Miasto Kamieniec Podolski -  - - - - - - - nes dem
+Miasto Latyczowy Woytostwo-
+Miasteczko Smotrycz.
+Woy tostwo Smotryczu
+Wsi Teremce, Teremowce Kotodziejowka
+Wies Zezulince .
+Crewkowce alias Ciołkowoce.
+- 7.
+h2
+. =  M.3.
+Subocz, Koteczkowce alias Kubetkowce.J
+Balina cum nova Osada Z Miasteczkiem
+Nowosiołka
+Jezierzany
+17
+}:18.
+-    49:
+.  eddem
+- „ 20.
+Dzier Wsi Zwiancze als Zwinogrod.   eodem
+Wies Szyjince
+-   - „ 22.
+Wsi Mukarow, Jarowa Stoboda Prysowca. .   eodem
+Wies Tataryszczaals Mukarow - - - - - - .„ Z 4
+Miciowceals Horodyszcze.        eodem
+Krotoborodynce - - - - - - – - - - - - - „ codem
+Losiaczyn Dawidkowce   25.
+Starostwo Czerwonogrodzkie - - - - - -  - „ eodem
+Wies Nagorzany  . - -  - - - .    27.
+Uscie; Iwanie         -     -  codem
+Zezewa  . - -  - - -  - - - - „ eodem
+
+=== 1_4_0_7_74_0368.txt ===
+Starostwo Chmielnickie Folio 28.
+Dzierzawa Litynia
+Wies Woniaczyn -
+Wies Nowosieke
+Pułtowce
+„
+9
+30
+eslem
+.  -  - „ Wodem
+Ilikowce, Czortki Stoboda Bruslinowo Stoboda. -  31.
+Wies Poktąki -   - - - - -  - - -  -  32.
+Kniehinin y Runkuszow-
+Hreczana .o.
+Xudynka Xierdanowka.
+Kryniczanyals Kryniczyska. . .
+33.
+eodem
+4.
+„ eodem
+Niszkowice als Szarki  .        „ 35.
+Olchowiec
+eodem
+Hołoszkow Stary y Hotoszkow nowy, Kopytynie: 36.
+Wies Xiptynce
+Wies Rozny
+-„ codem
+-  -  eddem
+Czaple Jurczanki als Lodzierynce y Jwonice - -  37.
+Dzierzawa Wsi Czaplow        eodem
+Wies Piątniczany
+Starostwo Skalskie=
+Wsi Zabince, Twankow, Kolodrobka
+- - „ esdem
+38.
+Sinkow, Jarostawka Kozmin als Pustowoyty  39.
+Hotutki, Stodulce
+Duninki als Pustowody
+Buchny integra.
+Czeresniowka als Czereszy
+Bieta
+.„Codem
+- .  „ 4O.
+He
+-  - - - „ eodem
+Trzy Częsci WSi Bakoty Bieta y Durniaki et
+Medietas Wsi Szelechowa
+42.
+Ciukowa, Dąmbrowa Karaczowie    43.
+Matyikow . - - - - - – - - - - - „ 4t.
+Kudyowce Miasto Wierbka cum Villa Wierbka. eodem
+Wies Zimnowoyce.
+45.
+Gorczycany - .  -   -  - -   -  eodem
+Wies Bohawica Huszyca
+- - . „ H6.
+
+=== 1_4_0_7_74_0369.txt ===
+Berezanka ats Brzezanki.
+357.
+Folio47.
+Kusztyr, Zezulince . - -  - - - - -  - „ 48.
+Xalince alias Bielectie  .      eodem
+Bachtyn, Bachtynek Woronce Petrymanow
+vułgo Woydanowka
+-
+„- eodem
+Dombrowica Nowy Barek et Wierzchowka -  codem
+Porubince alias Witance Kierdanowce.
+49.
+Radziepowce, Chrepteioz y Dziurdziowka. . - - eodem
+Piesiecz Kucza Kuczka Stoboda y Waszkowce.  - 50.
+Sustowce Kopy tynce . - - . .  -       . „ eodem
+Olexina Słoboda Buczniowce als Martyn=: 5K.
+Xowce et Mordynia
+Miasto Salnica
+- - - - - - -„52.
+Wies Markowce  - - - - - - - - -  - „ eodem
+Koziarowce
+We alias Niemierzynce
+Miasteczko Ułanowce zewsiami
+- - -. 53.
+Utanowce Laianowce Hłuboczek Zylince
+y Cygany
+Miasteczko albo Wsi Wierzchowiec Nowy
+-  . - — „ eodem
+als Stoboda, Wierzchowiec Stary seu Sta-
+ryki, Borniaki y Zytniki .  - - - - - - - „ 54.
+Wies Olenischow
+eodem
+Wsi Nowosiotka y Krasnosiotka - . . - -  eodem
+Wies Sapohow Woytowce alias Brynczewo). - -  55.
+Woytostwo Miezirowskie z Częscią
+Wies Malinince . . -
+-
+-  56.
+Janczynce y Xubaczowiec.  - -  -  codem
+Połowica albo częsc w Hatezyncach. – – - - –eodem
+Miasteczko Nowygrod alskopaygrod ze
+Wsiami Onuszkowce Szapinkow Kury
+towce wczęsciach Hałezynie.
+. -„ 57.
+Czwarta częsc we Wsi Baxocie.      .eodem
+Wies Jaromirka y Szyszkowce.
+- .„ codem
+
+=== 1_4_0_7_74_0370.txt ===
+52
+Dzierzawa Płoskirow . . - - - - - – Folio. 58.
+Wies Dumanow y Pisiec - . - - -   - 59.
+Xaraczynce Rymowe -  - - - - -    - „ eodem
+Pokutynce
+Przewrocie Prosiątkow
+Starostwo Barskie
+.
+60
+eodem
+Wies Dombrowica Miasteczko Joltuszkow.  — „ 64.
+Woytostwo Barskie, Jottuszkowskie Dera=
+zinskie, Ceremiskie Miedzyroskie.
+u
+65.
+Dzierzawa Wisniowiec, Dzierzawa Ułanow. 66.
+Wies Taraski, Rypczynce Woronicze
+Stoboda
+Wies Nestorowce
+- - . - -„ 67.
+—- „
+69.

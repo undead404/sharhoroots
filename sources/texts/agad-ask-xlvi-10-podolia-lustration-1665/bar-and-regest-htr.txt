@@ -1,0 +1,648 @@
+Неперевірене машинне розпізнавання. Nysh 0.53.1, ppocr, skryba_pp_v3.safetensors.
+AGAD, ASK XLVI, 10 (1/7/0/9/10), люстрація 1665 року.
+У блоці кожного кадру збережено вихідний текст; заголовки з іменами файлів додано для навігації.
+
+=== 1_7_0_9_10_0093.txt ===
+Wies Prosiątkow.
+Dossesorem tey Wsi ieot Wielmozny Leincsc Pan Karol Luzecki Podkomowzy Drokicki Sta
+nota Szmelriynski spolnie z Segen Pania Katarzynu Humik̨ų Małzonky snoia za Prynilci em
+krola Feenci, krorego na ten czzas pred, nami nie producowano
+Ta Wies iuxta Lustracionem An 1636 otaxowana była nS Prouene Skarhony na
+tISz
+Teraz ca Wies iało wszustkie Dobra w Woiewodztnie Podolskim przez ustaniezne Woy
+prechodqy Niesunigiacielskie Pewenscw y O pryszkoro o oblinie całe sscstoszona
+z desolowana iest, tak dalece ze Zadneo aniey niemasz Poddanego, y sorgtku zadnego
+niebiory z tey Wsi Schmm PP Dzierzaweg, iako co ex inquisitunibus szer Subdicos ex
+bonis dediectis regalibus ee hereditarqs, vocatos piatuit. Azatym pnysiło nam undl
+nie od płacenia przeszłey Quarty Ichenosciow Panow Pzierzawcow, a tylko na
+naceyc, aby płacili Hlo skarba Replł̄ey na swįskei do Ranq co rok.
+Quarq starey
+Duart nore
+Quana Obniey L  2
+z Takou iednak Dedaratiu gdqus te Dobra prysdusad feliciora temsora q madzone będu, y z
+sadz onych bydus porg̨cki brac PP. Dzierzaocy, a Luotratga pragsiła tak precko wie nastą
+Pi, aby od darneu Taxy połaoa daronich Quitor Quartę Dusila unoscł doSkarou
+Repiłiey co rok na Snigtku do Lany, kody̨ tey Wsi Dzierzawca
+Starost wu
+92
+I
+F
+D P We
+NYI
+Dosessorem Starostrwa tego iest Jasnie Wielmozna Leenosc Pa Stanuslar, z Pooka
+na Dodhaycach Pocka Wiewo da Xakonoki Heeman Wiellei Koronny, Polinslec
+Grodecki, Moscicki, Medycki Robezycki Radonski Stanota za Drynilciem Krła
+Seinca Ses Net PatzienieRzet Suris Aduitaliti po Ianie Wyhonskim
+niedy
+Woierodzie kionskeim, iako porduellionis reo de data varsacia diex Mensis
+January, Anno Domini, en, Dc, IXV. meldscinie otrymanym, Do kcorego to
+Stanstwa podług resz Przynileiu Krola seinci znyoz Ssiecificowanego, nałezy Miasto
+Par, zeniasteczkami Deraznia, Mezgrowem, Jołuszkowem, y ze Wsiami Doraz na
+Kaliniska, takze ze wsiami zemeryskiemi, Hołozince, Wolkonince, Popowze, Perrawa
+Michałowoze, Bucz nie, Mrozowce, y ze Wszystkiemi Wsiami zdawna dockiastu Panz
+należ̨ cemi
+Opisanie Staroswwa tego Barskicgo. Pr
+uentow y Docho dow. ZLustratieycA
+ni 1616 co Słowo w Słowo wsobie
+brZm
+Staro
+
+=== 1_7_0_9_10_0094.txt ===
+A
+R
+STW
+SNIE
+Tego Starostrwa Possessorem Sasnie Wielmoz ny Secinosc Pan Stanistan Zolkeie
+wski Woieroda Luonski lac temu trz praychodza ktorego oddawania Starosirwa
+Seenca, Snuentarzo iestskarbowy, z Skarbu do tey Lustratieg ust podamy, rz̨ky wrodzone
+Pana Scunisława Piekarsciego Podstarsciego Barkiegs, Keory Imieniem Seinco od slug
+skarboych Starostno to odbieral, podfisany y zapiecz̨towana, nie mogkzsij e Woyem
+Wachamanoro, Urzędnikow y Pisarzow Trouentowpch, przed nami Postanionych, nas
+to, iako ro Snuentarzu Pudano, nięcey Pozytkero naym Stawstnie nymaczac, gonsze
+za spastosżcniem przez Jatary enizirowa, Miasteezcą, y Mankoniec Wsi, Dyma nie
+mala porythow przez one slugi Skarboroe poło zonęo pokazuie sį, kcoremu cmiaste
+czku q̨ ze Nsiu Słoboda do lat szterech dana zas teraz ponszystkichnsiack do
+Starosowa, nielkie szkody Łozacy do Woloch w Kupach Wiekkich freychodz̨cy, y Mo
+Zersowa prawu Poganskie pocezynili, z rąd takcze Uyma, y Trodzaie n Filwar
+wi Bawkcim na Summe Łi240  15. połozone y, kcore ou ntych Kraiach,
+zr łascza na tym niescie y Pranstnie Okrainskim, ydzie Stardsta łazdy, a tym
+nipcey Jechoso Pan Steeman Wielki nicle Pudzi dła bespieczenstwa y snadniegsze
+wstłazenia Iekenco y Roepite, y zadzierzeniącniegsca wego y Obrony tch.
+kmi
+tych Kracon, wedle przemozenia chomac, y sam osobu swa, przemipszkinąc, czę sto
+znyykt, ten sie nie kładzie w Barkim Folwarkų gdysz tesz uest taki, iz nad nachowa
+nie noz psckiego, nie tylko nie  zdzienie ale zinszepo dozięgą potrzcka et n Folnarku
+Doraz inskim, kocrego takze szacunek pobozono. Kloych 111810 aby wak oczynie mia
+Rod obiensrwa nie macto, y owszem dosic przęstoynie kładgc on na zkorych 700,
+połozilisiny, Ponolonoczgzna kamu w Prizeum roku cisz Pisarze Skakni kladli, ra iz
+nie iest foninna tyglko wroku srwareym, y cak ig brac maiu. Wijc y Sstamy w Tnecim nok
+cis̨ Połozili, kcore sie az qdy z usub ne trzy lata przestoiu, na czwarcy nkessisczaiu,
+„dofiero wezwartym roku złonione zastanwwig. defalcowanszy to co orronee na trzy la
+ta wedłe ich Taxy dividowane, iz sip ma na cztery rołasnie extendowac, tedue te
+raz z naydaiemp tak Inuentara ich doskarbu Loronnego podanego, iakoter
+z Inquisicieu irzędnikow Wachamanow q Poddany̨ch Stawstwa tego, przez Nas
+vezynioneq iz Stanstno co excludowanoz̨, urdzace ktore oni kłabli, y iko sip n
+zey mianowało uozyni na Zok złoech OSQS. Angcrgcinszy na budynek z
+1000 kcorc na kazły nok Secnosc Ianstarista przy udowąc podłuą Tnuentawza pon
+nien, iakosz y teraz zastalismp nielkus promade Kamienia z gory howanego, do
+enurowania y in szych cnatoryi do Vudowa Słułdzg̨cqch takože na Podstarosciegi
+zzędniki i na Straz y na ssiegi złdtey̨ch i500. Restant zlstych 60 9S
+odktoach prǫchaz Zara nosic do Starku Petea corok na nigrki
+1219.
+Dela:
+93
+
+=== 1_7_0_9_10_0095.txt ===
+x
+Delatie Starostwa to
+MiAsTO BAR
+Miesczanic Miasta tego przy odpranowaniu Pustraciey producowali przed nami
+Przenilcicu kilka na nolnosci sne sobie od sniyteg Tamipci Krokim preszlych nadane, Pie
+rorzy od Krola snietey Pamįci Zygmantu Piernozego Krolorde Leci Striytey Jamig e
+Bonie stazgcy, gazie Kroł Peenose słanneg Jamiqci Zyqmment Purnozy po wqhupnie
+eniegse tych, na ktoryck toraz Bar iefe sundowan Zrgk Odrowgzowikich, daie son
+Tens na budowarie Zamku Bankiego y osadzenie cniasta na nowoym honzeniu Krolowey
+Segcnum snipteg Tamici Boniy de data racouia Feria Tertia post Festum Andrea
+A puoctoli Anno i 53O. Drugi od tegoż Krolasecnci takze na Osadę Miasta Barw,
+nozelakiego narodu Ludziom, Romana et Ruthenonum fidei Sudeis, etc Timensis, słu
+Zacy gazie tesz niasta temu Prano Maydekurskie, Waoyca Sarmarki Targi, y penne
+Cnyta, iako prac od czego enialy̨ takze nolmoc na on czas dolat Pernycnh na nacza
+Ho Stanocie na on czas Barskiema Alherto Scarzechonski Succamerano Leopoliensi
+lapneo Drobicensi do nykonania zlecie raczyl de Data Cracovia in sonieneu generali
+ena quinta Cinerum, Anno 1540 Nad to pokazali ssccialnye Przynileg gdzie Pe
+skie Reliiey Pudzi Krol fenusc Sniętey Pamįei August. od Panscryn nszeta
+Sich nołnemiczipni, de daca vilna Feria sexta post Puciam Ano Dni ISS2.
+Stem
+Stem u kazali od tegoz Krołasecna sW: Pamięc Augusta Przynileg na Osadzenie Wsi
+enołochonow, y na nykopanie Stenu ha pozytku Mieyskiemu, crego Oboyga do tych czassu
+in vsu  posfessione de data varsavia penultima DecembrsAnno Domini 1571
+Item pokazali od tegoź Krolaseinci sno: Pamigci Augasta Pryniley, Kcorym ich od
+Myt, nozelakich, czoforego y sosow, y Pobonw Prsutwis temkoribus nrzypt kich
+cuiuscunu sint fidci wolnemi czyni Ratio ne ciius dizeną kamip nia, ycoby kolniek
+do Obrony zumku Barkiego nalezat nocię, pomagac, cuninni de daca Publini iu
+sonaentione Regni die S suly Anno 1S66. stem od tegoz Krola sP. Augusta
+Pokazali Przyni leq, gazie im Wanzenia Prio, W Browarach, Winnicach, y słodonniach
+snych nola snych kurzenia gonałek, persucuis temponibus takze miodon seycenia, y sren
+korania tego nszyotkiego pozwała, takze odkrzyn nszelakick, inesiby iakie od sta
+chieq mieli, bronic Stawscie Barkiemu nakazwie Do tego abq ich na Zadiu inszu expe
+ditius nylko pcrzeciwko Nieforzyiącieloni nie nyciagano, agdzieby krory zroskazania nchiast
+z Staroscus pnccinsko Nieponzqiacieloni nie stanil się tredq nie inacię ma bydz karany, od sta
+rosto, glko Nipzieniem takim gdzie Vcecini Pudzie a nie z łoregnce pokutuių, cak
+ałaogo sokiby si Starosta z pepediciey tep dla kconysy in by nązienia zacriqmany
+nie nrocieh, anyszedszy z Wipzienia sustodi sarceris nee cuisiam alteri quidquam
+L
+dare aut sołvere ten ebitur a sarcere. Takze Preznikor cnieyokich ab na Zam kow
+robotą przez zasolatu slasznmen̨ nie nyiciągano, gdp wigl̨dem Dodatkoro, kcore
+quoannis do Zamku oddai. ego nie sninni.
+Takzc.
+94
+
+=== 1_7_0_9_10_0096.txt ===
+Takéc Dziesiciźn zadrych ani Tonsłonscky aby nie dawali, nyiganszą eniasto Russie, q teremi
+skie, ktorzu Dan miodonu oddaiu, czego eniasco Lackie wedlig Preynileiu nieponinno de Pata
+in Conuentione Regni Feria quintá Cost Festum Sancti Andrea Aostoli proximactnno 15S
+Item pokatzali przed nam i od snięteq Tamįci Lnła Jeinci Stefaria, de Pora in somuentio ne
+Toruny die 21 Nouembsis Inno 1SIO incorporati y żiednoczenie cniast tydi wyptkich
+trzech Lackiego, Rusciego,  zeremiskiepo, cregowzystłuego cbatie tak od sniete
+famigci Krołafeica stefana, rako q od Kriląseinca dzisieszego przed nami proucorwali, kaorc Trania m
+sckie takiniastu Lackiemu, iako y zeremiskiemum y Zydom vorono słuzua gdys z Praro inszych nie
+mai, a rwnych ny Dodatkach widnosci Zazywica znimi.
+Rzeznicy Barscy
+Prez nicu eniasta tego prołucowali przed nami Prand swodie, ktore maiu na budowanie Jatek rofnoc
+o feca Dana Woewody Lionskiego Stansty na ten ozas Barkiego nadane, y. od Raycono po
+onslonc, apo typm od drtła Jeinco conformowane kcorepo Arzykało w iest kilka
+1.
+Aby̨eniegsa oło Pateh n Lackim miescie naznaczon y a z hdomane, gdze indzieg z
+y insz̨pch nie było.
+11.
+Ctby Zydonie enegsa nie przedarali w Rynka, tylko uszkołu zyłonakeiey, do tego aby ich była
+penna Lidzba, mianonicie l  et korre sip ehipso nie Zdarzy, aby nie
+ko Snierciam
+anie szrukami sczedanili pod ninu grzynien Trydziesci, toties quotiesby sip tego Zydzi wa
+Zyli o co forum pnzed Pawem Statosta, nzględem czego porini bydu Zydzi oddanuc na ka
+Bdy rok do secdu Kamien Low
+111
+II1
+Cb im nolno Saca snwie ieden druigiemu frzcdawac.
+XV
+Aby Ruskicy Keligiejshmistzęm Daden nie by
+D
+Cthų lazcornych Jatek, tak W Lackcim ako yn uskim eniescie zadneg niehylo pod Win
+nyey mi enowany,
+ve
+eniysa zadne wy nie były sredawane na nieznyklych miepscach. Takze aby a Pepeditg
+wiennydh libeni zostarwali, nzględem czrego Bram by cnunitiu mieyskich gdzie im nałezae stra
+si omuende
+bronic poninni, inszoe nolnosci nrzgnikeiu nizey mianowane szerzeg. Nosw
+1 Patum varsawiae die 10 cnensis Juny Anno Domini 161S.
+Tych mianowany̨ch n Przynilewi Artpkałdro, uniektoych iescze si im nie dosyc stali
+to iest nieeokazano ani nymierzano miegse, nu Sactai, etore porozumianszy sip u
+Jecnił Pana Stanscin z cNiesczkiem ułcazy̨ y winszych takce, woccomby sie im iescze mie
+dosyc stalo ficer maia, arz Prarou ich nadanemu dosic siy stało y mnego aby zaraywali
+Set
+Dambrowica Miasto.
+I preytym eniesczanie eniasta tegoz producowali nam Pregniley Kroła Seenci
+dzidzieyszego de data uursaniae in Comitys Regni XXI Marzy cto en, De, XV. Wleto
+rym im KrdlJeinosc nadawac raczy, Trano Naydeburstcie, nyimuįc ich zJuri
+dictiey Orzędnikow wszelakich ziemskich, a przyqm im nolnosci ad annos 20
+zm mediate se se sequen, no ktory iuz oiadło sci iest citra vel ultra. No 2SO
+po
+95
+
+=== 1_7_0_9_10_0097.txt ===
+pozwalac ractay a posc pfiracionem e Innorum 20 Telonca, Foralia, Porcalia, aggeralia, in obus
+similier solueno, qnemakmo dum alia siuiate, et Ofada in Caicatu Barensi exisaen soluer
+consueverunt Insuper exiubias ciuikes nocturnas, perfcuis temporisus exedire, ac inqniente als
+qua necessitate, Reipublice omnes ct singuli ofridani una curssapnco Baronsi pro tempore x
+sten pene amnus instructi, sascrio adese et ineursionibus hustium Reo ec Reipib prosugnac
+esse, teneduncur, ic Pacum ut supra Nato eNiasteczko q Wogrsmo wnim bęl̨ce prode
+cwad sned nami irodz onp Ran sStanisłar Trebuchonskei Prano dozynotnie za Prao
+niteiem Krola seenc, ro kczrym di łoroono mutego, z non prus pona et ce tauocatia frasąta
+de manibus sucreporum i sius redimentur, doncc Samma ex Taxad ne Smissariorum pro
+aedificio eiusdem tduocatią exsensa fuerit restituta, de data Varsaniae infomitis
+Regni die 22 Martu Anno 1IS. Pry odpranowaaM Luotratie Pombronice opo
+niedziab sie pred nami Prawem sooim Hrecri enytko Wercsczatynski sao etalionu
+Hceredum vilke Nołodoroce nomine ze instorum fundo Hercditario ville praefacce
+Wołodgowce, to niasto Dombronica iest fundǫrsane, oco, in foro fori partem cząni
+D
+Iolwuszkow MiasteczK
+Cnięsczanie eniasteczka tego produicowali przed nami Przgniley, s: pamipci Knła Ly
+gmunta siernsäego de data tracow in vigilia San Cacheriną Virqinis Anno
+1575, koru potym snięteque Pamisci Krot Stefan de datu varsawią in somitys Pe
+gni die o Marty Anno 1501y Takcze Knl Scenose deisiegszy Pan nacz mbcwm
+de data varfavia in somitys Regn die 15 Suly ctnuc or confirmowali enia
+steczcu temu, na Prann Naytebunkie wectuu z wyczaiu inszych Miast nadane.
+Woycost
+Woycostwo Darskie
+Tego Wozoswa Popefsorem Jacnie Wielmozny Jecnon Pan Stanisłaro Zokieno
+Woierwoda Kiionski Stawsta Barski za Trardem sroemo do kcorego nakzy, Wies
+Komdrowce. A przgtym opowiedano sic imįniem slachetney Panie Pnrny Rołomnickieg Nu
+buzczka Foriana Kolsmnickiego Wogca Parkiego Corki, iź natym Wozcostnie ma Sum
+me taku, iaku będzie ex Taxadne Somissariorum nazmaczona oco ma Spwawz sored Lrolem Ie
+enciu exc teratu Secimui Pana Worerois ex cAtpuclacone albo remisione DBP Fomisarzon
+Woytostwo Ioltuzkowskie.
+Tego Wryo a Pafsefsorem Peico Pan em kcslay Ta kumons ki na are onieoział
+sie miec Summ̨, na to Trawa swego na ten exas nieukazab, dla tego Ze Przynileie noze
+stkie naco słuzgce zostawih u Dnoru drdła Iecni dosprawy koory ma z seen Panem Sta
+wosą Barsciem e tccorem Comissieu z steporwaniagtego Starostwa per Asfzellad nem
+alko remissionem simissanorum do Krola Jeened
+Woytoskwo Derazin
+Vogwswa tego Possessorem Pan Marcin aloo Maaryey Wreezki na wore
+a Prano dozynotnie y Przynikeq tak na Woytostno iako y na Samms
+takeu iala ec Taxadne Comissandnum na naczona rodzie od Knła Jecnco dzisiey
+sze, nkcorym Pryni leiu Xbertates iego respiafice połozono
+Habebit
+96
+
+=== 1_7_0_9_10_0098.txt ===
+Habebit autam Possesor preterea ipse et Pospri sui Aduocacia Agro, Prata Pascua et Pifeina
+Locum ic uri Casinec moderno in circuitu fuerie ei desiqnacum
+Item in eppido aream pro. ad ficanda domo, tum adiuncis fundis quą i sapinec moderno
+illi tradetur, Braxatorium quoq Liberam etiam absų pensione mensuram, in molendinis
+ewisdem Opfpidi Molendini facultate, tum et Mulctarum quarumuis nomine, tercium quem
+uis unssum et sarepitam cum addimento ubi ipse delegenit et sapneus assensas fuerit
+Liberumquoq ipti erit vinum adustum cremare, radone cuius Aduscatiae Capneum
+in quam uis frpeditionem ipse fques cum somite itidem fquite peni isstructus et armati
+comitari tencbitur, uc Datum Varsazią in sonuentizone gnłc  Apnlisc tno 15 9 8
+A przytym pokazali tesz Przynileg eNiesezanie Perazinsey na Prawo May debur
+Tkie oh Kmiła Jeenci sobie nadany de data varsau die q Aprilis Anno 1614.
+Woytostwo Ceremilkie
+Soytem Niasta tego in dzong Pan Jan Ozy galka z Kacarzyna Kar̨czkeu na
+ktorce Wog tostno piod kazali Prano doz ynotnie od Kroła eenci dzi sieys zego ea a die
+cta sonditione non prius puost Obitum corundem soniugum dispositio, eiusdem etduoca
+tice ad diopositionem nram perveniet, donec Summa ex Fuxa somissario num Lecime
+penieni ens eiusdem Sucesonus Anno Dni 1613 Ktaregosq in usu et pofsesema
+Woytostwo Miedzirowskie.
+Jan Ian Zcznilkonzkeiz̨natzunku snoiu Fedora, okazali Prano dozynotnie od
+Kridła Jeenci Summa z astisana taka iakea ex Taxao ne Comissaridnum uniesioma bę
+dzie cum Conditioiu iednak ną cranienia i ednego Lne z Strosta Barkim
+Stawy
+STAWy STAROSTWA BARSKiEC
+Wedluo Opisania Lustratie y,
+Anni 1s69.
+Stam przed eniastem na Rżece Ronie, ktcrego nigdy nie porzedawans, anispusczano
+iednogo tylko Starastonie ku srvey porzebmrie wrzyałi, a ku temusz teształ e Relatiey
+Pana CIaministratora, iako tesz, z Inquisitieg naszeg comperimus, izgo te trzy enia
+sta Lackie, Ruskie, seremiskie nolno oZywaia, za Lonieniem ryb Włokiem p szakiem
+ccore przed nami cokazowali, Trafiasis rsz to Zimie, ze byna z niego subbeczeck drwa
+a nawįce ri ny duchorweg
+D
+Hcanpe dna porz cttuswce niasocezku ieden onius Trichanonski, kroru ro Cza
+tmroku czpni Ssuistem  330 nyrachowszy trzeciu częoc.
+Fac
+110.
+Drug Scawo zoniua Schorzenoki kory z pustem inętno tto cżyni D 150
+nyrachowanozy trz̨ų cżypc Jacit 50.
+Staw n Noysielcach na Rrece Wolkeu czyni zgwiotem in efo Ho
+ngrachonszy trzeċy czępc na wk Jaų
+0
+74„
+Stawy dwa n Derazni zetrzech vozynione na Rece Wolku czyncu z paste
+O nyrachowszą triecigczesc na ro zezynių z loegch
+150
+2
+Stan
+97
+
+=== 1_7_0_9_10_0099.txt ===
+tand słoboecki na Rrece Ronictza z qusom ezq̨ni na kok inctnno to
+nyrackonanezi na wok trzecių częsc Czyni na rok
+C
+1
+Staro weManikowzach na rzece Roroię czyni in Anno qua ro
+nyrachowawszy trzecių czięc uczyni na wk.
+25
+200
+66
+Opisanie Prouentow WoytoSE Wa
+2
+podłuo Lustraciey Anni iS69
+Barskie
+O.
+Tego Wogtostwa iest Posessor Pior Kotomnicki, y deferomat pred nami Pan
+Administrator iz do niego trzyma Wies Komorow, ktora iest nosnuentarzu Ma
+thiasza Maykolina, y natezała do Zamku za Starosty Starechonskiego, ntey niosce
+iest naten czas Ludzi ciųgłych y snobodny̨ch 16 kcony iescze zatnqch poda
+kow niedaiu ratione Libortatis, chyba robią dwa dni n Tydzien
+DrasįcięPsczelna korukobnick ykeo ma Psczołg tehuy daia n Trzeum Pokn
+Dziesįis z Wapnzow cakie ntrzeuim Roka
+Powołowsczyn̨ tesz n Irnzecwim wku
+Poayminego y Puozarzyzoney po gnoz
+enłynek resz tam iesc z karego iou do Zamku dnie Mierze, a cn trzecius bierze
+Scaro esz iest na kcrym ten enty̨nik, wezyni z̨pustem w Crwaray̨m nku 160
+Sy tesz
+98.
+Sy tesz iescze y my Staroki nie nielkie a narqg sq̨ jug.
+Folwarczek te  tam mog snoy, kcoysam sobie snym płasgiem odraia, urodzi si z boza naz
+lakiego Kop Sto
+Suxta uom Lustracionemetnni 1636 expeditam Starstno toz Barskię za Gossefsiey Jasnię
+Pielmoznego Jinci Pana Stanisbara Koniec polokiego niegdy Woiewod, Pandomirskięa
+Hecmana Wie kiego Połnego Korinne otaxoroane bgło n Prowent skarbona na
+5.
+Teraz pospusoszeniu iako niemal noszystkię Ruoi takosoblinie Wizewodzena Podolskeie
+tam tey Ziemie poqotoniu, pogotrrowu pestard somo Barskie spustoszec musialło, bo
+go taden Nieponsiaciel, Kozak, Tatarzyn, Zołnierz Koronny przechodzgcy nie minie qm
+ny̨c nie moze. Wipc y Opryszki albo Pewense ecorzy wych Kraiach grassuia uscani
+cżnie rozpociami sipy banciu, do handlow, Kupieccr y opodantw nielkcie przr̨stkodu cirqna
+Dozym pulng̨smi z Dozorcw y Miescżan Barskich uezynili Jnquisitiu, Lacrym fonierwa
+takowe w Gcosiodarcim porzacku umpedimenta, przez co, y Karoimu yctrendy takiak
+Grzcdeyum fnietificorwac niemǫqu, tedy do ziniegszenia pirzes złych Lat werzynconey Faa
+Stard stria tego Barskiego przy̨stuscie nam przuysdiaiu a zatym y Quartu porackonan
+tedu Arendę zcMiasta Baru cnłynoro y Stanow, Cynszow y Filrwarkow, kcorc, na tencią
+mo
+napotym mo byd deduis ppensi szaciemy y wey̨nosiemi Taaę na
+Soo
+Postananiaigo
+
+=== 1_7_0_9_10_0100.txt ===
+Postananiaiac abu ad feliciora tempora Tecn Pan Starosta teraznieysze, nącooum dedoc
+odieg Summ̨nakazdły nk do Rany nasniocki płact q nnosi
+Zuaria Starey
+Luarcy nerwey
+Duari Obiey
+700
+700.
+1700
+Z Takorrgiednak sonditqus iz gdqgua będa pacata Peipablice toemfora, qu to Starosno pro
+dzie do snwieq perfectieg y coadzone będzie, Ze Prouenta takowez iako daronych łat
+nahierane, z niego będaų, a Lustracia tak prędko przyszła nie nastąpi, tedu, od Iaxcy prze
+szłych Lusttatiey to iest Anni 1636 za skarbowus in timatiu consignatį, bękzie poni
+nien Jnoc Pan Posessor na tencaas z Starastwa Barskiego Quartęna Snigtkei pde
+cie do Skarbu do Rany:
+Notandum ió to Stanstws Barkie nie Lezy za Niedoborem, Lasq tak nazywaia ate
+nki Wadobou ok Polesia y od Wolay̨nia scrong iesc prolegte.
+50
+99
+DZIERZAWA WIS NIOWIEC
+Cum Pertinentiis
+Pcorey iest Possessorem Jeg Mos Pani Constantia z FFulsztyna Herbultoun
+niegdy Wielmoznego Jem Pana Jona Sapiehy Pisarza Polnego
+Pronnego Malzonka pozostala. Za Przqwielciem KseMci, ktorego przch
+Rami na ten czas nieszwdukowano.
+Ten Wisnidwiec nie dauno od Starstwa Skalskiego iest oderwa
+ny gdysz ser Dastratidnem in CAnno 1635 exseditam ssolnie
+brzy Starostwie Skalskim iest zlastrowany.
+Poddani takowe robocizny powinnosci y Czynsze, iakie Poddani Ws
+do Starstaa Skalskiego nalezǫcych o d prawuią y oddaia od prawo
+wac tesz oni y oddawac powinni.
+Przeszłych lat z tey Tzierzawy płacono Quarty Stareyh 6 „ 2013
+Quarty Nowey takze
+620.13
+Teras isz ta Bzierzawa, iako g inne Wsi w Woiewodztwie Podolski
+przez Krzakow, Tatarow, y Oprypzkow sa zdesolowane, więi y brzez
+Zolnierza przechodzg̨cego zruinowane, takze Toddani schodzsc sis nie
+mogy, y osiadac na gruntach swoich, a zatum y Dzierzawczyna pozgtkow
+wiele miec nie mozę dla takowych przeszkod. Zaczym nad pileszlo
+Quartę więcey fuctiey Pesynie nie moglismy: ale prty da wnym
+płaceniu zostawic Jeg Panią Dzierzawochyno Prlyszlo. Przeto Cro
+stanawiamiz aby na kazdy rok na Swiatki conosoba Seylosc poa
+Winami w Prawie pospolitym opisanemi do Rauy
+Quarty Starey
+Quarzy Nowcy
+6 29
+6„ 29.
+
+=== 1_7_0_9_10_0104.txt ===
+Wies Nestorowce.
+Ktorey Peflefsre iest Jcenos Pe Pior Felician Telephus ochmisar Kla uiwci aC Pruwa
+na nie niepokazał
+C
+Wteqws iat arndren ctami 6ib ytos Padzi ougtgch W z0 V6ossycz 0.
+trzydki wTydzien lecie, y Timia zas drwa.
+sįnieżnego wi poninni
+roznie wedke maiy̨onosci daią
+Tyta po Trzecienniku iednemu. Kozdy trzeciennik po groszy 15 PRzenice po Trciennikuw̨ iednemu
+kaz dy Trzcciennik po Zlotema iednemu. Owza po Tneciennikowo dwa, kaz dy Tnecieani
+szy 12. iest ich o z0 Auychco opodwicy tgo wzyskzego daią est Łraga 30.
+Dan cniodowy co rok zdziesig̨tey psczolły̨
+Dan Z Baranowo cordz dwudziest̨ dostaie sį iey W 28.
+Dan z Wiepznow cowkz drudziescg
+Poudłowsciyzna w szwartym zŁXKu. Koorey nie zansze uednako sij dostaie
+ro:
+Suxta uen Lustrationem An 16EB. Ta puffesBieq urodzonggo Jana Gabriela Snijcickiego ota
+Xowana ca wies była w Proueno skarbowy na Ztocych 22 9s11
+Ztey Wsi iz dla pnechodzgeyck zonierzy Incuniey Patarkich, y Kozackich niemogła bydz
+nad przeszło Pustratie ucżyniona Auctia w Quarcie, tedu naznaczami y w Kładamy to Jein
+Panu Dzierzawocy, teraenieg pzcmu, abu na garzdy wk do Rawo, na snigcki dos karbu Rz
+wnosit y rbeut, pouinami w Prawie posteliqem o tacnu Zuara ofisamenzi.
+ש
+Quarty Starey
+Quarcy nowey
+Aobcie
+40
+80
+103.
+Onscryta et Finita Justraho
+hasi est Salatinatus Podoka
+ie Anno Domini 166 5.
+Jan Franciszekzabonicki
+Pasztellan Wollynsky
+Mu
+Sanislaw Makaloku
+Tisar Hazbuckordnng
+
+=== 1_7_0_9_10_0105.txt ===
+Wies Nestorowce.
+htore Pssesren iest ans Pe ior Felian Telephue, Bochmir Ka uiwć ade ruwa
+na nie niepokazał
+C
+Wteq í wa warndren ctami 16io byts Dadzi oųtgch W 40 vssychy 0.
+Robia trzydki w Tydzien Lecie, y Tinie zas droa.
+sijnie zunego ze poninni
+roznie wedk maįonsci daį
+Tyta po Trzeciennika iednemu. Kuzdy trzeciennik po groszy 15 P Benice po Trzeciennikew iednemu
+larzay Trcienuk po Zotema uedneru. Owza po Trecennikmwo dwoa, Kazdy Tnecicanik ogro
+sry 12. iest ich o 30 Arychcopopoowicy ego wszyskiegodaią ust truga 30.
+Dan cniodowy corokz z dziesigtey psczoły
+Dan z Baranowo cordz Lnudziesty. dostaie sį iey W 28.
+Dan z Wiepnow cowok Knudziescą
+Pousłowsciyzna w swurtym zŁGKu Korey nie zawsze ednako sie dostaie
+Suxta ven Lustrationem An 163B. Ta paffestieq urodzonego Jana Gabniela Snicickiego ota
+kowana ta Wies była w Proucnt skarbowy na Zto cych 22 9sOs11
+Zreq Wsi iz illa pnechodzgeyck zołnierzu Incuniey Patarkich, ug Kozackich niemogla byd
+nad przeszło Lustratie uczyniona Auctia w Quarcie, tedy naznaczami y w Kładamy to Jeie
+Panu Dzierzarocy, teraenie pzcmu, abu na gazdy rk do Rarwoy, na snigcki dos karbu Pe
+wnosit y pbriut, pod uinami wSrawie pusoliąm ołacnui Zuara ofisamemci.
+Quarty Starey
+Quarcy nowey
+Aobciey Zu
+40
+8
+103.
+Onscrypta et Finita Lustracio
+tasi est Sałatinatus Podoliae
+i Anno omini 166 5.
+Jan Franciszekłabonich
+Sztellan Woltynsky
+Mu
+Ranislaw Makalolu
+= Pisarz Habukodn
+
+=== 1_7_0_9_10_0106.txt ===
+x
+Regestr Dobr JC Krmsci Woie
+wodztwa Podolskiego Lust
+wanych in Anno 1665.
+Starostwo Kamienieckiey Latyczow Fol. 1.
+Wier Dłuzek do Stwa Kamienieckiego
+Wies Hrynezuk
+Wies Laskowica
+zierz Smotrycz
+Wies Rudka
+Trychowce
+Olexynce
+Stryczkow
+Miasto Kamieniec Podolsku
+miasto Latyczow y Woytostwo
+Miasteczko Smotrycz
+Woytostwo w Smotryczu
+Wsi Teremce Teremowce Kołodziejow
+Fol. 3.
+ed
+20.
+17.
+ka, Subocz Kołeczkowce alskuberkowae. 23.
+Balinacum nova Osadaz Miastecz:
+kiem Nowosiotha
+Wies Zezulince
+zewkowze als Ciolkowa
+Tezierzany
+Dzier. Usi Zuiance al Zwinogroch
+Wies Szyinie
+28
+Wsi Mukarow Jarowa Noboda Prisowka. coz
+Wiei Tararyszcza als Mukarow
+Miciowie ats Horodyszcze
+3C.
+35.
+
+=== 1_7_0_9_10_0107.txt ===
+o
+Krotoborodynce
+Losiaczyn Dawidkowce
+Stwo zerwonogrod
+Wies Nagorzany
+Uscie; Jwanie
+Zezewa
+Stwo Chmielnickie
+Dzierz Litynia
+Wies Woniaczyn
+Wies Nowosieke
+Pułtowce
+Fol: 33
+co
+38
+42
+cd
+Ilikowce (zortki Stoboda Bruslinowo Stobode. t.
+Wies Pokteki
+kniehinin y Runkoszow
+Hreczana
+Kudynka Kierdanowka
+Kryniczany als Kryniczyską
+Niszkowice zlias Szarki
+Olhowiec
+Hołoszkoį Staryy Hołonkow
+Nowy, Kptynce
+Wiei kiptynce
+Wies Rozny
+zapte Jurczanki als Lodzierynce y
+Iwonice
+Dzierz Wsi Czaplow
+Wies Piątniczany
+Snwo Skalskie
+Wsi Zabince Twankow kotodrobha
+lo
+78
+50
+51
+S2
+co
+5
+40
+Sinkow, Jarosławka Kozminals
+Pustowoyty
+Holutki, Stodute
+Duninki als Pustowody.
+Buchny integra
+zeresniowka als Czeressynka
+Bieta
+Fol: S6
+Trzy Częsci Wsi Bakoty Bieta y Dur
+niaki; et Medietas Wsi Szetechowa
+Ciukowa, Dambrowa Karaczowce
+Matyikow
+Kudy owce, Miasto Wierbka cum villa
+Wierbka
+Wies Limnowoyce
+Gorczyczany
+Wies Bohawica Huszyca
+Berezanka als Brzezanki
+Kusztyn Zezulince
+Kalince alias Bieleckie,
+Bachtyn Bachtynek Woronie Petry:
+manow vulgo Woydanowka
+Dambrowica Nowy Barch et Wierzchouka
+50
+60
+62
+64
+6
+68
+6
+70
+Porubince ahas Witance kierdanowce
+Radziepowce, Chrepteiowy Dziurdziowka 72
+Piesiecz Kucza Kuczka Słoboda y Wasz:
+howce
+Sustowze Kopytynce
+Ptexina Naboda Bųzniowze als Martyn:
+kowie et Mordynia
+
+=== 1_7_0_9_10_0108.txt ===
+czytay!
+Wierzbowiec
+W Kochan
+Miast o Salnica
+Wies Markowee
+Koziarowce
+Vie alias Niemierzynce
+Miasteczko Ułanowcezewsiami
+Fol: 76
+Vanowze Laianowce Hkibociek Zylinie
+y Cyzany.
+Miasteczko albo Wsi Wierzchowiec
+Nowy als Hoboda Wierzchowiec Stary
+seu Staryki, Borniaki y Tyoniki
+Wies Olenischow
+Wso Nowosiotka y Krasnosiolka
+Wies Sapohow Woytowzeats Bryn:
+czewo, Woyt Miezirowskie z Częiciǫ
+Wies Malinince
+Janczynce y kubaczowiec
+—
+Połowica albo Częsow Hałczyncach - – co
+Miasteczko Nowygrod als Kopaygrod
+zWsiami Onuszkowie Szapinkow
+Kuryłowie w Częsiach Chałczynie
+zwarta Częni weWlsi Bakocie
+Wies Jaromirka y Szyszkowie
+Dzierzawa Hoskirow
+Wies Dumanow y Lisiei
+Karaczynce Rymowe
+Pokutyni
+Przewrocie Prosiątkow
+Starastwo Barskie
+85
+86
+8
+9
+90
+9
+Wies Dambrowica. Miast Jolousskow Fol:  9
+Woytostwo Barskie
+Tot tuszkowskie, Derazinskie, Ceremi
+skie Miedzyroskie
+Dzierzawa Wisniowiec.
+Dzierzana Ułanow
+Wies Taraski Kypczynce Woronicze
+Hoboda
+Wies Nestorowee
+96
+99
+100
+102
+
+=== 1_7_0_9_10_0109.txt ===
+Tom niniejszy zawie
+106 Kart z ciego 103 so
+numerowane a tramentem
+a 3 Karty oWRiau
+wonym.
+1
+cer
+Ignalonicio
+tarbowis̨y
+Karsratią, dnią 195tycuį 19351.
+Urzęduiczka Arcinsicu
+1
