@@ -12,6 +12,7 @@ targets:
   - content/registrar/Lozova-orthodox-Nicholas.md
   - content/registrar/Pokutyne-orthodox-Michael.md
   - content/registrar/Rakhny-Lisovi-orthodox-Marymas.md
+  - content/registrar/Rudanske-orthodox-Dormition.md
   - content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md
   - content/settlement/Budne.md
   - content/settlement/Derebchyn.md
@@ -23,6 +24,7 @@ targets:
   - content/settlement/Plebanivka.md
   - content/settlement/Pokutyne.md
   - content/settlement/Rakhny-Lisovi.md
+  - content/settlement/Rudanske.md
   - content/settlement/Sloboda-Sharhorodska.md
   - content/settlement/Travna.md
 ---
@@ -57,6 +59,7 @@ targets:
 | [Голинчинці](../content/settlement/Holynchyntsi.md), [Хоменки](../content/settlement/Khomenky.md), [Рахни-Лісові](../content/settlement/Rakhny-Lisovi.md) | Підрозділи 1901 року. Витяги з поселенських описів |
 | [Конатківці](../content/settlement/Konatkivtsi.md#1901) | Цитований поселенський опис рельєфу, храму, населення та занять. Після уривка є згадка про знахідки кераміки на церковній землі. |
 | [Плебанівка](../content/settlement/Plebanivka.md#1901) | Цитований поселенський опис місцевості, частин села, назви Княжа Лука, володіння шаргородських ксьондзів і населення парафії. |
+| [Руданське](../content/settlement/Rudanske.md#1901), [Церква Успіння Пресвятої Богородиці](../content/registrar/Rudanske-orthodox-Dormition.md#1901) | Українські уривки з опису Довгівців посилаються на ту саму сторінку Вікіпедії. У примірнику НІБУ звірити опис місцевості, маєтку, населення й занять, а також відомості про спорудження та ремонти храму, причт і школу. Текст про храм використано також у зіставленні відомостей за 1744 і 1755 роки. |
 | [Лозова](../content/settlement/Lozova.md#1901) | Розташування села, населення парафії та заняття селян. [Переглядач видання](https://vivaldi.nlr.ru/bx000034745/view/) на домені `.ru` без локатора потрібного уривка. Потрібна звірка за сторінкою в примірнику НІБУ. |
 | [Церква Святого Миколая, Лозова](../content/registrar/Lozova-orthodox-Nicholas.md#1901) | Покликання на Вікіпедію ще супроводжує уривок про парафію, фундацію, будівлі та школу. [С. 723–724, PDF 751–752](https://omeka.nibu.kyiv.ua/files/original/9ee8e43960b6c32928414a518130b61374301f38.pdf#page=751), опис № 905. Перехід 1796 року й переробку престолу вже викладено з прямим посиланням на с. 724 у межах [окремого дослідження](research-sharhorod-greek-catholic-suppression.md). У решті уривка, зокрема в чисельності парафіян, потрібна звірка. На с. 723 Tesseract прочитав 498 чоловіків, наявний переклад дає 493. |
 | [Церква Святого Михаїла, Покутине](../content/registrar/Pokutyne-orthodox-Michael.md#1832) | Підняття дерев’яного храму на кам’яний фундамент. Чинний виклад дає 1832 рік, два машинні читання [с. 1046, PDF 1074, № 1369](https://omeka.nibu.kyiv.ua/files/original/9ee8e43960b6c32928414a518130b61374301f38.pdf#page=1074) дають 1882. Потрібно звірити цифри зі сканом і встановити, чи ця сторінка підтверджує датування. |
