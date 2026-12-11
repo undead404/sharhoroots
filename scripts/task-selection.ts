@@ -179,7 +179,7 @@ export function getNextStepGuidance(
         ? "Due retry: read the checkpoint and make one bounded check of the named dependency. If available, change to in_progress, remove not_before, and continue. If still unavailable with a new concrete retry time, update not_before. If no justified retry time, change to blocked."
         : `Deferred until ${task.notBefore}. Before this instant, skip without probing.`;
     case "queued":
-      return "Confirm research can begin, change status to in_progress, and invoke the historical researcher.";
+      return "Read the checkpoint and confirm its next step can begin. If research can proceed, change status to in_progress and invoke the historical researcher.";
     case "fail":
       return "Inspect the recorded technical failure; retry only after addressing or working around it, and change to in_progress when work can proceed.";
     case "no_result":
@@ -187,7 +187,7 @@ export function getNextStepGuidance(
     case "found":
       return "Invoke the historical editor to review and disposition the recorded findings. The parent validates and integrates the result.";
     case "blocked":
-      return "Resume only if its named essential dependency is now available; otherwise skip and report the blocker.";
+      return "Resume this task when its named dependency is available. If user input is needed, ask for it and wait. Otherwise report what is blocking this task.";
     case "done":
       return "Status 'done': completed tasks are never reopened automatically.";
     default:
