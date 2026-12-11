@@ -270,9 +270,9 @@ type: Place
 
 ### 1632 — нестача тяглової худоби
 
-За викладом Адама Перлаковського, у листі з **Шаргорода** від 15 травня 1632 року управитель маєтку повідомляв замойському підскарбієві Янові Івашкевичу про нестачу волів. Причина нестачі залишається невідомою.[^perlakowski-sharhorod-oxen-1632]
+За викладом Адама Перлаковського, 15 травня 1632 року один з управителів Шаргородських маєтностей написав із **Шаргорода** замойському підскарбієві Янові Івашкевичу про нестачу волів. Причину нестачі огляд не уточнює.[^perlakowski-sharhorod-oxen-1632]
 
-[^perlakowski-sharhorod-oxen-1632]: Адам Перлаковський, [*Źródła do dziejów rodziny Zamojskich w Zbiorze Zygmunta Glogera w Archiwum Państwowym w Krakowie*](https://kra.ank.gov.pl/wp-content/uploads/2021/06/Krakowski-Rocznik-Archiwalny-15_2009.pdf#page=83), *Krakowski Rocznik Archiwalny*, т. 15, 2009, с. 82, прим. 30. Лист наведено за переказом Перлаковського. Його посилання на оригінал — Збірка Зиґмунта Ґлоґера, ZZG 446, с. 139.
+[^perlakowski-sharhorod-oxen-1632]: Адам Перлаковський, [*Źródła do dziejów rodziny Zamojskich w Zbiorze Zygmunta Glogera w Archiwum Państwowym w Krakowie*](https://kra.ank.gov.pl/wp-content/uploads/2021/06/Krakowski-Rocznik-Archiwalny-15_2009.pdf#page=83), *Krakowski Rocznik Archiwalny*, т. 15, 2009, с. 82 (PDF 83), прим. 30. Перлаковський подає архівне посилання ZZG 446, с. 139. Чинний шифр справи у Збірці Зиґмунта Ґлоґера Національного архіву в Кракові — 29/678/0/2/446. [Скан листа, кадр 128](https://www.szukajwarchiwach.gov.pl/skan/-/skan/b4eeaa9329f896e16fa04c530b02a388637c426292f8a089ff4d9cfd541b494f). [Перелік справ серії, с. 19](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=19&_Seria_delta=20&_Seria_id_serii=149088&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal).
 
 ### 1635 — угода в орендному спорі
 
