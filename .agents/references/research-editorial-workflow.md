@@ -23,6 +23,8 @@ When the editor identifies a material evidence gap, ask for the affected claim, 
 
 ## Validate and integrate
 
-Review the editor's note coverage, exact claim-to-passage references, decisions about material findings, and patch against the current article. For each changed historical claim, check the cited support, identity, attribution and uncertainty. Check placement, policy and privacy, meaningful positive and negative claims, and preservation of useful material, footnotes and links. Apply the [reader-value test](../../EDITORIAL.md#що-належить-до-статті) to explanations prompted by internal rules. Reopen corpus discovery when a concrete gap warrants it.
+Before opening the editor's review record, read the revised paragraphs in article order and with their surrounding text. Check that the reader can follow what happened and understand any qualification without piecing together the source paperwork. If a paragraph reads like a research log, return that passage to the editor with the reader's question it should answer.
+
+Review the editor's note coverage, exact claim-to-passage references and decisions about material findings. For each changed historical claim, check the cited support, identity, attribution and uncertainty. Check placement, policy and privacy, meaningful positive and negative claims, and preservation of useful material, footnotes and links. Reopen corpus discovery when a concrete gap warrants it.
 
 Check the patch scope against the working tree, including existing user edits. Send substantive corrections back to the editor. Apply only the validated patch and run the [repository checks](verification.md). Record material decisions, evidence and unresolved gaps in the existing task. Keep the detailed editorial review checklist with the draft through validation. Use the [completion check](../skills/research-facts/references/task-lifecycle.md#completion-check) before changing task status.

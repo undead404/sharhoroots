@@ -18,8 +18,13 @@ Use this skill for the historical editor's work on article meaning, introduction
 
 - Lead with the subject, event or relationship. Show the local connection through historical facts. Integrate discoveries with related events and sources in the existing chronology. Reorganize the affected passage when that improves coherence.
 - Write idiomatic Ukrainian with direct verbs and precise historical terms. Preserve meaningful specifics such as dates, names, offices, kinship, jurisdictions, and record locators. Explain unfamiliar terms where the evidence supports a clear explanation.
-- Let citations carry routine source credit. Attribute a source in the sentence when its origin, standpoint or scope changes what the reader can conclude. Preserve material contradictions, qualifications and exact citation locators. An earliest attestation establishes presence by that date. It takes separate support to establish a foundation date, continuity, identity or causation.
-- Apply editorial exclusions silently. Test each sentence prompted by an internal instruction for independent reader value. Preserve evidenced negative facts, material gaps in records and meaningful uncertainty at the scope the evidence supports.
+- Let citations carry routine source credit. Attribute a source in the sentence when its origin, standpoint or scope changes what the reader can conclude. Apply the [evidence rules](../../../EDITORIAL.md#як-працюємо-з-доказами) when interpreting omissions, discrepant versions and apparent slips.
+
+## Reread for the reader
+
+1. Read the changed paragraphs with their neighbors as Ukrainian prose, leaving the review record aside. For each paragraph, identify what a reader learns about the subject or where to find records. Put that information first and rewrite passages that make the reader reconstruct it from descriptions of documents.
+2. Apply [what belongs in an article](../../../EDITORIAL.md#що-належить-до-статті) to each detail. Give the reader the supported conclusion in plain language. Put useful verification details in the citation or note and keep working observations in the evidence record.
+3. Compare the revised text with the evidence. Check that an ordinary reader would get the intended scope and certainty from the prose itself. Preserve exact locators and verify that each historical claim still has the support it needs.
 
 Return a unified patch against the current article and the review record to the parent. Keep the patch and review files under the assigned ignored `.agent-work/` path. Include claim-to-passage references, material decisions and specific unresolved questions. When the review warrants no prose change, report the evidence and disposition without a patch.
 
