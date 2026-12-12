@@ -32,7 +32,7 @@ Before another query, name its expected contribution in the task log: a differen
 | Liberation movement, political emigration, Soviet security-service suppression or opposition | AVR's relevant collection, institution or period                                               | Adds thematic documents, not universal person coverage. Link to original archive references already found in other indexes.                                     |
 | A missing historical press title/issue or an imperial official notice                        | East View GPA after checking the relevant title coverage in existing press routes              | Use a different title/date corpus or better access, not another copy of the same newspaper issue.                                                               |
 | A target cemetery, burial, photograph or missing source/document-text index                  | OpenHeritage; narrow to the relevant record type                                               | Separate memorials, research notes, catalogue entries, extracted text and original records; total cross-type hits are not unique people or sources.             |
-| A noble/owner-family identification problem tied to a documented local action or estate      | Archived Polish-Lithuanian-Ruthenian genealogy pages as a secondary lead                       | Use the specific family page and its references; never adopt a compiled lineage from a surname alone.                                                           |
+| Proof-of-nobility or ennoblement records, or identification of a noble family tied to a local estate | [«Шляхта»](#шляхта) for archival case references                                               | Use archived Polish-Lithuanian-Ruthenian genealogy pages when their family entries or references add a lead. Confirm relationships in the underlying records.   |
 | Explicit surname-localization question with no known locality                                | Ludy for Ukrainian co-occurrence; Forebears for a justified international lead                 | Low priority once historical locality is known. Statistical distribution is not proof of historical origin, ancestry or identity.                               |
 | A known case or institutional corpus may have an alternative digitized copy                  | Babyn Yar archive browse / existing Nysh `babynyar` coverage                                   | Use the current archive route and original shelfmark; it contains more than Holocaust material and is not all holdings of each listed archive.                  |
 
@@ -46,7 +46,7 @@ Before another query, name its expected contribution in the task log: a differen
 
 ## Reading the access notes
 
-Checks below were made **2026-11-15–16** through web retrieval, provider documentation and, where indicated, interactive browser tests. **Results verified** means a query returned visible results; **interface verified** means controls/records were visible but a completed relevant query was not verified; **documented** means the cited provider explains the capability; **gated** identifies the observed barrier. These labels do not guarantee access in another session or coverage of a particular village. Provider documentation supports routing, not historical claims. Do not call a documented or gated service a completed search.
+Unless an entry gives another date or basis, checks below were made **2026-11-15–16** through web retrieval, provider documentation and, where indicated, interactive browser tests. **Results verified** means a query returned visible results; **interface verified** means controls/records were visible but a completed relevant query was not verified; **documented** means the cited provider explains the capability; **gated** identifies the observed barrier. These labels do not guarantee access in another session or coverage of a particular village. Provider documentation supports routing, not historical claims. Do not call a documented or gated service a completed search.
 
 Use the existing bounded access/human handoff workflow. Keep later query-specific access observations in the relevant task. Recheck an unavailable route only when relevant and access has materially changed; do not probe repeatedly. For Etomesto/GWAR and other sites with certificate problems, treat that as a transport-specific blocker, not a reason to discard the source: try a known canonical hostname or normal retrieval tool within the existing attempt bound, or use a documented equivalent copy. Do not invent mirror URLs. If a browser security-warning override is necessary, follow the tool's required user handoff; the user's willingness to use these sites does not remove that tool requirement. Account creation, payment and acceptance of binding terms require their applicable authorization. Never send archival images to an LLM to read or verify their text.
 
@@ -302,7 +302,7 @@ These collections are international and multilingual, with uneven holdings about
 
 ## Additional Ukrainian and Central European discovery routes
 
-The following additions were checked during 2026-11-15–16. They cover Ukrainian and other European corpora with different record types and geographic limits. Use the additional triggers above, then read only the relevant entry.
+These routes cover Ukrainian and other European corpora with different record types and geographic limits. Use the additional triggers above, then read only the relevant entry.
 
 ### «Імена самостійної України» / «Героїка»
 
@@ -335,6 +335,14 @@ The following additions were checked during 2026-11-15–16. They cover Ukrainia
 - **Trigger/coverage:** a locally connected liberation-movement, statehood, political-emigration, opposition or security-service suppression question. Visible sections span pre-1917 activity, 1917–1921 statehood, interwar and WWII/postwar movements, opposition through 1991 and related collections. It is a selected thematic archive, not all Ukrainian security-service records.
 - **Search/access:** **interface/collections verified** in the browser: simple/advanced search, sections, collections and archive facets loaded. Query entry failed in this environment; a completed locality search was not verified. Wait for the application to load and distinguish loading counters from actual holdings. Use collection browse or a focused human search if needed.
 - **Overlap/evidence:** preserve stable `viewDoc` identifiers, repository and original fond/inventory/case/folio. The same archival document reproduced here and in a repression collection remains one source; an archival accusation is not proof of guilt.
+
+### «Шляхта»
+
+[Catalogue](https://shliakhta.trekerrodu.com.ua); [catalogue announcement](https://t.me/myrodovid/302).
+
+- **Trigger/coverage:** find proof-of-nobility and ennoblement records, family or individual case files, pedigree books, lists of nobles and name indexes. The announcement reports 45,402 entries from 19 archives as of 2026-12-12, including 40,942 individual and family case files. The listed repositories include the Khmelnytskyi regional archive and the central historical archives in Kyiv and Lviv. The Vinnytsia regional archive is absent from the list. Coverage of individual Sharhorod-area families remains to be established.
+- **Search/access:** **announcement only**. The announcement describes surname search by initial letters and cards with case titles, archival references and links to scans where available. The interface and search results remain unchecked.
+- **Overlap/evidence:** try attested surname variants and retain the card URL and original archival reference. Confirm the family's link to a locality and any claimed relationships in the underlying documents. Cite the relevant folio when available.
 
 ### Archived «Genealogie rodów polsko-litewsko-ruskich»
 
