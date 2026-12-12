@@ -399,6 +399,14 @@ type: Place
 
 На 1972 рік у **Політанках** налічувалося 1513 мешканці.
 
+### Політанський радгосп
+
+Політанський радгосп, за спогадом Віталія Вовчка, постачав [[Sosnivka-sugar-factory|Соснівецькому цукровому заводу]] буряки й насіння. Згадуючи радянське дитинство, він розповідав, що його брат почав працювати в радгоспі у 14 років і обробляв висадки буряків дустом без засобів захисту.[^sharhoroots-diary-2026-12-12-vovchok]
+
+Катерина Єпур згадувала, що в радгоспі працювало багато людей із Політанок, [[Pysarivka|Писарівки]] й [[Teklivka|Теклівки]], а на час припинення роботи радгоспу цукровий завод іще діяв.[^sharhoroots-diary-2026-12-12-yepur]
+
+### 1991–2020
+
 1991 року проголошено незалежність України.
 
 2020 року, внаслідок [адміністративно-територіальної реформи в Україні](https://uk.wikipedia.org/wiki/%D0%90%D0%B4%D0%BC%D1%96%D0%BD%D1%96%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-%D1%82%D0%B5%D1%80%D0%B8%D1%82%D0%BE%D1%80%D1%96%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0_%D1%80%D0%B5%D1%84%D0%BE%D1%80%D0%BC%D0%B0_%D0%B2_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%96), **Політанки** ввійшли до складу Шаргородської міської громади.
@@ -473,3 +481,7 @@ type: Place
 [^husev-kosakivskyi-2014-p41]: С. О. Гусєв, В. А. Косаківський. «З історії дослідження пам’яток археології на території Шаргородського району на Вінниччині» // [Перша Шаргородська наукова історико-краєзнавча конференція: матеріали конференції, 17–18 жовтня 2014 р.](https://dspace.vspu.edu.ua/server/api/core/bitstreams/670d745a-321b-4f69-bcfb-3dc09a9a4f77/content). Вінниця: Меркьюрі-Поділля, 2014. С. 41; [окремий уривок, PDF-стор. 2](https://dspace.vspu.edu.ua/server/api/core/bitstreams/a7935489-a578-43ee-acd9-99469c84dce0/content).
 
 [^guldman-land-1898-74]: В. К. Гульдман. *Помѣстное землевладѣніе въ Подольской губерніи*. Кам’янець-Подільський, видання Подільського статистичного комітету, друкарня Подільського губернського правління, 1898. С. 294 (PDF 297), запис № 74.
+
+[^sharhoroots-diary-2026-12-12-vovchok]: Віталій Вовчок, коментар у Facebook від 12 грудня 2026 року, 19:04. Допис [«Краєзнавчий щоденник Sharhoroots, 12 грудня»](https://www.facebook.com/groups/sharhoroots/posts/1879165313110069/?comment_id=1879640693062531&__cft__[0]=AZjCoq5W5CFnbV6KNanEIm3hdr-rJN-XegeARXZx1tofR5-nTW43CuSz1jcMA-UinoLXCxo1hki5QGTQBbm7EnU5Ipuzo1w5eYywD9rlN0hLNonyMkP5X4lyvo7dhD7mHhETvAIqmK6brPOv&__tn__=R-R).
+
+[^sharhoroots-diary-2026-12-12-yepur]: Катерина Єпур (Катерина Боднарчук Єпур), коментар у Facebook від 12 грудня 2026 року, 22:14. Допис [«Краєзнавчий щоденник Sharhoroots, 12 грудня»](https://www.facebook.com/groups/sharhoroots/posts/1879165313110069/?comment_id=1879784679714799&__cft__[0]=AZhZuRmkxWRfVEHTwLk_49EWnBt8gbfvMfYTdtTvc1AsRSDJGbVUY1T1Z4cC1cV4FzyUWX0J9qLRCceq4XZCybUksJdIIEhj6RCCTldUYocItJ1-BXJ7L955AKdi3TTxDn_R8sNBKSldPwJ_&__cft__[1]=AZhZuRmkxWRfVEHTwLk_49EWnBt8gbfvMfYTdtTvc1AsRSDJGbVUY1T1Z4cC1cV4FzyUWX0J9qLRCceq4XZCybUksJdIIEhj6RCCTldUYocItJ1-BXJ7L955AKdi3TTxDn_R8sNBKSldPwJ_&__tn__=R]-R).
