@@ -272,15 +272,15 @@ export function evaluateTask(
 }
 
 export function compareTasks(a: EvaluatedTask, b: EvaluatedTask): number {
-  if (a.priority !== b.priority) {
-    return a.priority - b.priority;
-  }
-  // Article value only breaks ties within the same status tier.
   const valueRank = { high: 0, normal: 1, low: 2 };
   const valueComp =
     valueRank[a.articleValue ?? "normal"] -
     valueRank[b.articleValue ?? "normal"];
   if (valueComp !== 0) return valueComp;
+
+  if (a.priority !== b.priority) {
+    return a.priority - b.priority;
+  }
   // Then choose oldest created date:
   const dateComp = a.created.localeCompare(b.created);
   if (dateComp !== 0) return dateComp;

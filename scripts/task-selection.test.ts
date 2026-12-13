@@ -287,7 +287,7 @@ test("findTaskByQuery matches by filename, path, and title substring", () => {
   );
 });
 
-test("found precedes all research tiers, even with lower article value", async (t) => {
+test("status tiers order tasks with the same article value", async (t) => {
   const statuses = [
     "found",
     "in_progress",
@@ -303,7 +303,7 @@ test("found precedes all research tiers, even with lower article value", async (
 title: ${status}
 status: ${status}
 created: 2026-10-${20 - index}
-article_value: ${status === "found" ? "low" : "high"}
+article_value: high
 retry_ready: true
 ${status === "deferred" ? 'not_before: "2026-11-23T10:00:00Z"' : ""}
 ---`,
@@ -322,7 +322,8 @@ test("automatic selection skips exhausted and unready tasks but explicit lookup 
   const dir = await createTempTasksDir(t, {
     "exhausted.md": "---\nstatus: no_result\nretry_ready: true\n---",
     "failed.md": "---\nstatus: fail\n---",
-    "blocked.md": "---\nstatus: blocked\nretry_ready: 'true'\n---",
+    "blocked.md":
+      "---\nstatus: blocked\narticle_value: high\nretry_ready: 'true'\n---",
     "invalid.md": "---\nstatus: deferred\nnot_before: invalid\n---",
   });
   const result = await loadTasks(dir);
@@ -342,17 +343,18 @@ test("automatic selection skips exhausted and unready tasks but explicit lookup 
   }
 });
 
-test("article value precedes age only within a tier, with normal as the default", async (t) => {
+test("article value precedes status and age, with normal as the default", async (t) => {
   const dir = await createTempTasksDir(t, {
     "old-low.md":
-      "---\nstatus: queued\ncreated: 2026-01-01\narticle_value: low\n---",
+      "---\nstatus: found\ncreated: 2026-01-01\narticle_value: low\n---",
     "new-high.md":
-      "---\nstatus: queued\ncreated: 2026-11-01\narticle_value: high\n---",
+      "---\nstatus: blocked\nretry_ready: true\ncreated: 2026-11-01\narticle_value: high\n---",
     "default.md": "---\nstatus: queued\ncreated: 2026-02-01\n---",
     "normal.md":
       "---\nstatus: queued\ncreated: 2026-02-01\narticle_value: normal\n---",
   });
   const result = await loadTasks(dir);
+  assert.equal(result.selected?.filename, "new-high.md");
   assert.deepEqual(
     result.candidates.map((task) => task.filename),
     ["new-high.md", "default.md", "normal.md", "old-low.md"],
