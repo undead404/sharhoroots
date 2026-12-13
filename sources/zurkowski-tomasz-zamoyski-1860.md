@@ -10,7 +10,7 @@ url: "https://www.wbc.poznan.pl/dlibra/publication/54106/edition/70320/content"
 local_copy: "books/zurkowski-tomasz-zamoyski-1860.pdf"
 shelfmark: "Курницька бібліотека ПАН, 22067"
 access: open
-last_checked: "2026-12-06"
+last_checked: "2026-12-13"
 inspected:
   - locator: "С. 13–19, PDF 43–49"
     basis: machine_only
@@ -18,6 +18,9 @@ inspected:
   - locator: "С. 81–82, 95–100, 104, 138–140, PDF 111–112, 125–130, 134, 168–170"
     basis: machine_only
     note: "Прочитано наявний текстовий шар ABBYY без візуальної звірки. Служба людей Замойського під орудою Хмелецького, участь у кампанії 1625 року й охорона маєтків на початку 1626 року."
+  - locator: "С. 103–109, PDF 133–139"
+    basis: machine_only
+    note: "Перечитано текстовий шар ABBYY довкола січневого повідомлення на с. 104. Названо охорону маєтків і рух татар повз Красне, Станиславів і Бар. Подальше переслідування не дає окремих відомостей про грабунок околиць Шаргорода в травні."
 ---
 
 # Життєпис Томаша Замойського Станіслава Журковського
@@ -40,3 +43,4 @@ Stanisław Żurkowski. [*Żywot Tomasza Zamojskiego, kanclerza W. Kor.*](https:/
 
 - [Двір та адміністрація Замойських у Шаргороді](../tasks/research-sharhorod-zamoyski-household-1596-1624.md).
 - [Місцевий вплив козацьких повстань 1625–1630 років](../tasks/research-sharhorod-area-cossack-uprisings-1625-1630.md).
+- [Околиці Шаргорода в травневому набігу 1626 року](../tasks/research-sharhorod-tatar-raid-may-1626.md).

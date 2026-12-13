@@ -250,7 +250,9 @@ type: Place
 
 Восени 1625 року люди Замойського прибули до коронного війська під Мошнами, а загін Хмелецького воював проти козаків Марка Жмайла. Серед його вояків могли бути зобов’язані до служби шаргородці, але їхньої кількості та імен джерела не встановлюють.[^zurkowski-kurukiv-1625][^zurkowski-depta-service-1621]
 
-На початку 1626 року, з огляду на татарську загрозу, Томаш Замойський наказав Хмелецькому зібрати людей для охорони Шаргородського та Краснянського маєтків. За Журковським, Хмелецький виконав наказ. За викладом Міхала Депти, у травні татарський загін пограбував околиці Шаргорода й Могилева.[^zurkowski-depta-defense-1626]
+На початку 1626 року, за життєписом Станіслава Журковського, Томаш Замойський довідався про татарську загрозу й наказав Стефанові Хмелецькому зібрати людей для охорони Шаргородського й Краснянського маєтків. Хмелецький виконав наказ.[^zurkowski-defense-1626]
+
+У травні 1626 року, за викладом Міхала Депти, татарський загін пограбував околиці Шаргорода й Могилева. У цьому повідомленні немає назв окремих поселень, відомостей про людські втрати чи розмір збитків.[^depta-may-raid-1626]
 
 Ян Дзік, управитель українських маєтків Замойських, 14 лютого 1627 року писав Томашеві Замойському із Шаргорода. Після смерті дружини він просив прийняти двох його дочок на службу до Катаржини Замойської.[^kupczewska-dzik-1627]
 
@@ -261,7 +263,8 @@ type: Place
 [^zurkowski-depta-service-1621]: Станіслав Журковський, [*Żywot Tomasza Zamojskiego, kanclerza W. Kor.*](https://www.wbc.poznan.pl/Content/70320/PDF/54106.pdf#page=111), 1860, с. 81–82, PDF 111–112. Чисельність і місця походження — за Міхалом Дептою, [*Biała Cerkiew. Uwarunkowania, przebieg i skutki jesiennego najazdu 1626 roku*](https://bibliotekanauki.pl/articles/1925599.pdf#page=7), *Przegląd Historyczno-Wojskowy*, 2017, № 4, с. 15, прим. 37, із посиланням на Северина Голембйовського.
 [^koscia-zbirochowski-camp-1625]: Анджей Костя-Збіроховський, діаріуш. Тарас Ковалець, [«Козацькі повстання 1625 та 1630 рр. в Україні за матеріалами діаріуша Анджея Кості-Збіроховського»](https://history.org.ua/LiberUA/uacenter_2015_15/uacenter_2015_15.pdf#page=371). *Україна в Центрально-Східній Європі*, вип. 15, 2015, с. 371–372, український переклад на с. 384.
 [^zurkowski-kurukiv-1625]: Станіслав Журковський, [*Żywot Tomasza Zamojskiego, kanclerza W. Kor.*](https://www.wbc.poznan.pl/Content/70320/PDF/54106.pdf#page=126), 1860, с. 96–99, PDF 126–129.
-[^zurkowski-depta-defense-1626]: Станіслав Журковський, [*Żywot Tomasza Zamojskiego, kanclerza W. Kor.*](https://www.wbc.poznan.pl/Content/70320/PDF/54106.pdf#page=134), 1860, с. 104, PDF 134. Міхал Депта, [*Biała Cerkiew. Uwarunkowania, przebieg i skutki jesiennego najazdu 1626 roku*](https://bibliotekanauki.pl/articles/1925599.pdf#page=6), 2017, с. 14 і прим. 31, із посиланням на Мауриція Горна.
+[^zurkowski-defense-1626]: Станіслав Журковський, [*Żywot Tomasza Zamojskiego, kanclerza W. Kor.*](https://www.wbc.poznan.pl/Content/70320/PDF/54106.pdf#page=134), вид. Александера Батовського, Львів, 1860, с. 104 (PDF 134).
+[^depta-may-raid-1626]: Міхал Депта, [*Biała Cerkiew. Uwarunkowania, przebieg i skutki jesiennego najazdu 1626 roku*](https://bibliotekanauki.pl/articles/1925599.pdf#page=6), *Przegląd Historyczno-Wojskowy*, 2017, № 4, с. 14, прим. 31. Депта посилається на Мауриція Горна, *Chronologia i zasięg najazdów tatarskich na ziemie Rzeczypospolitej Polskiej w latach 1600–1647*, 1962, с. 50.
 [^koscia-zbirochowski-pereiaslav-1630]: Анджей Костя-Збіроховський, діаріуш у [виданні Тараса Ковальця](https://history.org.ua/LiberUA/uacenter_2015_15/uacenter_2015_15.pdf#page=378), 2015, с. 378, запис під 20 травня, с. 393, прим. 235, та с. 396, український переклад запису.
 
 [^kupczewska-dzik-1624]: Марта Купчевська. [*Wojewoda kijowski Tomasz Zamoyski wobec problemu bezpieczeństwa południowo-wschodnich obszarów Rzeczypospolitej na sejmie 1624 r.*](https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/16757/1/Wobec_sejmikow_T_2_pod_red_M_Kupczewskiej_K_Lopateckiego.pdf#page=175). У збірнику *Wobec sejmików. Magnateria Rzeczypospolitej w XVI–XVIII wieku*, т. 2, с. 175–176.
