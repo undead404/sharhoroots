@@ -848,6 +848,10 @@ ESJF подає для довоєнної ділянки кладовища [[Dz
 > [!figure]- ШІ-візуалізація
 > ![[Pasted image 20260806134108.png]]
 
+## Посилання та література
+
+- [Географічна картотека ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_). Рубрика «Джурин» у папці `028-с. Деребчинка-Дмитрашівка/16` (ярлик `16.txt`).
+
 [^dakhmo-230-1-656-date]: [Родові списки дворян Ямпільського повіту](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128616469). ДАХмО, ф. 230, оп. 1, спр. 656, кадр 1, обкладинка: без дат, не раніше 1800 року.
 
 [^dakhmo-230-1-656-4]: [Родові списки дворян Ямпільського повіту](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128616469). ДАХмО, ф. 230, оп. 1, спр. 656, кадр 4, сторінка 3.
