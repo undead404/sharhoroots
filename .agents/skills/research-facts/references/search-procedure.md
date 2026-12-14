@@ -13,7 +13,7 @@ Before selecting external searches, read the trigger/priority section of the [sp
 4. **Search the web and inspect documents.** A new investigation must include web searching and processing of at least one source document (for example, a page of a book, archival image, map, official text, or a relevant local document), following the archival-reading restrictions in AGENTS.md. Coverage accumulates in the research record across resumptions and delegated work; do not restart completed language searches or source inspection for each session. A reuse/application-only continuation needs no fresh search unless a new claim, conflict, coverage gap or changed access creates a substantive reason. For research concerning the territory of former Sharhorod raion, always search in Ukrainian, then route additional languages by the historical period and subject:
    - **Russian:** research about periods before 1991, and any topic concerning Old Believers.
    - **Lithuanian:** research about 1363–1596.
-   - **Turkish:** research about 1672–1699.
+   - **Ottoman Empire, Turkey, Tatar raids or invasions, or 1672–1699:** apply [Ottoman and Tatar history](../../ottoman-tatar-history/SKILL.md) for search language coverage.
    - **Polish:** research about periods before 1930, whenever Polish people, institutions, or topics are relevant, and for every Roman Catholic topic regardless of period.
    - **Jews, Judaism, or urban life:** apply the [Hebrew and Yiddish search rules](../../jewish-history/SKILL.md#search-languages-and-names).
    - **German:** topics concerning Austrian subjects or Lutheranism.
