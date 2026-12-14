@@ -12,6 +12,7 @@ targets:
   - content/registrar/Krasne-catholic.md
   - content/registrar/Lozova-orthodox-Nicholas.md
   - content/registrar/Pokutyne-orthodox-Michael.md
+  - content/registrar/Politanky-orthodox-Michael-miracle.md
   - content/registrar/Rakhny-Lisovi-orthodox-Marymas.md
   - content/registrar/Rudanske-orthodox-Dormition.md
   - content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md
@@ -29,6 +30,7 @@ targets:
   - content/settlement/Nosykivka.md
   - content/settlement/Plebanivka.md
   - content/settlement/Pokutyne.md
+  - content/settlement/Politanky.md
   - content/settlement/Popelivka.md
   - content/settlement/Rakhny-Lisovi.md
   - content/settlement/Rolia.md
@@ -73,6 +75,8 @@ targets:
 | [Конатківці](../content/settlement/Konatkivtsi.md#1901) | Цитований поселенський опис рельєфу, храму, населення та занять. Після уривка є згадка про знахідки кераміки на церковній землі. |
 | [Носиківка](../content/settlement/Nosykivka.md#1901) | Цитований опис під назвою «Насековка с.» про місце, частини села, землевласників, населення й заняття. Посилання на Вікіпедію супроводжує весь уривок. |
 | [Плебанівка](../content/settlement/Plebanivka.md#1901) | Цитований поселенський опис місцевості, частин села, назви Княжа Лука, володіння шаргородських ксьондзів і населення парафії. |
+| [Політанки](../content/settlement/Politanky.md#історія) | Опис села, історія маєтку, заняття й конфесійний склад населення. У записі джерела ідентифіковано [опис № 1370, с. 1046–1047, PDF 1074–1075](https://omeka.nibu.kyiv.ua/files/original/9ee8e43960b6c32928414a518130b61374301f38.pdf#page=1074). Звірити з ним відомості, перенесені з колишнього витягу до хронології. |
+| [Церква Чуда Архістратига Михаїла, Політанки](../content/registrar/Politanky-orthodox-Michael-miracle.md#історія) | За тим самим описом № 1370 звірити переказ про давню церкву, відомості про перебудову, іконостас, духовенство, причтові будинки й школу. |
 | [Попелівка](../content/settlement/Popelivka.md) | У підрозділі «1799–1901» наведено опис долини річки Сухої, відстані до станції Рахни, населення за конфесіями та сезонних заробітків. |
 | [Руданське](../content/settlement/Rudanske.md#1901), [Церква Успіння Пресвятої Богородиці](../content/registrar/Rudanske-orthodox-Dormition.md#1901) | Українські уривки з опису Довгівців посилаються на ту саму сторінку Вікіпедії. У примірнику НІБУ звірити опис місцевості, маєтку, населення й занять, а також відомості про спорудження та ремонти храму, причт і школу. Текст про храм використано також у зіставленні відомостей за 1744 і 1755 роки. |
 | [Лозова](../content/settlement/Lozova.md#1901) | Розташування села, населення парафії та заняття селян. [Переглядач видання](https://vivaldi.nlr.ru/bx000034745/view/) на домені `.ru` без локатора потрібного уривка. Потрібна звірка за сторінкою в примірнику НІБУ. |
