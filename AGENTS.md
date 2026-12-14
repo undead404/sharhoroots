@@ -46,7 +46,8 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 | Work on Bolshevik or Soviet actors, institutions or records, or on local history and genealogy in 1917–1991 | [soviet-era-history](.agents/skills/soviet-era-history/SKILL.md) |
 | Work on the Romanian occupation of Transnistria or a documented Romanian or Moldavian connection relevant to archival research | [romanian-occupation](.agents/skills/romanian-occupation/SKILL.md) |
 | Move, rename, split, or merge articles | [curate-articles](.agents/skills/curate-articles/SKILL.md); update redirects and internal links with published path changes |
-| Edit «Реєстратори» | [Required registrar list format](SETTLEMENTS.md#реєстратори) |
+| Edit «Реєстратори» in settlement articles | Use bullets with religious community labels in the dative, followed by one bullet per civil registrar. [Entry format](SETTLEMENTS.md#реєстратори) |
+| Edit «Територія» in registrar articles | Use one bullet per documented settlement, even for a single settlement. [Entry format](REGISTRARS.md#територія) |
 | Edit «Дотичні фонди» | [related-fonds-table](.agents/skills/related-fonds-table/SKILL.md) |
 | Edit «Переписи та ревізії» | [census-revision-table](.agents/skills/census-revision-table/SKILL.md), taking precedence over general cases |
 | Edit general «Дотичні справи» | [related-cases-table](.agents/skills/related-cases-table/SKILL.md) |
