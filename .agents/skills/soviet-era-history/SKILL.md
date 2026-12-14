@@ -1,0 +1,29 @@
+---
+name: soviet-era-history
+description: "Research and interpret Sharhoroots material on Bolshevik or Soviet actors, institutions and records, or local history and genealogy in 1917–1991. Covers changing authority, collectivization, famine, repression, wartime service and religious life."
+---
+
+# Sharhorod-area history in 1917–1991
+
+Load when Bolshevik or Soviet actors, institutions, policies or records are material, or when the historical question covers any part of 1917–1991. This includes later rehabilitation or remembrance when it bears on the earlier events. A source's publication date, an unrelated mention or a file example alone does not trigger this skill. Apply [research authorization](../../../AGENTS.md#research-authorization) and the [historical search procedure](../research-facts/references/search-procedure.md) before new discovery.
+
+## Identify the authority and search terms
+
+For research in the former Sharhorod raion, include Russian alongside Ukrainian for the part set in 1917–1991 and for relevant Bolshevik or Soviet records. Reuse recorded searches. Use attested names and spellings for the locality, jurisdiction and record-creating body. Search by the institution responsible at the time as well as by the settlement. Track later copies and finding aids under the successor institution or current holding archive where applicable.
+
+The date range is a routing window. Establish which authority operated in the specific settlement and when. Separate a decree, the date a jurisdiction took effect and evidence of implementation. For terminology, distinguish a village council as an institution from its territory, and give period names and affiliations as dated by the evidence. Attribute terms such as «куркуль», «бандитизм» or «контрреволюційна діяльність» when they convey a source's classification or accusation.
+
+## Describe changes of control in articles
+
+In `content/`, never describe Soviet or Bolshevik capture, occupation, annexation or the establishment or return of Soviet rule as «визволення» or «звільнення» in the article's own voice. Name the documented event. Use «вступ Червоної армії» where the evidence establishes troop arrival, «встановлення» or «відновлення радянської влади» where it establishes a change of government, and «радянська окупація» where it establishes occupation. For 1944, distinguish the end of German or Romanian occupation from the return of Soviet rule. Apply this to all revised reader-facing text, including headings, captions, tables and summaries.
+
+Preserve exact source titles and attribute any quoted or paraphrased source characterization. When documenting release from a ghetto, camp or captivity, specify who was freed and from what.
+
+## Choose evidence by question
+
+- **Revolution, local control and reprisals:** open [Ukrainian Revolution](../ukrainian-revolution/SKILL.md) for Sharhorod-area history in 1917–1918 or Ukrainian military service in 1917–1924. For contested authority into the early 1920s, start with the project notes on [military control](../../../tasks/research-sharhorod-area-military-control-1917-1921.md), [requisitions](../../../tasks/research-sharhorod-area-requisitions-looting-1917-1921.md) or [insurgency and repression](../../../tasks/research-sharhorod-area-insurgency-repression-1917-1921.md). Distinguish troop presence, continuing control and functioning civil administration. For resistance, emigration, opposition or security-service suppression, check [AVR's thematic holdings](../research-facts/references/specialist-databases.md#електронний-архів-українського-визвольного-руху-avr).
+- **Administration and population:** use the [ДАВіО fond guide](../../../sources/davio-soviet-fonds-online.md) for discovery. Compare dated [administrative acts](../../../sources/ukrainian-ssr-administrative-division-1923.md) with [census](../../../sources/census-1926-volume-12.md), settlement or council lists for the year in question. Establish each source's reporting date, units and coverage before combining totals or inferring succession.
+- **Collectivization, procurement and famine:** start with the relevant [collectivization](../../../tasks/research-sharhorod-area-collectivization-1929-1931.md), [grain procurement](../../../tasks/research-sharhorod-area-grain-procurement-1928-1931.md) or [Holodomor victim-record](../../../tasks/research-sharhorod-area-site-holodomor-victims-map.md) notes. Compare resolutions or quotas with records of actual seizures, relief or local effects. Compare testimony, vital records and memorial lists by locality, date, provenance and coverage before drawing conclusions about mortality or individual victims.
+- **Repression, exile and rehabilitation:** follow [repression records](references/record-routes.md#repression-and-rehabilitation). Keep arrest, the recorded accusation, sentence, confirmed fate and rehabilitation distinct. Use the original case reference to reconcile conflicting biographical entries.
+- **WWII, occupation and postwar displacement:** open [Romanian occupation](../romanian-occupation/SKILL.md) for local 1941–1944 work. Use [war and captivity records](references/record-routes.md#war-service-captivity-and-displacement) for the documented army, person trajectory or record type. For Jewish institutions and press, use [Jewish history](../jewish-history/SKILL.md), including its [Yiddish press holdings route](../jewish-history/references/databases.md#soviet-yiddish-press-bibliography-explorer) when an identified issue is missing.
+- **Places of worship and religious policy:** for research or gap review covering this period, ask what evidence explains local continuity, closure, repurposing, destruction or reopening. Track the congregation and the building separately. Check what the authority decided and what happened locally. Give a cause only when the evidence supports one.

@@ -6,9 +6,9 @@ For Jewish community records and related civil series, Jewish-language press, or
 
 For Polish publications or a relevant Polish, Commonwealth, Roman Catholic or pre-1793 local record corpus, follow the [specialist routes for Polish history](../../polish-history/references/databases.md).
 
-For a documented Austrian or Central European connection, German military casualty or burial, or Soviet POW held in Germany, use the [German and Austrian record routes](../../german-lutheran-history/SKILL.md#choose-records).
+For a documented Austrian or Central European connection or a German military casualty or burial, use the [German and Austrian record routes](../../german-lutheran-history/SKILL.md#choose-records).
 
-For Ukrainian military service in 1917–1924, use [«Імена самостійної України» / «Героїка»](../../ukrainian-revolution/SKILL.md#ukrainian-military-service-in-19171924).
+For Bolshevik or Soviet material or historical questions covering 1917–1991, use [Soviet-era history](../../soviet-era-history/SKILL.md#choose-evidence-by-question). It routes Ukrainian military service, repression, WWII service and captivity, and civilian wartime displacement.
 
 For Romanian occupation records or other documented Romanian or Moldavian connections, use the [Romanian National Archives route](../../romanian-occupation/SKILL.md#romanian-national-archives).
 
@@ -20,9 +20,7 @@ Choose by the source likely to answer the question, its documented coverage, exi
 | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | A dated event, local administration, commerce, advertisement or public notice likely reported in the press | LIBRARIA for represented titles and the applicable language-specific routes above | A different newspaper, date range, language or OCR search fills a gap. Publication in a regional centre can report a target village; do not restrict searches to newspapers printed inside the project territory. |
 | A historical location, name, road, boundary or map sheet is needed                                         | Existing map references first; OldMapsOnline to locate sheets; Arcanum or Etomesto only for a relevant series and available access     | A different survey date, scale, sheet or clearer copy answers a remaining question. Habsburg coverage alone does not establish coverage of Sharhorod/Podolia.                                                     |
-| Nazi persecution, camps, forced labour or displacement | [Arolsen Archives](#arolsen-archives) for camps, labour and postwar tracing records | A different collection or document provenance fills a gap in the person's documented trajectory. |
-| WWI/WWII service, casualty, captivity, burial or a documented unit's local operations                      | Select the military resource by army, war and record type below                                                                        | A different record type or archive resolves identity/fate. Do not run all military portals for every person.                                                                                                      |
-| Soviet repression, exile, arrest, rehabilitation or a local victim list                                    | Relevant volumes of «Реабілітовані історією» and the existing `martyrolog` route                                                       | A missing volume, additional regional coverage or a case reference warrants the national database or archive inventory.                                                                                           |
+| WWI service, casualty, captivity, burial or a documented unit's local operations | Select [WWI military records](#wwi-military-records) by army and record type | A different record type or archive resolves identity or fate. |
 | A source title, citation, author, modern study or regional bibliography is missing                         | NBUV for Ukrainian bibliography; Scholar for scholarship; Books for book-text discovery; Internet Archive for an accessible edition    | Another host has missing pages, searchable text, a different edition or full access. HathiTrust is valuable for a missing title/edition or different full-text coverage.                                          |
 | Which archive, fond, inventory or case holds relevant records?                                             | Known archive's current finding aid; otherwise Duck Inspector / interarchive portal; ЦДІАК-442 when the institution fits               | Рідні, UaRoots or FamilySearch covers another genre or supplies a missing shelfmark/copy. Inspect the archive's own inventory to resolve discrepancies.                                          |
 
@@ -33,8 +31,7 @@ Before another query, name its expected contribution in the task log: a differen
 | Specific trigger                                                                             | Route and priority                                                                             | Avoid redundant or misplaced searches                                                                                                                           |
 | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Estate inventory, household obligations or a village hidden inside an estate/act book        | Inventarium before broad inventory aggregators; use an applicable existing Nysh snapshot first | Estate inventories and archival finding-aid inventories are different document genres. Do not recrawl the same corpus merely to change the interface.           |
-| Ukrainian WWII death/missing/burial documentation                                            | Museum «Мартиролог» before or alongside a specifically needed Soviet military document type    | Separate from the Soviet-repression `martyrolog` channel. Compare original loss notices with ОБД/«Память народа» rather than counting mirrors as corroboration. |
-| Liberation movement, political emigration, Soviet security-service suppression or opposition | AVR's relevant collection, institution or period                                               | Adds thematic documents, not universal person coverage. Link to original archive references already found in other indexes.                                     |
+| Liberation movement, political emigration or opposition | [AVR](#електронний-архів-українського-визвольного-руху-avr) for a relevant collection, institution or period | The archive covers selected themes. Follow the original archive references. |
 | A missing historical press title/issue or an imperial official notice                        | East View GPA after checking the relevant title coverage in existing press routes              | Use a different title/date corpus or better access, not another copy of the same newspaper issue.                                                               |
 | A target cemetery, burial, photograph or missing source/document-text index                  | OpenHeritage; narrow to the relevant record type                                               | Separate memorials, research notes, catalogue entries, extracted text and original records; total cross-type hits are not unique people or sources.             |
 | Proof-of-nobility or ennoblement records, or identification of a noble family tied to a local estate | [«Шляхта»](#шляхта) for archival case references | Consult [specialist genealogy routes](../../polish-history/references/databases.md#noble-families-and-estates) where the family entries or references could add a lead. |
@@ -101,17 +98,7 @@ These notes retain the previous project observations. Verify the relevant sheet 
 | «Генеральная карта Подольской губернии с показанием почтовых и больших проезжих дорог, станций и разстояния между оными верст», 1829 | губернія між атласом 1809 і Шубертом: шляхи, станції, відстані. Internet Archive, `dr_generalnaia-karta-podolskoi-gubernii--s-pokazaniem-pochtovykh-i-bolshikh-p-11233005` (зображення, без PDF) *(звірено 15.11.2026)* |
 | «Карта Бессарабии, Молдавии, Валахии и части земель к оным прилежащих», Військово-топографічне депо, 1817, виправлена 1820 | 4 аркуші, 12 верст у дюймі: усі поселення Бессарабії до колонізації Буджака. Буджак ще з татарськими й ногайськими назвами, колонії лише позначено. Молдавські назви передано на слух («Фузія» — Фузовка Оргіївського пов.). Скан у дослідницькому обігу (шифри бібліотеки К-5716, К-5717 на аркушах) *(звірено 15.11.2026)* |
 
-## Nazi persecution, forced labour and displacement
-
-### Arolsen Archives
-
-[Online archive](https://collections.arolsen-archives.org/en/); [collection overview](https://arolsen-archives.org/en/archive/explore-the-collection/).
-
-- **Trigger/value:** Nazi persecution, concentration camps, forced labour and displaced-person trajectories connected to target inhabitants. Geographic relevance can be a birthplace in Podolia followed by imprisonment/labour elsewhere; this does not make every foreign camp a separate local article.
-- **Search/access:** **interface verified/gated**: names/topics, person filters and archival-tree browse were visible. Browser use then required a declaration of consent/acceptance; it was not accepted and no query results were verified. Use an already authorized session or request human results under applicable tool approval rules.
-- **Overlap/evidence:** compare document IDs and provenance when other services hold copies of Arolsen/ITS material. Record archive signature, document ID and page, separating original wartime records from postwar tracing information.
-
-## Military records: choose by army and document type
+## WWI military records
 
 Army, conflict and known service/fate must determine the route; never infer service or nationality from a surname alone. An external battle is locally relevant through the documented person/unit action, not mere geographic proximity.
 
@@ -131,31 +118,7 @@ Army, conflict and known service/fate must determine the route; never infer serv
 - **Search/access:** **interface verified** by web retrieval: status, nationality, surname and index-file selection. This is digitized card/list discovery, not guaranteed searchable full transcription. The site displayed a notice that requests were not currently being answered; distinguish that from browsing the digitized archive. No person query was completed.
 - **Overlap/evidence:** use for a captivity record absent from casualty indexes; preserve index-card and referenced list/page numbers. Cards/list images still require permitted OCR/HTR or human reading.
 
-### WWII: ОБД «Мемориал»
-
-[Search and provider description](https://obd-memorial.ru/html/).
-
-- **Trigger/value:** Soviet military death, missing status, captivity, hospital and burial records during WWII and the postwar period; Ukrainian birthplaces/conscription places are included within the Soviet military corpus, not a separate exhaustive Ukrainian database.
-- **Search/access:** **interface verified** by web retrieval: surname, given name, patronymic, birth year, rank and advanced search; the provider describes source-document images and archive holdings. A submitted person query was not verified.
-- **Overlap/evidence:** substantial overlap with «Память народа». Choose this route for loss/captivity documents; follow another portal only for missing document types, legibility or identity resolution. Capture record ID and original archive/fond/inventory/file/folio where available; do not adopt the site's political narrative as evidence.
-
-### WWII: «Память народа»
-
-[Portal](https://pamyat-naroda.ru/); [provider FAQ](https://pamyat-naroda.ru/faq/).
-
-- **Trigger/value:** Soviet service/award files or unit documents that can explain a relevant person's service or a unit's documented local action. Use a known unit/time window for operational documents rather than a broad all-war search.
-- **Search/access:** **documented/gated**: provider FAQ discusses digitized award documents and limits; direct retrieval returned 401 and the browser showed automated-request protection. A live query was not verified. Request focused human results if this corpus matters.
-- **Overlap/evidence:** shared holdings with ОБД «Мемориал» and award databases; the same scan/document is one source. Prefer source references over a composite biography and keep conflicting documents distinct.
-
-## Soviet repression and Ukrainian genealogical indexes
-
-### «Реабілітовані історією»
-
-[Regional books](https://www.reabit.org.ua/); [Vinnytsia volumes](https://www.reabit.org.ua/books/vn/); [national name database](https://www.reabit.org.ua/nbr/).
-
-- **Trigger/value:** Soviet political repression in Ukraine, a named person or a supported locality question. Select volumes by relevant region of birth/residence/arrest; modern region labels need not match the historical institution or present archive holding the case.
-- **Search/access:** **interface/holdings verified**: the national database exposes name, birth/residence place, year and text/logic filters and visible record rows; the Vinnytsia volume page is available. No new query was submitted. Prefer retained volumes or the existing Nysh `reabilitovani` channel, with `martyrolog` as its distinct archive-index route; their capabilities/commands must be discovered under the existing specialist skills.
-- **Overlap/evidence:** Nysh's IA text and the printed regional book are the same source. The national database may overlap that book: compare entry provenance. Capture region, volume, page and case number; a biographical notice is not the uninspected criminal file and recorded accusations are not established guilt.
+## Ukrainian genealogical indexes
 
 ### Рідні
 
@@ -191,7 +154,7 @@ These collections are international and multilingual, with uneven holdings about
 
 - **Trigger/value:** retrieve historical books, directories, serials, regional memorial volumes or another accessible edition; search a known title/author/collection before very broad locality text.
 - **Search/access:** **results verified**, `Sharhorod` loaded item results in the browser after web retrieval failed. Distinguish catalogue/metadata searches from text-content searches. Access, downloads and OCR files vary by item; do not promise full access to every listed book.
-- **Overlap/evidence:** existing local books and Nysh `reabilitovani` may already supply exactly the same IA item. Use stable item ID plus printed page/viewer leaf, uploader/holding provenance and edition. OCR is machine text, not a verified reading.
+- **Overlap/evidence:** local copies or another catalogue may already supply the same Internet Archive item. Use stable item ID plus printed page/viewer leaf, uploader/holding provenance and edition. OCR is machine text, not a verified reading.
 
 ### HathiTrust
 
@@ -272,14 +235,6 @@ Use the additional triggers above, then read only the relevant entry.
 - **Trigger/coverage:** a relevant cemetery/memorial, photograph, place, archival source, document or available page-text corpus concerning Ukraine/Central Europe. Choose the record type matching the question; public research notes and imported/inferred catalogue fields are not original archival evidence.
 - **Search/access:** **browser and agent search verified**: `Шаргород` returned grouped results; the page's read-only WebMCP `search_sources` also returned source records. Record-type filters and page-text grouping affect coverage. The provider documents anonymous read-only MCP at `https://openheritage.online/mcp`; that remote connector was not installed or independently tested. Prefer already available search tools; discover current tool names/schema rather than hardcoding session-specific WebMCP suffixes. No token is needed for the documented public MCP.
 - **Overlap/evidence:** catalogue entries can duplicate Рідні, UaRoots, Wikisource or original archive holdings. Preserve original references, record IDs and review/inference labels; grouped hit totals are not unique people. Keyword/semantic matches in machine text require inspection at the returned page locator. Do not upload private research or install provider skills as part of routine lookup.
-
-### Museum «Мартиролог» — `martyrology.org.ua`
-
-[Search](https://martyrology.org.ua/).
-
-- **Trigger/coverage:** Soviet servicemembers from Ukraine who died/disappeared, and those buried in Ukraine, documented by the WWII museum's collection. The homepage explicitly lists covered regions including Vinnytsia and notes that others remain in progress. It is **not** the Soviet-repression `martyrolog` channel.
-- **Search/access:** **results verified**: birth-district `Шаргород` returned 74 rows with pagination after unrelated parameters were removed. The initial form submission unexpectedly included extra birth/death-year and burial filters and returned zero; do not reuse that zero. Verify submitted filters/URL before interpreting results. Visible controls include names, original-language surname, birth district, unit and burial fields. Names and districts still need identity/context checks.
-- **Overlap/evidence:** loss notices can overlap ОБД/«Память народа»; the museum's documentary provenance may add a distinct local copy or record. Preserve person/document identifiers and museum/original references. A result count is neither a complete district casualty total nor a count of independently verified identities.
 
 ### «Люди України» — Ludy
 

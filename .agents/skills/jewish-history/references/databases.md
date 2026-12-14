@@ -6,7 +6,7 @@ Apply the [general search procedure](../../research-facts/references/search-proc
 
 - For Jewish people or families, choose [JewishGen](#jewishgen) or [Archival.name](../../research-facts/references/search-services.md#choose-a-service) by index coverage. For surviving record groups and shelfmarks, check [Routes to Roots](#routes-to-roots-foundation) and the archive's current finding aid.
 - For Jewish institutions, communal life, or migration, use [YIVO](#yivo) for organizational collections and the [National Library of Israel](#national-library-of-israel-nli) for community books and Jewish-language press. LIBRARIA also carries some relevant periodicals. For a missing Soviet Yiddish issue, check the [holdings bibliography](#soviet-yiddish-press-bibliography-explorer).
-- For Holocaust-era fates or source submissions, use [Yad Vashem](#yad-vashem). For ghetto history, rescue, and testimony, check [USHMM](#united-states-holocaust-memorial-museum-ushmm). For camps, forced labour, and displaced persons, check [Arolsen Archives](../../research-facts/references/specialist-databases.md#arolsen-archives). Follow the documented persecution trajectory and choose each additional collection for its coverage or distinct provenance.
+- For Holocaust-era fates or source submissions, use [Yad Vashem](#yad-vashem). For ghetto history, rescue, and testimony, check [USHMM](#united-states-holocaust-memorial-museum-ushmm). For camps, forced labour, and displaced persons, check [Arolsen Archives](../../soviet-era-history/references/record-routes.md#arolsen-archives). Follow the documented persecution trajectory and choose each additional collection for its coverage or distinct provenance.
 
 ## Jewish community history and record discovery
 

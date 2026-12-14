@@ -42,8 +42,8 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 | Work with Jewish people, names, communities, records, Judaism, or `*-judaic.md` articles | [jewish-history](.agents/skills/jewish-history/SKILL.md) |
 | Work with the Kingdom of Poland, the Polish–Lithuanian Commonwealth, Polish people, institutions or forces, Roman Catholicism, or the local period before 1793 | [polish-history](.agents/skills/polish-history/SKILL.md) |
 | Work with German people, institutions or forces, Austrian subjects or forces, Lutheranism, or the Mahs (Мас) family | [german-lutheran-history](.agents/skills/german-lutheran-history/SKILL.md) |
-| Work on Sharhorod-area history in 1917–1918, or Ukrainian military service in 1917–1924 | [ukrainian-revolution](.agents/skills/ukrainian-revolution/SKILL.md) |
-| Work on Sharhorod-area history in 1941–1944, the Romanian occupation of Transnistria, or a documented Romanian or Moldavian connection relevant to archival research | [romanian-occupation](.agents/skills/romanian-occupation/SKILL.md) |
+| Work on Bolshevik or Soviet actors, institutions or records, or on local history and genealogy in 1917–1991 | [soviet-era-history](.agents/skills/soviet-era-history/SKILL.md) |
+| Work on the Romanian occupation of Transnistria or a documented Romanian or Moldavian connection relevant to archival research | [romanian-occupation](.agents/skills/romanian-occupation/SKILL.md) |
 | Move, rename, split, or merge articles | [curate-articles](.agents/skills/curate-articles/SKILL.md); update redirects and internal links with published path changes |
 | Edit «Дотичні фонди» | [related-fonds-table](.agents/skills/related-fonds-table/SKILL.md) |
 | Edit «Переписи та ревізії» | [census-revision-table](.agents/skills/census-revision-table/SKILL.md), taking precedence over general cases |
