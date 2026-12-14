@@ -16,8 +16,8 @@ Before selecting external searches, read the trigger/priority section of the [sp
    - **Turkish:** research about 1672–1699.
    - **Polish:** research about periods before 1930, whenever Polish people, institutions, or topics are relevant, and for every Roman Catholic topic regardless of period.
    - **Hebrew and Yiddish:** research concerning Jews or Judaism, and any topic concerning urban life. Search in both languages when this rule applies.
-   - **German:** research about periods 1941–1944, and any topic concerning Austrian subjects or Lutheranism.
-   - **Romanian:** research about the period 1941–1944.
+   - **German:** topics concerning Austrian subjects or Lutheranism.
+   - **1941–1944:** apply [Romanian occupation research](../../romanian-occupation/SKILL.md#language-and-jurisdiction) for Romanian and German search coverage.
 
    This language list is not exhaustive. Infer additional search languages from explicit context such as a person's stated citizenship or origin, an institution, or a relevant source tradition. Do not infer a person's origin from their name alone. These rules determine search coverage.
 
