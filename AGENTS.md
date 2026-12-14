@@ -27,7 +27,7 @@ The coordinating agent must invoke the historical researcher for substantive his
 
 Preserve nearby Markdown conventions and evidence. Do not edit generated output or Obsidian workspace state. Quartz publishes `content/`; tasks belong in `tasks/`. Use ignored `.agent-work/` for temporary work and `books/` for retained source copies. Do not push Git changes or run `nysh site build` here.
 
-Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omitted from discovery. Use user-installed Nysh skills with the project rules in the Nysh and archival reference above. Resolve repository paths from the root and skill resources from their skill directory. Load only the references triggered by the current operation; routed rules remain mandatory at that point.
+Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omitted from discovery. Use user-installed Nysh skills with the project rules in the Nysh and archival reference above. Resolve repository paths from the root and skill resources from their skill directory. Load only the references triggered by the current operation; routed rules remain mandatory at that point. For topic skills, match the subject and period of the work. An incidental mention or a source's publication date does not by itself trigger a topic skill.
 
 | Operation | Load before doing it |
 | --- | --- |
@@ -41,6 +41,9 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 | Choose destinations or cross-references | [content-placement](.agents/skills/content-placement/SKILL.md) |
 | Work with Jewish people, names, communities, records, Judaism, or `*-judaic.md` articles | [jewish-history](.agents/skills/jewish-history/SKILL.md) |
 | Work with the Kingdom of Poland, the Polish–Lithuanian Commonwealth, Polish people, institutions or forces, Roman Catholicism, or the local period before 1793 | [polish-history](.agents/skills/polish-history/SKILL.md) |
+| Work with German people, institutions or forces, Austrian subjects or forces, Lutheranism, or the Mahs (Мас) family | [german-lutheran-history](.agents/skills/german-lutheran-history/SKILL.md) |
+| Work on Sharhorod-area history in 1917–1918, or Ukrainian military service in 1917–1924 | [ukrainian-revolution](.agents/skills/ukrainian-revolution/SKILL.md) |
+| Work on Sharhorod-area history in 1941–1944, the Romanian occupation of Transnistria, or a documented Romanian or Moldavian connection relevant to archival research | [romanian-occupation](.agents/skills/romanian-occupation/SKILL.md) |
 | Move, rename, split, or merge articles | [curate-articles](.agents/skills/curate-articles/SKILL.md); update redirects and internal links with published path changes |
 | Edit «Дотичні фонди» | [related-fonds-table](.agents/skills/related-fonds-table/SKILL.md) |
 | Edit «Переписи та ревізії» | [census-revision-table](.agents/skills/census-revision-table/SKILL.md), taking precedence over general cases |

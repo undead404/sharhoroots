@@ -4,7 +4,7 @@ Read before selecting searches for a new investigation or a substantive coverage
 
 Before selecting external searches, read the trigger/priority section of the [specialist database registry](specialist-databases.md), then only its applicable resource sections. For archival case discovery or relevant person-index searches, also read [Search services and human search handoff](search-services.md). Use applicable services alongside web search; choose the highest-value route for the specific question, follow original references, and add another route only for a material coverage gap, different source corpus or access need. Reuse recorded coverage and check current browser access rather than treating a past retrieval error as permanent inaccessibility. Apply the registry's place-name/jurisdiction fallback and deduplicate underlying sources, not merely result URLs.
 
-1. **Define the question.** Identify the place, period, people or institution, and what would count as an interesting answer. Ask a concise question if the scope is too broad to research responsibly.
+1. **Define the question.** Identify the place, period, people or institution, and what would count as an interesting answer. Ask a concise question if the scope is too broad to research responsibly. Apply the matching [project skill routes](../../../../AGENTS.md#editing-boundaries-and-skill-routing) before the local source check. Revisit routing when a new subject or period becomes material.
 2. **Check the task queue.** Read relevant notes in `tasks/` before starting. Do not duplicate an open task; if the request spans independently answerable questions, keep the current answer focused and capture the other questions as separate tasks.
 3. **Check reusable sources before exploratory web searching.**
    - Search the **contents** of `sources/*.md` for the subject, locality, and attested historical names in relevant languages. Then try the period jurisdiction, region, river basin, institution, or record genre. For village questions, include relevant regional and collective works even when the village is absent from their titles. See [source coverage and discovery](../../../../sources/README.md#coverage-and-discovery).
@@ -15,8 +15,6 @@ Before selecting external searches, read the trigger/priority section of the [sp
    - **Ottoman Empire, Turkey, Tatar raids or invasions, or 1672–1699:** apply [Ottoman and Tatar history](../../ottoman-tatar-history/SKILL.md) for search language coverage.
    - **Before 1930, Polish subjects, or Roman Catholicism:** apply the [Polish and pre-1793 search rules](../../polish-history/SKILL.md#search-languages-and-names).
    - **Jews, Judaism, or urban life:** apply the [Hebrew and Yiddish search rules](../../jewish-history/SKILL.md#search-languages-and-names).
-   - **German:** topics concerning Austrian subjects or Lutheranism.
-   - **1941–1944:** apply [Romanian occupation research](../../romanian-occupation/SKILL.md#language-and-jurisdiction) for Romanian and German search coverage.
 
    This language list is not exhaustive. Infer additional search languages from explicit context such as a person's stated citizenship or origin, an institution, or a relevant source tradition. Do not infer a person's origin from their name alone. These rules determine search coverage.
 

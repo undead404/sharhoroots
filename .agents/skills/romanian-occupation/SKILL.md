@@ -1,9 +1,9 @@
 ---
 name: romanian-occupation
-description: "Apply Sharhoroots search guidance for the 1941–1944 Romanian occupation, Transnistria administration, deportation and repatriation, or official archives for a documented Romanian or Moldavian connection."
+description: "Research and interpret Sharhorod-area history in 1941–1944, the Romanian occupation of Transnistria, and records of deportation and repatriation. Also route archival searches for documented Romanian or Moldavian connections."
 ---
 
-# Research the Romanian occupation
+# Sharhorod-area history in 1941–1944 and Romanian occupation records
 
 Apply [research authorization](../../../AGENTS.md#research-authorization) and the [historical search procedure](../research-facts/references/search-procedure.md).
 
@@ -11,7 +11,12 @@ Apply [research authorization](../../../AGENTS.md#research-authorization) and th
 
 For research on 1941–1944 in the former Sharhorod raion, include Romanian and German in the search coverage. Reuse recorded searches on continuation.
 
-For Romanian occupation sources, use attested place-name variants and establish the wartime jurisdiction for the place and date. Search by the documented county, prefecture, pretura or other institution responsible for the record type. Use the [local administration research record](../../../tasks/research-sharhorod-area-romanian-local-rule-1941-1944.md#докази-й-відповідь) for previously established jurisdictions and institutional names. Verify that regional records refer to the target settlement or people before using them as local evidence.
+## Choose local evidence
+
+- **Occupation administration:** use the [local administration research record](../../../tasks/research-sharhorod-area-romanian-local-rule-1941-1944.md#докази-й-відповідь) for established jurisdictions and institutional names. Use attested place-name variants and search by the county, prefecture, pretura, gendarmerie or other body responsible for the record. Verify the date and settlement covered by each jurisdiction and document.
+- **Military chronology:** start with the local reconstructions for [1941](../../../tasks/research-sharhorod-area-operations-1941.md#докази-й-відповідь) and [1944](../../../tasks/research-sharhorod-area-operations-1944.md#докази-й-відповідь). Distinguish arrival, combat and establishment of administrative control. For Hungarian formations, add Hungarian searches for the documented unit and date. Use [German and Austrian record routes](../german-lutheran-history/SKILL.md#choose-records) for German casualties and Soviet POWs held in Germany.
+- **Settlement dates and civilian harm:** compare the village report and district summary in the retained [Sharhorod](../../../sources/davio-r4422-1-42.md) and [Shpykiv](../../../sources/davio-r4422-1-43.md) records where applicable. Check whether the accounts share a reporting chain. Preserve differences in the stated date, perpetrator, locality, and scope of each count.
+- **Ghettos, rescue, deportation and forced labour:** use [Jewish history](../jewish-history/SKILL.md) where applicable, the Romanian archive route below for responsible authorities, and [Arolsen Archives](../research-facts/references/specialist-databases.md#arolsen-archives) for a covered individual trajectory. Establish the place, institution and date for each stage.
 
 ## Romanian National Archives
 

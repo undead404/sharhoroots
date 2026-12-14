@@ -6,6 +6,12 @@ For Jewish community records and related civil series, Jewish-language press, or
 
 For Polish publications or a relevant Polish, Commonwealth, Roman Catholic or pre-1793 local record corpus, follow the [specialist routes for Polish history](../../polish-history/references/databases.md).
 
+For a documented Austrian or Central European connection, German military casualty or burial, or Soviet POW held in Germany, use the [German and Austrian record routes](../../german-lutheran-history/SKILL.md#choose-records).
+
+For Ukrainian military service in 1917–1924, use [«Імена самостійної України» / «Героїка»](../../ukrainian-revolution/SKILL.md#ukrainian-military-service-in-19171924).
+
+For Romanian occupation records or other documented Romanian or Moldavian connections, use the [Romanian National Archives route](../../romanian-occupation/SKILL.md#romanian-national-archives).
+
 ## Select the next useful route
 
 Choose by the source likely to answer the question, its documented coverage, existing search coverage, access and cost. The first route below is a preference within a matching trigger, not an obligation on every task. A known original record or an already retained applicable source takes precedence. An unavailable preferred route can be replaced by the next useful route without exhausting irrelevant databases.
@@ -27,11 +33,7 @@ Before another query, name its expected contribution in the task log: a differen
 | Specific trigger                                                                             | Route and priority                                                                             | Avoid redundant or misplaced searches                                                                                                                           |
 | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Estate inventory, household obligations or a village hidden inside an estate/act book        | Inventarium before broad inventory aggregators; use an applicable existing Nysh snapshot first | Estate inventories and archival finding-aid inventories are different document genres. Do not recrawl the same corpus merely to change the interface.           |
-| Ukrainian military service in 1917–1924                                                      | «Імена самостійної України» / «Героїка» first                                                  | Soviet WWII databases do not cover this service question. Broad surnames can hit its 50-result cap.                                                             |
 | Ukrainian WWII death/missing/burial documentation                                            | Museum «Мартиролог» before or alongside a specifically needed Soviet military document type    | Separate from the Soviet-repression `martyrolog` channel. Compare original loss notices with ОБД/«Память народа» rather than counting mirrors as corroboration. |
-| Soviet POW held in Germany, 1941–1945, with a gap after available online records             | Bundesarchiv enquiry guidance as an archive-request route                                      | Not a publicly submitted person search; do not send forms or messages as part of routine discovery.                                                             |
-| A documented connection to Austria/Central Europe or Austro-Hungarian WWI service            | GenTeam's relevant collection                                                                  | Its gazetteer is geographically narrower than the former empire. Do not run it for every Podolian village/person.                                               |
-| Romanian occupation administration, deportation or repatriation in Transnistria, or a documented link to Moldavia or Romania | [Romanian occupation research](../../romanian-occupation/SKILL.md#romanian-national-archives) for Romanian National Archives holdings | Apply the catalogue route when official holdings can answer the question. |
 | Liberation movement, political emigration, Soviet security-service suppression or opposition | AVR's relevant collection, institution or period                                               | Adds thematic documents, not universal person coverage. Link to original archive references already found in other indexes.                                     |
 | A missing historical press title/issue or an imperial official notice                        | East View GPA after checking the relevant title coverage in existing press routes              | Use a different title/date corpus or better access, not another copy of the same newspaper issue.                                                               |
 | A target cemetery, burial, photograph or missing source/document-text index                  | OpenHeritage; narrow to the relevant record type                                               | Separate memorials, research notes, catalogue entries, extracted text and original records; total cross-type hits are not unique people or sources.             |
@@ -145,14 +147,6 @@ Army, conflict and known service/fate must determine the route; never infer serv
 - **Search/access:** **documented/gated**: provider FAQ discusses digitized award documents and limits; direct retrieval returned 401 and the browser showed automated-request protection. A live query was not verified. Request focused human results if this corpus matters.
 - **Overlap/evidence:** shared holdings with ОБД «Мемориал» and award databases; the same scan/document is one source. Prefer source references over a composite biography and keep conflicting documents distinct.
 
-### WWI/WWII: Volksbund Gräbersuche
-
-[Search](https://www.volksbund.de/erinnern-gedenken/graebersuche-online).
-
-- **Trigger/value:** a documented German military casualty or burial connected to the locality/person question. Covers German war dead/missing across both wars; it is not an all-armies casualty register or a list of all inhabitants of a birthplace.
-- **Search/access:** **interface verified** by web retrieval: name, birthplace and birth/death dates, with wildcard guidance. The provider warns of incomplete birthplace information and ongoing additions. No person query was completed.
-- **Overlap/evidence:** useful for burial information missing from another military record, not generic surname matching. Preserve individual record URL, cemetery/grave and retrieval date; seek original service/casualty references where needed.
-
 ## Soviet repression and Ukrainian genealogical indexes
 
 ### «Реабілітовані історією»
@@ -235,33 +229,9 @@ These collections are international and multilingual, with uneven holdings about
 - **Access/retry, learned 2026-11-16:** a text-only QuickConnect response may show only `Connecting…`; it does not expose the directory. Use an available interactive browser within the bounded access workflow. For this archive, the user explained that Synology's `Unable to connect` means a temporary power outage in the archive building. Keep the route eligible and retry after power/access returns; do not repeatedly probe during the outage or label it a permanent gate, missing inventory or search zero. Agent browser-control failures are a separate limitation, not evidence about the server.
 - **Coverage/evidence:** inspect the actual folder contents, pagination or virtual-list range before claiming absence. Preserve the inventory's exact filename, share link, fond–inventory code and inspected page/entry. A previous folder count or another task's successful access is a navigation aid, not current coverage. If work depends on the offline inventory, record that temporary dependency in the task and resume when available; a human check is useful only if their access works.
 
-## Additional Ukrainian and Central European discovery routes
+## Additional discovery routes
 
-These routes cover Ukrainian and other European corpora with different record types and geographic limits. Use the additional triggers above, then read only the relevant entry.
-
-### «Імена самостійної України» / «Героїка»
-
-[Military search](https://db.geroika.org.ua/ua/search.html).
-
-- **Trigger/coverage:** a relevant person may have served in Ukrainian formations in 1917–1924. The provider specifies the Central Rada, Ukrainian State, Directory, UNR and Galician armies, and requires archival documentation for inclusion. It is not every Ukrainian soldier in every army or a universal population register.
-- **Search/access:** **results verified**: surname `Шевченко` returned 50 rows and stable person-card links. Surname is required; given name narrows the search. The provider explicitly caps every response at **50 records**, so the displayed 50 is not a verified total. Retain the exact query and refine capped searches.
-- **Overlap/evidence:** distinct from Russian-imperial WWI and Soviet WWII portals. Record the person-card `code` and cited archival/bibliographic references; inspect those sources before asserting details beyond the card's evidential scope. A shared name does not identify the locally documented person.
-
-### GenTeam
-
-[Service](https://www.genteam.at/en/); [overall-search help](https://www.genteam.at/en/dbhelp/info1); [gazetteer coverage](https://www.genteam.at/en/dbhelp/info2); [WWI casualty-list description](https://www.genteam.at/en/dbhelp/military/info54).
-
-- **Trigger/coverage:** a documented Central European/Austrian connection or Austro-Hungarian service. Collections include Vienna and other specified regional records. The gazetteer specifically covers Austria with South Tyrol, Czechia, Slovakia and Slovenia; do not infer Galicia, Bukovina or Podolia coverage from the former empire's extent. The WWI casualty corpus covers the monarchy's crownlands.
-- **Search/access:** **documented/registration-gated**. The provider states that database use is free after registration. Overall search accepts surname/given name but excludes the gazetteer; no authenticated query was tested. Ask for login or focused results when relevant.
-- **Overlap/evidence:** casualty entries can duplicate Archival.name indexes or the printed lists available through ANNO. Preserve list number/date/page and original reference. List date can differ from casualty date, and the locality field can describe home jurisdiction rather than birthplace.
-
-### Bundesarchiv: Soviet POW enquiries, 1941–1945
-
-[Official enquiry instructions and forms](https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/personen-und-familienforschung/personenbezogene-unterlagen-militaerischer-herkunft-bis-1945/zaprosy-o-sovetskikh-voennoplennykh-nakhodivshikhsja-pod-strazhei-v-germanii-v-1941-1945-gg/).
-
-- **Trigger/coverage:** a relevant Soviet servicemember held in POW camps or labour detachments in the former German Reich during WWII, when online sources leave a material gap. This does not cover every civilian forced labourer or all captivity worldwide.
-- **Access:** **request procedure verified**, not a public name-search interface. The archive supplies database information on enquiry; the page requires a POW enquiry form and a signed German usage application. Do not confuse the site's general search or Invenio with access to this person database.
-- **Overlap/evidence:** compare the returned original references with ОБД, museum and Arolsen documents. Preparing a research lead does not authorize submitting forms, signing, emailing or disclosing personal data; obtain the user's explicit request for those actions and follow tool approval rules. Preserve the archive's reply reference, document identifiers and any access limits.
+Use the additional triggers above, then read only the relevant entry.
 
 ### Електронний архів українського визвольного руху (AVR)
 
