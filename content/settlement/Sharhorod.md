@@ -728,7 +728,11 @@ type: Place
 
 За Беатою Лоренс, близько 1782 року Юзеф Сосновський висловив бажання перенести [[Sharhorod-basilian-monastery#Близько 1782|базиліанський монастир і колегіум]] на ділянку колишнього замку. На час угоди 1788 року між Теклею Сосновською, яку Лоренс називає власницею **Шаргорода**, і ректором Йорданом Міцкевичем вони вже були на новому місці.[^lorens-relocation-315]
 
+У порівнянні шкіл Речі Посполитої за 1781–1790 роки Ізабела Кларнер навела для Шаргорода підсумок обліку учнів — 3 396. Річна чисельність і кількість різних осіб, які навчалися впродовж цього десятиліття, залишаються невідомими.[^klarner-schools-1781-1790]
+
 [^lorens-relocation-315]: Беата Лоренс. [*Bazylianie prowincji koronnej w latach 1743–1780*](https://repozytorium.ur.edu.pl/bitstreams/9234f7f0-95f3-4e7a-89c7-0d753dba3f4c/download). Ряшів, Видавництво Ряшівського університету, 2014. С. 315, прим. 34 (PDF 316).
+
+[^klarner-schools-1781-1790]: Ізабела Кларнер. [*Działalność Komisji Edukacji Narodowej na Mazowszu*](https://bazhum.muzhp.pl/articles/156453). *Rocznik Mazowiecki*, 1976, т. 6, [с. 267–268 (PDF-сторінки 4–5)](https://bazhum.muzhp.pl/media/texts/rocznik-mazowiecki/1976-tom-6/rocznik_mazowiecki-r1976-t6-s265-298.pdf#page=4), заголовок таблиці, перший абзац на с. 268 і прим. 5–6.
 
 ### 1793 — зміна влади й військові частини
 
@@ -946,6 +950,12 @@ type: Place
 [^skrabacz-nejman-170-352]: Евеліна Скрабач-Нейман. [*Szlachta powiatu mohylowskiego guberni podolskiej w latach 1795-1849. Uwarstwienie majątkowe*](https://bip.upjp2.edu.pl/nauka/postepowania-doktorskie/dyscyplina-historia/rozprawa-doktorska-mgr-lic-ewelina-skrabacz-nejman-4.html?preview=1&version_id=2). Дисертація, Папський університет Івана Павла II у Кракові, 2025. С. 170, прим. 352. Купча й інтромісія за викладом авторки. ДАВіО, ф. 479, оп. 1, спр. 54, арк. 1048–1050 і 1054–1055 відповідно.
 
 [^skrabacz-nejman-169-170-348-350]: Евеліна Скрабач-Нейман. [*Szlachta powiatu mohylowskiego guberni podolskiej w latach 1795-1849. Uwarstwienie majątkowe*](https://bip.upjp2.edu.pl/nauka/postepowania-doktorskie/dyscyplina-historia/rozprawa-doktorska-mgr-lic-ewelina-skrabacz-nejman-4.html?preview=1&version_id=2). Дисертація, Папський університет Івана Павла II у Кракові, 2025. С. 169–170, прим. 348 і 350. Поділ за викладом авторки, повідомлення про сплату боргів за наведеною нею цитатою. ДАВіО, ф. 479, оп. 1, спр. 51, арк. 658–660 зв., зокрема арк. 658 зв.
+
+### 1826 і 1867 — католицькі епітафії
+
+У двох польськомовних епітафіях із Шаргорода названо **Габріеля Волошиновського** й **Октавію Бродовську з Домулів**. За написом від родини, Волошиновський помер 2 листопада 1826 року у віці 50 років. Біля його імені в публікації стоїть «з Та(р)нова». На надгробку Бродовської зазначено, що вона померла 21 березня 1867 року у віці 40 років. Олена Гаврилюк опублікувала обидва написи, вказавши лише місто.[^havryliuk-sharhorod-epitaphs-p16-17]
+
+[^havryliuk-sharhorod-epitaphs-p16-17]: Олена Гаврилюк. [*Inskrypcje nagrobne na polskich cmentarzach katolickich Podola w XIX wieku i na początku XX wieku. Aspekty językowo-kulturowe*](https://bazhum.muzhp.pl/articles/649160). *Kwartalnik Kresowy*, 2024, річник 10, № 4 (24), [с. 16–17 (PDF-сторінки 8–9)](https://bazhum.muzhp.pl/media/texts/kwartalnik-kresowy/2024-r-10-nr-424/kwartalnik-kresowy-2024-r10-nr424-havryliuk.pdf#page=8).
 
 ### 1827–1838 — єврейські купецькі родини
 
