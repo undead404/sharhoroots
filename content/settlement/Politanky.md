@@ -395,6 +395,8 @@ type: Place
 
 1947 року, внаслідок демобілізації, повернулися чимало політанчан, що брали участь у битвах Другої світової війни.
 
+У 1957 році на полі в **Політанках** знайшли срібний денарій римського імператора Антоніна Пія, карбований у 150–151 роках. За каталогом Бориса Магомедова, монета зберігається в Одеському археологічному музеї НАН України.[^magomedov-2022-p126-politanky]
+
 10 вересня 1959 року указ Президії Верховної Ради УРСР № 55/28 ліквідував Джуринський район і передав усю його територію до [[Sharhorod-raion|Шаргородського району]], до якого повернулися **Політанки**. ([Текст указу](https://uk.wikisource.org/wiki/%D0%A3%D0%BA%D0%B0%D0%B7_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D1%96%D1%97_%D0%92%D0%A0_%D0%A3%D0%A0%D0%A1%D0%A0_%D0%B2%D1%96%D0%B4_10.09.1959_%C2%AB%D0%9F%D1%80%D0%BE_%D0%BB%D1%96%D0%BA%D0%B2%D1%96%D0%B4%D0%B0%D1%86%D1%96%D1%8E_%D0%B4%D0%B5%D1%8F%D0%BA%D0%B8%D1%85_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D1%96%D0%B2_%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%96%C2%BB)).
 
 На 1972 рік у **Політанках** налічувалося 1513 мешканці.
@@ -485,3 +487,5 @@ type: Place
 [^sharhoroots-diary-2026-12-12-vovchok]: Віталій Вовчок, коментар у Facebook від 12 грудня 2026 року, 19:04. Допис [«Краєзнавчий щоденник Sharhoroots, 12 грудня»](https://www.facebook.com/groups/sharhoroots/posts/1879165313110069/?comment_id=1879640693062531&__cft__[0]=AZjCoq5W5CFnbV6KNanEIm3hdr-rJN-XegeARXZx1tofR5-nTW43CuSz1jcMA-UinoLXCxo1hki5QGTQBbm7EnU5Ipuzo1w5eYywD9rlN0hLNonyMkP5X4lyvo7dhD7mHhETvAIqmK6brPOv&__tn__=R-R).
 
 [^sharhoroots-diary-2026-12-12-yepur]: Катерина Єпур (Катерина Боднарчук Єпур), коментар у Facebook від 12 грудня 2026 року, 22:14. Допис [«Краєзнавчий щоденник Sharhoroots, 12 грудня»](https://www.facebook.com/groups/sharhoroots/posts/1879165313110069/?comment_id=1879784679714799&__cft__[0]=AZhZuRmkxWRfVEHTwLk_49EWnBt8gbfvMfYTdtTvc1AsRSDJGbVUY1T1Z4cC1cV4FzyUWX0J9qLRCceq4XZCybUksJdIIEhj6RCCTldUYocItJ1-BXJ7L955AKdi3TTxDn_R8sNBKSldPwJ_&__cft__[1]=AZhZuRmkxWRfVEHTwLk_49EWnBt8gbfvMfYTdtTvc1AsRSDJGbVUY1T1Z4cC1cV4FzyUWX0J9qLRCceq4XZCybUksJdIIEhj6RCCTldUYocItJ1-BXJ7L955AKdi3TTxDn_R8sNBKSldPwJ_&__tn__=R]-R).
+
+[^magomedov-2022-p126-politanky]: Борис Магомедов. [*Пам’ятки черняхівської культури Вінницької області*](https://irbis-nbuv.gov.ua/E_LIB/PDF/ukr0011939.pdf#page=128). Київ, Інститут археології НАН України, 2022. ISBN 978-617-7810-31-4. С. 126, рубрика «с. Політанки» (PDF-сторінка 128). Магомедов посилається на публікації В. В. Кропоткіна 1966 року, с. 83–84, № 18 (1749), та 2000 року, с. 24, № 1741.
