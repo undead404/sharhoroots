@@ -723,6 +723,25 @@ type: Organization
 [^sharhorod-rescue-museum-family]: Національний музей історії України у Другій світовій війні. [«Самборські Пилип, Якилина, Ганна та Петро, Плясецькі Филимон, Пелагея та Надія»](https://xn--e1agqdganc.com.ua/portraits/render.php?id=%D0%A1%D0%B0%D0%BC%D0%B1%D0%BE%D1%80%D1%81%D1%8C%D0%BA%D1%96+%D0%9F%D0%B8%D0%BB%D0%B8%D0%BF%2C+%D0%AF%D0%BA%D0%B8%D0%BB%D0%B8%D0%BD%D0%B0%2C+%D0%93%D0%B0%D0%BD%D0%BD%D0%B0+%D1%82%D0%B0+%D0%9F%D0%B5%D1%82%D1%80%D0%BE%2C+%D0%9F%D0%BB%D1%8F%D1%81%D0%B5%D1%86%D1%8C%D0%BA%D1%96+%D0%A4%D0%B8%D0%BB%D0%B8%D0%BC%D0%BE%D0%BD%2C+%D0%9F%D0%B5%D0%BB%D0%B0%D0%B3%D0%B5%D1%8F+%D1%82%D0%B0+%D0%9D%D0%B0%D0%B4%D1%96%D1%8F), нарис про дві шаргородські родини. Абзаци про родину Барграсерів та переховування людей перед відступом окупантів.
 [^sharhorod-rescue-yad-recognition]: [Справа Самборських і Плясецьких](https://collections.yadvashem.org/en/righteous/9078882). Яд Вашем, запис № 9078882, M.31.2/9873 і M.31.2/9873.1, опис переховування Барграсерів та інших в’язнів гетто і відзначення обох родин.
 
+### Уроки в помешканні пані Віктор
+
+Феліція Кармеллі та ще четверо дівчат ходили на заняття до помешкання вчительки пані Віктор у гетто [[Sharhorod|Шаргорода]]. За спогадом Кармеллі, дівчата з різних румунських міст тричі на тиждень вивчали географію та історію, сидячи на долівці без книжок, олівців і паперу.[^carmelly-ghetto-lessons]
+
+На груповій світлині, яку Фундація Азріелі відносить до Шаргородського гетто й датує 1941 роком, пані Віктор у центрі, а Кармеллі — крайня праворуч.[^carmelly-ghetto-class-photo]
+
+[^carmelly-ghetto-lessons]: Феліція Кармеллі. «School on a Dirt Floor in Transnistria» // [*Education Disrupted*](https://memoirs.azrielifoundation.org/exhibits/education-disrupted/ghettos/). Фундація Азріелі, розділ «Ghettos», абзац спогаду.
+[^carmelly-ghetto-class-photo]: Фундація Азріелі. [*Education Disrupted*](https://memoirs.azrielifoundation.org/exhibits/education-disrupted/ghettos/), розділ «Ghettos», підпис до групової світлини поруч зі спогадом «School on a Dirt Floor in Transnistria».
+
+### 1941–1944 — обмеження пересування й зв’язок із партизанами
+
+Феліція Кармеллі згадувала, що їй дозволяли ходити лише кількома вулицями Шаргорода.[^carmelly-accidental-partisan] Лу Гоффер згадував заборону залишати містечко й небезпеку натрапити за його межами на румунських вояків. За його спогадом, огорожі й вартових, які б перегороджували вихід із містечка, не було.[^hoffer-ghetto-movement]
+
+За дорученням дядька Арміна Трейзера Кармеллі возила немовля у візку до чоловіка на іншому кінці вулиці й отримувала за це шматок хліба. Уже після виходу з гетто вона, за її словами, довідалася про подвійне дно, під яким Армін ховав речі з військового складу, і про те, що чоловік відносив їх до партизанського табору.[^carmelly-accidental-partisan][^carmelly-nightmare-treiser]
+
+[^carmelly-accidental-partisan]: Феліція Кармеллі. [«The Accidental Partisan»](https://memoirs.azrielifoundation.org/recollection/#/display-asset|32020) // *Across the Rivers of Memory*. Фундація Азріелі, 2015. Уривок із цифрової добірки *Re:Collection*, абз. 1–2.
+[^hoffer-ghetto-movement]: Лу Гоффер. [«Lou Hoffer»](https://memoirs.azrielifoundation.org/exhibits/sustaining-memories/lou-hoffer/#surviving-in-shargorod). Фундація Азріелі, проєкт *Sustaining Memories*, запис підготовлено в співпраці з Геленою Адлер. «Surviving in Shargorod», абз. 1 і абзац про події 1942–1943 років.
+[^carmelly-nightmare-treiser]: Феліція Кармеллі. [*Across the Rivers of Memory*](https://memoirs.azrielifoundation.org/titles/across-the-rivers-of-memory/). Фундація Азріелі, 2015. Відкритий уривок «The Nightmare», абзац про родину на станції. Тут наведено прізвище Арміна.
+
 ### 1942 — повторне відкриття великої синагоги
 
 За енциклопедією гетто Яд Вашем, восени 1942 року, перед святами, у [[Sharhorod|Шаргороді]] знову відкрили велику синагогу. Вона діяла до кінця існування гетто; у ній здійснювали шлюби, обрізання та інші релігійні обряди. Це свідчення про повторне відкриття одного закладу, а не про відновлення всіх довоєнних молитовних будинків.[^sharhorod-yadvashem-religion]

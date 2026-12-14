@@ -1203,9 +1203,13 @@ type: Place
 
 За Розен, перша група налічувала близько 150 родин. Організувати переїзд до Мурафи найнятими німецькими вантажівками допомогли Нахум Бакал і Фукс із Сучави, Стерншус із Кимполунга, лікар Дрімер із Радівців, Пехтгольц та лікар Шехтер з Іцкан. Авторка описує підкуп жандармів у Могилеві, який дозволив перевезти родичів та інших земляків із майном. До гетто прибували й люди, які втекли з інших місць утримання або колон. Таке різне походження й становище прибулих не дозволяє трактувати населення гетто як незмінну групу протягом 1941–1942 років.[^murafa-rosen-arrival]
 
+Джо Лейнбурд із Сучави згадував, як ішов із Могилева-Подільського до Мурафи разом із батьками Натаном і Леєю, братом Джейкобом та дядьком. За його спогадом, у колоні було близько 250 євреїв із різних міст. Дорога тривала щонайменше три дні. Люди ночували в полі, їм не видавали їжі й води, забороняли зупинятися й допомагати тим, хто відставав.[^murafa-leinburd-march]
+
 [^murafa-ushmm-population]: Овідіу Крянґе. «Murafa» // [*The United States Holocaust Memorial Museum Encyclopedia of Camps and Ghettos, 1933–1945. Volume III: Camps and Ghettos under European Regimes Aligned with Nazi Germany*](https://polejeanmoulin.com/resources/USHMM-Encyclopedia-Camps-Ghettos-Vol-III-2.pdf). Редактор тому Джозеф Р. Вайт. Видавництво Індіанського університету, 2018. С. 721, абзаци про створення гетто, прибуття та розселення депортованих.
 
 [^murafa-rosen-arrival]: Сара Розен. [*Surviving in Murafa Ghetto: A Case Study of One Ghetto in Transnistria*](https://www.eylonconsulting.com/bukovina/blog/wp-content/uploads/2017/04/Murafa-Ghetto-14.7.pdf). С. 6–7, розділ про прибуття депортованих. Свідчення цитовані опосередковано за дослідженням.
+
+[^murafa-leinburd-march]: Джо Лейнбурд. [«Joe Leinburd»](https://memoirs.azrielifoundation.org/exhibits/sustaining-memories/joe-leinburd/#marching-through-terror). Фундація Азріелі, проєкт *Sustaining Memories*, запис підготовлено в співпраці з Мішель Кестен. «Marching through Terror», абзаци про шлях до Мурафи. Імена рідних наведено в «Suceava before the War», в абзаці про батькову крамницю й підписі до родинної світлини (Сучава, близько 1925 року).
 
 ### 1941–1944 — допомога переслідуваним євреям
 
@@ -1246,11 +1250,15 @@ type: Place
 
 За енциклопедією USHMM, початкові внутрішні збори доповнювала матеріальна й грошова допомога від відділу допомоги Центрального бюро румунських євреїв упродовж 1943 року та на початку 1944-го.[^murafa-relief-ushmm] Доступ до роботи залишався нерівним: Розен передає свідчення Давида Вассермана, за яким його батько, фармацевт із Хотина, не отримав місця в мурафській аптеці через брак зв’язків. Сам Вассерман пов’язував із цим смерть батька; це його пояснення, а не встановлений медичний висновок.[^murafa-relief-vasserman]
 
+Джо Лейнбурд згадував, що основною їжею в гетто була картопля, а дехто їв траву. Люди, за його словами, помирали від голоду, холоду й хвороб. Наприкінці 1943-го й навесні 1944 року харчів побільшало. Лейнбурд пов’язував це з допомогою єврейської громади Бухареста й доктора Фільдермана.[^murafa-leinburd-food]
+
 [^murafa-relief-rosen]: Сара Розен. [*Surviving in Murafa Ghetto: A Case Study of One Ghetto in Transnistria*](https://www.eylonconsulting.com/bukovina/blog/wp-content/uploads/2017/04/Murafa-Ghetto-14.7.pdf). С. 10–11, прим. 52–56 на с. 25. Свідчення цитовані опосередковано за дослідженням; прим. 52 називає керівника кухні, прим. 53 — свідчення Курта Стерншуса, Яд Вашем, vt 9483.
 
 [^murafa-relief-ushmm]: Овідіу Крянґе. «Murafa» // [*The United States Holocaust Memorial Museum Encyclopedia of Camps and Ghettos, 1933–1945. Volume III: Camps and Ghettos under European Regimes Aligned with Nazi Germany*](https://polejeanmoulin.com/resources/USHMM-Encyclopedia-Camps-Ghettos-Vol-III-2.pdf). Редактор тому Джозеф Р. Вайт. Indiana University Press, 2018. С. 721–722, абзац про установи допомоги та фінансування.
 
 [^murafa-relief-vasserman]: Сара Розен. [*Surviving in Murafa Ghetto: A Case Study of One Ghetto in Transnistria*](https://www.eylonconsulting.com/bukovina/blog/wp-content/uploads/2017/04/Murafa-Ghetto-14.7.pdf). С. 13, прим. 64 на с. 26; переказ колективного інтерв’ю із Давидом Вассерманом. Особове ім’я батька в цій примітці не наведене.
+
+[^murafa-leinburd-food]: Джо Лейнбурд. [«Joe Leinburd»](https://memoirs.azrielifoundation.org/exhibits/sustaining-memories/joe-leinburd/). Фундація Азріелі, проєкт *Sustaining Memories*. [«Marching through Terror»](https://memoirs.azrielifoundation.org/exhibits/sustaining-memories/joe-leinburd/#marching-through-terror), абзац про допомогу наприкінці 1943-го й навесні 1944 року. [«Keeping Memories Alive»](https://memoirs.azrielifoundation.org/exhibits/sustaining-memories/joe-leinburd/#keeping-memories-alive), останній абзац про харчі й смертність у гетто.
 
 У спогаді Юрія Кремера його батько, лікар Іцхак (Іґнац) Кремер, лікував в’язнів у **Мурафі** за браком ліків і перев’язувальних матеріалів. За словами сина, він заразився від хворих на тиф і помер 21 травня 1942 року; його поховали на пагорбі біля села. Перед виїздом до Ізраїлю 1973 року Юрій із матір’ю повернулися до Мурафи, але могили не знайшли. Зв’язок цієї родини з керівницею дитбудинку пані Кремер не встановлено.[^murafa-kremer-2009]
 
@@ -1296,6 +1304,8 @@ type: Place
 
 У матеріалі Яд Вашем про Сару Вайнберґ також сказано про визволення партизанами: її родина перебувала в Мурафі від листопада 1941 року до березня 1944-го. У розповіді названі її батьки Цві та Міна, сестри Єгудіт і Малка та брат Йосеф; після визволення родина повернулася до Сучави в травні. Керівників загону цей матеріал не називає.[^murafa-liberation-weinberg]
 
+За спогадом Джо Лейнбурда, його батько Натан зустрів у Мурафі радянських військових, а капітан наказав поділитися харчами й одягом із євреями гетто. Джо та його брат Джейкоб вирушили з військовими до Буковини й допомагали перекладати. Лейнбурд відносив зустріч до кінця березня, без точної дати.[^murafa-leinburd-troops]
+
 [^murafa-liberation-kostiner]: Меїр Костінер. [«Murafa»](https://www.jewishgen.org/yizkor/suceava/suc120.html) // *Sefer Yehudei Suceava (Shotz) vekehilot hasviva*. За ред. Бенціона Фукса та редакційної колегії. Ізраїль, 2007. С. 126, підрозділ про опір і визволення; англійський переклад Моше Девере на JewishGen. Це пізніший виклад за спогадами та архівними матеріалами, а не бойовий звіт.
 
 [^murafa-liberation-ushmm]: Овідіу Крянґе. «Murafa» // [*The United States Holocaust Memorial Museum Encyclopedia of Camps and Ghettos, 1933–1945. Volume III: Camps and Ghettos under European Regimes Aligned with Nazi Germany*](https://polejeanmoulin.com/resources/USHMM-Encyclopedia-Camps-Ghettos-Vol-III-2.pdf). Редактор тому Джозеф Р. Вайт. Indiana University Press, 2018. С. 722, абзац про репатріацію та визволення.
@@ -1305,6 +1315,8 @@ type: Place
 [^sovinformburo-1944-mar19]: Совінформбюро. [Оперативне зведення за 19 березня 1944 року](https://docs.historyrussia.org/ru/nodes/220038-operativnaya-svodka-za-19-marta-1944-goda), цифрова копія. *Сообщения Советского Информбюро*, т. 6. Москва, 1944, с. 137.
 
 [^murafa-liberation-weinberg]: Яд Вашем. [«Sarah Weinberg: Member of Hashomer Hatzair at the "Ilania" Children's Village»](https://wwv.yadvashem.org/yv/en/exhibitions/childrens-survivors-homes/weinberg-adar.asp), виставка *Children's Homes for Holocaust Survivors*. Абзац про перебування родини в Мурафі та повернення до Сучави; імена членів родини — також у попередніх абзацах про депортацію та хворобу Міни.
+
+[^murafa-leinburd-troops]: Джо Лейнбурд. [«Joe Leinburd»](https://memoirs.azrielifoundation.org/exhibits/sustaining-memories/joe-leinburd/#marching-through-terror). Фундація Азріелі, проєкт *Sustaining Memories*. «Marching through Terror», заключні абзаци про зустріч із військовими та шлях до Буковини.
 
 ### Мешканці гетто у спогадах 1994 року
 
@@ -1388,6 +1400,7 @@ type: Place
 
 ## Посилання та література
 
+- Марґаліт Естерхейзен. [*A Light in the Clouds*](https://memoirs.azrielifoundation.org/titles/a-light-in-the-clouds/). Фундація Азріелі, ISBN 9781989719312. За видавничою анотацією, спогади охоплюють перебування авторки та її родини в гетто Мурафи. Відкритий уривок на сторінці видання стосується Єдинців.
 - Комітет єврейських делегацій. [*The pogroms in the Ukraine under the Ukrainian governments (1917–1920): historical survey with documents and photographs*](https://www.bibliotheque-numerique-aiu.org/idurl/1/16904). Лондон, Дж. Бейл і Даніельссон, 1927. Англомовне видання збірника про погроми. Мурафа — [с. 86, кадр 107](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000107&q=Murafa), [с. 90, кадр 111](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000111&q=Shargorod) і [с. 91, кадр 112](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000112&q=Bograd).
 - [Географічна картотека ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_). Рубрики «Мурафа» (папка `056-с. Могильна-Мястківка/22`, ярлик `22.txt`), «Стара Мурафа» (папка `077-с. Станіславчик-Степанівка/05`, ярлик `05.txt`) та «Жданове» (папка `030-с. Ейлерово-Житники/19`, ярлик `19.txt`). Для [[Nova-Murafa#Посилання та література|Нової Мурафи]] є окрема рубрика.
 
