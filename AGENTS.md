@@ -40,6 +40,7 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 | Edit citations, quotations, footnotes, notes, or cited passages | [citations-and-notes](.agents/skills/citations-and-notes/SKILL.md) |
 | Choose destinations or cross-references | [content-placement](.agents/skills/content-placement/SKILL.md) |
 | Work with Jewish people, names, communities, records, Judaism, or `*-judaic.md` articles | [jewish-history](.agents/skills/jewish-history/SKILL.md) |
+| Work with the Kingdom of Poland, the Polish–Lithuanian Commonwealth, Polish people, institutions or forces, Roman Catholicism, or the local period before 1793 | [polish-history](.agents/skills/polish-history/SKILL.md) |
 | Move, rename, split, or merge articles | [curate-articles](.agents/skills/curate-articles/SKILL.md); update redirects and internal links with published path changes |
 | Edit «Дотичні фонди» | [related-fonds-table](.agents/skills/related-fonds-table/SKILL.md) |
 | Edit «Переписи та ревізії» | [census-revision-table](.agents/skills/census-revision-table/SKILL.md), taking precedence over general cases |

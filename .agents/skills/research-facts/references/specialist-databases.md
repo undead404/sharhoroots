@@ -4,14 +4,15 @@ Use this reference when selecting databases in `research-facts` or the user-inst
 
 For Jewish community records and related civil series, Jewish-language press, or Holocaust documentation, follow the [specialist routes for Jewish history](../../jewish-history/references/databases.md#choose-a-database).
 
+For Polish publications or a relevant Polish, Commonwealth, Roman Catholic or pre-1793 local record corpus, follow the [specialist routes for Polish history](../../polish-history/references/databases.md).
+
 ## Select the next useful route
 
 Choose by the source likely to answer the question, its documented coverage, existing search coverage, access and cost. The first route below is a preference within a matching trigger, not an obligation on every task. A known original record or an already retained applicable source takes precedence. An unavailable preferred route can be replaced by the next useful route without exhausting irrelevant databases.
 
 | Research trigger                                                                                           | Preferred route                                                                                                                        | Add another route when                                                                                                                                                                                            |
 | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A dated event, local administration, commerce, advertisement or public notice likely reported in the press | LIBRARIA for represented Ukrainian/local titles; Polona for Polish titles                                                            | A different newspaper, date range, language or OCR search fills a gap. Publication in a regional centre can report a target village; do not restrict searches to newspapers printed inside the project territory. |
-| Polish-era estate, institution, owner, parish or Polish-language historical account                        | Polona; FBC for distributed holdings                                                                                                   | The identified edition is absent/incomplete or another institution has a different publication. Use FBC to locate the holding library, then search/read there.                                                    |
+| A dated event, local administration, commerce, advertisement or public notice likely reported in the press | LIBRARIA for represented titles and the applicable language-specific routes above | A different newspaper, date range, language or OCR search fills a gap. Publication in a regional centre can report a target village; do not restrict searches to newspapers printed inside the project territory. |
 | A historical location, name, road, boundary or map sheet is needed                                         | Existing map references first; OldMapsOnline to locate sheets; Arcanum or Etomesto only for a relevant series and available access     | A different survey date, scale, sheet or clearer copy answers a remaining question. Habsburg coverage alone does not establish coverage of Sharhorod/Podolia.                                                     |
 | Nazi persecution, camps, forced labour or displacement | [Arolsen Archives](#arolsen-archives) for camps, labour and postwar tracing records | A different collection or document provenance fills a gap in the person's documented trajectory. |
 | WWI/WWII service, casualty, captivity, burial or a documented unit's local operations                      | Select the military resource by army, war and record type below                                                                        | A different record type or archive resolves identity/fate. Do not run all military portals for every person.                                                                                                      |
@@ -34,13 +35,13 @@ Before another query, name its expected contribution in the task log: a differen
 | Liberation movement, political emigration, Soviet security-service suppression or opposition | AVR's relevant collection, institution or period                                               | Adds thematic documents, not universal person coverage. Link to original archive references already found in other indexes.                                     |
 | A missing historical press title/issue or an imperial official notice                        | East View GPA after checking the relevant title coverage in existing press routes              | Use a different title/date corpus or better access, not another copy of the same newspaper issue.                                                               |
 | A target cemetery, burial, photograph or missing source/document-text index                  | OpenHeritage; narrow to the relevant record type                                               | Separate memorials, research notes, catalogue entries, extracted text and original records; total cross-type hits are not unique people or sources.             |
-| Proof-of-nobility or ennoblement records, or identification of a noble family tied to a local estate | [«Шляхта»](#шляхта) for archival case references                                               | Use archived Polish-Lithuanian-Ruthenian genealogy pages when their family entries or references add a lead. Confirm relationships in the underlying records.   |
+| Proof-of-nobility or ennoblement records, or identification of a noble family tied to a local estate | [«Шляхта»](#шляхта) for archival case references | Consult [specialist genealogy routes](../../polish-history/references/databases.md#noble-families-and-estates) where the family entries or references could add a lead. |
 | Explicit surname-localization question with no known locality                                | Ludy for Ukrainian co-occurrence; Forebears for a justified international lead                 | Low priority once historical locality is known. Statistical distribution is not proof of historical origin, ancestry or identity.                               |
 | A known case or institutional corpus may have an alternative digitized copy                  | Babyn Yar archive browse / existing Nysh `babynyar` coverage                                   | Use the current archive route and original shelfmark. Check the scope of the digitized holdings for each archive.                  |
 
 ## Place names and jurisdictions
 
-- Build a small query list from the article, inspected sources, user-provided forms and reliable gazetteers. Include modern Ukrainian and applicable historical Ukrainian, Russian and Polish forms.
+- Build a small query list from the article, inspected sources, user-provided forms and reliable gazetteers. Include modern Ukrainian and attested historical forms in the [applicable languages](search-procedure.md).
 - Keep variant, language/script, period and provenance together in the existing research record. Preserve original spellings there. Retain significant historical forms rather than silently replacing them with modern names.
 - Search variants separately unless the interface documents OR syntax. Try stems, diacritics, old orthography and documented phonetic modes where supported, recording settings. Do not assume identical wildcard or fuzziness behaviour across sites. OCR zeros need title/date coverage and spelling limitations.
 - If locality searches fail, broaden to the **documented jurisdiction at the event date**: parish, volost/gmina, uyezd/powiat, gubernia/voivodeship, diocese, estate or responsible institution. Establish membership rather than guessing it. Distinguish Могилів-Подільський from unrelated namesakes, and distinguish a place-name hit from a surname. For occupation-era material use the relevant wartime jurisdiction only when supported.
@@ -52,7 +53,7 @@ Unless an entry gives another date or basis, checks below were made **2026-11-15
 
 Use the existing bounded access/human handoff workflow. Keep later query-specific access observations in the relevant task. Recheck an unavailable route only when relevant and access has materially changed; do not probe repeatedly. For Etomesto/GWAR and other sites with certificate problems, treat that as a transport-specific blocker, not a reason to discard the source: try a known canonical hostname or normal retrieval tool within the existing attempt bound, or use a documented equivalent copy. Do not invent mirror URLs. If a browser security-warning override is necessary, follow the tool's required user handoff; the user's willingness to use these sites does not remove that tool requirement. Account creation, payment and acceptance of binding terms require their applicable authorization. Never send archival images to an LLM to read or verify their text.
 
-## Newspapers and Polish publications
+## Newspapers
 
 ### LIBRARIA
 
@@ -61,22 +62,6 @@ Use the existing bounded access/human handoff workflow. Keep later query-specifi
 - **Trigger/value:** contemporary press and journals; Ukrainian territories, including represented Vinnytsia/Podolia titles, Soviet and occupation-era press, and some Polish periodicals. Check title and issue holdings for the relevant years; this is not all historical Ukrainian press.
 - **Search/access:** **results verified**, query `Шаргород` returned OCR excerpts with publication, date, issue and page links. Filters include publication, date, publication region and language. Full reading can require subscription or partner-library access; [access terms](https://libraria.ua/terms-and-conditions/) distinguish public metadata/search from full access. Do not purchase automatically.
 - **Overlap/evidence:** search a second newspaper host only for distinct titles/issues or better access/OCR. Capture issue/page/article locator; an OCR excerpt alone is a discovery lead, not confirmed source text.
-
-### Polona
-
-[Search](https://polona.pl/).
-
-- **Trigger/value:** Polish publications, historical accounts, directories, maps and images; Polish institutional holdings include material about former Commonwealth lands and Podolia, beyond present Poland.
-- **Search/access:** **results verified**, `Szarogród` returned eight catalogue objects, including books and images. Search, advanced controls, format/availability filters and OCR-marked objects were visible. Full-text availability varies by object; do not equate catalogue search with searching every page.
-- **Overlap/evidence:** use Polona first for its actual digitized copy, FBC to discover other repositories. The same Rolle volume on Books/IA is one edition, not corroboration. Preserve object UUID, edition, page and holding institution; inspect text through permitted methods before citing.
-
-### Federacja Bibliotek Cyfrowych (FBC)
-
-[Portal](https://fbc.pionier.net.pl/); [operator's service description](https://pionier.net.pl/uslugi/).
-
-- **Trigger/value:** locate Polish publications across distributed Polish libraries, repositories and museums when Polona or a known host lacks the needed work. Holdings concern Poland and historical territories, but local relevance must be checked per object.
-- **Search/access:** **documented/gated**. PIONIER confirms public search; web retrieval returned 403 and the browser showed high-load browser verification. No completed query was verified. Ask for a focused human search if important.
-- **Overlap/evidence:** a discovery aggregator, not an independent copy of every object or proof of universal full-text coverage. Follow the holding institution's record. Avoid repeating a Polona search merely to count the same object again.
 
 ## Historical maps
 
@@ -196,7 +181,7 @@ These collections are international and multilingual, with uneven holdings about
 
 - **Trigger/value:** identify books or occurrences inside books by place, person, title, author or quoted phrase.
 - **Search/access:** **results verified**, `Szarogród` returned books with full-reading, preview or snippet distinctions. Broad discovery can find a book not described by locality in its catalogue title. Visibility varies by book and geography; search snippets are not inspected pages.
-- **Overlap/evidence:** after identifying the edition, use a full copy on Polona/IA/HathiTrust or the publisher if needed. Preserve volume ID, edition and printed page; the same digitization on multiple sites is not independent evidence.
+- **Overlap/evidence:** after identifying the edition, use a full copy from Internet Archive, HathiTrust, the publisher or an applicable specialist repository. Preserve volume ID, edition and printed page; the same digitization on multiple sites is not independent evidence.
 
 ### Google Scholar
 
@@ -293,14 +278,6 @@ These routes cover Ukrainian and other European corpora with different record ty
 - **Trigger/coverage:** find proof-of-nobility and ennoblement records, family or individual case files, pedigree books, lists of nobles and name indexes. The announcement reports 45,402 entries from 19 archives as of 2026-12-12, including 40,942 individual and family case files. The listed repositories include the Khmelnytskyi regional archive and the central historical archives in Kyiv and Lviv. The Vinnytsia regional archive is absent from the list. Coverage of individual Sharhorod-area families remains to be established.
 - **Search/access:** **announcement only**. The announcement describes surname search by initial letters and cards with case titles, archival references and links to scans where available. The interface and search results remain unchecked.
 - **Overlap/evidence:** try attested surname variants and retain the card URL and original archival reference. Confirm the family's link to a locality and any claimed relationships in the underlying documents. Cite the relevant folio when available.
-
-### Archived «Genealogie rodów polsko-litewsko-ruskich»
-
-[Supplied Wayback snapshot](https://web.archive.org/web/20141007014313/http://mariusz.eu.pn/genealogia/index.html).
-
-- **Trigger/coverage:** a documented local estate owner or noble family's relationships need leads in Polish-Lithuanian-Ruthenian genealogical compilations. Do not search it as a general village population index or infer a family's local role from its presence there.
-- **Access:** **archived reference verified** in the browser: the family/dynasty index and family links loaded; no database-style query was verified. Navigate to the specific family and inspect its references. A live original site or complete capture of every linked page is not established.
-- **Overlap/evidence:** a secondary compilation, useful for identifying names, dates and cited publications to investigate. Capture the exact family-page URL and its actual replay timestamp; the index's 2014 timestamp does not automatically date every followed capture. Resolve claims against cited sources rather than copying an unsourced lineage or treating mirrored trees as independent evidence.
 
 ### Inventarium / Інвентаріум
 
