@@ -8,6 +8,8 @@ For Polish publications or a relevant Polish, Commonwealth, Roman Catholic or pr
 
 For a documented Austrian or Central European connection or a German military casualty or burial, use the [German and Austrian record routes](../../german-lutheran-history/SKILL.md#choose-records).
 
+For the Russian Empire, including ЦДІАК-442, or local history in 1793–1917, use [imperial-era record routes](../../russian-imperial-history/SKILL.md#choose-evidence-by-question).
+
 For Bolshevik or Soviet material or historical questions covering 1917–1991, use [Soviet-era history](../../soviet-era-history/SKILL.md#choose-evidence-by-question). It routes Ukrainian military service, repression, WWII service and captivity, and civilian wartime displacement.
 
 For Romanian occupation records or other documented Romanian or Moldavian connections, use the [Romanian National Archives route](../../romanian-occupation/SKILL.md#romanian-national-archives).
@@ -19,10 +21,10 @@ Choose by the source likely to answer the question, its documented coverage, exi
 | Research trigger                                                                                           | Preferred route                                                                                                                        | Add another route when                                                                                                                                                                                            |
 | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | A dated event, local administration, commerce, advertisement or public notice likely reported in the press | LIBRARIA for represented titles and the applicable language-specific routes above | A different newspaper, date range, language or OCR search fills a gap. Publication in a regional centre can report a target village; do not restrict searches to newspapers printed inside the project territory. |
-| A historical location, name, road, boundary or map sheet is needed                                         | Existing map references first; OldMapsOnline to locate sheets; Arcanum or Etomesto only for a relevant series and available access     | A different survey date, scale, sheet or clearer copy answers a remaining question. Habsburg coverage alone does not establish coverage of Sharhorod/Podolia.                                                     |
+| A historical location, name, road, boundary or map sheet is needed | Existing map references first, then OldMapsOnline for sheet discovery and Arcanum or a matching specialist series | A different survey date, scale, sheet or clearer copy answers a remaining question. Check the series footprint. |
 | WWI service, casualty, captivity, burial or a documented unit's local operations | Select [WWI military records](#wwi-military-records) by army and record type | A different record type or archive resolves identity or fate. |
 | A source title, citation, author, modern study or regional bibliography is missing                         | NBUV for Ukrainian bibliography; Scholar for scholarship; Books for book-text discovery; Internet Archive for an accessible edition    | Another host has missing pages, searchable text, a different edition or full access. HathiTrust is valuable for a missing title/edition or different full-text coverage.                                          |
-| Which archive, fond, inventory or case holds relevant records?                                             | Known archive's current finding aid; otherwise Duck Inspector / interarchive portal; ЦДІАК-442 when the institution fits               | Рідні, UaRoots or FamilySearch covers another genre or supplies a missing shelfmark/copy. Inspect the archive's own inventory to resolve discrepancies.                                          |
+| Which archive, fond, inventory or case holds relevant records? | Known archive's current finding aid, otherwise Duck Inspector, the interarchive portal or an applicable specialist catalogue | Рідні, UaRoots or FamilySearch covers another genre or supplies a missing shelfmark/copy. Inspect the archive's own inventory to resolve discrepancies. |
 
 Before another query, name its expected contribution in the task log: a different corpus, missing dates, spelling mode, source reference or access route. Stop repeating once the question is answered or no concrete route would materially improve it; retain worthwhile independent leads through the existing atomic-task workflow. Do not use a fixed count of databases as a completion rule.
 
@@ -32,7 +34,7 @@ Before another query, name its expected contribution in the task log: a differen
 | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Estate inventory, household obligations or a village hidden inside an estate/act book        | Inventarium before broad inventory aggregators; use an applicable existing Nysh snapshot first | Estate inventories and archival finding-aid inventories are different document genres. Do not recrawl the same corpus merely to change the interface.           |
 | Liberation movement, political emigration or opposition | [AVR](#електронний-архів-українського-визвольного-руху-avr) for a relevant collection, institution or period | The archive covers selected themes. Follow the original archive references. |
-| A missing historical press title/issue or an imperial official notice                        | East View GPA after checking the relevant title coverage in existing press routes              | Use a different title/date corpus or better access, not another copy of the same newspaper issue.                                                               |
+| A missing historical press title or issue | East View GPA after checking the relevant title coverage in existing press routes | Use a different title/date corpus or better access. |
 | A target cemetery, burial, photograph or missing source/document-text index                  | OpenHeritage; narrow to the relevant record type                                               | Separate memorials, research notes, catalogue entries, extracted text and original records; total cross-type hits are not unique people or sources.             |
 | Proof-of-nobility or ennoblement records, or identification of a noble family tied to a local estate | [«Шляхта»](#шляхта) for archival case references | Consult [specialist genealogy routes](../../polish-history/references/databases.md#noble-families-and-estates) where the family entries or references could add a lead. |
 | Explicit surname-localization question with no known locality                                | Ludy for Ukrainian co-occurrence; Forebears for a justified international lead                 | Low priority once historical locality is known. Statistical distribution is not proof of historical origin, ancestry or identity.                               |
@@ -43,14 +45,14 @@ Before another query, name its expected contribution in the task log: a differen
 - Build a small query list from the article, inspected sources, user-provided forms and reliable gazetteers. Include modern Ukrainian and attested historical forms in the [applicable languages](search-procedure.md).
 - Keep variant, language/script, period and provenance together in the existing research record. Preserve original spellings there. Retain significant historical forms rather than silently replacing them with modern names.
 - Search variants separately unless the interface documents OR syntax. Try stems, diacritics, old orthography and documented phonetic modes where supported, recording settings. Do not assume identical wildcard or fuzziness behaviour across sites. OCR zeros need title/date coverage and spelling limitations.
-- If locality searches fail, broaden to the **documented jurisdiction at the event date**: parish, volost/gmina, uyezd/powiat, gubernia/voivodeship, diocese, estate or responsible institution. Establish membership rather than guessing it. Distinguish Могилів-Подільський from unrelated namesakes, and distinguish a place-name hit from a surname. For occupation-era material use the relevant wartime jurisdiction only when supported.
+- If locality searches fail, broaden to the **documented jurisdiction at the event date**: parish, district, province, diocese, estate or responsible institution. Establish membership rather than guessing it. Distinguish Могилів-Подільський from unrelated namesakes, and distinguish a place-name hit from a surname. For occupation-era material use the relevant wartime jurisdiction only when supported.
 - Search the jurisdiction's finding aids, regional publications or collective volumes, then narrow back to the target locality. A regional hit is relevant only insofar as it documents the project territory or its inhabitants; neighbouring settlements remain outside scope without that connection. An omission from an incomplete index is never proof of absence.
 
 ## Reading the access notes
 
 Unless an entry gives another date or basis, checks below were made **2026-11-15–16** through web retrieval, provider documentation and, where indicated, interactive browser tests. **Results verified** means a query returned visible results; **interface verified** means controls/records were visible but a completed relevant query was not verified; **documented** means the cited provider explains the capability; **gated** identifies the observed barrier. These labels do not guarantee access in another session or coverage of a particular village. Provider documentation supports routing, not historical claims. Do not call a documented or gated service a completed search.
 
-Use the existing bounded access/human handoff workflow. Keep later query-specific access observations in the relevant task. Recheck an unavailable route only when relevant and access has materially changed; do not probe repeatedly. For Etomesto/GWAR and other sites with certificate problems, treat that as a transport-specific blocker, not a reason to discard the source: try a known canonical hostname or normal retrieval tool within the existing attempt bound, or use a documented equivalent copy. Do not invent mirror URLs. If a browser security-warning override is necessary, follow the tool's required user handoff; the user's willingness to use these sites does not remove that tool requirement. Account creation, payment and acceptance of binding terms require their applicable authorization. Never send archival images to an LLM to read or verify their text.
+Use the existing bounded access/human handoff workflow. Keep later query-specific access observations in the relevant task. Recheck a previously unavailable route when relevant access has materially changed. Treat a certificate error as a transport failure. Within the existing attempt bound, try a known canonical hostname, a normal retrieval tool or a documented equivalent copy or mirror. Use the browser tool's required user handoff for any security-warning override. Account creation, payment and acceptance of binding terms require their applicable authorization. Never send archival images to an LLM to read or verify their text.
 
 ## Newspapers
 
@@ -76,45 +78,19 @@ Use the existing bounded access/human handoff workflow. Keep later query-specifi
 
 [Current portal](https://maps.arcanum.com/en/).
 
-- **Trigger/value:** a specific georeferenced military, cadastral or other European map series fits the question. Check the actual series footprint/date before use; Austrian surveys are not a substitute for a map covering Russian Podolia.
+- **Trigger/value:** a specific georeferenced military, cadastral or other European map series fits the question. Check the series footprint and survey date for the locality before use.
 - **Search/access:** **interface verified/gated**. The browser listed European, country, city, cadastral and thematic maps and stated that full access requires subscription. Map search is documented by the [contributing Moravian Library](https://www.mzk.cz/en/catalogues-databases/databases/maps/arcanum-maps); no local-sheet search was verified.
 - **Overlap/evidence:** compare a second host only for another edition, legibility or access. Record the survey/sheet and original institution rather than citing a modern overlay as the source.
 
-### Etomesto
-
-[Schubert series entry](https://www.etomesto.ru/shubert/).
-
-- **Trigger/value:** a known imperial topographic sheet or settlement variant, especially the Schubert series, warrants a sheet/coordinate lookup. For earlier coverage observations, including Podolia, see `references/where-to-dig-archives.md` in the [user-installed skill](../../../../NYSH.md#навички-агента).
-- **Search/access:** **transport blocked in this environment**: web retrieval failed and the browser reported a certificate-name error for both `www.etomesto.ru` and `etomesto.ru`. The bare hostname retry did not resolve it. Keep the source eligible when relevant and use a working permitted route or equivalent sheet copy; do not claim a completed query. If access requires overriding a browser warning, hand that action to the user as required by the browser tool, then continue after access is restored.
-- **Overlap/evidence:** avoid reacquiring the same sheet already retained or available through another map host. Coordinates locate an area; historical names/dates still require source inspection under the archival-reading rules.
-
-### Local map leads for Podolia and adjacent areas
-
-These notes retain the previous project observations. Verify the relevant sheet and its source before using it as evidence. Treat missing settlements as a coverage question.
-
-| Map | Coverage and locator |
-|---|---|
-| рукописна «Карта Подольской губернии 1800 года» (підпис Подільського губернського землеміра) | один аркуш: усі села губернії, межі повітів 1800 р. Містечка — знаком із вежею, села — кружком із хрестиком. Скан у дослідницькому обігу; утримувач оригіналу на скані не названий *(звірено 15.11.2026)* |
-| «Генеральная карта Подольской губернии с показанием почтовых и больших проезжих дорог, станций и разстояния между оными верст», 1829 | губернія між атласом 1809 і Шубертом: шляхи, станції, відстані. Internet Archive, `dr_generalnaia-karta-podolskoi-gubernii--s-pokazaniem-pochtovykh-i-bolshikh-p-11233005` (зображення, без PDF) *(звірено 15.11.2026)* |
-| «Карта Бессарабии, Молдавии, Валахии и части земель к оным прилежащих», Військово-топографічне депо, 1817, виправлена 1820 | 4 аркуші, 12 верст у дюймі: усі поселення Бессарабії до колонізації Буджака. Буджак ще з татарськими й ногайськими назвами, колонії лише позначено. Молдавські назви передано на слух («Фузія» — Фузовка Оргіївського пов.). Скан у дослідницькому обігу (шифри бібліотеки К-5716, К-5717 на аркушах) *(звірено 15.11.2026)* |
-
 ## WWI military records
 
-Army, conflict and known service/fate must determine the route; never infer service or nationality from a surname alone. An external battle is locally relevant through the documented person/unit action, not mere geographic proximity.
-
-### WWI: «Памяти героев Великой войны» (GWAR)
-
-[Portal](https://gwar.mil.ru/); [provider search guide](https://gwar.mil.ru/note/).
-
-- **Trigger/value:** Russian-imperial WWI service/casualty or unit/operation leads involving relevant inhabitants. This is a military corpus, not a complete census of imperial subjects.
-- **Search/access:** **documented/transport blocked**. The indexed provider guide describes parameter and unit/event search, but direct retrieval failed and the browser reported an untrusted-certificate error. A later normal retrieval of the guide returned 502. No successful live search was verified. Keep this source eligible for a relevant question and use a working permitted route when available; if a browser-warning override is needed, hand that action to the user under the browser tool's rules. Existing Archival.name military lists or specific human retrieval remain useful alternatives.
-- **Overlap/evidence:** casualty lists may duplicate printed lists indexed by Archival.name. Preserve original list/date/page or archive/unit reference; a name match alone does not establish identity.
+Choose by documented army, conflict and known service or fate. Establish service and nationality using evidence beyond a surname. For Russian-imperial service, use the [imperial WWI routes](../../russian-imperial-history/references/databases.md#памяти-героев-великой-войны-gwar). For Austrian service or German casualties, use [military and Austrian records](../../german-lutheran-history/references/military-and-austrian-records.md). Tie a battle outside the project territory to a documented person or unit relevant to the local question.
 
 ### WWI: International Committee of the Red Cross (ICRC)
 
 [Prisoner archive search](https://grandeguerre.icrc.org/en/file/search/).
 
-- **Trigger/value:** a relevant person may have been a WWI prisoner or civilian internee in a covered nationality/index series. Verify the available series before assuming coverage of Russian-imperial or other prisoners.
+- **Trigger/value:** a relevant person may have been a WWI prisoner or civilian internee. Check the nationality, status and series coverage for that person.
 - **Search/access:** **interface verified** by web retrieval: status, nationality, surname and index-file selection. This is digitized card/list discovery, not guaranteed searchable full transcription. The site displayed a notice that requests were not currently being answered; distinguish that from browsing the digitized archive. No person query was completed.
 - **Overlap/evidence:** use for a captivity record absent from casualty indexes; preserve index-card and referenced list/page numbers. Cards/list images still require permitted OCR/HTR or human reading.
 
@@ -248,7 +224,7 @@ Use the additional triggers above, then read only the relevant entry.
 
 [Search](https://gpa.eastview.com/); [provider's collections/access description](https://www.eastview.com/resources/gpa/).
 
-- **Trigger/coverage:** an imperial official notice, diaspora report or specific newspaper/date missing from the relevant specialist press collections. Worldwide multilingual holdings include distinct Ukrainian and imperial Russian press collections; check the selected collection's actual titles/years.
+- **Trigger/coverage:** a diaspora report or specific newspaper/date missing from the relevant specialist press collections. Worldwide multilingual holdings include a Ukrainian press collection. Check the titles and years of the relevant collection.
 - **Search/access:** **results verified** in the browser despite web-tool 403: `Шаргород` returned three page-level matches, with publication, collection, date/language filters and page links. The provider distinguishes open-access, institutional/CRL and other licensed collections; these results do not prove all holdings readable or subscribed. Page-image reading was not tested.
 - **Overlap/evidence:** prefer a distinct issue/title or improved access/OCR, not another copy of an existing issue. Capture collection, publication, date, issue/page and document ID/permalink. A capital-city newspaper can contain locally relevant notices, but OCR hits and image snippets remain discovery leads under the archival-reading rules.
 

@@ -1,0 +1,6 @@
+# Late-imperial municipal and burgher administration
+
+Use these leads for questions about towns, market towns, burgher communities and their relationship to volosts in the late imperial period.
+
+- When researching late-imperial towns, market towns (містечка), burgher communities, or their relationship to volosts, consider the law of **29 April 1875 Old Style (11 May New Style)** extending the 1870 Municipal Statute to western provinces, including Podolia: _О применении Городового положения 16 июня 1870 года к городам Западных губерний_, ПСЗРИ, second collection, vol. 50, no. 54640, pp. 462–464. Use local records to establish when and how a particular settlement implemented it.
+- The contemporary account in _Энциклопедический словарь Брокгауза и Ефрона_, vol. XX (1897), pp. 331–332, entry [«Местечки»](https://ru.wikisource.org/wiki/ЭСБЕ/Местечки), describes separate burgher communities (where >=10 burgher households) and attachment of smaller groups to another town's burgher community or volost. Establish burgher estate administration, territorial affiliation, town status and volost boundaries independently. Verify the applicable provisions and settlement-specific implementation before drawing a conclusion.

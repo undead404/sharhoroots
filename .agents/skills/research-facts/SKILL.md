@@ -18,7 +18,6 @@ Extract and transcribe as authorized. Establish chronology, relevant people, pla
 | New investigation or substantive search gap | [Search procedure](references/search-procedure.md) |
 | Select external routes | [Specialist databases](references/specialist-databases.md) trigger section and applicable entries. For archival discovery or person indexes, also use [search services](references/search-services.md) |
 | Settlement, fond, explicitly requested surname, Nysh work, or archival scans | [Nysh and archival rules](references/nysh-archival.md) |
-| Late-imperial towns, market towns, burgher communities, or volost relationships | [Historical administration](references/historical-administration.md) |
 | Resume, hand off, compact, defer retry, or change direction | [Continuity](references/continuity.md) |
 | Maintain source records, copies, retained texts or inspected passages | [Manage sources](../manage-sources/SKILL.md) |
 
