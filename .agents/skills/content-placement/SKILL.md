@@ -7,8 +7,6 @@ description: "Choose article destinations, cross-references, and entity extracti
 
 Use this skill when choosing where historical or genealogical information belongs, deciding cross-references, or assessing an extraction or merge. Apply it within the calling workflow's evidence and editing permissions; it does not authorize research, new articles, or reorganization on its own. Paths in the examples below are relative to `content/`.
 
-For placement involving Jewish people, communities, records, institutions, or Judaic practice, also load [jewish-content-placement](../jewish-content-placement/SKILL.md). This includes work on existing `*-judaic.md` articles.
-
 ## Choose the primary home
 
 Identify the historical subject, period, and scope of each event or source and inspect plausible existing pages. Use the ethnicity or religion of the people mentioned to guide placement when it materially shapes the documented subject. For records, assess the creator, its jurisdiction at the time, and the population actually covered. Distinguish the creator from the current custodian. A document may support different findings on different pages.

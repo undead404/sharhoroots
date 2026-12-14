@@ -1,6 +1,8 @@
 # Specialist historical databases: triggers and priorities
 
-Use this reference when selecting databases in `research-facts` or the user-installed `where-to-dig` workflow. It extends [search-services.md](search-services.md); it does not replace those six services, the local `tasks/`, `sources/`, `books/` checks, Nysh discovery, territorial scope, language rules or evidence standards. Read this routing section, then only the resource sections needed by the question.
+Use this reference when selecting databases in `research-facts` or the user-installed `where-to-dig` workflow. It extends [search-services.md](search-services.md); it does not replace those services, the local `tasks/`, `sources/`, `books/` checks, Nysh discovery, territorial scope, language rules or evidence standards. Read this routing section, then only the resource sections needed by the question.
+
+For Jewish community records and related civil series, Jewish-language press, or Holocaust documentation, follow the [specialist routes for Jewish history](../../jewish-history/references/databases.md#choose-a-database).
 
 ## Select the next useful route
 
@@ -8,15 +10,14 @@ Choose by the source likely to answer the question, its documented coverage, exi
 
 | Research trigger                                                                                           | Preferred route                                                                                                                        | Add another route when                                                                                                                                                                                            |
 | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A dated event, local administration, commerce, advertisement or public notice likely reported in the press | LIBRARIA for represented Ukrainian/local titles; Polona for Polish titles; NLI for Jewish-language press                               | A different newspaper, date range, language or OCR search fills a gap. Publication in a regional centre can report a target village; do not restrict searches to newspapers printed inside the project territory. |
+| A dated event, local administration, commerce, advertisement or public notice likely reported in the press | LIBRARIA for represented Ukrainian/local titles; Polona for Polish titles                                                            | A different newspaper, date range, language or OCR search fills a gap. Publication in a regional centre can report a target village; do not restrict searches to newspapers printed inside the project territory. |
 | Polish-era estate, institution, owner, parish or Polish-language historical account                        | Polona; FBC for distributed holdings                                                                                                   | The identified edition is absent/incomplete or another institution has a different publication. Use FBC to locate the holding library, then search/read there.                                                    |
 | A historical location, name, road, boundary or map sheet is needed                                         | Existing map references first; OldMapsOnline to locate sheets; Arcanum or Etomesto only for a relevant series and available access     | A different survey date, scale, sheet or clearer copy answers a remaining question. Habsburg coverage alone does not establish coverage of Sharhorod/Podolia.                                                     |
-| Jewish institutions, communal life, migration or a community's records                                     | Existing JewishGen/Archival.name routes for indexes; Routes to Roots for surviving record groups; YIVO or NLI for community materials  | The question requires organizational papers, memorial books, press or a different collection rather than another copy of the same index.                                                                          |
-| Holocaust fate, ghetto, rescue, testimony, forced labour or displacement                                   | Yad Vashem for names/source submissions; USHMM for local collections/testimony; Arolsen for camps, forced labour and displaced persons | The next institution supplies a different document or provenance, or missing coverage. Select by persecution trajectory, not ethnicity alone.                                                                     |
+| Nazi persecution, camps, forced labour or displacement | [Arolsen Archives](#arolsen-archives) for camps, labour and postwar tracing records | A different collection or document provenance fills a gap in the person's documented trajectory. |
 | WWI/WWII service, casualty, captivity, burial or a documented unit's local operations                      | Select the military resource by army, war and record type below                                                                        | A different record type or archive resolves identity/fate. Do not run all military portals for every person.                                                                                                      |
 | Soviet repression, exile, arrest, rehabilitation or a local victim list                                    | Relevant volumes of «Реабілітовані історією» and the existing `martyrolog` route                                                       | A missing volume, additional regional coverage or a case reference warrants the national database or archive inventory.                                                                                           |
 | A source title, citation, author, modern study or regional bibliography is missing                         | NBUV for Ukrainian bibliography; Scholar for scholarship; Books for book-text discovery; Internet Archive for an accessible edition    | Another host has missing pages, searchable text, a different edition or full access. HathiTrust is valuable for a missing title/edition or different full-text coverage.                                          |
-| Which archive, fond, inventory or case holds relevant records?                                             | Known archive's current finding aid; otherwise Duck Inspector / interarchive portal; ЦДІАК-442 when the institution fits               | Routes to Roots, Рідні, UaRoots or FamilySearch covers another genre or supplies a missing shelfmark/copy. Inspect the archive's own inventory to resolve discrepancies.                                          |
+| Which archive, fond, inventory or case holds relevant records?                                             | Known archive's current finding aid; otherwise Duck Inspector / interarchive portal; ЦДІАК-442 when the institution fits               | Рідні, UaRoots or FamilySearch covers another genre or supplies a missing shelfmark/copy. Inspect the archive's own inventory to resolve discrepancies.                                          |
 
 Before another query, name its expected contribution in the task log: a different corpus, missing dates, spelling mode, source reference or access route. Stop repeating once the question is answered or no concrete route would materially improve it; retain worthwhile independent leads through the existing atomic-task workflow. Do not use a fixed count of databases as a completion rule.
 
@@ -35,11 +36,11 @@ Before another query, name its expected contribution in the task log: a differen
 | A target cemetery, burial, photograph or missing source/document-text index                  | OpenHeritage; narrow to the relevant record type                                               | Separate memorials, research notes, catalogue entries, extracted text and original records; total cross-type hits are not unique people or sources.             |
 | Proof-of-nobility or ennoblement records, or identification of a noble family tied to a local estate | [«Шляхта»](#шляхта) for archival case references                                               | Use archived Polish-Lithuanian-Ruthenian genealogy pages when their family entries or references add a lead. Confirm relationships in the underlying records.   |
 | Explicit surname-localization question with no known locality                                | Ludy for Ukrainian co-occurrence; Forebears for a justified international lead                 | Low priority once historical locality is known. Statistical distribution is not proof of historical origin, ancestry or identity.                               |
-| A known case or institutional corpus may have an alternative digitized copy                  | Babyn Yar archive browse / existing Nysh `babynyar` coverage                                   | Use the current archive route and original shelfmark; it contains more than Holocaust material and is not all holdings of each listed archive.                  |
+| A known case or institutional corpus may have an alternative digitized copy                  | Babyn Yar archive browse / existing Nysh `babynyar` coverage                                   | Use the current archive route and original shelfmark. Check the scope of the digitized holdings for each archive.                  |
 
 ## Place names and jurisdictions
 
-- Build a small query list from the article, inspected sources, user-provided forms and reliable gazetteers. Include modern Ukrainian and applicable historical Ukrainian, Russian and Polish forms; for Jewish subjects add attested Hebrew/Yiddish spellings and transliterations used by the particular catalogue. Do not manufacture Hebrew/Yiddish forms or assume a Latin transliteration is a historical Jewish name. JewishGen Communities, YIVO place-name resources and catalogued source titles can supply variants.
+- Build a small query list from the article, inspected sources, user-provided forms and reliable gazetteers. Include modern Ukrainian and applicable historical Ukrainian, Russian and Polish forms.
 - Keep variant, language/script, period and provenance together in the existing research record. Preserve original spellings there. Retain significant historical forms rather than silently replacing them with modern names.
 - Search variants separately unless the interface documents OR syntax. Try stems, diacritics, old orthography and documented phonetic modes where supported, recording settings. Do not assume identical wildcard or fuzziness behaviour across sites. OCR zeros need title/date coverage and spelling limitations.
 - If locality searches fail, broaden to the **documented jurisdiction at the event date**: parish, volost/gmina, uyezd/powiat, gubernia/voivodeship, diocese, estate or responsible institution. Establish membership rather than guessing it. Distinguish Могилів-Подільський from unrelated namesakes, and distinguish a place-name hit from a surname. For occupation-era material use the relevant wartime jurisdiction only when supported.
@@ -57,7 +58,7 @@ Use the existing bounded access/human handoff workflow. Keep later query-specifi
 
 [Search](https://libraria.ua/); [advanced search](https://libraria.ua/all-titles/filter/); [provider help](https://libraria.ua/help/).
 
-- **Trigger/value:** contemporary press and journals; Ukrainian territories, including represented Vinnytsia/Podolia titles, Soviet and occupation-era press, and some Polish/Jewish periodicals. Check title and issue holdings for the relevant years; this is not all historical Ukrainian press.
+- **Trigger/value:** contemporary press and journals; Ukrainian territories, including represented Vinnytsia/Podolia titles, Soviet and occupation-era press, and some Polish periodicals. Check title and issue holdings for the relevant years; this is not all historical Ukrainian press.
 - **Search/access:** **results verified**, query `Шаргород` returned OCR excerpts with publication, date, issue and page links. Filters include publication, date, publication region and language. Full reading can require subscription or partner-library access; [access terms](https://libraria.ua/terms-and-conditions/) distinguish public metadata/search from full access. Do not purchase automatically.
 - **Overlap/evidence:** search a second newspaper host only for distinct titles/issues or better access/OCR. Capture issue/page/article locator; an OCR excerpt alone is a discovery lead, not confirmed source text.
 
@@ -113,59 +114,7 @@ These notes retain the previous project observations. Verify the relevant sheet 
 | «Генеральная карта Подольской губернии с показанием почтовых и больших проезжих дорог, станций и разстояния между оными верст», 1829 | губернія між атласом 1809 і Шубертом: шляхи, станції, відстані. Internet Archive, `dr_generalnaia-karta-podolskoi-gubernii--s-pokazaniem-pochtovykh-i-bolshikh-p-11233005` (зображення, без PDF) *(звірено 15.11.2026)* |
 | «Карта Бессарабии, Молдавии, Валахии и части земель к оным прилежащих», Військово-топографічне депо, 1817, виправлена 1820 | 4 аркуші, 12 верст у дюймі: усі поселення Бессарабії до колонізації Буджака. Буджак ще з татарськими й ногайськими назвами, колонії лише позначено. Молдавські назви передано на слух («Фузія» — Фузовка Оргіївського пов.). Скан у дослідницькому обігу (шифри бібліотеки К-5716, К-5717 на аркушах) *(звірено 15.11.2026)* |
 
-## Jewish community history and record discovery
-
-### Routes to Roots Foundation
-
-[Town/district record-group search](https://www.rtrfoundation.org/search.php); [matching modes](https://www.rtrfoundation.org/aboutsearches.html).
-
-- **Trigger/value:** determine which surviving Jewish/civil record groups may exist for a town or district. Coverage documented for Ukraine, Moldova, Belarus, Lithuania and Poland, including historical Galicia, Bukovina and Bessarabia; it is not a universal person index.
-- **Search/access:** **results verified**: exact `Shargorod` returned 21 record groups. Exact, BMPM, D-M Soundex and Begins With modes are offered. Prefix search can reveal district-level entries omitted by a town-only query.
-- **Overlap/evidence:** complements person indexes and current inventories. Capture archive, record type, years and shelfmark; check the archive's current finding aid before ordering, because older repository names/references can differ. Do not bulk reproduce the database; retain necessary locators and links, respecting its stated reuse terms.
-
-### YIVO
-
-[Digital-resource directory](https://www.yivo.org/online-resources); [archives overview](https://www.yivo.org/archives); [current finding-aid catalogue](https://archives.cjh.org/repositories/7).
-
-- **Trigger/value:** Eastern European Jewish communal organizations, schools, migration, photographs, Yiddish culture and related papers. The provider explicitly includes Ukraine and the former Commonwealth. Choose a named collection/place, not an expectation that all Podolian records are held here.
-- **Search/access:** **documented/gated**: provider pages are readable and direct users to the new finding-aid catalogue; that catalogue failed web retrieval and returned browser 403. The provider also warns of technical problems with older archive guides. Its directory links library search, digitized collections, encyclopedia and Yiddish place-name resources. Do not assume a finding aid implies online scans.
-- **Overlap/evidence:** useful for a different organizational corpus from JewishGen or Archival.name; copies hosted on IA/CJH remain the same YIVO material. Preserve collection/record-group, series, box/folder and item identifiers. Encyclopedia articles are secondary context, not primary communal records.
-
-### National Library of Israel (NLI)
-
-[Historical Jewish Press](https://www.nli.org.il/en/discover/newspapers/jpress); [newspaper search](https://www.nli.org.il/en/newspapers/search); [search help](https://www.nli.org.il/en/newspapers/help); [catalogue guide](https://www.nli.org.il/en/research-and-teach/catalogs/how-to-search).
-
-- **Trigger/value:** Hebrew/Yiddish and other Jewish press, memorial/community books, manuscript/archive catalogue leads and diaspora reports about local communities. Collections cover Jewish communities internationally; verify title dates and item geography rather than limiting to Israel or assuming a Podolia-wide index.
-- **Search/access:** **documented/gated**. Help confirms newspaper full-text, phrase/Boolean and title/date filtering, with basic newspaper use available without registration. Direct web access returned 403 and the browser showed a verification screen; a live query was not completed. Catalogue and digitization access are item-specific.
-- **Overlap/evidence:** select titles or archive collections missing from LIBRARIA/JewishGen. Preserve NLI item ID and original holding archive, or newspaper/date/issue/page/article ID. Match Hebrew-script forms from a reliable source; OCR coverage does not verify readings.
-
-- **Title-specific access and identity, checked 2026-11-16:** the general search returned 403 while a known newspaper's own catalogue page was readable. Try a relevant title page within the bounded access workflow before treating the whole resource as inaccessible. Match publication city and available dates as well as title: [NLI `demet`](https://www.nli.org.il/en/newspapers/demet) is Warsaw's *Der Emeś*, with six issues from 1928–1929; it is not Moscow's *Emes / Der emes* cited for 1925. Such a mismatch is a coverage exclusion, not a negative full-text search of the required newspaper.
-
-### Soviet Yiddish Press bibliography explorer
-
-[Bibliography and user guide](https://syp.parasolcorpus.org/).
-
-- **Trigger/value:** locate library holdings when a Soviet or Russian-imperial Yiddish newspaper is identified but the needed issue is missing from an online newspaper collection. The guide describes data from the National Library of Russia, Russian State Library, Vernadsky National Library of Ukraine and Ukrainian Book Chamber; it excludes territories outside Soviet control in 1939, including Vilnius titles.
-- **Search/access:** **interface and guide inspected, 2026-11-16; no completed holdings query verified.** Use Periodical View for a named title, then check the library and date coverage. The guide distinguishes year volumes from individual issues and says some Vernadsky catalogue holdings were not found during partial checks. A year-volume entry does not prove that the required dated issue survives.
-- **Overlap/evidence:** this is a bibliography of holdings, not a digitized newspaper archive or full-text search. Record title identity, library, year/issue coverage and any checked/not-found label before requesting the specific issue; do not infer online scans from a holdings row.
-
-## Holocaust documentation
-
-### Yad Vashem
-
-[Names database](https://collections.yadvashem.org/en/names).
-
-- **Trigger/value:** Holocaust-era names/fates, source submissions and testimony leads, including Ukraine and people deported to Transnistria. Search the relevant birth, prewar, wartime or other place field; these relationships are not interchangeable.
-- **Search/access:** **results verified**: `Shargorod` in the combined place field returned results and source/fate filters. Literal, synonym and Soundex options and family/date fields were visible. A broad result count is not a count of unique local victims; the interface includes different fates and multiple source records.
-- **Overlap/evidence:** JewishGen/USHMM can reference the same lists. Deduplicate source IDs and people cautiously; preserve Pages of Testimony's submitter/date/provenance and contradictions rather than treating the index as an official death certificate. Follow the actual source record, not the search snippet.
-
-### United States Holocaust Memorial Museum (USHMM)
-
-[Collections Search](https://collections.ushmm.org/search/); [Survivors and Victims resource centre](https://www.ushmm.org/remember/the-holocaust-survivors-and-victims-resource-center).
-
-- **Trigger/value:** local ghetto history, oral testimony, memoirs, administrative records, photos and collection inventories. Relevant coverage includes Ukraine/Transnistria, with access varying by collection.
-- **Search/access:** **results verified**: `Shargorod` returned memoir and oral-history catalogue records, accession/RG identifiers and finding-aid matches. Field search and digital-availability filters were visible. The separate person-search endpoint failed retrieval; do not claim that search was tested successfully or confuse it with Collections Search.
-- **Overlap/evidence:** use for a distinct testimony/document or accession context, not as another count of a Yad Vashem list. Preserve accession/RG, original archive reference, file/page or interview/timecode. A catalogue summary establishes the description, not the full unviewed testimony.
+## Nazi persecution, forced labour and displacement
 
 ### Arolsen Archives
 
@@ -173,7 +122,7 @@ These notes retain the previous project observations. Verify the relevant sheet 
 
 - **Trigger/value:** Nazi persecution, concentration camps, forced labour and displaced-person trajectories connected to target inhabitants. Geographic relevance can be a birthplace in Podolia followed by imprisonment/labour elsewhere; this does not make every foreign camp a separate local article.
 - **Search/access:** **interface verified/gated**: names/topics, person filters and archival-tree browse were visible. Browser use then required a declaration of consent/acceptance; it was not accepted and no query results were verified. Use an already authorized session or request human results under applicable tool approval rules.
-- **Overlap/evidence:** USHMM or other services may hold copies of Arolsen/ITS material. Compare document IDs/provenance before counting as corroboration. Record archive signature, document ID and page, separating original wartime records from postwar tracing information.
+- **Overlap/evidence:** compare document IDs and provenance when other services hold copies of Arolsen/ITS material. Record archive signature, document ID and page, separating original wartime records from postwar tracing information.
 
 ## Military records: choose by army and document type
 
@@ -365,7 +314,7 @@ These routes cover Ukrainian and other European corpora with different record ty
 
 [Current archive](https://babynyar.org/archive/).
 
-- **Trigger/coverage:** a relevant case/institution has a digitized copy here, including selected civil-registration and other fonds from participating archives. The current page describes **XVIII–XX-century** copies, so do not limit this resource to Holocaust documents or twentieth-century records. Listed archives are not comprehensively digitized; inspect actual fonds/years.
+- **Trigger/coverage:** a relevant case/institution has a digitized copy here, including selected civil-registration and other fonds from participating archives. The catalogue describes **XVIII–XX-century** copies. Check the available fonds and years for the archive.
 - **Access:** **catalogue browse verified**: `/archive/` and the Khmelnytskyi archive's fond list loaded. The supplied `/ua/archive` route returned browser 404; the working route was found through the site's own navigation. No global full-text/person search was demonstrated. Browse archive → fond → inventory/case as available.
 - **Overlap/evidence:** reuse existing Nysh `babynyar` catalogue coverage and original shelfmarks before recrawling; an old cached URL can need updating. Duck Inspector may point to the same copy. Preserve original archival references and stable case/image locators, and follow the archival image-reading rules.
 
@@ -397,7 +346,7 @@ These routes cover Ukrainian and other European corpora with different record ty
 
 [Search](https://gpa.eastview.com/); [provider's collections/access description](https://www.eastview.com/resources/gpa/).
 
-- **Trigger/coverage:** an imperial official notice, diaspora report or specific newspaper/date missing from LIBRARIA/Polona/NLI. Worldwide multilingual holdings include distinct Ukrainian and imperial Russian press collections; check the selected collection's actual titles/years.
+- **Trigger/coverage:** an imperial official notice, diaspora report or specific newspaper/date missing from the relevant specialist press collections. Worldwide multilingual holdings include distinct Ukrainian and imperial Russian press collections; check the selected collection's actual titles/years.
 - **Search/access:** **results verified** in the browser despite web-tool 403: `Шаргород` returned three page-level matches, with publication, collection, date/language filters and page links. The provider distinguishes open-access, institutional/CRL and other licensed collections; these results do not prove all holdings readable or subscribed. Page-image reading was not tested.
 - **Overlap/evidence:** prefer a distinct issue/title or improved access/OCR, not another copy of an existing issue. Capture collection, publication, date, issue/page and document ID/permalink. A capital-city newspaper can contain locally relevant notices, but OCR hits and image snippets remain discovery leads under the archival-reading rules.
 

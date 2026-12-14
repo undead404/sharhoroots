@@ -39,7 +39,7 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 | Edit article YAML | [content-frontmatter](.agents/skills/content-frontmatter/SKILL.md) |
 | Edit citations, quotations, footnotes, notes, or cited passages | [citations-and-notes](.agents/skills/citations-and-notes/SKILL.md) |
 | Choose destinations or cross-references | [content-placement](.agents/skills/content-placement/SKILL.md) |
-| Choose placement for material involving Jewish people, communities, records, institutions, or Judaic practice | [jewish-content-placement](.agents/skills/jewish-content-placement/SKILL.md) |
+| Work with Jewish people, names, communities, records, Judaism, or `*-judaic.md` articles | [jewish-history](.agents/skills/jewish-history/SKILL.md) |
 | Move, rename, split, or merge articles | [curate-articles](.agents/skills/curate-articles/SKILL.md); update redirects and internal links with published path changes |
 | Edit «Дотичні фонди» | [related-fonds-table](.agents/skills/related-fonds-table/SKILL.md) |
 | Edit «Переписи та ревізії» | [census-revision-table](.agents/skills/census-revision-table/SKILL.md), taking precedence over general cases |

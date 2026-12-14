@@ -1,11 +1,6 @@
----
-name: jewish-content-placement
-description: "Choose article placement, cross-references, and extractions for Jewish or Judaic historical and genealogical material."
----
-
 # Place Jewish community material
 
-Use this skill when routing material involving Jewish people, communities, records, institutions, or Judaic practice, including when editing or extracting material from a `*-judaic.md` article. Apply [content-placement](../content-placement/SKILL.md) for the general rules on settlement and institutional scope, record coverage, extraction, and record discovery.
+Apply the [general content-placement rules](../../content-placement/SKILL.md) alongside this reference when routing or extracting material, including from an existing `*-judaic.md` article.
 
 ## Choose the primary article
 
@@ -32,3 +27,7 @@ Paths are relative to `content/`.
 
 - In `settlement/Sharhorod.md`, keep city population figures and their demographic breakdowns. Put kahal counts covering attached settlements in `registrar/Sharhorod-judaic.md` and label their coverage. A resident's property dispute with the monastery can inform both city life and the monastery's property history. Consider the community article if the dispute also concerns the Jewish community as such.
 - For `settlement/Murafa.md` and `settlement/Nova-Murafa.md`, retain sourced summaries of locally significant pogroms. Put detailed accounts and victim lists in the relevant community article when its coverage is established. Check which place and community the source documents before assigning earlier events to later communities or using proprietary divisions to infer registrar jurisdiction.
+
+## Article metadata
+
+Use the established `judaism` tag when it fits the article's subject. Follow the [general frontmatter rules](../../content-frontmatter/SKILL.md) when editing YAML.

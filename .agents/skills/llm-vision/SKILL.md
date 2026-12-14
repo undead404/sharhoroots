@@ -10,7 +10,7 @@ Are you looking for an illustration? Use LLM vision to assess the actual image u
 For document reading, choose the route by script:
 
 - **Cyrillic or Latin:** Do not send source images, page screenshots, or crops to an LLM for inspection, transcription, verification, or OCR/HTR arbitration. Use human crop verification for training labels, Zvid answer packages, and surname candidates that need visual review. Model-assisted comparison can use existing text and HTR output. Keep a label or reading pending when human verification is essential. Read source captions and bibliographic details through the text routes below.
-- **Other scripts (for example, Hebrew, Yiddish, or Ottoman Arabic):** LLM vision is allowed for reading and verification when catalog metadata, existing text, or tools reliably establish the expected script; subject matter alone is not enough. Record the routing basis. On mixed-script pages, isolate the non-Cyrillic/non-Latin passage before sending it to an LLM.
+- **Other scripts:** Use LLM vision for reading and verification when catalog metadata, existing text, or tools reliably establish the expected script. Record the routing basis. On mixed-script pages, isolate the non-Cyrillic/non-Latin passage before sending it to an LLM.
 
 ## Read source text
 
