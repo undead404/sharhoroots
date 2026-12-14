@@ -1,6 +1,7 @@
 @use "./variables.scss" as *;
+@use "./print.scss";
 
-@media all and ($mobile) {
+@media screen and ($mobile) {
   .page > #quartz-body {
     // Let wide tables scroll inside the article instead of sizing the page.
     grid-template-columns: minmax(0, 1fr);

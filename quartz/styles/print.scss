@@ -1,0 +1,196 @@
+.print-publication {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 15mm 16mm;
+
+    @bottom-right {
+      content: counter(page);
+      font: 8pt sans-serif;
+    }
+  }
+
+  html,
+  html[saved-theme] {
+    width: auto;
+    overflow: visible;
+    color-scheme: light;
+    --light: #fff;
+    --lightgray: #ccc;
+    --gray: #777;
+    --darkgray: #171717;
+    --dark: #171717;
+    --secondary: #171717;
+    --tertiary: #171717;
+    --highlight: transparent;
+  }
+
+  body {
+    font-size: 10.5pt;
+  }
+
+  .page {
+    max-width: none;
+
+    > #quartz-body {
+      // Use normal flow so the article, callouts, and tables can fragment.
+      display: block;
+      padding: 0;
+
+      > .sidebar,
+      .page-header > header,
+      > footer[data-quartz-plugin="footer"] > ul {
+        display: none;
+      }
+
+      .page-header {
+        margin: 0 0 4mm;
+        break-inside: avoid;
+        break-after: avoid;
+      }
+
+      > footer[data-quartz-plugin="footer"] {
+        margin: 0;
+        opacity: 1;
+        break-inside: avoid;
+      }
+    }
+  }
+
+  .print-publication {
+    display: block;
+    padding-top: 2mm;
+    break-inside: avoid;
+    break-after: avoid;
+    overflow-wrap: anywhere;
+  }
+
+  .print-publication,
+  footer[data-quartz-plugin="footer"] {
+    font-size: 9pt;
+
+    > p {
+      margin: 0 0 1mm;
+      line-height: 1.35;
+    }
+  }
+
+  .page .external-icon,
+  .page [data-footnote-backref],
+  .page .heading-anchor {
+    display: none;
+  }
+
+  :is(h1, h2, h3, h4, h5, h6, .footnote-disclosure > summary) {
+    break-after: avoid;
+    break-inside: avoid;
+  }
+
+  article {
+    p,
+    li {
+      line-height: 1.4;
+      orphans: 3;
+      widows: 3;
+    }
+
+    img {
+      max-height: 150mm;
+      width: auto;
+      height: auto;
+      content-visibility: visible;
+      break-inside: avoid;
+      border-radius: 0;
+    }
+
+    .callout,
+    .callout > .callout-content {
+      overflow: visible;
+    }
+
+    .callout > .callout-content {
+      display: block;
+    }
+
+    .callout[data-callout="figure"] {
+      background: none;
+      border: 0;
+      padding: 0;
+      break-inside: avoid;
+      text-align: center;
+
+      > .callout-title {
+        display: none;
+      }
+
+      img {
+        display: block;
+        max-height: 128mm;
+        margin: 0 auto;
+      }
+
+      em {
+        display: block;
+        margin-top: 2mm;
+      }
+    }
+
+    .table-container {
+      overflow: visible;
+
+      > table {
+        width: 100%;
+        margin: 2mm 0 4mm;
+        padding: 0;
+        font-size: 9pt;
+
+        > * {
+          line-height: 1.25;
+        }
+
+        thead {
+          display: table-header-group;
+          break-inside: avoid;
+        }
+
+        tr {
+          break-inside: avoid;
+        }
+
+        th,
+        td {
+          min-width: 0;
+          padding: 1.2mm 1.5mm;
+          vertical-align: top;
+          overflow-wrap: anywhere;
+        }
+      }
+    }
+
+    // Keep a long second column from squeezing the labels into a few characters.
+    .table-container
+      > table:has(thead th:nth-child(2):last-child)
+      th:first-child {
+      width: 24%;
+    }
+
+    // The registered case table has five columns in this order.
+    h2#дотичні-справи
+      + .table-container
+      > table:has(thead th:nth-child(5):last-child) {
+      table-layout: fixed;
+
+      th:nth-child(1) {
+        width: 12%;
+      }
+
+      th:nth-child(2),
+      th:nth-child(4),
+      th:nth-child(5) {
+        width: 14%;
+      }
+    }
+  }
+}

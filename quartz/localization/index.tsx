@@ -9,6 +9,7 @@ import type { Parent } from "unist";
 import type { ElementContent, Root } from "hast";
 import type { QuartzConfig } from "../cfg";
 import { DefaultFrame, frameRegistry } from "../components/frames";
+import { PrintPublication } from "../components/PrintPublication";
 import { localizeHtml } from "./html";
 import { calloutLabels, tagLabel } from "./uk";
 
@@ -82,9 +83,15 @@ export function applyUkrainianLocalization(
       name: "ukrainian",
       render(props) {
         // The frame API covers community components, including their nested page lists.
-        const tree = fromHtml(render(DefaultFrame.render(props)), {
-          fragment: true,
-        });
+        const tree = fromHtml(
+          render(
+            DefaultFrame.render({
+              ...props,
+              footer: [PrintPublication, ...props.footer],
+            }),
+          ),
+          { fragment: true },
+        );
         // HAST stores inert template contents separately; JSX uses children.
         // Keep Explorer's folder/file templates available to its client script.
         visit(tree, "element", (node) => {

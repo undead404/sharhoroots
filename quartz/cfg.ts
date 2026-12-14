@@ -84,7 +84,7 @@ export interface GlobalConfiguration {
    */
   baseUrl?: string;
   /** Public site publisher, distinct from individual page authors and subjects. */
-  publisher?: { name: string; url: string };
+  publisher?: { name: string; url: string; email?: string };
   theme: Theme;
   /**
    * Allow to translate the date in the language of your choice.

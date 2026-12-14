@@ -53,6 +53,10 @@
 }
 
 @media print {
+  .footnotes:has(> .footnote-disclosure) > h2 {
+    display: none;
+  }
+
   .footnote-disclosure::details-content {
     content-visibility: visible;
   }

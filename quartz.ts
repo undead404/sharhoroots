@@ -17,6 +17,8 @@ import footnotePreviewScript from "./quartz/components/scripts/footnotePreview.i
 import footnotePreviewStyle from "./quartz/components/styles/footnotePreview.scss";
 // @ts-ignore: Quartz bundles styles as text.
 import footnoteDisclosureStyle from "./quartz/components/styles/footnoteDisclosure.scss";
+// @ts-ignore: Quartz bundles inline scripts as text.
+import printLayoutScript from "./quartz/components/scripts/printLayout.inline";
 
 type ExplorerNode = { slug: string; displayName: string };
 
@@ -70,6 +72,18 @@ config.plugins.transformers.push({
       loadTime: "afterDOMReady",
       contentType: "inline",
     })),
+  }),
+});
+config.plugins.transformers.push({
+  name: "SharhorootsPrintLayout",
+  externalResources: () => ({
+    js: [
+      {
+        script: printLayoutScript,
+        loadTime: "afterDOMReady",
+        contentType: "inline",
+      },
+    ],
   }),
 });
 export default config;

@@ -11,6 +11,7 @@ configuration:
   publisher:
     name: Віталій Дмитрович Перегончук
     url: https://sharhoroots.koreni.org.ua/author
+    email: brute18@gmail.com
   ignorePatterns:
     - private
     - templates
