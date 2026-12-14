@@ -353,6 +353,18 @@ type: Place
 
 [^ossolineum-13806-p84]: [*Inwentarz rękopisów Biblioteki Zakładu Narodowego im. Ossolińskich we Wrocławiu*](https://repozytorium.ossolineum.pl/Content/2988/Inw-R-MF-5--13726-14180.pdf#page=100). Т. 5. Вроцлав, 1975. С. 84, PDF-стор. 100, № 13806, п. 20, опис інвентарю маєтку.
 
+### 1916 — військовополонений Карл Черни в Джурині
+
+Військовополонений Карл Черни працював у сільському господарстві в Джурині Ямпільського повіту, за повідомленням його дружини Марії Черни в *Illustrierte Kronen Zeitung* від 19 серпня 1916 року. За її словами, він служив у 1-му взводі 2-ї роти 7-го піхотного полку ландверу й потрапив у полон 1 червня 1915 року. Він часто їй писав, а раніше надсилав звістки, зокрема з Томська.[^dzhuryn-kronen-zeitung-1916-08-19]
+
+[^dzhuryn-kronen-zeitung-1916-08-19]: [*Illustrierte Kronen Zeitung*](https://data.onb.ac.at/ANNO/krz19160819?seite=4), Відень, 19 серпня 1916 року, с. 4 за нумерацією ANNO, ÖNB, `ANNO_krz19160819`, кадр `00000004`. [Початок допису з іменами й військовим підрозділом](https://digital.onb.ac.at/rep/access/ANNO_krz19160819/image/00000004.jpg?hash=5af078d29f168209555ef50eb5bec13c59557c6cc26319236e3808fe2e928319329f9ab8be9a5ac9e0a4d60b86f7&iiif=/ANNO_krz19160819/00000004.jpg/1617,2829,1045,153/418,/0/default.jpg), [уривок про полон і попереднє листування](https://digital.onb.ac.at/rep/access/ANNO_krz19160819/image/00000004.jpg?hash=5af078d29f168209555ef50eb5bec13c59557c6cc26319236e3808fe2e928319329f9ab8be9a5ac9e0a4d60b86f7&iiif=/ANNO_krz19160819/00000004.jpg/1617,2900,1045,224/418,/0/default.jpg) та [уривок про працю в Джурині й листування](https://digital.onb.ac.at/rep/access/ANNO_krz19160819/image/00000004.jpg?hash=5af078d29f168209555ef50eb5bec13c59557c6cc26319236e3808fe2e928319329f9ab8be9a5ac9e0a4d60b86f7&iiif=/ANNO_krz19160819/00000004.jpg/1615,3008,1047,153/418,/0/default.jpg).
+
+### 1918 — згадка про працю військовополонених
+
+У зверненні віденця Роберта Вогарчика, надрукованому в *Illustrierte Kronen Zeitung* 29 квітня 1918 року, Джурин на Поділлі зазначено як місце праці військовополонених. Вогарчик просив повідомити йому про кілька місць, де перебували полонені.[^dzhuryn-pow-workplace-1918]
+
+[^dzhuryn-pow-workplace-1918]: [*Illustrierte Kronen Zeitung*](https://data.onb.ac.at/ANNO/krz19180429?seite=7), 29 квітня 1918 року, с. 7 за нумерацією ANNO, ÖNB `ANNO_krz19180429`, кадр `00000007`. [Початок переліку](https://digital.onb.ac.at/rep/access/ANNO_krz19180429/image/00000007.jpg?hash=5af078d09f168271225ff77ac6bec13c59557c6cc26019236e3808fe2e928319329f9ab8be9a5ac9e0a4c01d9e50&iiif=/ANNO_krz19180429/00000007.jpg/1020,358,1047,162/418,/0/default.jpg), [Джурин у переліку](https://digital.onb.ac.at/rep/access/ANNO_krz19180429/image/00000007.jpg?hash=5af078d09f168271225ff77ac6bec13c59557c6cc26019236e3808fe2e928319329f9ab8be9a5ac9e0a4c01d9e50&iiif=/ANNO_krz19180429/00000007.jpg/1021,432,1047,161/418,/0/default.jpg) та [підпис дописувача](https://digital.onb.ac.at/rep/access/ANNO_krz19180429/image/00000007.jpg?hash=5af078d09f168271225ff77ac6bec13c59557c6cc26019236e3808fe2e928319329f9ab8be9a5ac9e0a4c01d9e50&iiif=/ANNO_krz19180429/00000007.jpg/1021,468,1047,190/418,/0/default.jpg). Читання за машинним розпізнаванням ANNO.
+
 ### Серпень 1918 року — Кукавське повстання
 
 За реконструкцією Бориса Малиновського, 17 або 18 серпня 1918 року кукавські повстанці через Чернівці та [[Sadkivtsi|Садківці]] прийшли до **Джурина**. До них долучилося близько 30 джуринців. Після поразки 18 серпня біля [[Kalytynka|Калитинки]] частина загону сховалася у Джуринському лісі. Австро-угорські війська витіснили її звідти 20–21 серпня.[^malynovsky-kukavka-121-122]
