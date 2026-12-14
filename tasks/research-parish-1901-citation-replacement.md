@@ -9,6 +9,7 @@ targets:
   - content/registrar/Dzhuryn-orthodox-Marymas.md
   - content/registrar/Holynchyntsi-orthodox-Demetrius.md
   - content/registrar/Khomenky-orthodox-Mary-Conception.md
+  - content/registrar/Krasne-catholic.md
   - content/registrar/Lozova-orthodox-Nicholas.md
   - content/registrar/Pokutyne-orthodox-Michael.md
   - content/registrar/Rakhny-Lisovi-orthodox-Marymas.md
@@ -62,6 +63,7 @@ targets:
 | [Церква Різдва Богородиці, Джурин](../content/registrar/Dzhuryn-orthodox-Marymas.md) | Цитата про передмістя, відокремлення парафії, храм, причт і школу |
 | [Церква Святого Димитрія, Голинчинці](../content/registrar/Holynchyntsi-orthodox-Demetrius.md) | Підрозділи 1866, 1868, 1873, 1883 і 1901 років. Храм, причтові будинки й школа |
 | [Церква Зачаття Святої Анни, Хоменки](../content/registrar/Khomenky-orthodox-Mary-Conception.md) | Підрозділи 1830, 1843, 1867, 1868 і 1901 років. Два храми, школа й цитований опис |
+| [Костел Святого Антонія, Красне](../content/registrar/Krasne-catholic.md#історія) | Цитований опис мурованого костелу, датування його спорудження 1830 роком і чисельність парафіян (2852 особи). Посилання на Вікіпедію супроводжує цитату, потрібна звірка в примірнику НІБУ. |
 | [Церква Різдва Богородиці, Рахни-Лісові](../content/registrar/Rakhny-Lisovi-orthodox-Marymas.md) | Підрозділ 1901 року. Пожежа, спорудження церкви, священники й школи |
 | [Будне](../content/settlement/Budne.md#1901) | Поселенський опис, зокрема маєток Р. О. Гловацького та заняття мешканців |
 | [Деребчин](../content/settlement/Derebchyn.md#1901) | Поселенський опис, зокрема цукровий завод, Рахни-Лісові як найближча станція, маєток Масів і зайнятість мешканців |
