@@ -202,6 +202,14 @@ type: PlaceOfWorship
 | 1916                 | ДАВіО-904-11-71  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=127584571), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1_ZPRC5mhq1CrXrxpyRrBbEgV7ZCWrJ72?usp=drive_link), ДАВіО - Synology                                                                                                                       | Підшивка              |
 | 1917                 | ДАВіО-904-11-74  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=127584583), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1xCdKNJ4_KEBPTRYhEIOZoDVc6dRKFuGC?usp=drive_link), ДАВіО - Synology                                                                                                                       | Підшивка              |
 
+## Дотичні фонди
+
+| Архів | Номер | Назва | Час | Кількість справ | Примітка |
+| ----- | ----- | ----- | --- | --------------- | -------- |
+| ДАХмО | 810 | Шаргородський римо-католицький костел, м. Шаргород Могилівського повіту Подільської губернії | | 2 |[^dahmo-810-catalog] |
+
+[^dahmo-810-catalog]: ДАХмО, [ф. 810](https://archium.dahmo.gov.ua/fonds/14133/), заголовок картки й поле «Кількість справ».
+
 ## Дотичні справи
 
 | Час       | Архівна справа    | Назва                                                                                                                                                                                                                                                                                               | Посилання                                                                                                 |
