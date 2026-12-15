@@ -29,6 +29,8 @@ inspected:
 
 Тарас Ковалець. [Козацькі повстання 1625 та 1630 рр. в Україні за матеріалами діаріуша Анджея Кості-Збіроховського](https://jnas.nbuv.gov.ua/uk/article/UJRN-0000537425). *Україна в Центрально-Східній Європі*, вип. 15, 2015, с. 363–399. У бібліотечній копії НАН України друкована пагінація в перевіреному діапазоні відповідає сторінкам PDF.
 
+У [відбитку з картки CODPA № 6957](https://map.codpa.org.ua/?visitid=6957) звірено польський запис під 8 липня 1625 року на [с. 371 / PDF 11](https://map.codpa.org.ua/wp-content/uploads/2020/09/diariush_andzheia_kosti-zbirokhovskoho_pro_kozatski_povstannia_1625_ta_1630_rr_v_ukraini.pdf#page=11) і український переклад на [с. 384 / PDF 24](https://map.codpa.org.ua/wp-content/uploads/2020/09/diariush_andzheia_kosti-zbirokhovskoho_pro_kozatski_povstannia_1625_ta_1630_rr_v_ukraini.pdf#page=24). Це окремий цифровий примірник тієї самої публікації.
+
 ## Корисні локатори
 
 - [С. 371–372](https://history.org.ua/LiberUA/uacenter_2015_15/uacenter_2015_15.pdf#page=371) і [с. 384](https://history.org.ua/LiberUA/uacenter_2015_15/uacenter_2015_15.pdf#page=384), записи під 8 липня і 2 вересня 1625 року. Перша дата стосується входу до табору, друга — виходу війська й переходу до Росави.
