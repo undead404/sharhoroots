@@ -92,6 +92,12 @@ type: Place
 
 [^1799-216]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 216; відомості про приєднання 1986 року — примітка Ю. В. Легуна.
 
+### 2008 — ділянка для проєкту Хресної дороги
+
+На початку проєктування [[Sharhorod-catholic#2008 — проєкт Хресної дороги|шаргородської Хресної дороги]] розглядали ділянку біля колишньої Розкоші. За викладом учасника проєкту Януша Ципріана Мориця, для будівництва зрештою обрали місце поруч з історичною частиною Шаргорода.[^moryc-calvary-site]
+
+[^moryc-calvary-site]: Януш Ципріан Мориць. [*Sztuka w służbie „geografii zbawienia” — uwagi o projekcie i początkach budowy kalwarii plenerowej w Szarogrodzie na Podolu*](https://bibliotekanauki.pl/articles/1807084.pdf#page=8). *Roczniki Kulturoznawcze*, 2017, т. 8, № 4, с. 152 (PDF-сторінка 8), абзац про вибір місця.
+
 ## Дотичні справи
 
 | Час       | Архівна справа   | Назва                                                                                                                | Посилання                                                                                                                   | Примітка                                            |
