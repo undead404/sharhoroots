@@ -34,6 +34,7 @@ targets:
   - content/settlement/Nosykivka.md
   - content/settlement/Plebanivka.md
   - content/settlement/Pokutyne.md
+  - content/settlement/Poliana.md
   - content/settlement/Politanky.md
   - content/settlement/Popelivka.md
   - content/settlement/Rakhny-Lisovi.md
@@ -42,6 +43,7 @@ targets:
   - content/settlement/Rudanske.md
   - content/settlement/Sloboda-Sharhorodska.md
   - content/settlement/Travna.md
+  - content/settlement/Verbivka.md
   - content/settlement/Yuliampil.md
 ---
 
@@ -95,6 +97,8 @@ targets:
 | [Юліямпіль](../content/settlement/Yuliampil.md#історія) | Підрозділ «1885–1901». Уривок про розташування Юліямполя на Сухій, належність до парафії Зведенівки та заняття селян обох поселень. Шукати в описі Зведенівської парафії. |
 | [Грелівка](../content/settlement/Hrelivka.md), [Слобода-Шаргородська](../content/settlement/Sloboda-Sharhorodska.md#1901), [Церква Святої Трійці](../content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md#1901) | Уривки про Троїцьку парафію та приписану Милярівку, зокрема в підрозділі «1842–1901» Грелівки. Звірити відповідні місця в примірнику НІБУ, зокрема назву, місце розташування й чисельність мешканців Милярівки. |
 | [Борівське](../content/settlement/Borivske.md#1901), [Мишівське](../content/settlement/Myshivske.md#1901) | Згадки про обидва хутори в описі Гибалівки. Звірити назви й відстані до хуторів, а також кількість православних парафіян Борівського хутора. |
+| [Поляна](../content/settlement/Poliana.md#1901) | Уривок з опису Гибалівки про відстань до Пречипилівки та її заснування переселенцями. Звірити написання назви, відстань, напрямок і переказ про переселення. |
+| [Вербівка](../content/settlement/Verbivka.md#19461958--адміністративні-відомості-та-перейменування) | Цитований опис Ксьондзівки за 1901 рік. Звірити відомості про річку й млини, землеволодіння, храм і цвинтарі, чисельність за конфесіями та заняття мешканців. |
 | [Роля](../content/settlement/Rolia.md#1901) | Уривок про назви хутора Генріхів, жіночий пансіон Матильди Вальдоф і народження Антонія-Юзефа Ролле. Посилання на статтю про видання супроводжує весь уривок. |
 | [Розкіш](../content/settlement/Rozkish.md#1901) | Уривок про церкву в приписному сільці Розкошівці. Шукати в описі парафії церкви Івана Предтечі в Шаргороді. |
 
