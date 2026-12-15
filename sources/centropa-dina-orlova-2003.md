@@ -6,11 +6,14 @@ type: primary
 date: "березень 2003"
 url: "https://www.centropa.org/en/biography/dina-orlova"
 access: open
-last_checked: "2026-12-06"
+last_checked: "2026-12-15"
 inspected:
   - locator: "Англійська вебпублікація, абзаци про материнських діда й бабу в Мурафі, погроми та прихисток"
     basis: source_text
     note: "Пізніша оповідь про приховування єврейських мешканців Мурафи в українських сусідів. Дати конкретних випадків та імена тих, хто надав прихисток, не наведено."
+  - locator: "My family background, від абзаців про дім Великих до згадки про одруження Нехуми, а також підпис до світлини Нехуми Ройзен"
+    basis: source_text
+    note: "Побут, освіта Нехуми, шлюб у Шаргороді та атрибуція портрета з Мурафи."
 ---
 
 # Діна Орлова (Ройзен). Інтерв’ю Еллі Левицькій
@@ -22,4 +25,5 @@ inspected:
 ## Корисні локатори
 
 - [Інтерв’ю](https://www.centropa.org/en/biography/dina-orlova), від абзацу `My mother's parents lived in Murafa village` до абзацу `Jews were hiding at such times`. Для прихистку вказано загальний період погромів 1917–1922 років.
+- [Портрет Нехуми Ройзен (Великої)](https://www.centropa.org/en/photo/nehuma-roizen/popup), перший абзац підпису і поля «Year when photo was taken» та «Photo taken in». Мурафа, 1915 рік. Інтерв’ю, абзаци від `My mother went to Russian secondary school` до `My father told her about the purpose of his trip`, пояснює її навчання і весілля в Шаргороді 1921 року.
 - [Дослідження допомоги цивільним у 1917–1921 роках](../tasks/research-sharhorod-area-civilian-relief-1917-1921.md).
