@@ -17,6 +17,7 @@ targets:
   - content/registrar/Rakhny-Lisovi-orthodox-Marymas.md
   - content/registrar/Rudanske-orthodox-Dormition.md
   - content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md
+  - content/settlement/Adamivka.md
   - content/settlement/Borivske.md
   - content/settlement/Budne.md
   - content/settlement/Derebchyn.md
@@ -24,6 +25,7 @@ targets:
   - content/settlement/Fedorivka.md
   - content/settlement/Holynchyntsi.md
   - content/settlement/Hrelivka.md
+  - content/settlement/Kalytynka.md
   - content/settlement/Khomenky.md
   - content/settlement/Konatkivtsi.md
   - content/settlement/Lozova.md
@@ -69,11 +71,13 @@ targets:
 | [Церква Зачаття Святої Анни, Хоменки](../content/registrar/Khomenky-orthodox-Mary-Conception.md) | Підрозділи 1830, 1843, 1867, 1868 і 1901 років. Два храми, школа й цитований опис |
 | [Костел Святого Антонія, Красне](../content/registrar/Krasne-catholic.md#історія) | Цитований опис мурованого костелу, датування його спорудження 1830 роком і чисельність парафіян (2852 особи). Посилання на Вікіпедію супроводжує цитату, потрібна звірка в примірнику НІБУ. |
 | [Церква Різдва Богородиці, Рахни-Лісові](../content/registrar/Rakhny-Lisovi-orthodox-Marymas.md) | Підрозділ 1901 року. Пожежа, спорудження церкви, священники й школи |
+| [Адамівка](../content/settlement/Adamivka.md#1901) | Уривок про відстань від Хоменків, землевласників і колишню спільну парафію з Рекечинцями. Шукати в описі Хоменків. |
 | [Будне](../content/settlement/Budne.md#1901) | Поселенський опис, зокрема маєток Р. О. Гловацького та заняття мешканців |
 | [Деребчин](../content/settlement/Derebchyn.md#1901) | Поселенський опис, зокрема цукровий завод, Рахни-Лісові як найближча станція, маєток Масів і зайнятість мешканців |
 | [Дерев’янки](../content/settlement/Derevianky.md#1901) | Цитований опис розташування відносно Гибалівки й Мурашки, чисельності православних і роботи сільської школи. |
 | [Федорівка](../content/settlement/Fedorivka.md#1799) | Уривок видання 1901 року після відомостей за 1898 рік. Звірити опис місцевості, відстань до станції Ярошенка, переказ про переселенців із Тарасівки, чисельність парафіян і заняття мешканців. |
 | [Голинчинці](../content/settlement/Holynchyntsi.md), [Хоменки](../content/settlement/Khomenky.md), [Рахни-Лісові](../content/settlement/Rakhny-Lisovi.md) | Підрозділи 1901 року. Витяги з поселенських описів |
+| [Калитинка](../content/settlement/Kalytynka.md#1799) | Уривок видання 1901 року після довідки за 1885 рік. Звірити опис місцевості, відстані до станцій і чисельність парафіян 1899 року. |
 | [Конатківці](../content/settlement/Konatkivtsi.md#1901) | Цитований поселенський опис рельєфу, храму, населення та занять. Після уривка є згадка про знахідки кераміки на церковній землі. |
 | [Носиківка](../content/settlement/Nosykivka.md#1901) | Цитований опис під назвою «Насековка с.» про місце, частини села, землевласників, населення й заняття. Посилання на Вікіпедію супроводжує весь уривок. |
 | [Плебанівка](../content/settlement/Plebanivka.md#1901) | Цитований поселенський опис місцевості, частин села, назви Княжа Лука, володіння шаргородських ксьондзів і населення парафії. |
