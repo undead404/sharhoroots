@@ -40,3 +40,5 @@ inspected:
 Шкільні відомості з розділів VIII і XII зіставлено в [дослідженні шкіл](../tasks/research-sharhorod-area-romanian-schools-1941-1944.md). Число учнів на с. 495 не має точної прив’язки до навчального року.
 
 А. Н. Нагребецький, С. В. Свирида. *Зведенівка – село на пагорбах Поділля*. Вінниця: ТОВ «Меркьюрі-Поділля», 2018. 616 с. [PDF бібліотеки](https://library.vn.ua/downloads/nagrebeczkij-a.-zvedenivka.pdf).
+
+Примірник того самого видання зберігається в British Library, St Pancras, шифр `YF.2019.a.21456`. Перевірено 15.12.2026 розділи Details і Request options. Картка подає 613 сторінок, примірник BL не переглянуто. [Картка BL `990193519520109251`](https://catalogue.bl.uk/nde/fulldisplay?docid=alma990193519520109251&vid=44BL_MAIN:BLL01_NDE).
