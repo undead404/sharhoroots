@@ -30,6 +30,7 @@ targets:
 
 - Жан Анчел, *Contribuții la istoria României. Problema evreiască 1933–1944*, румунський переклад, Бухарест, 2003, т. II, ч. 1, [с. 334 / PDF-стор. 335](https://biblioteca-digitala.ro/reviste/carte/CSIER/ancel_contributii-la-istoria-romaniei-problema-evreiasca-1933-1944_vol-II_partea-1_2002.pdf#page=335) і [с. 335 / PDF-стор. 336](https://biblioteca-digitala.ro/reviste/carte/CSIER/ancel_contributii-la-istoria-romaniei-problema-evreiasca-1933-1944_vol-II_partea-1_2002.pdf#page=336). Шукати читабельний примірник того самого видання, якщо копія бібліотеки недоступна.
 - Звірити місця з [дореформеним переліком поселень](../sources/cvk-sharhorod-settlements-2020.md#зіставлення) та [зіставленням окупаційних юрисдикцій](research-sharhorod-area-romanian-local-rule-1941-1944.md#докази-й-відповідь). Перевірити походження і датування карти за вихідними реквізитами, якщо вони є.
+- Порівняти підписи з відомістю про депортованих на 1 вересня 1943 року. Рядок `Pasiuca` у Могилівському повіті поки не ототожнено. [Карп, т. III, с. 441, PDF 458](../sources/carp-sharhorod-raion-deportees-1942-1943.md#корисні-локатори).
 
 ## Запис дослідження
 
