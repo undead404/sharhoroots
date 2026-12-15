@@ -27,11 +27,15 @@ targets:
   - content/settlement/Hrelivka.md
   - content/settlement/Kalytynka.md
   - content/settlement/Khomenky.md
+  - content/settlement/Klekotyna.md
   - content/settlement/Konatkivtsi.md
   - content/settlement/Lozova.md
   - content/settlement/Mala-Derebchynka.md
+  - content/settlement/Maliovnyche.md
+  - content/settlement/Mykhailivka.md
   - content/settlement/Myshivske.md
   - content/settlement/Nosykivka.md
+  - content/settlement/Penkivka.md
   - content/settlement/Plebanivka.md
   - content/settlement/Pokutyne.md
   - content/settlement/Poliana.md
@@ -41,6 +45,8 @@ targets:
   - content/settlement/Rolia.md
   - content/settlement/Rozkish.md
   - content/settlement/Rudanske.md
+  - content/settlement/Sadkivtsi.md
+  - content/settlement/Semenivka.md
   - content/settlement/Sloboda-Sharhorodska.md
   - content/settlement/Travna.md
   - content/settlement/Verbivka.md
@@ -101,6 +107,8 @@ targets:
 | [Вербівка](../content/settlement/Verbivka.md#19461958--адміністративні-відомості-та-перейменування) | Цитований опис Ксьондзівки за 1901 рік. Звірити відомості про річку й млини, землеволодіння, храм і цвинтарі, чисельність за конфесіями та заняття мешканців. |
 | [Роля](../content/settlement/Rolia.md#1901) | Уривок про назви хутора Генріхів, жіночий пансіон Матильди Вальдоф і народження Антонія-Юзефа Ролле. Посилання на статтю про видання супроводжує весь уривок. |
 | [Розкіш](../content/settlement/Rozkish.md#1901) | Уривок про церкву в приписному сільці Розкошівці. Шукати в описі парафії церкви Івана Предтечі в Шаргороді. |
+| [Клекотина](../content/settlement/Klekotyna.md#1901), [Михайлівка](../content/settlement/Mykhailivka.md#1901), [Пеньківка](../content/settlement/Penkivka.md#1901), [Садківці](../content/settlement/Sadkivtsi.md#1901), [Семенівка](../content/settlement/Semenivka.md#1901) | У підрозділах 1901 року посилання на ту саму бібліографічну сторінку Вікіпедії стоїть при цитатах із поселенських описів. Звірити кожен уривок і поставити посилання на відповідну сторінку примірника НІБУ. |
+| [Мальовниче](../content/settlement/Maliovnyche.md#17991901) | Посилання на ту саму сторінку супроводжує цитату про школу грамоти, відкриту 1889 року в Пацьоровій. |
 
 Попереднє [завдання про джуринське міністерське училище](research-dzhuryn-school-1881-source.md) встановило сторінки 1042–1043 для твердження про школу. Воно охоплює окреме твердження й дає локатор розділу про Джурин.
 
