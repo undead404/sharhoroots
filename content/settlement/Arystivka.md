@@ -16,6 +16,13 @@ type: Place
 
 Розділ у роботі.
 
+## Адміністративна належність
+
+За переліком на сайті громади, село Аристівка належить до Деребчинського старостинського округу [[Dzhuryn#Адміністративна належність|Джуринської громади]] [[Zhmerynka-raion|Жмеринського району]].[^dzhuryn-community-derebchyn-district] КАТОТТГ за карткою поселення — UA05060030020040613.[^decentralization-locality-21984]
+
+[^dzhuryn-community-derebchyn-district]: Джуринська територіальна громада. [«Склад громади»](https://dzhurynska-gromada.gov.ua/sklad-gromadi-19-23-21-28-03-2021/), блок «Деребчинський старостинський округ», рядок «Аристівка».
+[^decentralization-locality-21984]: Портал «Децентралізація». [Картка Аристівки](https://decentralization.gov.ua/locality/21984) і [профіль Джуринської територіальної громади](https://decentralization.gov.ua/newgromada/2011).
+
 ## Історія
 
 ### XIX століття — локальна історична версія
@@ -26,12 +33,10 @@ type: Place
 
 Вольфганг Сартор пише, що Ернст Мас, купець із родини гамбурзького походження, придбав маєток у [[Derebchyn#1871|Деребчині]] 1871 року для сина Ариста. Це узгоджується з купчою того ж року, у якій покупцем записано Ариста, сина Ернста. Зв’язок окремої економії з маєтком і відомості про цегельню купча не уточнює.[^sartor-mahs-derebchyn][^dakhmo-196-9-1418-purchaser]
 
-[^dzhuryn-strategy-p10]: Джуринська сільська рада. [*Стратегія розвитку Джуринської територіальної громади до 2030 року*](https://rada.info/upload/users_files/04325489/f613902e960a1b3f33ee32717ef9aa73.pdf). Рішення № 520 від 16 грудня 2021 року. С. 10.
+[^dzhuryn-strategy-p10]: Джуринська сільська рада. [*Стратегія розвитку Джуринської територіальної громади до 2030 року*](https://dzhurynska-gromada.gov.ua/strategiya-16-49-14-21-07-2022/). Додаток до рішення № 520 від 16 грудня 2021 року. [С. 10 PDF](https://rada.info/upload/users_files/04325489/56445118ee9bc13c9341d00df89e2377.pdf#page=10), «Історична довідка про територію громади».
 [^malinina-mahs-estate-names]: Анна Малініна. [*Прусські консули в чорноморських портових містах Півдня України (1818–1868)*](https://phd.znu.edu.ua/page/PhD/2025/malinina/mal__n__na__disertats__ya__1_.pdf#page=189). Запоріжжя, 2025. С. 188–189.
 [^sartor-mahs-derebchyn]: Вольфганг Сартор. [*Mahs, Ernst*](https://www.deutsche-biographie.de/dbo097533-5.html), *Neue Deutsche Biographie online*, 2024. Його ж [*Das Haus Mahs: Eine internationale Unternehmerfamilie im Russischen Reich 1750–1918*](https://www.academia.edu/145185031/Das_Haus_Mahs), розд. 6.8, с. 127–129 вебкопії. [Біографічний запис Ернста Маса](https://amburger.ios-regensburg.de/index.php?id=31581&mode=1), Інститут досліджень Східної та Південно-Східної Європи імені Лейбніца, ID 31581, поле про походження.
 [^dakhmo-196-9-1418-purchaser]: [Справа про купчу на маєток у Деребчині](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=126661484). ДАХмО, ф. 196, оп. 9, спр. 1418, група зображень 126661484, кадри 3 і 6.
-
-У довіднику порталу «Децентралізація» Аристівку подано як село Джуринської територіальної громади Жмеринського району; КАТОТТГ — UA05060030020040613. ([картка Аристівки](https://decentralization.gov.ua/locality/21984); [склад Джуринської громади](https://decentralization.gov.ua/newgromada/2011))
 
 ### 1925
 
