@@ -199,3 +199,7 @@ type: Place
 [^davio-fond-r-4659]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4659. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4659.
 
 [^davio-copy-register-01-a2746]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2746`.
+
+## Посилання та література
+
+- [[Sharhorod-raion#1943 — список ідентифікацій на вінницьких ексгумаціях|Записи про мешканців у списку ідентифікацій під час вінницьких ексгумацій 1943 року]].

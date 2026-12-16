@@ -657,3 +657,12 @@ ESJF окремо описує довоєнну ділянку в [[Dzhuryn|Дж
 В іменному покажчику до післявоєнних заяв про виїзд із Румунії до Ізраїлю є згадка про [[Dzhuryn|Джуринське гетто]]. Ралука Матеок наводить її як приклад примітки до однієї зі 204 заяв у переглянутій справі. Заяви подавали до ізраїльського представництва в Бухаресті. На час публікації дослідження добірку зберігав Центр досліджень румунського єврейства Єврейського університету в Єрусалимі. Ім’я заявника й архівний шифр запису за статтею встановити не можна.[^mateoc-dzhuryn-p102]
 
 [^mateoc-dzhuryn-p102]: Ралука Матеок. [«The Aliyah of 1949: Unpublished Migration Requests of Jews from Romania as Vehicles of Memory»](https://biblioteca-digitala.ro/reviste/martor/revista-martor-24-2019.pdf#page=110). *Martor*, № 24, 2019, с. 97–108, зокрема с. 100–102 (PDF-стор. 108–110). На с. 102 Джурин згадано в абзаці про позначки щодо тих, хто пережив депортацію до Трансністрії.
+
+## Посилання та література
+
+### Усні свідчення про Голокост
+
+За покажчиком Архіву візуальної історії Фундації Шоа станом на червень 2009 року 8 інтерв’ю записано в Джурині.[^brooks-2013-p35] За тематичним покажчиком цього ж архіву Джурин обговорювали у 160 інтерв’ю про Голокост у Трансністрії.[^brooks-2013-p55]
+
+[^brooks-2013-p35]: Кріспін Брукс. [«Visual History Archive Interviews on the Holocaust in Ukraine»](https://files.diasporiana.org.ua/books/19899/file.pdf#page=44). *The Holocaust in Ukraine: New Sources and Perspectives. Conference Presentations*. Вашингтон, Меморіальний музей Голокосту США, 2013. С. 35 (PDF-стор. 44), додаток 1, Вінницька область. Дату зрізу наведено на с. 32 (PDF-стор. 41), прим. 1.
+[^brooks-2013-p55]: Кріспін Брукс. [«Visual History Archive Interviews on the Holocaust in Ukraine»](https://files.diasporiana.org.ua/books/19899/file.pdf#page=64). *The Holocaust in Ukraine: New Sources and Perspectives. Conference Presentations*. Вашингтон, Меморіальний музей Голокосту США, 2013. С. 55 (PDF-стор. 64), додаток 3, Трансністрія. Дату зрізу наведено на с. 32 (PDF-стор. 41), прим. 1.
