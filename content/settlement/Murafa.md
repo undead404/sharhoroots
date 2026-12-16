@@ -551,6 +551,10 @@ type: Place
 
 [^murafa-revisions-index-1834]: [Електронний покажчик справ Подільської казенної палати](https://inv.velikie.org/archive/dahmo/226/80/), ДАХмО, ф. 226, оп. 80, записи № 864–867, 1834 р. Відомості за заголовками справ.
 
+У 1841 році Подільська палата державного майна оголосила торги на право трирічної оренди Мурафського маєтку. До нього в оголошенні зараховано Стару Мурафу, [[Dovzhok|Довжок]], [[Mykhailivka|Михайлівку]] й [[Semenivka|Семенівку]]. Торги призначили на 25 листопада, а оренду планували розпочати 23 березня 1842 року. Обидві дати наведено за старим стилем.[^murafa-lease-auction-1841]
+
+[^murafa-lease-auction-1841]: [*Прибавленіе къ Санктпетербургскимъ вѣдомостямъ: казенныя и частныя извѣстія*](https://gpa.eastview.com/crl/irn/newspapers/obki18410819-01.1.5), 19 серпня 1841 року ст. ст., с. 5 за GPA, оголошення Подільської палати державного майна. [С. 6 за GPA](https://gpa.eastview.com/crl/irn/newspapers/obki18410819-01.1.6), Ямпільський повіт, позиція № 26. Читання за машинним текстом GPA.
+
 У передруку статті «Morachwa» з *Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich* конфіскацію після 1831 року віднесено до **Старої Мурафи**: після Дзеконських нею володіли Мостовські, потім родина, названа в передруку Бобками. Текст повідомляє про перехід маєтку до держави, але не встановлює точної дати конфіскації чи її земельних меж; переносити це повідомлення на всю [[Nova-Murafa|Нову Мурафу]] підстав немає.[^murafa-confiscation-reprint]
 
 [^murafa-confiscation-reprint]: «Morachwa» // *Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*. Відомості за передруком: Марцін Коваль. [«Murafa - Kościół pod wezwaniem Niepokalanego Poczęcia Najświętszej Maryi Panny»](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-jampolski/murafa), 25 серпня 2022 р., абзац про спадкування після Потоцьких і конфіскацію після 1831 р. Написання прізвища наведене за передруком; тотожність із Добком не встановлена.

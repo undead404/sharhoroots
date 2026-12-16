@@ -67,6 +67,10 @@ type: Place
 
 [^dovzhok-dobek-1842]: [«Польское восстание 1830-1831 (Польша (Polska))»](https://forum.vgd.ru/10/33233/140.htm), допис від 23 червня 2021 р., 14:51, перелік справ РДІА, ф. 1152, запис про старомурафський маєток Сигізмунда Добека, 1842 р.
 
+Довжок входив до [[Murafa#Конфіскація маєтку після 1831 року|Мурафського маєтку]], який Подільська палата державного майна 1841 року планувала здати в трирічну оренду з торгів.[^murafa-lease-auction-1841]
+
+[^murafa-lease-auction-1841]: [*Прибавленіе къ Санктпетербургскимъ вѣдомостямъ: казенныя и частныя извѣстія*](https://gpa.eastview.com/crl/irn/newspapers/obki18410819-01.1.5), 19 серпня 1841 року ст. ст., с. 5 за GPA, оголошення Подільської палати державного майна. [С. 6 за GPA](https://gpa.eastview.com/crl/irn/newspapers/obki18410819-01.1.6), Ямпільський повіт, позиція № 26. Читання за машинним текстом GPA.
+
 Географічний словник 1885 року зараховує **Довжок** до [[Murafa|старомурафського маєткового ключа]], а довідник того самого року нижче фіксує його як колишнє державне село. Коли й на яких підставах землі Довжка перейшли до казни, ці джерела не уточнюють.[^sgkp-murafa-estate]
 
 [^sgkp-murafa-estate]: «Morachwa» // *Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*. Т. VI. Варшава, 1885. За передруком Марціна Коваля [«Murafa - Kościół pod wezwaniem Niepokalanego Poczęcia Najświętszej Maryi Panny»](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-jampolski/murafa), 25 серпня 2022 р., абзац про власників і склад ключа після розповіді про ярмарки.
