@@ -606,13 +606,15 @@ ESJF окремо описує довоєнну ділянку в [[Dzhuryn|Дж
 [^dzhuryn-survey-1994]: [«DZHURIN (DZHURYN, DŻURYN ,DJURIN ,DZURIN, DZURYN): Vinnytsya oblast»](https://cdp.jewishgen.org/eastern-europe/ukraine/dzhurin), *International Jewish Cemetery Project*, розділ «CEMETERY», запис UA01310101, абзаци про власність і межі та заключний абзац про обстеження М. Л. Фукса 18 жовтня 1994 року.
 [^dzhuryn-esjf-boundaries]: ESJF European Jewish Cemeteries Initiative. [«Dzhuryn Jewish Cemetery Pre-War Section»](https://www.esjf-cemeteries.org/survey/dzhuryn-jewish-cemetery-pre-war-section/), розділ «Cemetery Information», поля координат, довжини периметра й огорожі.
 
-Для нової ділянки кладовища ESJF наводить координати 48.67384, 28.29856 і периметр 207 м. Найдавніший знайдений там надгробок датований 1944 роком: імовірно, ділянку використовували вже тоді. Проте дата на камені не встановлює дати відведення землі чи першого поховання й сама по собі не виключає пізнішого встановлення або перенесення надгробка.[^dzhuryn-esjf-new-section]
+На новій ділянці кладовища під час обстеження ESJF було близько 500 надгробків. Ділянка була доглянута й місцями обнесена мурованою та бетонною огорожею. Її координати — 48.67384, 28.29856, периметр — 207 м.[^dzhuryn-esjf-new-section]
+
+Найдавніший знайдений на новій ділянці надгробок датований 1944 роком, найновіший — 2018-м. Імовірно, ділянку використовували вже 1944 року. Камінь могли встановити або перенести пізніше, а точний час відведення землі й першого поховання залишається невідомим.[^dzhuryn-esjf-new-section]
 
 Фотографії обох ділянок з обстежень ESJF зібрано в каталозі Центру єврейського мистецтва.[^cja-dzhuryn-cemetery-photos]
 
 [^cja-dzhuryn-cemetery-photos]: Центр єврейського мистецтва, Єврейський університет у Єрусалимі. [Довоєнна ділянка єврейського кладовища в Джурині](https://cja.huji.ac.il/browser.php?id=46678&mode=set), об’єкт № 46678, 73 зображення, зокрема [№ 454017](https://cja.huji.ac.il/sch/browser.php?id=454017&mode=alone) з атрибуцією ESJF і датою 2020. [Повоєнна ділянка](https://cja.huji.ac.il/browser.php?id=46677&mode=set), об’єкт № 46677, 137 зображень, головне фото ESJF за 2020 рік.
 
-[^dzhuryn-esjf-new-section]: ESJF European Jewish Cemeteries Initiative. [«Dzhuryn Jewish Cemetery Post-War Section»](https://www.esjf-cemeteries.org/survey/dzhuryn-jewish-cemetery-post-war-section/), розділ «Cemetery Information», поля координат, периметра та найдавнішого надгробка. Координати й датування наведено за текстовим звітом обстеження; вони не визначають юридичних меж ділянки.
+[^dzhuryn-esjf-new-section]: ESJF European Jewish Cemeteries Initiative. [«Dzhuryn Jewish Cemetery Post-War Section»](https://www.esjf-cemeteries.org/survey/dzhuryn-jewish-cemetery-post-war-section/), розділ «Cemetery Information», поля координат, периметра, огорожі, стану ділянки, кількості й крайніх дат надгробків. Дату обстеження в картці не зазначено. Координати й периметр описують обстежену ділянку. Юридичні межі потребують окремого документа.
 
 ### Найдавніші надгробки: межі датування
 

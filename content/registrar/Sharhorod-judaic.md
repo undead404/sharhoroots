@@ -423,11 +423,12 @@ type: Organization
 
 Ще новішу сусідню ділянку ESJF пов’язує з 1950-ми роками: переказує дату заснування 1958 року, але повідомляє про знайдений надгробок 1956 року. Це розходження не дозволяє вважати 1958 рік точно встановленою датою початку поховань. У картці також названо охоронця **Ігоря**, який доглядав кладовище.[^esjf-sharhorod-new]
 
-Світлини найдавнішого кладовища в центрі міста та двох ділянок за Ковбасною зібрано в каталозі Центру єврейського мистецтва.[^cja-sharhorod-cemetery-photos]
+Світлини найдавнішого кладовища в центрі міста та двох ділянок за Ковбасною зібрано в каталозі Центру єврейського мистецтва.[^cja-sharhorod-cemetery-photos] Для кожного з трьох кладовищ ESJF також публікує окрему тривимірну модель.[^esjf-sharhorod-cemetery-models]
 
 На новішій ділянці за Ковбасною Центр єврейського мистецтва обліковує пам’ятник жертвам Голокосту з написом івритом. Фотографію пам’ятника каталог датує 2020 роком.[^cja-sharhorod-memorial-46868]
 
 [^cja-sharhorod-cemetery-photos]: Центр єврейського мистецтва, Єврейський університет у Єрусалимі. Найдавніше кладовище — [фото Єви Марії Крайсс, 2019](https://cja.huji.ac.il/browser.php?id=46878&mode=set), об’єкт № 46878, і [фотографії ESJF, 2020](https://cja.huji.ac.il/browser.php?id=46856&mode=set), об’єкт № 46856. Стара ділянка за Ковбасною — [добірка фотографій](https://cja.huji.ac.il/browser.php?id=46858&mode=set), об’єкт № 46858. Новіша ділянка — [фотосерія 2020 року](https://cja.huji.ac.il/browser.php?id=46871&mode=set), об’єкт № 46871.
+[^esjf-sharhorod-cemetery-models]: ESJF European Jewish Cemeteries Initiative. Тривимірні моделі [найдавнішого кладовища](https://3dmodels.esjf-cloud.org/index.html?country=ukraine&file=sharhorod_oldest_jewish_cemetery_%28_cartesian_coordinates_%29), [старого кладовища](https://3dmodels.esjf-cloud.org/index.html?country=ukraine&file=sharhorod_old_jewish_cemetery_%28_cartesian_coordinates_%29) і [нового кладовища](https://3dmodels.esjf-cloud.org/index.html?country=ukraine&file=sharhorod_new_jewish_cemetery_%28_cartesian_coordinates_%29).
 [^cja-sharhorod-memorial-46868]: Центр єврейського мистецтва, Єврейський університет у Єрусалимі. [Пам’ятник жертвам Голокосту на новому єврейському кладовищі](https://cja.huji.ac.il/browser.php?id=46868&mode=set), об’єкт № 46868, координати 48.742569, 28.088160, поле мови напису й атрибуція фото ESJF за 2020 рік.
 
 [^esjf-sharhorod-oldest]: [*Sharhorod Oldest Jewish Cemetery*](https://www.esjf-cemeteries.org/survey/sharhorod-oldest-jewish-cemetery/). ESJF European Jewish Cemeteries Initiative, поля координат, кількості та крайніх дат знайдених надгробків; розділ «Historical overview». Дата обстеження в прочитаному тексті не вказана.
