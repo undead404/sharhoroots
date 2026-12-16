@@ -331,6 +331,11 @@ type: PlaceOfWorship
 [^szymanski-parish-registration-1947]: Юзеф Шиманський. [*Sytuacja i stan Kościoła katolickiego na Podolu (obwód winnicki) 1941-1964*](https://bibliotekanauki.pl/articles/1964003.pdf#page=18). *Studia Polonijne*, 2002, т. 23, с. 166–167 (PDF-сторінки 18–19), примітка 101. Локатор за публікацією — ДАВіО, ф. Р-2700, оп. 7с, спр. 91, с. 18а–18б.
 [^szymanski-parish-priests-1955-1962]: Юзеф Шиманський. [*Sytuacja i stan Kościoła katolickiego na Podolu (obwód winnicki) 1941-1964*](https://bibliotekanauki.pl/articles/1964003.pdf#page=25). *Studia Polonijne*, 2002, т. 23, с. 173 (PDF-сторінка 25), примітка 128, ДАВіО, ф. П-136, оп. 42, спр. 211, с. 8 за публікацією. [С. 179 (PDF-сторінка 31)](https://bibliotekanauki.pl/articles/1964003.pdf#page=31), абзац про обслуговування парафій.
 
+### 1987–1989 — сповідник Леон Малий
+
+У 1987–1989 роках священник **Леон Малий** був сповідником у Шаргороді. Він служив мандрівним священником на Поділлі й супроводжував Генрика Мосінга в душпастирських поїздках.[^esu-leon-malyi-sharhorod]
+
+[^esu-leon-malyi-sharhorod]: Д. А. Парубець. [«Малий Леон»](https://esu.com.ua/article-61170). *Енциклопедія Сучасної України*. Київ, Інститут енциклопедичних досліджень НАН України, 2017, т. 18. Початок біографії, фрагмент про душпастирські поїздки 1984–1990 років і служіння сповідником у Шаргороді.
 
 ### 2008 — проєкт Хресної дороги
 
