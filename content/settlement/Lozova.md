@@ -172,6 +172,12 @@ type: Place
 
 [^skrabacz-nejman-168-340-341]: Евеліна Скрабач-Нейман. [*Szlachta powiatu mohylowskiego guberni podolskiej w latach 1795-1849. Uwarstwienie majątkowe*](https://bip.upjp2.edu.pl/nauka/postepowania-doktorskie/dyscyplina-historia/rozprawa-doktorska-mgr-lic-ewelina-skrabacz-nejman-4.html?preview=1&version_id=2). Дисертація, Папський університет Івана Павла II у Кракові, 2025. С. 168, прим. 340–341. Продаж і реляція про введення у володіння за викладом авторки. ДАВіО, ф. 479, оп. 1, спр. 12, арк. 15–15 зв. і 16.
 
+### Початок XIX століття — дорога до Озаринців
+
+На французькому аркуші «Брацлав», датованому в каталозі 1812 роком, **Лозову** показано на дорозі від [[Sharhorod|Шаргорода]] через Озаринці до Могилева-Подільського.[^b9-bratslav-lozova]
+
+[^b9-bratslav-lozova]: [*Carte de la Russie Européenne en LXXVII feuilles*, аркуш B9 «Брацлав»](https://easteurotopo.org/indices/zoom/zoomviewertif.php?indexname=CREindex&displayname=Bratslav&attribution=BNF.tif&year=1812&fileurl=B9_Bratslav_1812_BNF.tif&coordinates=B9). Париж, 1812–1814 (серія), 1:500 000. Аркуш у каталозі датовано 1812 роком. Сектор між Шаргородом і Озаринцями, підпис Лозової на дорозі до Могилева.
+
 ### 1828
 
 У справі, пов’язаній із **Лозовою**, перелічено шляхтичів, які на 1828 рік не подали документів на підтвердження шляхетства ([ДАВіО, ф. 177, оп. 1, спр. 1208, арк. 63](https://drive.google.com/drive/folders/1LhoU8GZGUHFLwNG5ZJfIfTVZZkXDf5jj?usp=drive_link)):

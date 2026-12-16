@@ -5,7 +5,6 @@ status: queued
 created: 2026-12-16
 article_value: high
 targets:
-  - content/administrative-division/Sharhorod-raion.md
   - content/settlement/Dzhuryn.md
   - content/settlement/Lopatyntsi.md
   - content/settlement/Zvedenivka.md
@@ -32,6 +31,7 @@ targets:
 ## Пошук і джерела
 
 - [Триверстова карта, ряд XXVI, аркуш 7, файл R26L07](https://commons.wikimedia.org/wiki/File:Shubert_map_-_R26L07.jpg). Уточнити видання за вихідними даними відбитка.
+- [Два доступні відбитки XXVI–7](https://easteurotopo.org/indices/view/view.php?map=mrtindex&section=Tulchin), датовані в каталозі 1877 і 1891 роками. Зіставити вихідні поля й місцевий сектор.
 - Зіставити читання на стику з [аркушем XXVI–6](research-schubert-three-verst-xxvi-6-sharhorod.md). Значення чисел і скорочень звіряти з відповідною легендою.
 
 ## Запис дослідження

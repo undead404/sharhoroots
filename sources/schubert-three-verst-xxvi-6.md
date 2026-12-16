@@ -12,6 +12,9 @@ inspected:
   - locator: "R26L06, місцевий сектор біля підпису Андреевка 75, поблизу північного краю аркуша"
     basis: user_reading
     note: "Надано підпис і число, позначку водяного млина при селі та орієнтири в околицях, зокрема непевні написи й можливі млини."
+  - locator: "East European Topographic Maps, картка MTMER XXVI–6 «Mohilev Podol'skiy»"
+    basis: catalog
+    note: "Звірено номер, назву та наявність двох TIFF, датованих на сайті 1868 і 1917 роками. Другий описано як транслітерований. Тотожність першого з R26L06 за вихідними даними відбитків залишилася відкритою."
 ---
 
 # Триверстова карта, аркуш XXVI–6
@@ -23,6 +26,8 @@ inspected:
 ## Пошук і цитування
 
 Ряд XXVI, аркуш 6, цифровий файл `R26L06` у Wikimedia Commons. Опис цифрового примірника дає загальне датування між 1850 і 1890 роками. [Картка файлу](https://commons.wikimedia.org/wiki/File:Shubert_map_-_R26L06.jpg) · [Повнорозмірний скан](https://upload.wikimedia.org/wikipedia/commons/7/76/Shubert_map_-_R26L06.jpg)
+
+East European Topographic Maps наводить два цифрові примірники з атрибуцією Бібліотеці Конгресу. Роки наведено за карткою порталу. Транслітерований примірник дає латинографічну форму написів для зіставлення. [Два скани XXVI–6, 1868 і 1917](https://easteurotopo.org/indices/view/view.php?map=mrtindex&section=Mohilev%20Podol%27skiy) · [Сусідній аркуш XXVI–7, 1877 і 1891](https://easteurotopo.org/indices/view/view.php?map=mrtindex&section=Tulchin)
 
 ## Місцеві читання
 

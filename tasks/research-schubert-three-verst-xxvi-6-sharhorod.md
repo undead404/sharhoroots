@@ -5,7 +5,6 @@ status: queued
 created: 2026-12-16
 article_value: high
 targets:
-  - content/administrative-division/Sharhorod-raion.md
   - content/settlement/Adamivka.md
   - content/settlement/Andriivka.md
   - content/settlement/Dzhuryn.md
@@ -34,6 +33,7 @@ targets:
 ## Пошук і джерела
 
 - [Триверстова карта, ряд XXVI, аркуш 6, файл R26L06](https://commons.wikimedia.org/wiki/File:Shubert_map_-_R26L06.jpg). Звірити вихідні дані відбитка й легенду цієї серії.
+- [Два доступні відбитки XXVI–6](https://easteurotopo.org/indices/view/view.php?map=mrtindex&section=Mohilev%20Podol%27skiy), датовані в каталозі 1868 і 1917 роками. Другий примірник транслітерований. Звірити поля відбитків і зіставити спільні написи.
 - Для об’єктів на східному стику використати [сусідній аркуш XXVI–7](research-schubert-three-verst-xxvi-7-sharhorod.md). Поодинокі `П.` і `Х.` фіксувати лише там, де вони допомагають локалізувати конкретний об’єкт або однозначно тлумачаться за легендою.
 
 ## Запис дослідження

@@ -37,6 +37,10 @@ type: Place
 
 Попелівку позначено на картах Олександра Вільбрехта й Карла Екстера 1800 року. На карті Екстера біля назви села стоїть знак церкви.[^wilbrecht-1800-sheet40][^ekster-1800-sheet1]
 
+На французькому аркуші «Брацлав», датованому в каталозі 1812 роком, **Попелівку** показано на шляху з боку Шпикова до [[Dzhuryn|Джурина]]. Далі шлях іде через Березівку до Могилева-Подільського.[^b9-bratslav-popelivka]
+
+[^b9-bratslav-popelivka]: [*Carte de la Russie Européenne en LXXVII feuilles*, аркуш B9 «Брацлав»](https://easteurotopo.org/indices/zoom/zoomviewertif.php?indexname=CREindex&displayname=Bratslav&attribution=BNF.tif&year=1812&fileurl=B9_Bratslav_1812_BNF.tif&coordinates=B9). Париж, 1812–1814 (серія), 1:500 000. Аркуш у каталозі датовано 1812 роком. Відтинок дороги біля Попелівки, на схід від Джурина.
+
 За місцевим історичним нарисом, у 1875 році в Попелівці відкрили школу.[^popelivka-school-1875]
 
 [^popelivka-school-1875]: Анатолій Нагребецький, Сергій Свирида. *Зведенівка — село на пагорбах Поділля*. Вінниця, 2018. [С. 492](https://library.vn.ua/downloads/nagrebeczkij-a.-zvedenivka.pdf#page=492), відомості про відкриття школи в Попелівці.

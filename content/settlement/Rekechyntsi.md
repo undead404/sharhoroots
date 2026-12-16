@@ -75,6 +75,12 @@ type: Place
 
 - Тут мешкав Ігнацій Пасєвицький, 40 років, одружений з Анною Красницькою; дочки Полонія — 7 років і Марія — 4. Він названий рідним братом Казимира та Стефана Пасєвицьких із [[Pokutyne|Покутиного]].[^dakhmo-230-1-656-84]
 
+### Початок XIX століття — шлях між Шаргородом і Джурином
+
+На французькому аркуші «Брацлав», датованому в каталозі 1812 роком, **Рекечинці** стоять на шляху від [[Sharhorod|Шаргорода]] через [[Khomenky|Хоменки]] до [[Dzhuryn|Джурина]].[^b9-bratslav-rekechyntsi]
+
+[^b9-bratslav-rekechyntsi]: [*Carte de la Russie Européenne en LXXVII feuilles*, аркуш B9 «Брацлав»](https://easteurotopo.org/indices/zoom/zoomviewertif.php?indexname=CREindex&displayname=Bratslav&attribution=BNF.tif&year=1812&fileurl=B9_Bratslav_1812_BNF.tif&coordinates=B9). Париж, 1812–1814 (серія), 1:500 000. Аркуш у каталозі датовано 1812 роком. Сектор між Хоменками й Джурином, підпис Рекечинців на дорозі.
+
 ### 1829
 
 Колись мали окрему [[Rekechyntsi-orthodox-Nicholas|Церкву Святого Миколая]]; 1829 року вона згоріла, а 1835 р. Рекечинці офіційно стали присілком [[Khomenky|Хоменок]].
