@@ -157,6 +157,13 @@ type: Place
 
 [^nahrebetskyi-2025-382]: Нагребецький А. Н. [Лозова – моя річка і рідне село](https://library.vn.ua/elbooks/kray/nagrebeczkij-lozova-moya-richka-i-ridne-selo.pdf). Вінниця: ТОВ «Меркьюрі-Поділля», 2025. ISBN 978-966-2696-91-8. С. 382 / PDF 382.
 
+## Дотичні фонди
+
+| Архів | Номер | Назва | Час | Кількість справ | Примітка |
+| --- | --- | --- | --- | --- | --- |
+| ДАВіО | Р4455 | Виконавчий комітет Теклівської сільської ради депутатів трудящих | 1944-1954 | 61 | [^davio-fond-r-4455] |
+| ДАВіО | Р4652 | Сільськогосподарська артіль «Праця» | 1944-1950 | 5 | [^davio-fond-r-4652] |
+
 ## Дотичні справи
 
 | Час  | Архівна справа  | Назва                                                                                                   | Посилання | Примітка |
@@ -172,3 +179,7 @@ type: Place
 [^dakhmo-230-1-660-9-1]: [Іменний список дворян Ямпільського повіту за 1904 рік](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128616468). ДАХмО, ф. 230, оп. 1, спр. 660, кадр 9, стор. 6зв, запис №1.
 
 [^wilbrecht-podolia-1800]: Олександр Вільбрехт. [Карта Подольской губернии из 12 поветов](https://www.davidrumsey.com/rumsey/download.pl?image=/213/15850045.jp2), 1800. Аркуш 40, Колекція карт Девіда Рамзі, 15850.045, ділянка біля Теклівки.
+
+[^davio-fond-r-4455]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=118), 2015, с. 118, запис Р-4455. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4455.
+
+[^davio-fond-r-4652]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4652. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4652.

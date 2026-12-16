@@ -26,8 +26,8 @@ type: Place
 | 1854 | ДАВіО-177-1-1186 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1DBle7rStZGFL7ZhJNhGfYv1_bNGDQCQ6?usp=drive_link)                                                                                                                         | Підшивка, див. 587. Ревізькі казки, однодворці    |
 | 1858 | ДАВіО-177-1-1194 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1a1ViPJx8fJgZ1_iukI-XVjhUuYas1GtR?usp=drive_link)                                                                                                                         | Підшивка, див. 750. Ревізькі казки, військові     |
 | 1858 | ДАВіО-177-1-1197 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1rNNwVKDbpkb2GSRZiD8fBMhqi54UTCW5?usp=drive_link)                                                                                                                         | Підшивка, див. 704. Ревізька казка, селяни        |
-| 1888 | ДАВіО-331-1-16 |  | Посімейний список сіл [[Hybalivka\|Гибалівки]] й [[Bohachivka\|Богачівки]]; 95 арк. **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). За [описом ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf). Список належить до групи посімейних списків селян, відставних солдатів та їхніх синів. |
-| 1881 | ДАВіО-331-1-5 |  | Подвірний список с. Гибалівки; 85 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
+| 1881 | ДАВіО-331-1-5 |  | Подвірний список с. Гибалівки; 85 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). Вже готову цифрову копію можна замовити в архіву.[^davio-copy-register-01-a2843] |
+| 1888 | ДАВіО-331-1-16 |  | Посімейний список сіл [[Hybalivka\|Гибалівки]] й [[Bohachivka\|Богачівки]]; 95 арк. **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). За [описом ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf). Список належить до групи посімейних списків селян, відставних солдатів та їхніх синів. Вже готову цифрову копію можна замовити в архіву.[^davio-copy-register-01-a2854] |
 
 ## Історія
 
@@ -239,6 +239,15 @@ type: Place
 
 [^horofianiuk-bread-dialect]: Інна Гороф’янюк. [«Номінація хліба в українських центральноподільських говірках: етнолінгвістичний контекст»](https://bibliotekanauki.pl/articles/55787581.pdf#page=7). *Slavia Orientalis*, 2023, т. 72, № 4, с. 869 (PDF-сторінка 7). [С. 872–873 (PDF-сторінки 10–11)](https://bibliotekanauki.pl/articles/55787581.pdf#page=10), скорочення «Гб» у списку обстежених місцевостей.
 
+## Дотичні фонди
+
+| Архів | Номер | Назва | Час | Кількість справ | Примітка |
+| --- | --- | --- | --- | --- | --- |
+| ДАВіО | Р4452 | Виконавчий комітет Гибалівської сільської ради депутатів трудящих | 1945-1950 | 8 | [^davio-fond-r-4452] |
+| ДАВіО | Р4654 | Сільськогосподарська артіль імені Петровського | 1944-1950 | 9 | [^davio-fond-r-4654] |
+| ДАВіО | Р4657 | Сільськогосподарська артіль імені Будьонного | 1945-1947 | 3 | [^davio-fond-r-4657] |
+| ДАВіО | Р4658 | Сільськогосподарська артіль «Спільна праця» | 1944-1949 | 9 | [^davio-fond-r-4658] |
+
 ## Дотичні справи
 
 | Час       | Архівна справа    | Назва                                                                                                                                                                                                                                                                                     | Посилання                                                                                                                   | Примітка                                            |
@@ -265,3 +274,15 @@ type: Place
 [^topohrafichnyi-opys-1799-222]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 222.
 
 [^magomedov-2022-p75-252]: Борис Магомедов. [*Пам’ятки черняхівської культури Вінницької області*](https://irbis-nbuv.gov.ua/E_LIB/PDF/ukr0011939.pdf#page=77). Київ, Інститут археології НАН України, 2022. ISBN 978-617-7810-31-4. С. 75, запис № 252 (PDF-сторінка 77).
+
+[^davio-fond-r-4452]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=118), 2015, с. 118, запис Р-4452. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4452.
+
+[^davio-fond-r-4654]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4654. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4654.
+
+[^davio-fond-r-4657]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4657. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4657.
+
+[^davio-fond-r-4658]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4658. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4658.
+
+[^davio-copy-register-01-a2843]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2843`.
+
+[^davio-copy-register-01-a2854]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2854`.

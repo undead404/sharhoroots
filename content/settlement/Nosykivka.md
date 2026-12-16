@@ -28,7 +28,7 @@ type: Place
 | 1854 | ДАВіО-177-1-1187    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1__n_EPuM80D6xC9P5AoAyF89xBTl_8-8?usp=drive_link)                                                                                                                         | Підшивка, див. 763. Ревізькі казки, однодворці                 |
 | 1858 | ДАВіО-177-1-1191    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1b7nL6IlnLfx1u_DJNek5cL_wPVwE9wEi?usp=drive_link)                                                                                                                         | Підшивка, див. 97. Ревізька казка, селяни                      |
 | 1858 | ДАВіО-177-1-1199    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1hXL5rKyJQwOI9sa8gpCujAV6G_ka1uDt?usp=drive_link)                                                                                                                         | Підшивка, див. 213. Ревізькі казки, військові                  |
-| 1881 | ДАВіО-331-1-8 |  | Подвірний список с. Носиківки; 117 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
+| 1881 | ДАВіО-331-1-8 |  | Подвірний список с. Носиківки; 117 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). Вже готову цифрову копію можна замовити в архіву.[^davio-copy-register-01-a2846] |
 
 ## Історія
 
@@ -358,3 +358,5 @@ type: Place
 [^rizzi-zannoni-1772-sheet19]: Джованні Антоніо Ріцці-Дзанноні. [Карта Поділля](https://sbc.org.pl/Content/37480/PDF/37480.pdf#page=1). Париж, 1772. Сілезька бібліотека, O 1508 VI, арк. 19, східна частина між Дністром і Південним Бугом.
 [^wilbrecht-1800-sheet40]: Олександр Вільбрехт. [Карта Подільської губернії](https://www.davidrumsey.com/rumsey/download.pl?image=/213/15850045.jp2), 1800. Арк. 40, колекція Рамзі, 15850.045, ділянка довкола Шаргорода, Мурафи й Джурина.
 [^ekster-1800-sheet1]: Карл Екстер. Карта Подільської губернії, рукопис, 1800. Російська державна бібліотека, КГР, Ко 111/I-25, [цифрова копія, арк. 1](https://viewer.rsl.ru/ru/rsl01009628153?page=1&rotate=0&theme=black&inversion=off), ділянка довкола Шаргорода й Мурафи.
+
+[^davio-copy-register-01-a2846]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2846`.

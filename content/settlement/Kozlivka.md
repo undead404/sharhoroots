@@ -25,7 +25,7 @@ type: Place
 | 1854 | ДАВіО-177-1-1186 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1DBle7rStZGFL7ZhJNhGfYv1_bNGDQCQ6?usp=drive_link) | Підшивка, див. 1357. Ревізькі казки, однодворці |
 | 1858 | ДАВіО-177-1-1188 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1Ky3e6Gx97epezSIEUTmQv9OlFNYvpPPE?usp=drive_link) | Підшивка, див. 381. Ревізькі казки, селяни      |
 | 1858 | ДАВіО-177-1-1194 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1a1ViPJx8fJgZ1_iukI-XVjhUuYas1GtR?usp=drive_link) | Підшивка, 1029, 1069. Ревізькі казки, військові |
-| 1888 | ДАВіО-331-1-14 |  | Посімейний список с. Козлівки; 45 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
+| 1888 | ДАВіО-331-1-14 |  | Посімейний список с. Козлівки; 45 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). Вже готову цифрову копію можна замовити в архіву.[^davio-copy-register-01-a2852] |
 
 ## Історія
 
@@ -149,6 +149,12 @@ type: Place
 - **Блох** Михалину Матвіївну — колгоспницю села Козлівка, Шаргородського району.
 - **Цобак** Ганну Йосипівну — колгоспницю села Козлівка, Шаргородського району.
 
+## Дотичні фонди
+
+| Архів | Номер | Назва | Час | Кількість справ | Примітка |
+| --- | --- | --- | --- | --- | --- |
+| ДАВіО | Р4651 | Сільськогосподарська артіль «Червоний прапор» | 1944-1949 | 8 | [^davio-fond-r-4651] |
+
 ## Дотичні справи
 
 | Час       | Архівна справа    | Назва                                                                                                                                                                                                                                                                                        | Посилання                                                                                                 | Примітка               |
@@ -164,3 +170,7 @@ type: Place
 [^topohrafichnyi-opys-1799-221]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 221. У примітці Ю. В. Легун ототожнює слободу з Козлівкою Шаргородського району.
 
 [^dakhmo-230-1-138-508]: ДАХмО, ф. 230, оп. 1, спр. 138, [іменний список спадкових дворян Могилівського повіту від 6 липня 1835 року](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=128612486), кадр 119, стор. 119, запис №508; цифрова копія FamilySearch, DGS 128612486.
+
+[^davio-fond-r-4651]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4651. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4651.
+
+[^davio-copy-register-01-a2852]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2852`.

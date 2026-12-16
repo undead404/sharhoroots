@@ -25,7 +25,7 @@ type: Place
 | 1834 | ДАВіО-177-1-1150 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1Tj7SeUyAsqikAs04NwbOiHUwL_54Zgzz?usp=drive_link) | Підшивка, див. 12. Ревізька казка, селяни       |
 | 1858 | ДАВіО-177-1-1199 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1hXL5rKyJQwOI9sa8gpCujAV6G_ka1uDt?usp=drive_link) | Підшивка, див. 1284 Ревізькі казки, військові   |
 | 1858 | ДАВіО-177-1-1199 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1hXL5rKyJQwOI9sa8gpCujAV6G_ka1uDt?usp=drive_link) | Підшивка, див. 1284. Ревізькі казки, військові. |
-| 1888 | ДАВіО-331-1-10 |  | Посімейний список селян, відставних солдатів та їхніх синів с. Калинівки; 52 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
+| 1888 | ДАВіО-331-1-10 |  | Посімейний список селян, відставних солдатів та їхніх синів с. Калинівки; 52 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). Вже готову цифрову копію можна замовити в архіву.[^davio-copy-register-01-a2848] |
 |  | ДАВіО-331-1-19 |  | Люстраційний список с. Калинівки Шаргородської волості; 10 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
 
 ## Історія
@@ -164,6 +164,12 @@ type: Place
 
 [^davio-r4422-1-42-occupation]: ДАВіО, ф. Р-4422, оп. 1, спр. 42, [післявоєнне районне зведення](https://inspector.duckarchive.com/archives/%D0%94%D0%90%D0%92%D1%96%D0%9E/%D0%A04422/1/42), с. 2, № 8 «Калинівка», кадр `00004.JPG`.
 
+## Дотичні фонди
+
+| Архів | Номер | Назва | Час | Кількість справ | Примітка |
+| --- | --- | --- | --- | --- | --- |
+| ДАВіО | Р4671 | Сільськогосподарська артіль імені Леніна | 1944-1949 | 9 | [^davio-fond-r-4671] |
+
 ## Дотичні справи
 
 | Час        | Архівна справа    | Назва                                                                                                                                                                             | Посилання                                                                                                 | Примітка |
@@ -184,3 +190,7 @@ type: Place
 [^litterae-basilianorum-282-p184]: Реляція про монастирі від 14 січня 1749 року за датуванням у виданні [*Litterae Basilianorum in terris Ucrainae et Bielarusjae*](https://osbm.info/wp-content/uploads/2022/11/Litterae-Basilianorum-v.2-1731-1760-1979.pdf#page=198), т. II, підготував Атанасій Г. Великий. Рим, 1979. Док. 282, заголовок на с. 179 (PDF 193), пункти XXXVII–XXXVIII на с. 184 (PDF 198). Локатор пункту про Калинівку й Шаргород за виданням — APF, Scritt. rif. n. Congregazioni Particolari, a. 1750/52, vol. 114, fol. 167v.
 
 [^lorens-school-1744]: Беата Лоренс. [*Bazylianie prowincji koronnej w latach 1743–1780*](https://repozytorium.ur.edu.pl/bitstreams/9234f7f0-95f3-4e7a-89c7-0d753dba3f4c/download). Ряшів: Wydawnictwo Uniwersytetu Rzeszowskiego, 2014. С. 315, прим. 33 (PDF 316). Повідомлення про призначення авторка наводить за ЛННБ, ф. 3, од. зб. 436, арк. 39 зв.
+
+[^davio-fond-r-4671]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4671. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4671.
+
+[^davio-copy-register-01-a2848]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2848`.

@@ -29,8 +29,8 @@ type: Place
 | 1842 | ДАВіО-177-1-1168а   | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1juszrj3xg6EV1Z4M4yU2z0MJRMou9cGB?usp=drive_link) | Підшивка, див. 452. Ревізькі казки, неосілі однодворці й осілі |
 | 1850 | ДАВіО-177-1-1185    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1kGTm02jtrrDquMNSMkbWN9t_MRQ0oZ48?usp=drive_link) | Підшивка, див. 1. Ревізькі казки, однодворці                   |
 | 1858 | ДАВіО-177-1-1199    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1hXL5rKyJQwOI9sa8gpCujAV6G_ka1uDt?usp=drive_link) | Підшивка, див. 1302. Ревізькі казки, військові.                |
-| 1871 | ДАВіО-331-1-2 |  | Подвірний список жителів Плебанівки; 65 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
-| 1881 | ДАВіО-331-1-6 |  | Подвірний список с. Плебанівки; 102 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). |
+| 1871 | ДАВіО-331-1-2 |  | Подвірний список жителів Плебанівки; 65 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). Вже готову цифрову копію можна замовити в архіву.[^davio-copy-register-01-a2840] |
+| 1881 | ДАВіО-331-1-6 |  | Подвірний список с. Плебанівки; 102 арк. ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). Вже готову цифрову копію можна замовити в архіву.[^davio-copy-register-01-a2844] |
 
 ## Історія
 
@@ -313,6 +313,12 @@ type: Place
 
 У 1957 році, згідно з [Рішенням виконкому Вінницької обласної ради від 6.7.1957 «Про уточнення обліку населених пунктів»](https://uk.wikisource.org/wiki/%D0%A0%D1%96%D1%88%D0%B5%D0%BD%D0%BD%D1%8F_%D0%B2%D0%B8%D0%BA%D0%BE%D0%BD%D0%BA%D0%BE%D0%BC%D1%83_%D0%92%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D0%BD%D0%BE%D1%97_%D1%80%D0%B0%D0%B4%D0%B8_%D0%B2%D1%96%D0%B4_6.7.1957_%C2%AB%D0%9F%D1%80%D0%BE_%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B5%D0%BD%D0%BD%D1%8F_%D0%BE%D0%B1%D0%BB%D1%96%D0%BA%D1%83_%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%85_%D0%BF%D1%83%D0%BD%D0%BA%D1%82%D1%96%D0%B2%C2%BB), до Плебанівської сільради приєднали хутір [[Olikhy|Оліхи]].
 
+## Дотичні фонди
+
+| Архів | Номер | Назва | Час | Кількість справ | Примітка |
+| --- | --- | --- | --- | --- | --- |
+| ДАВіО | Р-4669 | Сільськогосподарська артіль імені Сталіна | 1944-1949 | 14 | [^davio-fond-r-4669] |
+
 ## Дотичні справи
 
 | Час        | Архівна справа    | Назва                                                                                                                                                                                                                                                                            | Посилання                                                           | Примітка |
@@ -387,3 +393,9 @@ type: Place
 [^hrushevsky-bar-commission-p349]: Михайло Грушевський, [*Барское староство : исторические очерки (XV–XVIII вв.)*](https://irbis-nbuv.gov.ua/ulib/item/ukr0000022800). Київ, 1894. С. 348–349 (PDF 356–357), зокрема с. 349, прим. 2, за протоколом Летичівської комісії.
 [^rizzi-zannoni-1772-sheet19]: Джованні Антоніо Ріцці-Дзанноні. [Карта Поділля](https://sbc.org.pl/Content/37480/PDF/37480.pdf#page=1). Париж, 1772. Сілезька бібліотека, O 1508 VI, арк. 19, східна частина між Дністром і Південним Бугом.
 [^ekster-1800-sheet1]: Карл Екстер. Карта Подільської губернії, рукопис, 1800. Російська державна бібліотека, КГР, Ко 111/I-25, [цифрова копія, арк. 1](https://viewer.rsl.ru/ru/rsl01009628153?page=1&rotate=0&theme=black&inversion=off), ділянка довкола Шаргорода й Мурафи.
+
+[^davio-fond-r-4669]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4669. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4669.
+
+[^davio-copy-register-01-a2840]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2840`.
+
+[^davio-copy-register-01-a2844]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2844`.
