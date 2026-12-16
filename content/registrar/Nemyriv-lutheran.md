@@ -31,7 +31,7 @@ type: Organization
 
 | Роки | Архівна справа | Посилання | Примітка |
 | --- | --- | --- | --- |
-| 1900, 1903, 1906, 1908–1911, 1913 | ДАВіО-904-18-47а | [Вікіджерела](https://uk.wikisource.org/wiki/Архів:ДАВіО/904/18/47а), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1REmp_FIP0vwYLt4qB1XPjB40NNT1gDuJ) | Народження, шлюби, смерті |
+| 1900, 1903, 1906, 1908–1911, 1913 | ДАВіО-904-18-47а | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАВіО/904/18/47а), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1REmp_FIP0vwYLt4qB1XPjB40NNT1gDuJ) | Народження, шлюби, смерті |
 
 ## Історія
 

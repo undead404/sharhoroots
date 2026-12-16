@@ -9,6 +9,7 @@ targets:
   - content/registrar/Dzhuryn-orthodox-Marymas.md
   - content/registrar/Holynchyntsi-orthodox-Demetrius.md
   - content/registrar/Khomenky-orthodox-Mary-Conception.md
+  - content/registrar/Kopystyryn-orthodox-Paraskeva.md
   - content/registrar/Krasne-catholic.md
   - content/registrar/Lozova-orthodox-Nicholas.md
   - content/registrar/Movchany-catholic.md
@@ -77,6 +78,7 @@ targets:
 | [Церква Різдва Богородиці, Джурин](../content/registrar/Dzhuryn-orthodox-Marymas.md) | Цитата про передмістя, відокремлення парафії, храм, причт і школу |
 | [Церква Святого Димитрія, Голинчинці](../content/registrar/Holynchyntsi-orthodox-Demetrius.md) | Підрозділи 1866, 1868, 1873, 1883 і 1901 років. Храм, причтові будинки й школа |
 | [Церква Зачаття Святої Анни, Хоменки](../content/registrar/Khomenky-orthodox-Mary-Conception.md) | Підрозділи 1830, 1843, 1867, 1868 і 1901 років. Два храми, школа й цитований опис |
+| [Церква Святої Параскеви, Копистирин](../content/registrar/Kopystyryn-orthodox-Paraskeva.md#історія) | У підрозділах 1863, 1866, 1867, 1869, 1898, 1899 і 1901 років та сама сторінка Вікіпедії стоїть при відомостях про храм, школу, об’єднання парафій, причт та цитований опис. Звірити кожне твердження з примірником НІБУ. |
 | [Костел Святого Антонія, Красне](../content/registrar/Krasne-catholic.md#історія) | Цитований опис мурованого костелу, датування його спорудження 1830 роком і чисельність парафіян (2852 особи). Посилання на Вікіпедію супроводжує цитату, потрібна звірка в примірнику НІБУ. |
 | [Церква Різдва Богородиці, Рахни-Лісові](../content/registrar/Rakhny-Lisovi-orthodox-Marymas.md) | Підрозділ 1901 року. Пожежа, спорудження церкви, священники й школи |
 | [Адамівка](../content/settlement/Adamivka.md#1901) | Уривок про відстань від Хоменків, землевласників і колишню спільну парафію з Рекечинцями. Шукати в описі Хоменків. |
