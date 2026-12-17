@@ -26,6 +26,8 @@ inspected:
 - [Рік I, № 10 від 17 жовтня 1864 року, с. 78–79 / PDF 6–7](https://dspace.bcucluj.ro/bitstream/123456789/21242/1/BCUCLUJ_FP_279035_1864_001_010.pdf#page=6). Початок і редакторський виклад у правій колонці с. 78. Продовження кириличного документа в лівій колонці с. 79 перед № 97. Під редакторським викладом указано `Archiva Statului`, без сучасного шифру.
 - [Картка оригіналу в архіві Ясс](anr-iasi-01073-1-12-52-sharhorod-1650.md) називає Іоана Адама та Катерину й маєток Денешть. Збіг дат, монастирів і предмета вказує на той самий акт. Повторна перевірка точних форм імен, місця та зобов’язань можлива за виданням 1864 року.
 
+- [Примірник Бухарестської столичної бібліотеки, PDF 1–2](https://resource.culturalia.ro/public/2000/01/01/_B-BMB_2021_05%20mai_Baze%20de%20date_Petrescu_mai_2021_BMB_biblioteca-digitala-UMP_Biblioteca-digitala-portabila-Petrescu_Dana/Arhiva_Istorica_a_Romaniei_1864_10_17_nr10_078-079.pdf#page=1) подає ті самі с. 78–79 окремим двосторінковим файлом. 17.12.2026 звірено № 96, пагінацію та наявність машинного текстового шару. [Картка Europeana 954/Culturalia_b8baec97_6fcd_3d4b_8e71_d72eaa6a1816](https://www.europeana.eu/en/item/954/Culturalia_b8baec97_6fcd_3d4b_8e71_d72eaa6a1816)
+
 ## Пов’язані дослідження
 
 - [Публікація й оригінал угоди 1650 року](../tasks/research-sharhorod-bisericani-1650-original.md).

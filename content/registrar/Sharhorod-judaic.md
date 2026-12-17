@@ -975,6 +975,10 @@ type: Organization
 
 - Комітет єврейських делегацій. [*The pogroms in the Ukraine under the Ukrainian governments (1917–1920): historical survey with documents and photographs*](https://www.bibliotheque-numerique-aiu.org/idurl/1/16904). Лондон, Дж. Бейл і Даніельссон, 1927. Англомовне видання збірника про погроми. Шаргород — [с. 85, кадр 106](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000106&q=Shargorod) і [с. 87, кадр 108](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000108&q=Shargorod). [Додаток №42, кадри 240–241](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000240&q=Shargorod).
 
+### Шлюбний договір із Шаргорода
+
+- [Кетуба з Шаргорода](https://www.europeana.eu/en/item/318/marc_nli_000301539). Національна бібліотека Ізраїлю, запис `marc:nli:000301539`, цифровий файл `FL58164936`. Опис подає дату 25 кіслева 5704 року й зазначає 1943 рік, а заголовок картки Europeana датує документ 1944 роком.
+
 ### Письмові свідчення про Голокост
 
 - Фаня Вайсман. [*Fanya Vaysman memoir*](https://collections.ushmm.org/search/catalog/irn500687). Меморіальний музей Голокосту США, 1995.A.0456. За описом музею, у восьмисторінковому рукописі від червня 1994 року авторка зі Шпикова згадує табір у Печері, Шаргородське гетто й переховування в лісі після втечі.

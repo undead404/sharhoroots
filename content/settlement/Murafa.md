@@ -1564,6 +1564,8 @@ type: Place
 
 ## Посилання та література
 
+- Наполеон Орда. [*Murachwa (Gubernia Podolska)*](https://www.europeana.eu/en/item/455/_nnf281V), 1875. Ягеллонська бібліотека, 34201 IV Mag. Oddz. Graf., цифровий об’єкт 226194, позиція [47].
+
 - Архів відеосвідчень про Голокост Фортунова. Описи свідчень [Сильвії Л., HVT 0348](https://portal.ehri-project.eu/units/us-005583-hvt_0348), [Фріми Л., HVT 2926](https://portal.ehri-project.eu/units/us-005583-hvt_2926) та [Рози С., HVT 3295](https://portal.ehri-project.eu/units/us-005583-hvt_3295) називають Мурафу Вінницької області. Перегляд записів потребує дозволу архіву.
 
 - Йосиф Кац. [*Iosif Kats memoir*](https://collections.ushmm.org/search/catalog/irn502040). Меморіальний музей Голокосту США, 2006.140. За описом музею, в рукописі автор згадує, як у березні 1944 року дістався Мурафи й зустрів там батька.
