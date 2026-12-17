@@ -23,11 +23,11 @@ type: PlaceOfWorship
 
 | Роки      | Архівна справа    | Посилання                                                                                                                                                                               | Примітка   |
 | --------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| 1748-1782 | ЦДІАК-224-1-311   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51379/)                                                                                                              |            |
+| 1748-1782 | ЦДІАК-224-1-311   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51379/), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=004810519) | Підгрупа FamilySearch 11 із 13 |
 | 1770-1796 | ЦДІАК-224-1-379   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51456/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=004810515) | Народження |
 | 1791-1794 | ЦДІАК-224-1-310   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51378/)                                                                                                              |            |
 | 1791-1822 | ЦДІАК-224-1-313   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51381/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=004810519) | Смерть     |
-| 1791-1796 | ЦДІАК-224-1-315   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51383/)                                                                                                              | Народження |
+| 1791-1796 | ЦДІАК-224-1-315   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51383/), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=004810520) | Народження. Підгрупа FamilySearch 2 із 13 |
 | 1796      | ДАХмО-315-1-6679  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926675)                                                                               | Підшивка   |
 | 1797-1822 | ЦДІАК-224-1-314   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51382/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=004810520) | Народження |
 | 1798      | ДАХмО-315-1-6735  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929549)                                                                               | Підшивка   |
@@ -58,12 +58,13 @@ type: PlaceOfWorship
 
 ## Дотичні справи
 
-| Час       | Архівна справа    | Назва                                                                                                  | Посилання                                                                                                 |
-| :-------- | :---------------- | :----------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- |
-| 1850-1851 | ДАХмО-315-1-2596  | Справа про крадіжку з церкви с. Джурин Ямпільського повіту                                             | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118892915) |
-| 1855-1856 | ДАХмО-315-1-5428  | Справа про завдання побоїв священником м. Джурина Крупським тисяцькому Крушинському                    | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119161149) |
-| 1863      | ДАХмО-196-1-13681 | Справа про спірні будинок і землі, що належать церкві села Джурина, відторгнуті поміщиками Собанськими | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=125670320) |
-| 1887-1890 | ДАХмО-315-1-11670 | Книга запису витрат грошових сум по церкві м. Джурина Ямпільського повіту за 1887-1890 роки            | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119643638) |
+| Час       | Архівна справа    | Назва                                                                                                  | Посилання                                                                                                 | Примітка |
+| :-------- | :---------------- | :----------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- | :------- |
+| 1798-1799 | ДАХмО-315-1-1707 | Справа за рапортом Ямпільського духовного правління щодо призначення Галаневича до Покровської церкви Джурина[^dakhmo-315-1-1707-title] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118775358) | Дати й кількість аркушів у заголовках різняться. |
+| 1850-1851 | ДАХмО-315-1-2596  | Справа про крадіжку з церкви с. Джурин Ямпільського повіту                                             | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118892915) |  |
+| 1855-1856 | ДАХмО-315-1-5428  | Справа про завдання побоїв священником м. Джурина Крупським тисяцькому Крушинському                    | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119161149) |  |
+| 1863      | ДАХмО-196-1-13681 | Справа про спірні будинок і землі, що належать церкві села Джурина, відторгнуті поміщиками Собанськими | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=125670320) |  |
+| 1887-1890 | ДАХмО-315-1-11670 | Книга запису витрат грошових сум по церкві м. Джурина Ямпільського повіту за 1887-1890 роки            | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119643638) |  |
 
 ## Історія
 
@@ -74,6 +75,12 @@ type: PlaceOfWorship
 ### Ярузький деканат і патронат Потоцького
 
 У реконструкції церковної мережі другої половини XVIII століття Богуміл Шади відносить греко-католицьку Покровську церкву Джурина до Ярузького деканату Києво-Віленської митрополичої єпархії. Патроном храму він називає Теодора Потоцького.[^szady-2010-dzhuryn-pokrova]
+
+### 1798 — рапорт щодо призначення священника
+
+Після смерті священника Покровської церкви Петра Монастирського Ямпільське духовне правління подало рапорт щодо призначення Галаневича до цієї церкви. Про рапорт відомо із заголовка справи, яку Подільська духовна консисторія відкрила 21 грудня 1798 року. Чи відбулося призначення, заголовок не уточнює.[^dakhmo-315-1-1707-title]
+
+[^dakhmo-315-1-1707-title]: ДАХмО, ф. 315, оп. 1, спр. 1707. На зовнішній обкладинці вказано 21 грудня 1798 – 4 березня 1799 року й 8 арк. У внутрішньому заголовку № 622 на кадрі 2, с. 1, вказано той самий початок, окрему дату 6 жовтня 1799 року й 20 арк. Покажчик датує цифрову групу 21 грудня 1798 – 4 березня 1799 року й подає 15 зображень. [FamilySearch, DGS 118775358](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118775358).
 
 ### 1799
 

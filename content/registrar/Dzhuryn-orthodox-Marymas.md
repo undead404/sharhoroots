@@ -24,7 +24,7 @@ type: PlaceOfWorship
 
 | Роки                                  | Архівна справа    | Посилання                                                                                                 | Примітка                       |
 | ------------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------ |
-| 1771-1808                             | ЦДІАК-224-1-312   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51380/)                                |                                |
+| 1771-1808                             | ЦДІАК-224-1-312   | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51380/), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=004810519) | Підгрупа FamilySearch 12 із 13 |
 | 1796                                  | ДАХмО-315-1-6679  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926675) | Підшивка                       |
 | 1798                                  | ДАХмО-315-1-6735  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929549) | Підшивка                       |
 | 1800                                  | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778) | Підшивка                       |
@@ -49,9 +49,36 @@ type: PlaceOfWorship
 | 1831 | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086147) | Підшивка |
 | 1861 | ДАХмО-315-1-8563 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8563), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459870) | Підшивка |
 
+## Дотичні справи
+
+| Час | Архівна справа | Назва | Посилання | Примітка |
+| --- | --- | --- | --- | --- |
+| 1874 | ДАХмО-315-1-10917 | Скарга джуринського псаломщика В. Чипіжинського на священника Г. Красницького щодо захоплення орної та садибної землі[^dakhmo-315-1-10917-land] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478866) | Приписну парафію згадано на арк. 7 зв. |
+| 1874-1875 | ДАХмО-315-1-10920 | Спір джуринського псаломщика Чипіжинського зі священником Красницьким про землю та доходи[^dakhmo-315-1-10920-cover] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478871) | 10 арк. Назву парафії на обкладинці не вказано. |
+| 1896-1897 | ДАХмО-281-1-4905 | Справа про обвинувачення джуринського селянина Автонома Крикливого в образі священника Сергія Горошкевича[^dakhmo-281-1-4905-protocol] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=121946118) | 50 арк. |
+| 1897-1898 | ДАХмО-315-1-10691 | Справа про невиконання зобов’язання селянської громади Джурина щодо будівництва для причту[^dakhmo-315-1-10691-petition] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119297290) | 5 арк. |
+
+[^dakhmo-315-1-10920-cover]: ДАХмО, ф. 315, оп. 1, спр. 10920, обкладинка. Справу відкрито 9 жовтня 1874 року й закінчено 11 лютого 1875 року. [FamilySearch, DGS 119478871](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478871).
+
 ## Історія
 
-До 1895 року була приписною щодо [[Dzhuryn-orthodox-Intercession|Церкви Покрови Богородиці]].
+### 1874 — приписна парафія
+
+Різдво-Богородичну парафію Джурина в матеріалах справи 1874 року названо приписною. За заголовком справи, джуринський псаломщик В. Чипіжинський скаржився на священника Г. Красницького щодо захоплення орної та садибної землі. У згадці про приписну парафію головної церкви не названо.[^dakhmo-315-1-10917-land]
+
+[^dakhmo-315-1-10917-land]: ДАХмО, ф. 315, оп. 1, спр. 10917. Обкладинка подає назву скарги й дати справи від 3 травня до 30 листопада 1874 року. Кадр 9, арк. 7 зв., згадка Різдво-Богородичної парафії як приписної. [FamilySearch, DGS 119478866](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478866).
+
+### 1897 — священник Сергій Горошкевич
+
+14 січня 1897 року під час допиту Сергій Аристархович Горошкевич назвав себе священником церкви Різдва Богородиці в Джурині.[^dakhmo-281-1-4905-protocol] Заголовок прохання Горошкевича у справі 1897–1898 років щодо будівництва для причту також називає його священником цього храму.[^dakhmo-315-1-10691-petition]
+
+[^dakhmo-281-1-4905-protocol]: ДАХмО, ф. 281, оп. 1, спр. 4905. На обкладинці наведено предмет обвинувачення, дати від 18 грудня 1896 до 16 жовтня 1897 року й 50 арк. Кадр 2, арк. 1а, ім’я Автонома Крикливого. Кадр 14, арк. 11, протокол допиту Сергія Аристарховича Горошкевича від 14 січня 1897 року. У покажчику цифрова група датована від 18 листопада 1896 до 16 жовтня 1897 року і має 57 зображень. [FamilySearch, DGS 121946118](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=121946118).
+
+[^dakhmo-315-1-10691-petition]: ДАХмО, ф. 315, оп. 1, спр. 10691. Обкладинка подає предмет справи, дати від 27 червня 1897 до 23 вересня 1898 року й 5 арк. Кадр 4, с. 3, заголовок прохання Сергія Горошкевича. [FamilySearch, DGS 119297290](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119297290).
+
+### 1901 — опис парафії
+
+За єпархіальним описом 1901 року, до 1895 року Різдво-Богородична й [[Dzhuryn-orthodox-Intercession|Покровська]] церкви утворювали одну парафію.
 
 > [!quote] [Приходы и церкви Подольской епархии (1901)](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D1%8B_%D0%B8_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8)
 > **Різдво-Богородична** парафія м. Джурина займає, власне, передмістя містечка, розташоване коло річки, що не має окремої назви, і відділене від містечка греблею. Греблею проходить поштово-шосейний шлях.

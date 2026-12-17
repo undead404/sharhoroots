@@ -18,6 +18,7 @@ targets:
   - content/registrar/Rakhny-Lisovi-orthodox-Marymas.md
   - content/registrar/Rudanske-orthodox-Dormition.md
   - content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md
+  - content/registrar/Zvedenivka-orthodox-Dormition.md
   - content/settlement/Adamivka.md
   - content/settlement/Borivske.md
   - content/settlement/Budne.md
@@ -103,6 +104,7 @@ targets:
 | [Покутине](../content/settlement/Pokutyne.md#1901--опис-села) | У викладі опису села наведено 23 версти до станції «Рахни», машинне читання [тієї самої сторінки](https://omeka.nibu.kyiv.ua/files/original/9ee8e43960b6c32928414a518130b61374301f38.pdf#page=1074) дає 28. Потрібно звірити цифри зі сканом. |
 | [Травна](../content/settlement/Travna.md#1901) | Цитата про колишнє укріплення Мурафи й передмістя. [Бібліографічне посилання на Вікіпедію](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D1%8B_%D0%B8_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8) використано при цитаті. |
 | [Юліямпіль](../content/settlement/Yuliampil.md#історія) | Підрозділ «1885–1901». Уривок про розташування Юліямполя на Сухій, належність до парафії Зведенівки та заняття селян обох поселень. Шукати в описі Зведенівської парафії. |
+| [Церква Успіння Богородиці, Зведенівка](../content/registrar/Zvedenivka-orthodox-Dormition.md#історія) | Підрозділи 1757, 1779, 1862, 1866, 1884, 1885 і 1901 років. Звірити згадки про храми, причт і школу з описом Зведенівської парафії у примірнику НІБУ. |
 | [Грелівка](../content/settlement/Hrelivka.md), [Слобода-Шаргородська](../content/settlement/Sloboda-Sharhorodska.md#1901), [Церква Святої Трійці](../content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md#1901) | Уривки про Троїцьку парафію та приписану Милярівку, зокрема в підрозділі «1842–1901» Грелівки. Звірити відповідні місця в примірнику НІБУ, зокрема назву, місце розташування й чисельність мешканців Милярівки. |
 | [Борівське](../content/settlement/Borivske.md#1901), [Мишівське](../content/settlement/Myshivske.md#1901) | Згадки про обидва хутори в описі Гибалівки. Звірити назви й відстані до хуторів, а також кількість православних парафіян Борівського хутора. |
 | [Поляна](../content/settlement/Poliana.md#1901) | Уривок з опису Гибалівки про відстань до Пречипилівки та її заснування переселенцями. Звірити написання назви, відстань, напрямок і переказ про переселення. |
