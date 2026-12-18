@@ -51,6 +51,17 @@ type: PlaceOfWorship
 | 1831      | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086147) | Підшивка                     |
 | 1859      | ДАХмО-315-1-8469 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8469), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459655) | Підшивка                     |
 
+## Дотичні справи
+
+| Час | Архівна справа | Назва | Посилання | Примітка |
+| --- | -------------- | ----- | --------- | -------- |
+| 1868-1873 | ДАХмО-315-1-5041 | Справа за скаргою священника Рахнів-Лісових Тенашевича на поміщика Домбровського щодо захоплення церковної землі[^dakhmo-315-1-5041-title] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119079997) | 14 арк. |
+| 1906-1907 | ДАХмО-315-1-11393 | Справа про звинувачення священника Рахнів-Лісових Маркевича у вимаганні грошей із селян за виконання обрядів[^dakhmo-315-1-11393-title] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478351) | 94 арк. |
+
+[^dakhmo-315-1-5041-title]: ДАХмО, ф. 315, оп. 1, спр. 5041. Заголовок справи 4-го столу Подільської духовної консисторії. Справу відкрито 7 грудня 1868 року й закінчено 12 березня 1873 року. [FamilySearch, DGS 119079997](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119079997).
+
+[^dakhmo-315-1-11393-title]: ДАХмО, ф. 315, оп. 1, спр. 11393. Заголовок справи 4-го судового столу Подільської духовної консисторії називає Маркевича священником Рахнів-Лісових Ямпільського повіту. Справу відкрито 2 березня 1906 року й закінчено 28 листопада 1907 року. [FamilySearch, DGS 119478351](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478351).
+
 ## Історія
 
 ### 1799
