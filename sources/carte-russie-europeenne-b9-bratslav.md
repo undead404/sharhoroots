@@ -9,11 +9,14 @@ url: "https://catalogue.bnf.fr/ark:/12148/cb40623117n"
 shelfmark: "Bibliothèque nationale de France, GE SH 18 PF 1 QUATER DIV 2 P 0, B9"
 language: "французька"
 access: open
-last_checked: "2026-12-16"
+last_checked: "2026-12-19"
 inspected:
   - locator: "BnF FRBNF40623117, примітка зі списком аркушів; East European Topographic Maps, CREindex B9 і картка Bratslav"
     basis: catalog
     note: "Звірено автора, масштаб 1:500 000, роки видання серії, ідентифікатор та назву B9. East European Topographic Maps датує аркуш 1812 роком і надає TIFF."
+  - locator: "Маніфест IIIF Gallica ark:/12148/btv1b5970618b, кадр f6"
+    basis: catalog
+    note: "У підписі кадру прямо зазначено Feuille B9 і шифр серії. Перевірено відповідність кадру й аркуша за маніфестом."
   - locator: "Аркуш B9, цифровий примірник B9_Bratslav_1812_BNF.tif, сектор Шаргород–Мурафа–Джурин і продовження шляхів до Могилева"
     basis: user_reading
     note: "Читання користувача від 16 грудня 2026 року з переглядача East European Topographic Maps. Надано 32 написи, зіставлення з місцевостями, окремі позначки та десять маршрутів. Позначення town уточнено як містечко. Значення хрестиків і класи шляхів за легендою не встановлено."
@@ -31,7 +34,7 @@ Dépôt général de la Guerre, Париж, 1812–1814. Масштаб 1:500 00
 
 - [Індекс серії](https://easteurotopo.org/indices/carte-russie/p.php), клітинка B9.
 - [Картка аркуша B9](https://easteurotopo.org/indices/view/view.php?map=CREindex&section=Bratslav) · [Повний TIFF](https://easteurotopo.org/images/Carte%20de%20la%20Russie%20europeenne/B9_Bratslav_1812_BNF.tif), 9615 × 6380.
-- [Опис BnF](https://catalogue.bnf.fr/ark:/12148/cb40623117n) · [Цифрове зібрання Gallica](https://gallica.bnf.fr/ark:/12148/btv1b5970618b). Окремий номер кадру B9 у зібранні Gallica ще належить звірити.
+- [Опис BnF](https://catalogue.bnf.fr/ark:/12148/cb40623117n) · [Аркуш B9 у Gallica, кадр f6](https://gallica.bnf.fr/ark:/12148/btv1b5970618b/f6) · [Маніфест IIIF](https://openapi.bnf.fr/presentation/iiif/gallica/1.0.0/presentation/v3/ark:/12148/btv1b5970618b/manifest.json).
 
 ## Місцеві читання
 
