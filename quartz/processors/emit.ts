@@ -101,8 +101,8 @@ export async function emitContent(ctx: BuildCtx, content: ProcessedContent[]) {
   // (e.g. sitemap, RSS, contentIndex.json used by the explorer sidebar).
   const contentWithVirtual =
     ctx.virtualPages.length > 0 ? [...content, ...ctx.virtualPages] : content;
-  // Build the content index once; emitters read it from ctx.contentIndex.
-  prepareContentIndex(ctx, contentWithVirtual);
+  // The dispatcher prepares the index before rendering its pages.
+  if (!dispatcher) prepareContentIndex(ctx, contentWithVirtual);
   const otherEmitters = cfg.plugins.emitters.filter(
     (e) => e.name !== "PageTypeDispatcher" && e.name !== "ComponentResources",
   );

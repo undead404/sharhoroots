@@ -1,15 +1,38 @@
 import { searchLabels, tagLabel } from "./uk";
 
-function localizeSearch(search: Element) {
-  const loadingButton = search.querySelector(
-    ".search-button[aria-disabled='true']",
-  );
-  // The search plugin creates tag suggestions when it wires the button after indexing.
-  if (loadingButton && search.querySelector(".tag-suggestions")) {
-    loadingButton.removeAttribute("aria-disabled");
-    loadingButton.removeAttribute("aria-description");
-  }
+let pendingSearch:
+  | { button: HTMLButtonElement; search: Element; open: () => void }
+  | undefined;
 
+function cancelPendingSearch() {
+  if (!pendingSearch) return;
+  pendingSearch.button.removeAttribute("aria-busy");
+  pendingSearch.button.removeAttribute("aria-description");
+  pendingSearch = undefined;
+}
+
+// The search plugin creates tag suggestions when it wires the button after indexing.
+function searchIsReady(search: Element) {
+  return search.querySelector(".tag-suggestions") !== null;
+}
+
+function queueSearch(button: HTMLButtonElement | null, open: () => void) {
+  const search = button?.closest(".search");
+  if (!button || !search || searchIsReady(search)) return false;
+
+  if (pendingSearch?.button !== button) cancelPendingSearch();
+  pendingSearch = { button, search, open };
+  button.setAttribute("aria-busy", "true");
+  button.setAttribute(
+    "aria-description",
+    document.documentElement.lang === "uk"
+      ? "Завантаження пошуку"
+      : "Loading search",
+  );
+  return true;
+}
+
+function localizeSearch(search: Element) {
   // Translate dynamic messages and tag labels while preserving their query tokens.
   for (const element of search.querySelectorAll(
     "[aria-label], [placeholder]",
@@ -43,10 +66,18 @@ let observers: MutationObserver[] = [];
 function install() {
   for (const observer of observers) observer.disconnect();
   observers = [];
-  if (document.documentElement.lang !== "uk") return;
+  if (pendingSearch && !pendingSearch.button.isConnected) cancelPendingSearch();
   for (const search of document.querySelectorAll(".search")) {
-    localizeSearch(search);
-    const observer = new MutationObserver(() => localizeSearch(search));
+    const updateSearch = () => {
+      if (document.documentElement.lang === "uk") localizeSearch(search);
+      if (pendingSearch?.search === search && searchIsReady(search)) {
+        const { open } = pendingSearch;
+        cancelPendingSearch();
+        open();
+      }
+    };
+    updateSearch();
+    const observer = new MutationObserver(updateSearch);
     observer.observe(search, {
       subtree: true,
       childList: true,
@@ -57,6 +88,51 @@ function install() {
   }
 }
 
+document.addEventListener(
+  "click",
+  (event) => {
+    const button =
+      event.target instanceof Element
+        ? event.target.closest<HTMLButtonElement>("button.search-button")
+        : null;
+    if (button && queueSearch(button, () => button.click())) {
+      event.preventDefault();
+      event.stopPropagation();
+    }
+  },
+  true,
+);
+
+document.addEventListener(
+  "keydown",
+  (event) => {
+    const { key, ctrlKey, metaKey, shiftKey } = event;
+    if (key === "Escape") cancelPendingSearch();
+    if (!(ctrlKey || metaKey) || key.toLowerCase() !== "k") return;
+
+    const button = document.querySelector<HTMLButtonElement>(
+      ".search > button.search-button",
+    );
+    if (
+      queueSearch(button, () => {
+        document.dispatchEvent(
+          new KeyboardEvent("keydown", {
+            key: "k",
+            ctrlKey,
+            metaKey,
+            shiftKey,
+          }),
+        );
+      })
+    ) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }
+  },
+  true,
+);
+
+document.addEventListener("prenav", cancelPendingSearch);
 document.addEventListener("nav", install);
 document.addEventListener("render", install);
 install();

@@ -31,6 +31,7 @@ import { trace } from "../../util/trace";
 import { attributeError, originOf } from "../../util/pluginErrors";
 import { rejectingFilter } from "../../processors/filter";
 import { markUnpublishedLinks } from "../builtins/links";
+import { prepareContentIndex } from "../builtins/contentIndex";
 import fs from "fs";
 import path from "path";
 
@@ -498,6 +499,8 @@ export const PageTypeDispatcher: QuartzEmitterPlugin<
         resources,
         content,
       );
+
+      prepareContentIndex(ctx, [...content, ...ctx.virtualPages]);
 
       // Phase 2: Emit regular pages (with virtual page data available for transclusion)
       for (const [tree, file] of content) {

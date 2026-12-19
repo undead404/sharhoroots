@@ -63,12 +63,12 @@ export interface BuildCtx {
   extractedInlineResources?: Map<string, string>;
   /**
    * The site's content index (one entry per published page, virtual pages included), exactly as
-   * written to `static/contentIndex.json` plus `date` / `description`. Built once per build,
-   * before the emit phase that runs plugin emitters — so every emitter except ComponentResources
-   * and PageTypeDispatcher can reuse it instead of rebuilding it. Read-only: emitters run in
-   * parallel and share it.
+   * written to `static/contentIndex.json` plus `date` / `description`. Built after virtual pages
+   * are ready and shared by the remaining emitters.
    */
   contentIndex?: ReadonlyMap<FullSlug, Readonly<ContentDetails>>;
+  /** The production browser asset and the serialized bytes its filename identifies. */
+  contentIndexAsset?: { path: string; json: string };
 }
 
 export function trieFromAllFiles(

@@ -1,5 +1,6 @@
 import path from "node:path";
 import fs from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { Root } from "hast";
 import { toHtml } from "hast-util-to-html";
 import { styleText } from "util";
@@ -163,9 +164,7 @@ export function contentIndexOptions(
 }
 
 /**
- * Build the index once and put it on `ctx.contentIndex` for the emitters that follow.
- * Called by the emit phase (full builds and incremental rebuilds) after page types have
- * generated their virtual pages.
+ * Prepare the shared index after page types have generated their virtual pages.
  */
 export function prepareContentIndex(
   ctx: BuildCtx,
@@ -173,6 +172,16 @@ export function prepareContentIndex(
 ): ContentIndexMap {
   const index = buildContentIndex(ctx, content, contentIndexOptions(ctx));
   ctx.contentIndex = index;
+  ctx.contentIndexAsset = undefined;
+  if (
+    !ctx.argv.serve &&
+    !ctx.argv.watch &&
+    ctx.cfg.plugins.emitters.some((emitter) => emitter.name === "ContentIndex")
+  ) {
+    const json = serializeContentIndex(index);
+    const hash = createHash("sha256").update(json).digest("hex");
+    ctx.contentIndexAsset = { path: `static/content-index/${hash}.json`, json };
+  }
   return index;
 }
 
@@ -380,13 +389,13 @@ export const ContentIndex: QuartzEmitterPlugin<ContentIndexConfig> = (
         ),
       );
     }
+    const asset = ctx.contentIndexAsset;
+    const json = asset?.json ?? serializeContentIndex(index);
+    if (asset) {
+      outputs.push(await write(ctx, asset.path, "", json));
+    }
     outputs.push(
-      await write(
-        ctx,
-        joinSegments("static", "contentIndex"),
-        ".json",
-        serializeContentIndex(index),
-      ),
+      await write(ctx, joinSegments("static", "contentIndex"), ".json", json),
     );
     return outputs;
   };

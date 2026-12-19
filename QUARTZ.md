@@ -6,6 +6,10 @@ based on upstream commit `5a740b3ae06569c5d67a911fcd58cb1353db8110`.
 - Site settings, plugin options, and layout: `quartz.config.yaml`.
 - Frontmatter, draft filtering, link resolution, the sitemap, and RSS use
   Quartz's built-in processing.
+- The browser starts the shared search, Explorer, and graph index request at low
+  priority. Production HTML points to `static/content-index/<hash>.json`, which
+  Cloudflare Pages caches for a year using `content/_headers`. Preview builds
+  and the fallback for stale HTML use `static/contentIndex.json`.
 - Typography uses `configuration.theme`. The separate built-in fonts emitter
   is disabled to keep that typography path.
 - `quartz.ts` loads the site configuration, defines the Explorer sort order,

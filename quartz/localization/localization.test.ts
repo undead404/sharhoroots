@@ -196,7 +196,7 @@ test("frame localizes nested upstream components and preserves map JSON", () => 
   assert.match(result, /aria-label="Граф усіх сторінок"/);
   assert.match(
     result,
-    /<button class="search-button"[^>]*aria-label="Пошук"[^>]*aria-disabled="true" aria-description="Завантаження пошуку"/,
+    /<button class="search-button" aria-label="Пошук" aria-expanded="false">/,
   );
   assert.match(
     result,

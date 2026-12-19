@@ -69,7 +69,7 @@ function setup(
     argv: { output, serve: false, directory: "content" },
     cfg: {
       configuration: { baseUrl: "example.com/sub", locale: "en-US" },
-      plugins: { pageTypes, transformers },
+      plugins: { pageTypes, transformers, filters: [], emitters: [] },
     },
     allSlugs: [],
     virtualPages: [],

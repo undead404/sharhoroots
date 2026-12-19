@@ -1096,6 +1096,7 @@ describe("ctx.contentIndex", () => {
 
   test("prepareContentIndex puts a read-only index on ctx using configuration.contentIndex", () => {
     const ctx = {
+      argv: { serve: false, watch: false },
       cfg: {
         configuration: { contentIndex: { includeEmptyFiles: false } },
         plugins: { transformers: [], filters: [], emitters: [], pageTypes: [] },
@@ -1108,12 +1109,14 @@ describe("ctx.contentIndex", () => {
     assert.deepStrictEqual([...ctx.contentIndex!.keys()], ["a", "b"]);
   });
 
-  test("the ContentIndex emitter reuses ctx.contentIndex instead of rebuilding it", async () => {
+  test("emits the prepared index at both the stable and content-hashed paths", async () => {
+    const { createHash } = await import("node:crypto");
     const fs = await import("node:fs/promises");
     const os = await import("node:os");
     const path = await import("node:path");
     const out = await fs.mkdtemp(path.join(os.tmpdir(), "quartz-ci-"));
     try {
+      const emitter = ContentIndex({ enableRSS: false, enableSiteMap: false });
       const ctx = {
         argv: { output: out },
         cfg: {
@@ -1125,26 +1128,39 @@ describe("ctx.contentIndex", () => {
           plugins: {
             transformers: [],
             filters: [],
-            emitters: [],
+            emitters: [emitter],
             pageTypes: [],
           },
         },
       } as unknown as BuildCtx;
       prepareContentIndex(ctx, [page("prepared")]);
       // content passed to emit differs: the prepared index must win
-      await ContentIndex({ enableRSS: false, enableSiteMap: false }).emit(
-        ctx,
-        [page("other")],
-        {
-          css: [],
-          js: [],
-          additionalHead: [],
-        },
+      await emitter.emit(ctx, [page("other")], {
+        css: [],
+        js: [],
+        additionalHead: [],
+      });
+      const json = await fs.readFile(
+        path.join(out, "static/contentIndex.json"),
+        "utf8",
       );
-      const json = JSON.parse(
-        await fs.readFile(path.join(out, "static/contentIndex.json"), "utf8"),
+      const hash = createHash("sha256").update(json).digest("hex");
+      const assetPath = `static/content-index/${hash}.json`;
+      assert.strictEqual(ctx.contentIndexAsset?.path, assetPath);
+      assert.strictEqual(
+        await fs.readFile(path.join(out, assetPath), "utf8"),
+        json,
       );
-      assert.deepStrictEqual(Object.keys(json), ["prepared"]);
+      assert.deepStrictEqual(Object.keys(JSON.parse(json)), ["prepared"]);
+
+      prepareContentIndex(ctx, [page("prepared")]);
+      assert.strictEqual(ctx.contentIndexAsset?.path, assetPath);
+      prepareContentIndex(ctx, [page("changed")]);
+      assert.notStrictEqual(ctx.contentIndexAsset?.path, assetPath);
+
+      ctx.argv.serve = true;
+      prepareContentIndex(ctx, [page("changed")]);
+      assert.strictEqual(ctx.contentIndexAsset, undefined);
     } finally {
       await fs.rm(out, { recursive: true, force: true });
     }

@@ -1,7 +1,7 @@
 @use "./variables.scss" as *;
 @use "./print.scss";
 
-.search > .search-button[aria-disabled="true"] {
+.search > .search-button[aria-busy="true"] {
   cursor: progress;
 
   > svg {

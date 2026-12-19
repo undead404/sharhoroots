@@ -13,6 +13,7 @@ import vm from "node:vm";
 import { GlobalConfiguration } from "../cfg";
 import { QuartzComponentProps } from "./types";
 import { StaticResources } from "../util/resources";
+import type { BuildCtx } from "../util/ctx";
 
 function makeTranscludeBlockquote(targetSlug: string, block?: string): Element {
   return {
@@ -696,5 +697,31 @@ describe("pageResources", () => {
       !inlineJsServe.script.includes("/quartz/static/contentIndex.json"),
       `expected contentIndex fetch without /quartz/ prefix in serve mode, got: ${inlineJsServe.script}`,
     );
+  });
+
+  test("fetches the versioned index eagerly at low priority, with a fallback for stale HTML", async () => {
+    const path = "static/content-index/example.json";
+    const ctx = { contentIndexAsset: { path, json: "{}" } } as BuildCtx;
+    const script = inlineScript(
+      pageResources("/quartz" as FullSlug, emptyResources, ctx),
+    );
+    const requested: [string, string][] = [];
+    const result = vm.runInNewContext(`${script}; fetchData`, {
+      window: {},
+      URL,
+      location: { href: "https://example.org/quartz/" },
+      fetch: async (url: string, { priority }: { priority: string }) => {
+        requested.push([url, priority]);
+        return url.endsWith(path)
+          ? { status: 404, ok: false }
+          : { status: 200, ok: true, json: async () => ({ home: {} }) };
+      },
+    });
+    assert.deepStrictEqual(requested, [[`/quartz/${path}`, "low"]]);
+    assert.deepStrictEqual(await result, { home: {} });
+    assert.deepStrictEqual(requested, [
+      [`/quartz/${path}`, "low"],
+      ["/quartz/static/contentIndex.json", "low"],
+    ]);
   });
 });
