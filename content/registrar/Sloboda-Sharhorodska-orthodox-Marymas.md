@@ -20,9 +20,55 @@ type: PlaceOfWorship
 > ![[Pasted image 20260803130647.png]]
 > *Церква Різдва Пресвятої Богородиці. [Українська церковна архітектура](https://parafia.org.ua/UCA/church/tserkva-rizdva-presvyatoji-bohorodytsi-tsentralna-hrupa-2/)*
 
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Sloboda-Sharhorodska|Слобода-Шаргородська]] (південна частина)
+
+## Метричні книги
+
+| Роки      | Архівна справа   | Посилання                                                                                                                                                                              | Примітка |
+| --------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1735-1787 | ЦДІАК-224-2-190  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/115838/), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=110175444) |          |
+| 1790-1811 | ІР НБУВ-28-1-726 |                                                                                                                                                                                        |          |
+| 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                              | Підшивка |
+| 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                              | Підшивка |
+| 1807      | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                              | Підшивка |
+| 1811      | ДАХмО-315-1-6944 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                              | Підшивка |
+| 1812      | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                              | Підшивка |
+| 1851-1862 | ДАХмО-315-1-8169 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115627015)                                                                              |          |
+| 1859      | ДАХмО-315-1-8468 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8468), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459641)        | Підшивка |
+| 1863-1874 | ДАВіО-904-26-17  |                                                                                                                                                                                        |          |
+| 1885-1895 | ДАВіО-904-26-80  |                                                                                                                                                                                        |          |
+| 1896-1906 | ДАВіО-904-26-138 |                                                                                                                                                                                        |          |
+| 1907-1913 | ДАВіО-904-26-209 |                                                                                                                                                                                        |          |
+| 1914-1921 | ДАВіО-904-26-249 |                                                                                                                                                                                        |          |
+
+## Сповідні розписи
+
+| Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
+| :--- | :--------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------- |
+| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
+| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
+| 1825 | ДАХмО-315-1-7257 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862) | Підшивка |
+| 1834 | ДАХмО-315-1-7401 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848) | Підшивка |
+| 1840 | ДАХмО-315-1-7515 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120) | Підшивка |
+| 1848 | ДАХмО-315-1-7966 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273) | Підшивка |
+
+## Дотичні справи
+
+| Час | Архівна справа | Назва | Посилання | Примітка |
+| --- | -------------- | ----- | --------- | -------- |
+| 1865 | ДАХмО-315-1-5891 | Справа за проханням священника Петра Янковського зі Слободи-Шаргородської про видачу довідки про скрутне матеріальне становище[^dakhmo-315-1-5891-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119162947) | 9 арк. |
+| 1869 | ДАХмО-315-1-4845 | Справа за клопотанням Петра Янковського про заміну церковної землі Слободи-Шаргородської на вигідніші ділянки за рахунок селянських наділів[^dakhmo-315-1-4845-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119158968) | 11 арк. |
+| 1883 | ДАХмО-315-1-10550 | Рапорт благочинного про пошкодження блискавкою Церкви Різдва Богородиці у Слободі-Шаргородській[^dakhmo-315-1-10550-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119297168) | 3 арк. |
+
+[^dakhmo-315-1-5891-case]: ДАХмО, ф. 315, оп. 1, спр. 5891. Обкладинка відносить справу до 5-го столу Подільської духовної консисторії, названого судовим. Початок справи на обкладинці датовано 17 жовтня 1865 року, а закінчення — 5 серпня 1865 року. [FamilySearch, DGS 119162947](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119162947).
+
+[^dakhmo-315-1-4845-case]: ДАХмО, ф. 315, оп. 1, спр. 4845. Заголовок справи 4-го столу Подільської духовної консисторії називає Петра Янковського священником Слободи-Шаргородської Могилівського повіту. Справу відкрито 17 червня й закінчено 30 червня 1869 року. [FamilySearch, DGS 119158968](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119158968).
+
+[^dakhmo-315-1-10550-case]: ДАХмО, ф. 315, оп. 1, спр. 10550. За обкладинкою справу 3-го господарського столу Подільської духовної консисторії відкрито 25 липня й закінчено 26 липня 1883 року, а рапорт від 25 липня названо повідомленням про пожежу. У самому рапорті йдеться про удар блискавки 20 липня, який пошкодив церкву без пожежі (кадр 3, с. 2). [FamilySearch, DGS 119297168](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119297168).
 
 ## Історія
 
@@ -64,6 +110,10 @@ type: PlaceOfWorship
 
 30 квітня указом Синоду нагороджений скуф'єю за тривалу та ревну службу священник Петро Янковський ([П.Є.В. (1865) № 15](https://archive.org/details/podillya_vidomosti/PEV.1865/page/n237/mode/2up)).
 
+Один із синів Петра Янковського навчався в Немирівській гімназії. Як писав Янковський у проханні до єпископа Подільського і Брацлавського Леонтія, він уже звертався до керівництва гімназії по звільнення від плати за навчання. У єпископа священник просив довідку про скрутне матеріальне становище, посилаючись на численну родину й платню в 60 рублів. За його словами, таку довідку вимагали для звільнення від плати, яке правила гімназії передбачали лише для найбідніших учнів.[^dakhmo-315-1-5891-petition]
+
+[^dakhmo-315-1-5891-petition]: ДАХмО, ф. 315, оп. 1, спр. 5891. Прохання Петра Янковського, кадр 4, с. 3, і кадр 5, с. 3 зв. Період, якого стосується згадана платня, в уривку не зазначено. [FamilySearch, DGS 119162947](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119162947).
+
 ### 1866
 
 13 квітня дяк Іван Лукашенко був переведений дяком до [[Sloboda-Sharhorodska-orthodox-Trinity|Церкви Святої Трійці]] того ж села ([П.Є.В. (1866) № 10](https://archive.org/details/podillya_vidomosti/PEV.1866/page/n123/mode/2up)).
@@ -86,6 +136,12 @@ type: PlaceOfWorship
 
 10 липня священником був призначений Юстин Ковердинський з [[Hybalivka-orthodox-George|с. Гибанівки]], а Петро Янковський – переведений до м. Жванця Кам'янецького повіту ([П.Є.В. (1868) № 15](https://archive.org/details/podillya_vidomosti/PEV.1868/page/n297/mode/2up)).
 
+### 1869 — справа про заміну церковних земель
+
+У червні 1869 року Подільська духовна консисторія відкрила справу за клопотанням Петра Янковського про заміну церковної землі на вигідніші ділянки за рахунок селянських наділів. У долученому рапорті Янковський описує чотири ділянки Церкви Різдва Богородиці, що лежали впереміж із селянськими полями. За його словами, 1857 року повітовий землемір визначив межі ділянок і наніс їх на план.[^dakhmo-315-1-4845-fields]
+
+[^dakhmo-315-1-4845-fields]: ДАХмО, ф. 315, оп. 1, спр. 4845. За обкладинкою справу 4-го столу Подільської духовної консисторії відкрито 17 червня й закінчено 30 червня 1869 року. У рапорті (кадр 3, с. 2) позначки ділянок на плані подано як `A, E, F, H`. Дата рапорту й рішення щодо клопотання лишаються невстановленими. [FamilySearch, DGS 119158968](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119158968).
+
 ### 1870
 
 Непридатний іконостас замінений новим, двоярусним, грецького живопису ([Приходы и церкви Подольской епархии (1901)](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D1%8B_%D0%B8_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8)).
@@ -93,6 +149,12 @@ type: PlaceOfWorship
 ### 1877
 
 До дерев'яної церкви прибудована дзвіниця ([Приходы и церкви Подольской епархии (1901)](https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D1%85%D0%BE%D0%B4%D1%8B_%D0%B8_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9_%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8)).
+
+### 1883 — удар блискавки
+
+20 липня 1883 року о п’ятій пополудні блискавка пошкодила дерев’яну Церкву Різдва Богородиці зовні й усередині. За рапортом благочинного 3-го округу Могилівського повіту Луки Людкевича, удар минувся без пожежі. Людкевич зазначив, що особисто прибув оглянути церкву приблизно через годину після удару. У рапорті він також згадав донесення № 17, яке того дня одержав від парафіяльного священника Петра Янковського.[^dakhmo-315-1-10550-report]
+
+За описом огляду, богослужбові посудини й покрови вціліли. Серед пошкоджень у рапорті згадано розірвану шовкову завісу та вирване залізне кріплення.[^dakhmo-315-1-10550-report]
 
 ### 1901
 
@@ -107,34 +169,6 @@ type: PlaceOfWorship
 >
 > Є церковна школа грамоти від 1860 р..
 
-## Метричні книги
-
-| Роки      | Архівна справа   | Посилання                                                                                                                                                                              | Примітка |
-| --------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1735-1787 | ЦДІАК-224-2-190  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/115838/), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=110175444) |          |
-| 1790-1811 | ІР НБУВ-28-1-726 |                                                                                                                                                                                        |          |
-| 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                              | Підшивка |
-| 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                              | Підшивка |
-| 1807      | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                              | Підшивка |
-| 1811      | ДАХмО-315-1-6944 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                              | Підшивка |
-| 1812      | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                              | Підшивка |
-| 1851-1862 | ДАХмО-315-1-8169 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115627015)                                                                              |          |
-| 1859      | ДАХмО-315-1-8468 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8468), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459641)        | Підшивка |
-| 1863-1874 | ДАВіО-904-26-17  |                                                                                                                                                                                        |          |
-| 1885-1895 | ДАВіО-904-26-80  |                                                                                                                                                                                        |          |
-| 1896-1906 | ДАВіО-904-26-138 |                                                                                                                                                                                        |          |
-| 1907-1913 | ДАВіО-904-26-209 |                                                                                                                                                                                        |          |
-| 1914-1921 | ДАВіО-904-26-249 |                                                                                                                                                                                        |          |
-
-## Сповідні розписи
-
-| Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
-| :--- | :--------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------- |
-| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
-| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
-| 1825 | ДАХмО-315-1-7257 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862) | Підшивка |
-| 1834 | ДАХмО-315-1-7401 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848) | Підшивка |
-| 1840 | ДАХмО-315-1-7515 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120) | Підшивка |
-| 1848 | ДАХмО-315-1-7966 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273) | Підшивка |
-
 [^topohrafichnyi-opys-1799-217-218]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 217–218.
+
+[^dakhmo-315-1-10550-report]: ДАХмО, ф. 315, оп. 1, спр. 10550. Рапорт Луки Людкевича подільському і брацлавському єпископові Іустину, кадр 3, с. 2, і кадр 4, с. 2 зв. [FamilySearch, DGS 119297168](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119297168).
