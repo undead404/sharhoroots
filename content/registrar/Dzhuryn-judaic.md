@@ -688,7 +688,15 @@ ESJF окремо описує довоєнну ділянку в [[Dzhuryn|Дж
 
 За покажчиком Архіву візуальної історії Фундації Шоа станом на червень 2009 року 8 інтерв’ю записано в Джурині.[^brooks-2013-p35] За тематичним покажчиком цього ж архіву Джурин обговорювали у 160 інтерв’ю про Голокост у Трансністрії.[^brooks-2013-p55]
 
+У географічному покажчику Архіву відеосвідчень про Голокост Фортунова до Джурина віднесено два інтерв’ю від 13 серпня 1994 року, обидва російською.[^fortunoff-dzhuryn-index]
+
+- [HVT-3298](https://fortunoff.aviaryplatform.com/r/v40js9hk1s). Імовірний відповідник у Меморіальному музеї Голокосту США — RG-50.226.0005. За часовими нотатками до музейного запису епізод про прихисток у Джурині описано в [[#Дитячий будинок гетто|розділі про дитячий будинок гетто]].
+- [HVT-3300](https://fortunoff.aviaryplatform.com/r/gx44q7qx8c). Серед географічних рубрик цього запису є також Тульчин.
+
+Для перегляду записів з обмеженим доступом потрібно мати обліковий запис і [отримати дозвіл архіву](https://fortunoff.library.yale.edu/research/search-the-archive/). Перегляд доступний у [пунктах доступу архіву](https://fortunoff.library.yale.edu/research/access-sites/) або через установу, що надає дозволений віддалений доступ.
+
 [^brooks-2013-p35]: Кріспін Брукс. [«Visual History Archive Interviews on the Holocaust in Ukraine»](https://files.diasporiana.org.ua/books/19899/file.pdf#page=44). *The Holocaust in Ukraine: New Sources and Perspectives. Conference Presentations*. Вашингтон, Меморіальний музей Голокосту США, 2013. С. 35 (PDF-стор. 44), додаток 1, Вінницька область. Дату зрізу наведено на с. 32 (PDF-стор. 41), прим. 1.
 [^brooks-2013-p55]: Кріспін Брукс. [«Visual History Archive Interviews on the Holocaust in Ukraine»](https://files.diasporiana.org.ua/books/19899/file.pdf#page=64). *The Holocaust in Ukraine: New Sources and Perspectives. Conference Presentations*. Вашингтон, Меморіальний музей Голокосту США, 2013. С. 55 (PDF-стор. 64), додаток 3, Трансністрія. Дату зрізу наведено на с. 32 (PDF-стор. 41), прим. 1.
+[^fortunoff-dzhuryn-index]: Архів відеосвідчень про Голокост Фортунова й Лабораторія цифрових гуманітарних наук Єльського університету. [*Fortunoff Visual Search*](https://yale-fortunoff.github.io/metadash/), дві географічні рубрики Джурина, дати й мови записів HVT-3298 і HVT-3300. Тульчин зазначено в рубриках HVT-3300.
 
 [^davio-774-1-80]: ДАВіО, [опис 1 фонду Рожнятівського волосного правління](https://davio.gov.ua/funds/d/d774-1.pdf#page=12), PDF с. 12, рядок № 80. 7 травня – 18 червня 1889 року, 74 арк.

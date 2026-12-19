@@ -988,8 +988,24 @@ type: Organization
 
 За покажчиком Архіву візуальної історії Фундації Шоа станом на червень 2009 року 58 інтерв’ю записано в Шаргороді.[^brooks-2013-p35] За тематичним покажчиком цього ж архіву Шаргород обговорювали у 240 інтерв’ю про Голокост у Трансністрії.[^brooks-2013-p57]
 
+У географічному покажчику Архіву відеосвідчень про Голокост Фортунова до Шаргорода віднесено такі інтерв’ю.[^fortunoff-sharhorod-index]
+
+- [HVT-3305](https://fortunoff.aviaryplatform.com/r/xd0qr4p17j) — 15 жовтня 1991 року, івритом.
+- [HVT-3296](https://fortunoff.aviaryplatform.com/r/3r0pr7mr9t) — 12 серпня 1994 року, російською.
+- [HVT-3298](https://fortunoff.aviaryplatform.com/r/v40js9hk1s) — 13 серпня 1994 року, російською. У покажчику також є [[Dzhuryn-judaic#Усні свідчення про Голокост|прив’язка до Джурина]].
+- [HVT-3301](https://fortunoff.aviaryplatform.com/r/057cr5n98z) — 14 серпня 1994 року, російською.
+- [HVT-3302](https://fortunoff.aviaryplatform.com/r/j09w08wk7v) — 14 серпня 1994 року, російською. Імовірний відповідник у Меморіальному музеї Голокосту США — RG-50.226.0023. У [часових нотатках до музейного запису](https://collections.ushmm.org/oh_findingaids/RG-50.226.0023_tcn_en.pdf#page=1) епізоди про гетто й партизанів позначено відповідно 01.10.40 і 01.32.30 (PDF-с. 1–2).
+- [HVT-4166](https://fortunoff.aviaryplatform.com/r/2n4zg6g49k) — 2 березня 2000 року, англійською.
+
+Для перегляду записів з обмеженим доступом потрібно мати обліковий запис і [отримати дозвіл архіву](https://fortunoff.library.yale.edu/research/search-the-archive/). Перегляд доступний у [пунктах доступу архіву](https://fortunoff.library.yale.edu/research/access-sites/) або через установу, що надає дозволений віддалений доступ.
+
+У бюлетені за літо 1996 року архів Фортунова назвав колишню синагогу в Шаргороді серед місць виїзних зйомок спільної експедиції з Меморіальним музеєм Голокосту США. Яку саме синагогу відвідала група і коли там знімала, у повідомленні не уточнено.[^fortunoff-newsletter-1996-ukraine]
+
 [^brooks-2013-p35]: Кріспін Брукс. [«Visual History Archive Interviews on the Holocaust in Ukraine»](https://files.diasporiana.org.ua/books/19899/file.pdf#page=44). *The Holocaust in Ukraine: New Sources and Perspectives. Conference Presentations*. Вашингтон, Меморіальний музей Голокосту США, 2013. С. 35 (PDF-стор. 44), додаток 1, Вінницька область. Дату зрізу наведено на с. 32 (PDF-стор. 41), прим. 1.
 [^brooks-2013-p57]: Кріспін Брукс. [«Visual History Archive Interviews on the Holocaust in Ukraine»](https://files.diasporiana.org.ua/books/19899/file.pdf#page=66). *The Holocaust in Ukraine: New Sources and Perspectives. Conference Presentations*. Вашингтон, Меморіальний музей Голокосту США, 2013. С. 57 (PDF-стор. 66), додаток 3, Трансністрія, рядок Шаргорода.
+
+[^fortunoff-sharhorod-index]: Архів відеосвідчень про Голокост Фортунова й Лабораторія цифрових гуманітарних наук Єльського університету. [*Fortunoff Visual Search*](https://yale-fortunoff.github.io/metadash/), географічні рубрики «Шаргород» і «Євреї — Україна — Шаргород», дати й мови записів за наведеними шифрами.
+[^fortunoff-newsletter-1996-ukraine]: Архів відеосвідчень про Голокост Фортунова. [Бюлетень за літо 1996 року](https://fortunoff.library.yale.edu/wp-content/uploads/2018/10/Newsletter_1996.pdf#page=3), PDF-с. 3, права колонка, підрозділ «Україна», абзац про двотижневу експедицію й перелік місць зйомок.
 
 [^demog-lukin-202]: В. Лукін, А. Соколова, Б. Хаймович. [*100 еврейских местечек Украины. Вып. 2: Подолия*](https://irbis-nbuv.gov.ua/ulib/item/ukr0000014912). Санкт-Петербург: видавець А. Гершт, 2000. С. 202 (в тексті: «одни авторы упоминают тысячу еврейских домов, другие — триста»); прим. 18–19 відсилають до Гурвіца (*Letoldot…* с. 101) та Фарбіша (*Tit Hayaven*, с. 14). Локальна копія: `books/ukr0006226.pdf`, PDF-сторінка 202; зведений демографічний блок — PDF-сторінка 217 (друкована с. 432). Числа 1847–1998 рр. — непідтверджене OCR-читання; підлягають перевірці.
 
