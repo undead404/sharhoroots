@@ -47,6 +47,16 @@ export function localizeHtml(tree: Root): void {
     if (node.tagName === "title" && text(node) === "Search")
       setText(node, "Пошук");
 
+    if (
+      node.tagName === "button" &&
+      hasClass(node, "search-button") &&
+      parent?.type === "element" &&
+      hasClass(parent, "search")
+    ) {
+      node.properties.ariaDisabled = "true";
+      node.properties["aria-description"] = "Завантаження пошуку";
+    }
+
     if (parent?.type === "element" && node.tagName === "p") {
       const value = text(node);
       if (hasClass(parent, "page-listing")) {

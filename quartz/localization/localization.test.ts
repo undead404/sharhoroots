@@ -16,6 +16,7 @@ import { GitHubFlavoredMarkdown } from "@quartz-community/github-flavored-markdo
 import { TagPage } from "@quartz-community/tag-page";
 import { TagList } from "@quartz-community/tag-list";
 import { Explorer } from "@quartz-community/explorer";
+import { Search } from "@quartz-community/search";
 import type { QuartzConfig } from "../cfg";
 import type { BuildCtx } from "../util/ctx";
 import type { PageFrameProps } from "../components/frames";
@@ -171,7 +172,7 @@ test("frame localizes nested upstream components and preserves map JSON", () => 
       header: [],
       beforeBody: [TagList()],
       afterBody: [],
-      left: [],
+      left: [Search()],
       right: [],
       footer: [],
       pageBody: () =>
@@ -193,6 +194,10 @@ test("frame localizes nested upstream components and preserves map JSON", () => 
   assert.match(result, /href="\.\.\/tags\/eastern-orthodox"[^>]*>православ’я/);
   assert.match(result, /aria-label="Навігаційний шлях"/);
   assert.match(result, /aria-label="Граф усіх сторінок"/);
+  assert.match(
+    result,
+    /<button class="search-button"[^>]*aria-label="Пошук"[^>]*aria-disabled="true" aria-description="Завантаження пошуку"/,
+  );
   assert.match(
     result,
     /\[\{"title":"Шаргород","url":"\.\.\/settlement\/sharhorod"\}\]/,

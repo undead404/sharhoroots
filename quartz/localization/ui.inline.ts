@@ -1,8 +1,16 @@
 import { searchLabels, tagLabel } from "./uk";
 
-// Community search currently hardcodes its dynamic messages. Adapt its DOM output,
-// leaving data-tag, search queries, click handlers and the content index intact.
 function localizeSearch(search: Element) {
+  const loadingButton = search.querySelector(
+    ".search-button[aria-disabled='true']",
+  );
+  // The search plugin creates tag suggestions when it wires the button after indexing.
+  if (loadingButton && search.querySelector(".tag-suggestions")) {
+    loadingButton.removeAttribute("aria-disabled");
+    loadingButton.removeAttribute("aria-description");
+  }
+
+  // Translate dynamic messages and tag labels while preserving their query tokens.
   for (const element of search.querySelectorAll(
     "[aria-label], [placeholder]",
   )) {
