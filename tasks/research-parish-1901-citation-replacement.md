@@ -35,6 +35,7 @@ targets:
   - content/settlement/Mala-Derebchynka.md
   - content/settlement/Maliovnyche.md
   - content/settlement/Mykhailivka.md
+  - content/settlement/Murafa.md
   - content/settlement/Myshivske.md
   - content/settlement/Nosykivka.md
   - content/settlement/Penkivka.md
@@ -48,6 +49,7 @@ targets:
   - content/settlement/Rozkish.md
   - content/settlement/Rudanske.md
   - content/settlement/Sadkivtsi.md
+  - content/settlement/Sapizhanka.md
   - content/settlement/Semenivka.md
   - content/settlement/Sloboda-Sharhorodska.md
   - content/settlement/Travna.md
@@ -113,6 +115,8 @@ targets:
 | [Розкіш](../content/settlement/Rozkish.md#1901) | Уривок про церкву в приписному сільці Розкошівці. Шукати в описі парафії церкви Івана Предтечі в Шаргороді. |
 | [Клекотина](../content/settlement/Klekotyna.md#1901), [Михайлівка](../content/settlement/Mykhailivka.md#1901), [Пеньківка](../content/settlement/Penkivka.md#1901), [Садківці](../content/settlement/Sadkivtsi.md#1901), [Семенівка](../content/settlement/Semenivka.md#1901) | У підрозділах 1901 року посилання на ту саму бібліографічну сторінку Вікіпедії стоїть при цитатах із поселенських описів. Звірити кожен уривок і поставити посилання на відповідну сторінку примірника НІБУ. |
 | [Мальовниче](../content/settlement/Maliovnyche.md#17991901) | Посилання на ту саму сторінку супроводжує цитату про школу грамоти, відкриту 1889 року в Пацьоровій. |
+| [Мурафа](../content/settlement/Murafa.md#1901) | Посилання у заголовку цитованого опису містечка й Старомурафської парафії. Звірити межі витягів, відомості про поділ містечка, береги річок, укріплення, маєтки й чисельність парафіян. |
+| [Сапіжанка](../content/settlement/Sapizhanka.md#1901) | Посилання у заголовку цитованого опису села. Звірити відстані до станцій, переказ про заснування й назву Забіженець, чисельність та заняття мешканців. |
 
 Попереднє [завдання про джуринське міністерське училище](research-dzhuryn-school-1881-source.md) встановило сторінки 1042–1043 для твердження про школу. Воно охоплює окреме твердження й дає локатор розділу про Джурин.
 
