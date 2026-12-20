@@ -171,7 +171,7 @@ type: Organization
 
 ### 1589
 
-Євреї збудували величезну синагогу в мавританському стилі  ([П.Є.В. (1863) № 14](https://archive.org/details/podillya_vidomosti/PEV.1863/page/n703/mode/2up)).
+Державний реєстр нерухомих пам’яток датує Велику синагогу 1589 роком.[^sharhorod-synagogue-register-2025] За нарисом Олександра Пшездзєцького 1841 року, євреї Шаргорода збудували її зі згоди коронного канцлера Яна Замойського. Пшездзєцький називав її стиль мавританським.[^przezdziecki-1841-sharhorod-synagogue][^pev-1863-sharhorod-synagogue]
 
 ### Інфраструктура рабинату (Синагоги)
 
@@ -197,7 +197,7 @@ type: Organization
 У виданні 1880 року Юзеф Ролле також писав, що синагога служила мусульманам молитовним домом.[^rolle-1880-sharhorod-synagogue] Обидва повідомлення про мечеть походять із XIX століття. Сучасного подіям свідчення про таке використання будівлі не встановлено, а його початок і тривалість залишаються невідомими.
 
 [^pev-1863-sharhorod-synagogue]: Михайло Орловський, нарис про Шаргород у [*Подольскія Епархіальныя Вѣдомости*](https://archive.org/details/podillya_vidomosti/PEV.1863/page/n705/mode/2up), 1863, № 14, неофіційна частина, с. 552–553, прим. 21.
-[^przezdziecki-1841-sharhorod-synagogue]: Олександр Пшездзєцький. [*Podole, Wołyń, Ukraina. Obrazy miejsc i czasów*](https://books.google.com/books?id=nanL55Gtd_kC&pg=PA54). Вільно, Теофіл Ґлюксберг, 1841. Т. II, с. 54, абзац про Яна Замойського й синагогу.
+[^przezdziecki-1841-sharhorod-synagogue]: Олександр Пшездзєцький. [*Podole, Wołyń, Ukraina. Obrazy miejsc i czasów*](https://books.google.com/books?id=nanL55Gtd_kC&pg=PA54). Вільно, Теофіл Ґлюксберг, 1841. Т. II, [с. 54, кадр 304 у HathiTrust](https://babel.hathitrust.org/cgi/ssd?id=hvd.32044058241621&seq=304), абзац про Яна Замойського й синагогу. Зіставлено машинні читання цифрових копій.
 [^rolle-1880-sharhorod-synagogue]: Юзеф Ролле, під псевдонімом д-р Антоній Й. [*Zameczki podolskie na kresach multańskich*](https://archive.org/details/dbc.wroc.pl.013191/page/259/mode/2up). Друге видання. Варшава, Ґебетнер і Вольф, та Краків, Ґебетнер і спілка, 1880. Т. III, с. 259, абзац про синагогу під замком.
 
 #### Підземелля Великої синагоги
