@@ -347,9 +347,11 @@ type: PlaceOfWorship
 
 ### 1829 — перехід до Могилівського деканату
 
-За реконструкцією Яна Щепаняка, 1829 року парафію Святого Флоріана в [[Sharhorod|Шаргороді]] перевели з Ямпільського деканату до Могилівського, на території якого вона лежала. У переліку парафій Кам’янецької дієцезії за 1830 рік Щепаняк відносить Шаргород до Могилівського деканату, а [[Murafa-catholic|парафію Мурафи]] — до Ямпільського.[^szczepaniak-sharhorod-deanery-1829]
+За реконструкцією Яна Щепаняка, 1829 року парафію Святого Флоріана в [[Sharhorod|Шаргороді]] перевели з Ямпільського деканату до Могилівського, на території якого вона лежала. Схематизм Кам’янецької дієцезії на 1831 рік відображає стан на кінець 1830 року. Шаргородський костел зазначено в Могилівському деканаті серед храмів, де служило дієцезіальне духовенство. [[Murafa-catholic|Мурафський костел]] перебував у Ямпільському деканаті й був під опікою домініканців.[^szczepaniak-sharhorod-deanery-1829][^szczepaniak-schematyzm-sharhorod-deanery]
 
 [^szczepaniak-sharhorod-deanery-1829]: Ян Щепаняк. [*Diecezja kamieniecka około 1830 roku – parafie i dekanaty, kościoły i kaplice*](https://bibliotekanauki.pl/articles/669673.pdf#page=6). *Analecta Cracoviensia*, 2015, т. 47, с. 156 (PDF-сторінка 6), примітка 20 із посиланнями на дієцезіальні довідники на 1813 і 1829 роки. [С. 159 (PDF-сторінка 9)](https://bibliotekanauki.pl/articles/669673.pdf#page=9), деканати VIII–IX у переліку на 1830 рік.
+
+[^szczepaniak-schematyzm-sharhorod-deanery]: Ян Щепаняк, упорядник. [*Diecezja kamieniecka w 1830 roku w świetle schematyzmu na 1831 rok (1). Schematyzm – edycja źródła*](https://czasopisma.upjp2.edu.pl/textusetstudia/article/download/4016/3871/6246#page=36). *Textus et Studia*, 2020, № 3 (23). С. 114–115 (PDF-стор. 36–37), Ямпільський деканат, поз. 8, і Могилівський деканат, поз. 11.
 
 ### 1836 — пошук метричних свідоцтв
 

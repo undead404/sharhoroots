@@ -34,6 +34,7 @@ targets:
   - content/settlement/Khomenky.md
   - content/settlement/Klekotyna.md
   - content/settlement/Konatkivtsi.md
+  - content/settlement/Lopatyntsi.md
   - content/settlement/Lozova.md
   - content/settlement/Mala-Derebchynka.md
   - content/settlement/Maliovnyche.md
@@ -118,6 +119,7 @@ targets:
 | [Розкіш](../content/settlement/Rozkish.md#1901) | Уривок про церкву в приписному сільці Розкошівці. Шукати в описі парафії церкви Івана Предтечі в Шаргороді. |
 | [Клекотина](../content/settlement/Klekotyna.md#1901), [Михайлівка](../content/settlement/Mykhailivka.md#1901), [Пеньківка](../content/settlement/Penkivka.md#1901), [Садківці](../content/settlement/Sadkivtsi.md#1901), [Семенівка](../content/settlement/Semenivka.md#1901) | У підрозділах 1901 року посилання на ту саму бібліографічну сторінку Вікіпедії стоїть при цитатах із поселенських описів. Звірити кожен уривок і поставити посилання на відповідну сторінку примірника НІБУ. |
 | [Мальовниче](../content/settlement/Maliovnyche.md#17991901) | Посилання на ту саму сторінку супроводжує цитату про школу грамоти, відкриту 1889 року в Пацьоровій. |
+| [Лопатинці](../content/settlement/Lopatyntsi.md#1799) | Посилання у заголовку цитованого опису 1901 року. Звірити цілий уривок, який починається описом розташування села в улоговині, та встановити сторінки примірника НІБУ. |
 | [Мурафа](../content/settlement/Murafa.md#1901) | Посилання у заголовку цитованого опису містечка й Старомурафської парафії. Звірити межі витягів, відомості про поділ містечка, береги річок, укріплення, маєтки й чисельність парафіян. |
 | [Сапіжанка](../content/settlement/Sapizhanka.md#1901) | Посилання у заголовку цитованого опису села. Звірити відстані до станцій, переказ про заснування й назву Забіженець, чисельність та заняття мешканців. |
 
