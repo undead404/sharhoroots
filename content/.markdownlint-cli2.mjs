@@ -6,8 +6,8 @@ export default {
     extends: "../.markdownlint.jsonc",
     "familysearch-uk": true,
   },
-  // Keep YAML front matter visible to the URL check.
-  frontMatter: "(?!)",
+  // An impossible match keeps YAML visible and works with VS Code's RE2 engine.
+  frontMatter: "a^",
   customRules: [
     {
       names: ["familysearch-uk"],
