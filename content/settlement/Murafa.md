@@ -1594,6 +1594,7 @@ type: Place
   - [Фріма Л., HVT 2926](https://fortunoff.aviaryplatform.com/r/736m03xz0d) ([опис EHRI](https://portal.ehri-project.eu/units/us-005583-hvt_2926)).
   - [Роза С., HVT 3295](https://fortunoff.aviaryplatform.com/r/5m6251fp5k) ([опис EHRI](https://portal.ehri-project.eu/units/us-005583-hvt_3295)).
 
+- Клара Шехтер. [*Was ich durchgemacht habe*](https://books.google.com/books/about/Was_ich_durchgemacht_habe.html?id=0D0pAQAAMAAJ). За редакцією Ергарда Роя Віна. Hartung-Gorre, 1996. 133 с. ISBN 9783896490780. За анотацією Google Books, на с. 22–107 уміщено лист із Мурафського гетто за 1943 рік у латинській транскрипції з їдишу та в німецькому перекладі.
 - Йосиф Кац. [*Iosif Kats memoir*](https://collections.ushmm.org/search/catalog/irn502040). Меморіальний музей Голокосту США, 2006.140. За описом музею, в рукописі автор згадує, як у березні 1944 року дістався Мурафи й зустрів там батька.
 - [Особові документи Михайла й Абрама Гершманів](https://portal.ehri-project.eu/units/il-002798-4019581-o_32_2). Яд Вашем, O.32/2. Каталожний опис згадує документ про участь Абрама Гершмана в підпіллі в Мурафі Вінницької області.
 
