@@ -20,34 +20,34 @@ type: PlaceOfWorship
 
 | Роки            | Архівна справа    | Посилання                                                                                                 | Примітка |
 | --------------- | ----------------- | --------------------------------------------------------------------------------------------------------- | -------- |
-| 1800            | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778) | Підшивка |
-| 1806            | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643) | Підшивка |
-| 1807            | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757) | Підшивка |
-| 1811            | ДАХмО-315-1-6945  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669) | Підшивка |
-| 1812            | ДАХмО-315-1-6961  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799) | Підшивка |
-| 1816            | ДАХмО-315-1-7021  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709) | Підшивка |
-| 1821            | ДАХмО-315-1-7082  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929807) | Підшивка |
+| 1800            | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778) | Підшивка |
+| 1806            | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643) | Підшивка |
+| 1807            | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926757) | Підшивка |
+| 1811            | ДАХмО-315-1-6945  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929669) | Підшивка |
+| 1812            | ДАХмО-315-1-6961  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929799) | Підшивка |
+| 1816            | ДАХмО-315-1-7021  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929709) | Підшивка |
+| 1821            | ДАХмО-315-1-7082  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929807) | Підшивка |
 | 1903, 1905-1911 | ДАВіО-904-26-182  |                                                                                                           |          |
 | 1912-1921       | ДАВіО-904-26-228  |                                                                                                           |          |
-| 1913            | ДАХмО-315-1-12822 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119744527) | Підшивка |
+| 1913            | ДАХмО-315-1-12822 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744527) | Підшивка |
 
 ## Сповідні розписи
 
 | Роки | Архівна справа   | Посилання                                                                                                                                                                                                                         | Примітка |
 | ---- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1797 | ДАХмО-315-1-6721 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/315/1/6721), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929536) | Підшивка |
+| 1797 | ДАХмО-315-1-6721 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/315/1/6721), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929536) | Підшивка |
 | 1812 | ДАВіО-800-1-16   | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oct4gf1XmEPfJl18FGyTtt-OL4ivEVMD?usp=drive_link), ДАВіО - Synology                                                                                     | Підшивка |
-| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085)                                                   | Підшивка |
-| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120)                                                   | Підшивка |
-| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083867)                                                   | Підшивка |
-| 1831 | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086147)                                                   | Підшивка |
+| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082085)                                                   | Підшивка |
+| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082120)                                                   | Підшивка |
+| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083867)                                                   | Підшивка |
+| 1831 | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115086147)                                                   | Підшивка |
 
 ## Дотичні справи
 
 | Час | Архівна справа | Назва | Посилання | Примітка |
 | --- | -------------- | ----- | --------- | -------- |
-| 1834-1835 | ДАХмО-315-1-3849 | Справа про ймовірне захоплення церковної землі Пасинок священником Григорієм Танашевичем[^dakhmo-315-1-3849-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118892499) | 26 арк. за обкладинкою, 34 арк. за внутрішнім заголовком. |
-| 1860-1861 | ДАХмО-315-1-5614 | Справа щодо звинувачення священника Пасинок Городецького у вимаганні грошей із селян за релігійні обряди[^dakhmo-315-1-5614-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119080724) | 80 арк. |
+| 1834-1835 | ДАХмО-315-1-3849 | Справа про ймовірне захоплення церковної землі Пасинок священником Григорієм Танашевичем[^dakhmo-315-1-3849-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118892499) | 26 арк. за обкладинкою, 34 арк. за внутрішнім заголовком. |
+| 1860-1861 | ДАХмО-315-1-5614 | Справа щодо звинувачення священника Пасинок Городецького у вимаганні грошей із селян за релігійні обряди[^dakhmo-315-1-5614-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119080724) | 80 арк. |
 
 ## Історія
 
@@ -82,8 +82,8 @@ type: PlaceOfWorship
 
 Ймовірно, пізніше була збудована нова церква.
 
-[^dakhmo-315-1-3849-case]: ДАХмО, ф. 315, оп. 1, спр. 3849. За обкладинкою справу 4-го столу Подільської духовної консисторії щодо церковної землі Пасинок Ямпільського повіту відкрито 3 вересня 1834 року й закінчено 4 червня 1835 року. Внутрішній заголовок (кадр 2, арк. 1) датовано 5 вересня 1834 року. У ньому справу позначено як вирішену й наведено дату закінчення 11 червня 1835 року. [FamilySearch, DGS 118892499](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118892499).
+[^dakhmo-315-1-3849-case]: ДАХмО, ф. 315, оп. 1, спр. 3849. За обкладинкою справу 4-го столу Подільської духовної консисторії щодо церковної землі Пасинок Ямпільського повіту відкрито 3 вересня 1834 року й закінчено 4 червня 1835 року. Внутрішній заголовок (кадр 2, арк. 1) датовано 5 вересня 1834 року. У ньому справу позначено як вирішену й наведено дату закінчення 11 червня 1835 року. [FamilySearch, DGS 118892499](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118892499).
 
-[^dakhmo-315-1-5614-case]: ДАХмО, ф. 315, оп. 1, спр. 5614. За обкладинкою справу 5-го судного столу Подільської духовної консисторії відкрито 16 липня 1860 року й закінчено 23 листопада 1861 року. Городецького названо священником Пасинок Ямпільського повіту. [FamilySearch, DGS 119080724](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119080724).
+[^dakhmo-315-1-5614-case]: ДАХмО, ф. 315, оп. 1, спр. 5614. За обкладинкою справу 5-го судного столу Подільської духовної консисторії відкрито 16 липня 1860 року й закінчено 23 листопада 1861 року. Городецького названо священником Пасинок Ямпільського повіту. [FamilySearch, DGS 119080724](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119080724).
 
-[^dakhmo-315-1-3849-oversight]: ДАХмО, ф. 315, оп. 1, спр. 3849. Резолюція на рапорт благочинного Іоанна Грієльського, кадр 5, арк. 3. Згадка про нагляд за двома парафіями, кадр 6, арк. 4. [FamilySearch, DGS 118892499](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118892499).
+[^dakhmo-315-1-3849-oversight]: ДАХмО, ф. 315, оп. 1, спр. 3849. Резолюція на рапорт благочинного Іоанна Грієльського, кадр 5, арк. 3. Згадка про нагляд за двома парафіями, кадр 6, арк. 4. [FamilySearch, DGS 118892499](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118892499).

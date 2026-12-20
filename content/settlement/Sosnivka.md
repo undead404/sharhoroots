@@ -28,7 +28,7 @@ type: Place
 
 За витягом із метричної книги, засвідченим у Шаргороді 5 липня 1904 року, Флоріян народився 1 березня 1879 року в Соснівці [[Sharhorod-catholic|Шаргородської римо-католицької парафії]]. 10 квітня того ж року настоятель прелат Погоржельський охрестив його в Шаргородському костелі. Матір’ю записано Міхаліну Горську, хрещеними батьками — селян Антонія Руцінського та Марію Міхаловську.[^dazho-178-2-258-baptism]
 
-[^dazho-178-2-258-baptism]: ДАЖО, ф. 178, оп. 2, спр. 258, кадр 5, с. 3, метричний витяг у справі за проханням Флоріана Горського. Підпис настоятеля під посвідченням не прочитано. [FamilySearch, DGS 127573024](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=127573024).
+[^dazho-178-2-258-baptism]: ДАЖО, ф. 178, оп. 2, спр. 258, кадр 5, с. 3, метричний витяг у справі за проханням Флоріана Горського. Підпис настоятеля під посвідченням не прочитано. [FamilySearch, DGS 127573024](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=127573024).
 
 ### 1898 — землеволодіння
 
@@ -61,9 +61,9 @@ type: Place
 
 Видатки амбулаторії на медикаменти в кошторисі 1931 року розрахували по 8 коп. на хворого. Окремо передбачили опалення для 10 печей.[^tsdavo-342-3-4007-frame-39]
 
-[^tsdavo-342-3-4007-sosnivka-budget]: ЦДАВО України, ф. 342, оп. 3, спр. 4007, [FamilySearch, DGS 118347644](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118347644), кадр 8, с. 5, кошторис 1930 року, і кадри 13–14, с. 10, звіт на 1931 рік.
-[^tsdavo-342-3-4007-sosnivka-staff]: ЦДАВО України, ф. 342, оп. 3, спр. 4007, [FamilySearch, DGS 118347644](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118347644), кадр 21, с. 16, відомість «Штати та зарплатня» на 1931 рік, графа «Сосновка», і кадр 23, с. 18, додаток до кошторису Соснівської амбулаторії, пп. 1–4 і 7.
-[^tsdavo-342-3-4007-frame-39]: ЦДАВО України, ф. 342, оп. 3, спр. 4007, [FamilySearch, DGS 118347644](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118347644), кадр 39, с. 34, видатки Соснівської амбулаторії, статті 2 і 6.
+[^tsdavo-342-3-4007-sosnivka-budget]: ЦДАВО України, ф. 342, оп. 3, спр. 4007, [FamilySearch, DGS 118347644](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118347644), кадр 8, с. 5, кошторис 1930 року, і кадри 13–14, с. 10, звіт на 1931 рік.
+[^tsdavo-342-3-4007-sosnivka-staff]: ЦДАВО України, ф. 342, оп. 3, спр. 4007, [FamilySearch, DGS 118347644](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118347644), кадр 21, с. 16, відомість «Штати та зарплатня» на 1931 рік, графа «Сосновка», і кадр 23, с. 18, додаток до кошторису Соснівської амбулаторії, пп. 1–4 і 7.
+[^tsdavo-342-3-4007-frame-39]: ЦДАВО України, ф. 342, оп. 3, спр. 4007, [FamilySearch, DGS 118347644](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118347644), кадр 39, с. 34, видатки Соснівської амбулаторії, статті 2 і 6.
 
 ### Перед війною — концерти шаргородських школярів
 

@@ -21,13 +21,13 @@ type: PlaceOfWorship
 
 | Роки                 | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
 | -------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1799                 | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929552) | Підшивка |
-| 1802                 | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929781) | Підшивка |
-| 1822-1862            | ДАХмО-315-1-7104 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115010569)                                                                       |          |
-| 1831                 | ДАХмО-315-1-7354 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086145)                                                                       |          |
+| 1799                 | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929552) | Підшивка |
+| 1802                 | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929781) | Підшивка |
+| 1822-1862            | ДАХмО-315-1-7104 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115010569)                                                                       |          |
+| 1831                 | ДАХмО-315-1-7354 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115086145)                                                                       |          |
 | 1835                 | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                     | Підшивка |
 | 1848                 | ДАВіО-513-1-220а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1b6FEx_g4qQ5mxRKfahIg1QC-GcVl6hPJ?usp=drive_link)                                                     | Підшивка |
-| 1858                 | ДАХмО-315-1-8430 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115460205)                                                                       | Підшивка |
+| 1858                 | ДАХмО-315-1-8430 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115460205)                                                                       | Підшивка |
 | 1875-1885            | ДАВіО-904-26-47  | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1Wh7V-XQQ7vJWnVNAGR9GxQaqRCnBC_1e?usp=drive_link)                                                     |          |
 | 1886-1889, 1894-1896 | ДАВіО-904-26-89  |                                                                                                                                                                                 |          |
 | 1890-1893, 1897-1899 | ДАВіО-904-26-110 |                                                                                                                                                                                 |          |
@@ -39,17 +39,17 @@ type: PlaceOfWorship
 
 | Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
 | ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
-| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
-| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
+| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
+| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
+| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
 
 ## Дотичні справи
 
 | Час | Архівна справа | Назва | Посилання | Примітка |
 | --- | -------------- | ----- | --------- | -------- |
-| 1852 | ДАХмО-315-1-5317 | Справа за скаргою Афанасія Варварука на побиття дячком Іваном Сандурським[^dakhmo-315-1-5317-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119080092) | 8 арк. Є документи за 1851 рік. |
+| 1852 | ДАХмО-315-1-5317 | Справа за скаргою Афанасія Варварука на побиття дячком Іваном Сандурським[^dakhmo-315-1-5317-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119080092) | 8 арк. Є документи за 1851 рік. |
 
 ## Історія
 
@@ -125,4 +125,4 @@ type: PlaceOfWorship
 >
 > У П. є міністерське однокласне народне училище з 1867 року, перетворене з церковної школи, котра була відкрита у 1861 році.
 
-[^dakhmo-315-1-5317-case]: ДАХмО, ф. 315, оп. 1, спр. 5317. За обкладинкою справу 5-го судного відділу Подільської духовної консисторії відкрито 2 січня 1852 року й закінчено 30 січня 1852 року. На обкладинці прізвище дячка подано як Синдурський. Внутрішній заголовок (кадр 2, арк. 1) називає селянського хлопця Афанасія Варварука й дячка Плебанівки Могилівського повіту Івана Сандурського. [FamilySearch, DGS 119080092](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119080092).
+[^dakhmo-315-1-5317-case]: ДАХмО, ф. 315, оп. 1, спр. 5317. За обкладинкою справу 5-го судного відділу Подільської духовної консисторії відкрито 2 січня 1852 року й закінчено 30 січня 1852 року. На обкладинці прізвище дячка подано як Синдурський. Внутрішній заголовок (кадр 2, арк. 1) називає селянського хлопця Афанасія Варварука й дячка Плебанівки Могилівського повіту Івана Сандурського. [FamilySearch, DGS 119080092](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119080092).

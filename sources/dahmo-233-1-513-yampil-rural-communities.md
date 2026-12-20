@@ -5,7 +5,7 @@ title: "Відомості та списки сільських громад Я�
 creator: "Подільська губернська земська управа та волосні правління Ямпільського повіту"
 type: primary
 language: "російська"
-url: "https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=104257935"
+url: "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=104257935"
 shelfmark: "ДАХмО, ф. 233, оп. 1, спр. 513"
 access: open
 local_copy: "/Users/Vitalii_Perehonchuk/Documents/Нишпорка/data/raw/dahmo_233/spr-513"

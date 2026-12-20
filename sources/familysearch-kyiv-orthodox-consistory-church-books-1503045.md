@@ -40,8 +40,8 @@ inspected:
 
 ## Корисні локатори
 
-- Колекція 1503045, [публічна картка FamilySearch](https://www.familysearch.org/en/search/collection/1503045).
-- Гілка «Подолье», waypoint 1598142304, [перехід із покажчика зображень](https://www.familysearch.org/en/search/image/index?cc=1503045&owc=X5N1-MNL%3A1598142304%3Fcc%3D1503045).
+- Колекція 1503045, [публічна картка FamilySearch](https://www.familysearch.org/uk/search/collection/1503045).
+- Гілка «Подолье», waypoint 1598142304, [перехід із покажчика зображень](https://www.familysearch.org/uk/search/image/index?cc=1503045&owc=X5N1-MNL%3A1598142304%3Fcc%3D1503045).
 - Гілка «Ямполь», waypoint 1598142317, [перехід із покажчика](https://www.familysearch.org/search/image/index?owc=X2QM-SP8%3A1598142304%2C1598142317%3Fcc%3D1503045&cc=1503045).
 - «Джурин, Покровская церковь», waypoint 1598142431, [перелік одиниць](https://www.familysearch.org/search/image/index?owc=XT7K-RM9%3A1598142304%2C1598142317%2C1598142431%3Fcc%3D1503045&cc=1503045).
 - Джурин, Покровська церква, ЦДІАК-224-1-311, 1748–1782, DGS 004810519, підгрупа 11/13, [кадр 1 із 43](https://www.familysearch.org/ark:/61903/3:1:33S7-9GY1-9QG4?view=explore&groupId=M9S8-MFW&grid=on&lang=uk) · [ЦДІАК, файл 51379](https://archium.cdiak.archives.gov.ua/file-viewer/51379/).

@@ -12,9 +12,47 @@ tags:
 title: Церква Успіння Богородиці (Руданське)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Rudanske|Довгівці]] (нині Руданське)
+
+## Метричні книги
+
+| Роки                 | Архівна справа   | Посилання                                                                                                                                                                                                                                           | Примітка |
+| -------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1797                 | ДАХмО-315-1-6711 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929754)                                                                                                                                           | Підшивка |
+| 1799                 | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929552)                                                                     | Підшивка |
+| 1802                 | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929781)                                                                     | Підшивка |
+| 1822-1837, 1839-1856 | ДАХмО-315-1-7131 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115010585)                                                                                                                                           |          |
+| 1835                 | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                                                                                         | Підшивка |
+| 1848                 | ДАВіО-513-1-220а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1b6FEx_g4qQ5mxRKfahIg1QC-GcVl6hPJ?usp=drive_link)                                                                                                                         | Підшивка |
+| 1857-1870            | ДАВіО-904-26-6   |                                                                                                                                                                                                                                                     |          |
+| 1871-1875            | ДАВіО-904-26-37  |                                                                                                                                                                                                                                                     |          |
+| 1876-1882            | ДАВіО-904-26-52  |                                                                                                                                                                                                                                                     |          |
+| 1895-1899            | ДАВіО-904-26-135 |                                                                                                                                                                                                                                                     |          |
+| 1900-1904            | ДАВіО-904-26-159 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/159), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/186Yd9GHumdC8uKbYKKTR7eFOckmfPiak?usp=drive_link) |          |
+| 1905-1911            | ДАВіО-904-26-198 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/198), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1D_RB8OajHL3_H0x5xBIbMX_3XjuYnxUx?usp=drive_link) |          |
+| 1912-1918            | ДАВіО-904-26-235 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/235), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1Dd5Il1kww52xSeIO6ktvZ3upMp82Ex96?usp=drive_link) |          |
+| 1919-1922            | ДАВіО-904-26-255 |                                                                                                                                                                                                                                                     |          |
+
+## Сповідні розписи
+
+| Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
+| ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
+| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
+| 1861 | ДАХмО-315-1-8560  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8560), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459694)  | Підшивка |
+| 1862 | ДАХмО-315-1-8589  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8589)                                                                                                             | Підшивка |
+| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
+| 1883 | ДАХмО-315-1-12345 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/12345), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119741267) | Підшивка |
+
+[^lehun-2025-237-note]: [Топографічний опис Подільської губернії кінця XVIII ст. Літинський, Могилівський, Ольгопільський, Балтський повіти](https://davio.gov.ua/page/publikaciyi_2025_roku) / за ред. Ю. В. Легуна. Вінниця: ТВОРИ, 2025. 696 с., іл. ISBN 978-617-552-804-4. С. 237. Примітка редактора видання Ю. В. Легуна з посиланням на клірові відомості про духівництво Могилівського повіту за 1809 рік: Державний архів Хмельницької області, ф. 315, оп. 1, спр. 6901, арк. 29.
+
+[^lehun-2025-237]: [Топографічний опис Подільської губернії кінця XVIII ст. Літинський, Могилівський, Ольгопільський, Балтський повіти](https://davio.gov.ua/page/publikaciyi_2025_roku) / за ред. Ю. В. Легуна. Вінниця: ТВОРИ, 2025. 696 с., іл. ISBN 978-617-552-804-4. С. 237, опис Довгівців, складений 1799 року.
 
 ## Історія
 
@@ -66,39 +104,3 @@ type: PlaceOfWorship
 > Будівлі причту старі.
 >
 > Церковно-парафіяльна школа існує з 1863 р. і відтоді ж має власне приміщення.
-
-## Метричні книги
-
-| Роки                 | Архівна справа   | Посилання                                                                                                                                                                                                                                           | Примітка |
-| -------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1797                 | ДАХмО-315-1-6711 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929754)                                                                                                                                           | Підшивка |
-| 1799                 | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929552)                                                                     | Підшивка |
-| 1802                 | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929781)                                                                     | Підшивка |
-| 1822-1837, 1839-1856 | ДАХмО-315-1-7131 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115010585)                                                                                                                                           |          |
-| 1835                 | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                                                                                         | Підшивка |
-| 1848                 | ДАВіО-513-1-220а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1b6FEx_g4qQ5mxRKfahIg1QC-GcVl6hPJ?usp=drive_link)                                                                                                                         | Підшивка |
-| 1857-1870            | ДАВіО-904-26-6   |                                                                                                                                                                                                                                                     |          |
-| 1871-1875            | ДАВіО-904-26-37  |                                                                                                                                                                                                                                                     |          |
-| 1876-1882            | ДАВіО-904-26-52  |                                                                                                                                                                                                                                                     |          |
-| 1895-1899            | ДАВіО-904-26-135 |                                                                                                                                                                                                                                                     |          |
-| 1900-1904            | ДАВіО-904-26-159 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/159), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/186Yd9GHumdC8uKbYKKTR7eFOckmfPiak?usp=drive_link) |          |
-| 1905-1911            | ДАВіО-904-26-198 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/198), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1D_RB8OajHL3_H0x5xBIbMX_3XjuYnxUx?usp=drive_link) |          |
-| 1912-1918            | ДАВіО-904-26-235 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/235), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1Dd5Il1kww52xSeIO6ktvZ3upMp82Ex96?usp=drive_link) |          |
-| 1919-1922            | ДАВіО-904-26-255 |                                                                                                                                                                                                                                                     |          |
-
-## Сповідні розписи
-
-| Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
-| ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
-| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
-| 1861 | ДАХмО-315-1-8560  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8560), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459694)  | Підшивка |
-| 1862 | ДАХмО-315-1-8589  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8589)                                                                                                             | Підшивка |
-| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
-| 1883 | ДАХмО-315-1-12345 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/12345), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119741267) | Підшивка |
-
-[^lehun-2025-237-note]: [Топографічний опис Подільської губернії кінця XVIII ст. Літинський, Могилівський, Ольгопільський, Балтський повіти](https://davio.gov.ua/page/publikaciyi_2025_roku) / за ред. Ю. В. Легуна. Вінниця: ТВОРИ, 2025. 696 с., іл. ISBN 978-617-552-804-4. С. 237. Примітка редактора видання Ю. В. Легуна з посиланням на клірові відомості про духівництво Могилівського повіту за 1809 рік: Державний архів Хмельницької області, ф. 315, оп. 1, спр. 6901, арк. 29.
-
-[^lehun-2025-237]: [Топографічний опис Подільської губернії кінця XVIII ст. Літинський, Могилівський, Ольгопільський, Балтський повіти](https://davio.gov.ua/page/publikaciyi_2025_roku) / за ред. Ю. В. Легуна. Вінниця: ТВОРИ, 2025. 696 с., іл. ISBN 978-617-552-804-4. С. 237, опис Довгівців, складений 1799 року.

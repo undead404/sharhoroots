@@ -11,11 +11,59 @@ tags:
 title: Церква Зачаття Святої Анни (Хоменки)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Khomenky|Хоменки]]
 - (від 1829 неоф., від 1835 оф.) [[Rekechyntsi|Рекечинці]]
 - (від 1829 неоф., від 1835 оф.) [[Adamivka|Адамівка]]
+
+## Метричні книги
+
+| Роки                  | Архівна справа   | Посилання                                                                                                                                                                       | Примітка                                    |
+| --------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
+| 1800                  | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                                                                       | Підшивка                                    |
+| 1806                  | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643)                                                                       | Підшивка                                    |
+| 1807                  | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926757)                                                                       | Підшивка                                    |
+| 1811                  | ДАХмО-315-1-6944 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929669)                                                                       | Підшивка                                    |
+| 1812                  | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929799)                                                                       | Підшивка                                    |
+| 1816                  | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929709)                                                                       | Підшивка                                    |
+| 1825-1850             | ДАХмО-315-1-7269 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083844)                                                                       |                                             |
+| 1859                  | ДАХмО-315-1-8468 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8468), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459641) | Підшивка                                    |
+| 1863                  | ДАХмО-365-1-28а  |                                                                                                                                                                                 | Підшивка. Не 28, а 28а – вивірено за описом |
+| 1835                  | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                     | Підшивка                                    |
+| 1865-1870             | ДАВіО-904-26-22  |                                                                                                                                                                                 |                                             |
+| 1871                  | ДАВіО-904-26-259 |                                                                                                                                                                                 |                                             |
+| 1883-1885, 1887-1891  | ДАВіО-904-26-69  |                                                                                                                                                                                 |                                             |
+| 1892-1898             | ДАВіО-904-26-121 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1QLNjg0WYsyVVFXQ2HXDNTgFz9JGDbPgJ?usp=drive_link)                                                     |                                             |
+| 1899-1904             | ДАВіО-904-26-69  |                                                                                                                                                                                 |                                             |
+| 1905-1906             | ДАВіО-904-26-163 |                                                                                                                                                                                 |                                             |
+| 1907-1911             | ДАВіО-904-26-210 |                                                                                                                                                                                 |                                             |
+| 1912-1914             | ДАВіО-904-26-234 |                                                                                                                                                                                 |                                             |
+| 1915, 1916, 1918-1920 | ДАВіО-904-26-251 |                                                                                                                                                                                 | 1920 лише народження і шлюб                 |
+
+## Сповідні розписи
+
+| Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
+| ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1812 | ДАВіО-800-1-16    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oct4gf1XmEPfJl18FGyTtt-OL4ivEVMD?usp=drive_link), ДАВіО - Synology                                    | Підшивка |
+| 1820 | ДАХмО-315-1-7071  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082085)  | Підшивка |
+| 1823 | ДАХмО-315-1-7195  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082120)  | Підшивка |
+| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
+| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
+| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
+
+## Дотичні справи
+
+| Час       | Архівна справа    | Назва                                                                                                                                                                                | Посилання                                                                                                 |
+| --------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| 1854-1869 | ДАХмО-315-1-4337  | Межова книга на церковні землі с. Хоменок Могилівського повіту за 1854 рік                                                                                                           | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118894948) |
+| 1863      | ДАХмО-315-1-8626  | Про видачу метричної виписки про народження Леськовій А. (вона ж Пономарева), що бажає приписатися до тираспольських міщан                                                           | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459593) |
+| 1870-1871 | ДАХмО-315-1-10226 | Повідомлення Подільського губернського землеміра від 30 жовтня 1870 р. про надсилання плану та межової книги на церковні землі села Хоменок і сільця Рекечинець Могилівського повіту | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119337711) |
+| 1881-1886 | ДАХмО-315-1-10509 | Справа про знищення межових знаків на церковній землі села Хоменок Могилівського повіту                                                                                              | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119291487) |
 
 ## Історія
 
@@ -78,49 +126,3 @@ type: PlaceOfWorship
 > Церк.-параф. школа у Х. від 1867 р.; розміщена у окремій будівлі, збудовані 1868 р..
 
 Нинішня церква в Хоменках присвячена Архістратигу Михаїлу.
-
-## Метричні книги
-
-| Роки                  | Архівна справа   | Посилання                                                                                                                                                                       | Примітка                                    |
-| --------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- |
-| 1800                  | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                       | Підшивка                                    |
-| 1806                  | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                       | Підшивка                                    |
-| 1807                  | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                       | Підшивка                                    |
-| 1811                  | ДАХмО-315-1-6944 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                       | Підшивка                                    |
-| 1812                  | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                       | Підшивка                                    |
-| 1816                  | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                       | Підшивка                                    |
-| 1825-1850             | ДАХмО-315-1-7269 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083844)                                                                       |                                             |
-| 1859                  | ДАХмО-315-1-8468 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8468), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459641) | Підшивка                                    |
-| 1863                  | ДАХмО-365-1-28а  |                                                                                                                                                                                 | Підшивка. Не 28, а 28а – вивірено за описом |
-| 1835                  | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                     | Підшивка                                    |
-| 1865-1870             | ДАВіО-904-26-22  |                                                                                                                                                                                 |                                             |
-| 1871                  | ДАВіО-904-26-259 |                                                                                                                                                                                 |                                             |
-| 1883-1885, 1887-1891  | ДАВіО-904-26-69  |                                                                                                                                                                                 |                                             |
-| 1892-1898             | ДАВіО-904-26-121 | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1QLNjg0WYsyVVFXQ2HXDNTgFz9JGDbPgJ?usp=drive_link)                                                     |                                             |
-| 1899-1904             | ДАВіО-904-26-69  |                                                                                                                                                                                 |                                             |
-| 1905-1906             | ДАВіО-904-26-163 |                                                                                                                                                                                 |                                             |
-| 1907-1911             | ДАВіО-904-26-210 |                                                                                                                                                                                 |                                             |
-| 1912-1914             | ДАВіО-904-26-234 |                                                                                                                                                                                 |                                             |
-| 1915, 1916, 1918-1920 | ДАВіО-904-26-251 |                                                                                                                                                                                 | 1920 лише народження і шлюб                 |
-
-## Сповідні розписи
-
-| Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
-| ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1812 | ДАВіО-800-1-16    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oct4gf1XmEPfJl18FGyTtt-OL4ivEVMD?usp=drive_link), ДАВіО - Synology                                    | Підшивка |
-| 1820 | ДАХмО-315-1-7071  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085)  | Підшивка |
-| 1823 | ДАХмО-315-1-7195  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120)  | Підшивка |
-| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
-| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
-| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
-
-## Дотичні справи
-
-| Час       | Архівна справа    | Назва                                                                                                                                                                                | Посилання                                                                                                 |
-| --------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
-| 1854-1869 | ДАХмО-315-1-4337  | Межова книга на церковні землі с. Хоменок Могилівського повіту за 1854 рік                                                                                                           | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118894948) |
-| 1863      | ДАХмО-315-1-8626  | Про видачу метричної виписки про народження Леськовій А. (вона ж Пономарева), що бажає приписатися до тираспольських міщан                                                           | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459593) |
-| 1870-1871 | ДАХмО-315-1-10226 | Повідомлення Подільського губернського землеміра від 30 жовтня 1870 р. про надсилання плану та межової книги на церковні землі села Хоменок і сільця Рекечинець Могилівського повіту | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119337711) |
-| 1881-1886 | ДАХмО-315-1-10509 | Справа про знищення межових знаків на церковній землі села Хоменок Могилівського повіту                                                                                              | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119291487) |

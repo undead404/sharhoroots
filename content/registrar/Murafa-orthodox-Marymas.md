@@ -8,7 +8,9 @@ tags:
   - eastern-orthodox
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Murafa|Мурафа]]
 
@@ -16,4 +18,4 @@ type: PlaceOfWorship
 
 | Роки      | Архівна справа  | Посилання                                                                                                                                                                             | Примітка |
 | --------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1761-1782 | ЦДІАК-224-1-861 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51939/), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=109987515) |          |
+| 1761-1782 | ЦДІАК-224-1-861 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51939/), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=109987515) |          |

@@ -4,7 +4,7 @@ title: "Сповіщення на загиблих: Шаргородський �
 creator: "Національний музей історії України у Другій світовій війні"
 type: primary
 language: "українська, російська"
-url: "https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=126687510"
+url: "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=126687510"
 shelfmark: "НМІУДСВ-ТФ1-5383-1"
 access: restricted
 local_copy: "books/НМІУДСВ-ТФ1-5383-1/126687510/"

@@ -12,9 +12,34 @@ tags:
 title: Церква Святого Івана Богослова (Біляни)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Biliany|Біляни]]
+
+## Метричні книги
+
+| Роки      | Архівна справа   | Посилання                                                                                                                                                                                                                         | Примітка |
+| --------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1797      | ДАХмО-315-1-6712 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/315/1/6712), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929753) | Підшивка |
+| 1799      | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929552)                                                   | Підшивка |
+| 1802      | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929781)                                                   | Підшивка |
+| 1835      | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                                                                       | Підшивка |
+| 1893-1900 | ДАВіО-904-22-29  |                                                                                                                                                                                                                                   |          |
+
+## Сповідні розписи
+
+| Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
+| :--- | :---------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------- |
+| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
+| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
+| 1861 | ДАХмО-315-1-8560  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8560), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459694)  | Підшивка |
+| 1862 | ДАХмО-315-1-8589  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8589)                                                                                                             | Підшивка |
+| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
+| 1883 | ДАХмО-315-1-12345 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/12345), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119741267) | Підшивка |
 
 ## Історія
 
@@ -60,26 +85,3 @@ type: PlaceOfWorship
 > Парафія від другої половини XVIII ст. і досі керується та опікується священниками роду Дверницьких.
 >
 > Церковно-парафіяльна школа існує від 1865 р. і вміщена в окремій дерев'яній будівлі.
-
-## Метричні книги
-
-| Роки      | Архівна справа   | Посилання                                                                                                                                                                                                                         | Примітка |
-| --------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1797      | ДАХмО-315-1-6712 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/315/1/6712), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929753) | Підшивка |
-| 1799      | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929552)                                                   | Підшивка |
-| 1802      | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929781)                                                   | Підшивка |
-| 1835      | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                                                                       | Підшивка |
-| 1893-1900 | ДАВіО-904-22-29  |                                                                                                                                                                                                                                   |          |
-
-## Сповідні розписи
-
-| Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
-| :--- | :---------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------- |
-| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
-| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
-| 1861 | ДАХмО-315-1-8560  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8560), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459694)  | Підшивка |
-| 1862 | ДАХмО-315-1-8589  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8589)                                                                                                             | Підшивка |
-| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
-| 1883 | ДАХмО-315-1-12345 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/12345), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119741267) | Підшивка |

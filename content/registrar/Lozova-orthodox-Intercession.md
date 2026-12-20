@@ -21,11 +21,11 @@ type: PlaceOfWorship
 
 | Роки      | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
 | --------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929501)                                                                       | Підшивка |
-| 1799      | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929552) | Підшивка |
-| 1802      | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929781) | Підшивка |
-| 1822-1857 | ДАХмО-315-1-7119 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082092)                                                                       |          |
-| 1831      | ДАХмО-315-1-7354 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086145)                                                                       | Підшивка |
+| 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929501)                                                                       | Підшивка |
+| 1799      | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929552) | Підшивка |
+| 1802      | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929781) | Підшивка |
+| 1822-1857 | ДАХмО-315-1-7119 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082092)                                                                       |          |
+| 1831      | ДАХмО-315-1-7354 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115086145)                                                                       | Підшивка |
 | 1848      | ДАВіО-513-1-220а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1b6FEx_g4qQ5mxRKfahIg1QC-GcVl6hPJ?usp=drive_link)                                                     | Підшивка |
 | 1863-1870 | ДАВіО-904-26-20  |                                                                                                                                                                                 |          |
 | 1894-1898 | ДАВіО-904-26-127 |                                                                                                                                                                                 |          |
@@ -37,14 +37,14 @@ type: PlaceOfWorship
 
 | Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
 | ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
-| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
-| 1861 | ДАХмО-315-1-8560  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8560), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459694)  | Підшивка |
+| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
+| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
+| 1861 | ДАХмО-315-1-8560  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8560), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459694)  | Підшивка |
 | 1862 | ДАХмО-315-1-8589  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8589)                                                                                                             | Підшивка |
-| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
-| 1883 | ДАХмО-315-1-12345 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/12345), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119741267) | Підшивка |
+| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
+| 1883 | ДАХмО-315-1-12345 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/12345), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119741267) | Підшивка |
 
 ## Дотичні справи
 

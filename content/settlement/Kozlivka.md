@@ -176,7 +176,7 @@ type: Place
 
 [^topohrafichnyi-opys-1799-221]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 221. У примітці Ю. В. Легун ототожнює слободу з Козлівкою Шаргородського району.
 
-[^dakhmo-230-1-138-508]: ДАХмО, ф. 230, оп. 1, спр. 138, [іменний список спадкових дворян Могилівського повіту від 6 липня 1835 року](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=128612486), кадр 119, стор. 119, запис №508; цифрова копія FamilySearch, DGS 128612486.
+[^dakhmo-230-1-138-508]: ДАХмО, ф. 230, оп. 1, спр. 138, [іменний список спадкових дворян Могилівського повіту від 6 липня 1835 року](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128612486), кадр 119, стор. 119, запис №508; цифрова копія FamilySearch, DGS 128612486.
 
 [^davio-fond-r-4651]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4651. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4651.
 

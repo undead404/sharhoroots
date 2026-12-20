@@ -9,10 +9,34 @@ tags:
 title: Церква Святого Миколая (Рекечинці)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Rekechyntsi|Рекечинці]]
 - [[Adamivka|Адамівка]]
+
+## Метричні книги
+
+| Роки | Архівна справа   | Посилання                                                                                                 | Примітка |
+| ---- | ---------------- | --------------------------------------------------------------------------------------------------------- | -------- |
+| 1796 | ДАХмО-315-1-6679 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926675) | Підшивка |
+| 1798 | ДАХмО-315-1-6735 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929549) | Підшивка |
+| 1800 | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778) | Підшивка |
+| 1806 | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643) | Підшивка |
+| 1807 | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926757) | Підшивка |
+| 1811 | ДАХмО-315-1-6945 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929669) | Підшивка |
+| 1812 | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929799) | Підшивка |
+| 1816 | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929709) | Підшивка |
+| 1826 | ДАХмО-315-1-7296 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083863) | Підшивка |
+
+## Сповідні розписи
+
+| Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
+| ---- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
+| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
+| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083867) | Підшивка |
 
 ## Історія
 
@@ -26,25 +50,3 @@ type: PlaceOfWorship
 > Раніше була дерев'яна церква і в приписному сільці Рекечинцях, посвячена на честь **св. Миколая**, але в 1829 р. вона згоріла, а парафія її в 1835 р. приписана до Х. [Хоменок]
 
 [^topohrafichnyi-opys-1799-225]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 225.
-
-## Метричні книги
-
-| Роки | Архівна справа   | Посилання                                                                                                 | Примітка |
-| ---- | ---------------- | --------------------------------------------------------------------------------------------------------- | -------- |
-| 1796 | ДАХмО-315-1-6679 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926675) | Підшивка |
-| 1798 | ДАХмО-315-1-6735 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929549) | Підшивка |
-| 1800 | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778) | Підшивка |
-| 1806 | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643) | Підшивка |
-| 1807 | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757) | Підшивка |
-| 1811 | ДАХмО-315-1-6945 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669) | Підшивка |
-| 1812 | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799) | Підшивка |
-| 1816 | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709) | Підшивка |
-| 1826 | ДАХмО-315-1-7296 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083863) | Підшивка |
-
-## Сповідні розписи
-
-| Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
-| ---- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
-| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
-| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083867) | Підшивка |

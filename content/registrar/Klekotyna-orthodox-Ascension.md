@@ -11,9 +11,37 @@ tags:
 title: Церква Вознесіння Господнього (Клекотина)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Klekotyna|Клекотина]]
+
+## Метричні книги
+
+| Роки | Архівна справа   | Посилання                                                                                                 | Примітка |
+| ---- | ---------------- | --------------------------------------------------------------------------------------------------------- | -------- |
+| 1800 | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778) | Підшивка |
+| 1806 | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643) | Підшивка |
+| 1807 | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926757) | Підшивка |
+| 1811 | ДАХмО-315-1-6945 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929679) | Підшивка |
+| 1812 | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929799) | Підшивка |
+| 1816 | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929709) | Підшивка |
+
+## Сповідні розписи
+
+| Роки | Архівна справа   | Посилання                                                                                                                                                                                                                         | Примітка |
+| :--- | :--------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------- |
+| 1797 | ДАХмО-315-1-6721 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/315/1/6721), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929536) | Підшивка |
+| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082085)                                                   | Підшивка |
+| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082120)                                                   | Підшивка |
+| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083867)                                                   | Підшивка |
+
+## Дотичні справи
+
+| Час       | Архівна справа   | Назва                                                                               | Посилання                                                                                                 |
+| :-------- | :--------------- | :---------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- |
+| 1817-1822 | ДАХмО-315-1-1774 | Справа про рукоположення в священники м. Мурафи Ямпільського повіту Порубиновського | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118774962) |
 
 ## Історія
 
@@ -28,29 +56,3 @@ type: PlaceOfWorship
 > З генеральної візитації 1782 р. видно, що церква **Вознесенська** збудована в 1732 році, була трикупольною, з дубового лісу, крита гонтою та обшита дошками. Церква ця в 1830 р. закрита, ймовірно, через нечисленність парафіян і її бідність. Майно та землю порівну поділили між церквами Успенською та Миколаївською.
 
 [^topohrafichnyi-opys-1799-213]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 213.
-
-## Метричні книги
-
-| Роки | Архівна справа   | Посилання                                                                                                 | Примітка |
-| ---- | ---------------- | --------------------------------------------------------------------------------------------------------- | -------- |
-| 1800 | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778) | Підшивка |
-| 1806 | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643) | Підшивка |
-| 1807 | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757) | Підшивка |
-| 1811 | ДАХмО-315-1-6945 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929679) | Підшивка |
-| 1812 | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799) | Підшивка |
-| 1816 | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709) | Підшивка |
-
-## Сповідні розписи
-
-| Роки | Архівна справа   | Посилання                                                                                                                                                                                                                         | Примітка |
-| :--- | :--------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------- |
-| 1797 | ДАХмО-315-1-6721 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/315/1/6721), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929536) | Підшивка |
-| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085)                                                   | Підшивка |
-| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120)                                                   | Підшивка |
-| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083867)                                                   | Підшивка |
-
-## Дотичні справи
-
-| Час       | Архівна справа   | Назва                                                                               | Посилання                                                                                                 |
-| :-------- | :--------------- | :---------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- |
-| 1817-1822 | ДАХмО-315-1-1774 | Справа про рукоположення в священники м. Мурафи Ямпільського повіту Порубиновського | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118774962) |

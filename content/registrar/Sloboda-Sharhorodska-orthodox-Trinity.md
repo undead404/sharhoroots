@@ -29,14 +29,14 @@ type: PlaceOfWorship
 | Роки      | Архівна справа   | Посилання                                                                                                                                                                       | Примітка                                           |
 | --------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
 | 1790-1795 | ЦДІАК-224-1-1436 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=110170033)                                                                       |                                                    |
-| 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929501)                                                                       | Підшивка. Шлюб, смерть                             |
-| 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                       | Підшивка                                           |
-| 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                       | Підшивка                                           |
-| 1807      | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                       | Підшивка                                           |
-| 1811      | ДАХмО-315-1-6943 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929666)                                                                       | Підшивка                                           |
-| 1816      | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                       | Підшивка                                           |
+| 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929501)                                                                       | Підшивка. Шлюб, смерть                             |
+| 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                                                                       | Підшивка                                           |
+| 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643)                                                                       | Підшивка                                           |
+| 1807      | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926757)                                                                       | Підшивка                                           |
+| 1811      | ДАХмО-315-1-6943 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929666)                                                                       | Підшивка                                           |
+| 1816      | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929709)                                                                       | Підшивка                                           |
 | 1856-1873 | ДАВіО-904-26-257 |                                                                                                                                                                                 | 1856 лише народження, 1857-1864 лише шлюб і смерть |
-| 1859      | ДАХмО-315-1-8468 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8468), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459641) | Підшивка                                           |
+| 1859      | ДАХмО-315-1-8468 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8468), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459641) | Підшивка                                           |
 | 1864-1865 | ДАВіО-904-26-7   |                                                                                                                                                                                 |                                                    |
 | 1892-1896 | ДАВіО-904-26-120 |                                                                                                                                                                                 |                                                    |
 | 1897-1902 | ДАВіО-904-26-141 |                                                                                                                                                                                 |                                                    |
@@ -47,29 +47,29 @@ type: PlaceOfWorship
 
 | Роки | Архівна справа    | Посилання                                                                                                                                                                       | Примітка |
 | :--- | :---------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------- |
-| 1820 | ДАХмО-315-1-7071  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
-| 1823 | ДАХмО-315-1-7195  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848) | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120) | Підшивка |
-| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273) | Підшивка |
+| 1820 | ДАХмО-315-1-7071  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
+| 1823 | ДАХмО-315-1-7195  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848) | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120) | Підшивка |
+| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324273) | Підшивка |
 | 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818)                                   | Підшивка |
 
 ## Дотичні справи
 
 | Час | Архівна справа | Назва | Посилання | Примітка |
 | --- | -------------- | ----- | --------- | -------- |
-| 1854 | ДАХмО-315-1-4336 | Межова книга церковної землі Троїцької церкви Слободи-Шаргородської[^dakhmo-315-1-4336-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118894944) | 10 арк. |
-| 1862 | ДАХмО-315-1-5781 | Справа про призначення паламаря до Троїцької церкви Слободи-Шаргородської[^dakhmo-315-1-5781-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119082521) | 4 арк. |
-| 1908 | ДАХмО-315-1-10767 | Журнал засідання Подільської духовної консисторії про спір за старий будинок на церковній садибі у Слободі-Шаргородській[^dakhmo-315-1-10767-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119338604) | 7 арк. |
-| 1918 | ДАХмО-315-1-9325 | Справа про звільнення псаломщика Якова Погонця зі Слободи-Шаргородської[^dakhmo-315-1-9325-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119291057) | 29 арк. |
+| 1854 | ДАХмО-315-1-4336 | Межова книга церковної землі Троїцької церкви Слободи-Шаргородської[^dakhmo-315-1-4336-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118894944) | 10 арк. |
+| 1862 | ДАХмО-315-1-5781 | Справа про призначення паламаря до Троїцької церкви Слободи-Шаргородської[^dakhmo-315-1-5781-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119082521) | 4 арк. |
+| 1908 | ДАХмО-315-1-10767 | Журнал засідання Подільської духовної консисторії про спір за старий будинок на церковній садибі у Слободі-Шаргородській[^dakhmo-315-1-10767-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119338604) | 7 арк. |
+| 1918 | ДАХмО-315-1-9325 | Справа про звільнення псаломщика Якова Погонця зі Слободи-Шаргородської[^dakhmo-315-1-9325-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119291057) | 29 арк. |
 
-[^dakhmo-315-1-4336-case]: ДАХмО, ф. 315, оп. 1, спр. 4336. За обкладинкою справу 4-го столу Подільської духовної консисторії відкрито й закінчено 20 липня 1854 року. Внутрішній титул книги датує її укладання 20 червня 1854 року й подає її обсяг — 8 аркушів (кадр 2, с. 1). [FamilySearch, DGS 118894944](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118894944).
+[^dakhmo-315-1-4336-case]: ДАХмО, ф. 315, оп. 1, спр. 4336. За обкладинкою справу 4-го столу Подільської духовної консисторії відкрито й закінчено 20 липня 1854 року. Внутрішній титул книги датує її укладання 20 червня 1854 року й подає її обсяг — 8 аркушів (кадр 2, с. 1). [FamilySearch, DGS 118894944](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118894944).
 
-[^dakhmo-315-1-5781-case]: ДАХмО, ф. 315, оп. 1, спр. 5781. За обкладинкою справу 5-го судового столу Подільської духовної консисторії відкрито 10 травня й закінчено 18 травня 1862 року. Троїцьку церкву названо в довідці (кадр 4, с. 3). [FamilySearch, DGS 119082521](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119082521).
+[^dakhmo-315-1-5781-case]: ДАХмО, ф. 315, оп. 1, спр. 5781. За обкладинкою справу 5-го судового столу Подільської духовної консисторії відкрито 10 травня й закінчено 18 травня 1862 року. Троїцьку церкву названо в довідці (кадр 4, с. 3). [FamilySearch, DGS 119082521](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119082521).
 
-[^dakhmo-315-1-10767-case]: ДАХмО, ф. 315, оп. 1, спр. 10767. Обкладинка справи 3-го господарського столу Подільської духовної консисторії. Журнал засідання від 5 грудня 1908 року. Крайні дати справи за обкладинкою — 5–12 грудня 1908 року. [FamilySearch, DGS 119338604](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119338604).
+[^dakhmo-315-1-10767-case]: ДАХмО, ф. 315, оп. 1, спр. 10767. Обкладинка справи 3-го господарського столу Подільської духовної консисторії. Журнал засідання від 5 грудня 1908 року. Крайні дати справи за обкладинкою — 5–12 грудня 1908 року. [FamilySearch, DGS 119338604](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119338604).
 
-[^dakhmo-315-1-9325-case]: ДАХмО, ф. 315, оп. 1, спр. 9325. За обкладинкою справу 1-го розпорядчого столу Подільської духовної консисторії відкрито 16 квітня й закінчено 16 липня 1918 року. У червневих документах ідеться про клопотання щодо переведення Погонця (кадр 3, с. 2, і кадр 4, с. 3). [FamilySearch, DGS 119291057](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119291057).
+[^dakhmo-315-1-9325-case]: ДАХмО, ф. 315, оп. 1, спр. 9325. За обкладинкою справу 1-го розпорядчого столу Подільської духовної консисторії відкрито 16 квітня й закінчено 16 липня 1918 року. У червневих документах ідеться про клопотання щодо переведення Погонця (кадр 3, с. 2, і кадр 4, с. 3). [FamilySearch, DGS 119291057](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119291057).
 
 ## Історія
 
@@ -96,9 +96,9 @@ type: PlaceOfWorship
 
 За повідомленням Подільських єпархіальних відомостей, зрештою паламар Петро Любінецький був виключений з духовного звання того року ([П.Є.В. (1862) № 21](https://archive.org/details/podillya_vidomosti/PEV.1862/page/n847/mode/2up)).
 
-[^dakhmo-315-1-5781-petition]: ДАХмО, ф. 315, оп. 1, спр. 5781. Прохання Пилипа Микулинського, кадр 3, с. 2, і кадр 4, с. 2 зв. [FamilySearch, DGS 119082521](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119082521).
+[^dakhmo-315-1-5781-petition]: ДАХмО, ф. 315, оп. 1, спр. 5781. Прохання Пилипа Микулинського, кадр 3, с. 2, і кадр 4, с. 2 зв. [FamilySearch, DGS 119082521](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119082521).
 
-[^dakhmo-315-1-5781-staff]: ДАХмО, ф. 315, оп. 1, спр. 5781. Довідка про Троїцьку церкву й паламарів, кадр 4, с. 3, і кадр 6, с. 3 зв. та с. 4. [FamilySearch, DGS 119082521](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119082521).
+[^dakhmo-315-1-5781-staff]: ДАХмО, ф. 315, оп. 1, спр. 5781. Довідка про Троїцьку церкву й паламарів, кадр 4, с. 3, і кадр 6, с. 3 зв. та с. 4. [FamilySearch, DGS 119082521](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119082521).
 
 ### 1863
 
@@ -162,10 +162,10 @@ type: PlaceOfWorship
 
 [^topohrafichnyi-opys-1799-217-218]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 217–218.
 
-[^dakhmo-315-1-4336-book]: ДАХмО, ф. 315, оп. 1, спр. 4336. Внутрішній титул межової книги від 20 червня 1854 року, кадр 2, с. 1. [FamilySearch, DGS 118894944](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118894944).
+[^dakhmo-315-1-4336-book]: ДАХмО, ф. 315, оп. 1, спр. 4336. Внутрішній титул межової книги від 20 червня 1854 року, кадр 2, с. 1. [FamilySearch, DGS 118894944](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118894944).
 
-[^dakhmo-315-1-10767-journal]: ДАХмО, ф. 315, оп. 1, спр. 10767. Журнал засідання Подільської духовної консисторії від 5 грудня 1908 року, кадр 2, с. 1, і кадр 3, с. 1 зв. [FamilySearch, DGS 119338604](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119338604).
+[^dakhmo-315-1-10767-journal]: ДАХмО, ф. 315, оп. 1, спр. 10767. Журнал засідання Подільської духовної консисторії від 5 грудня 1908 року, кадр 2, с. 1, і кадр 3, с. 1 зв. [FamilySearch, DGS 119338604](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119338604).
 
-[^dakhmo-315-1-9325-memo]: ДАХмО, ф. 315, оп. 1, спр. 9325. Доповідна Іоанна Марценка від 8 червня 1918 року, кадри 5 і 6, с. 4. [FamilySearch, DGS 119291057](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119291057).
+[^dakhmo-315-1-9325-memo]: ДАХмО, ф. 315, оп. 1, спр. 9325. Доповідна Іоанна Марценка від 8 червня 1918 року, кадри 5 і 6, с. 4. [FamilySearch, DGS 119291057](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119291057).
 
-[^dakhmo-315-1-9325-petitions]: ДАХмО, ф. 315, оп. 1, спр. 9325. Акт пастирських зборів від 14 червня 1918 року, кадр 4, с. 3. Клопотання Захарії Васильковського від 15 червня 1918 року, кадр 3, с. 2. [FamilySearch, DGS 119291057](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119291057).
+[^dakhmo-315-1-9325-petitions]: ДАХмО, ф. 315, оп. 1, спр. 9325. Акт пастирських зборів від 14 червня 1918 року, кадр 4, с. 3. Клопотання Захарії Васильковського від 15 червня 1918 року, кадр 3, с. 2. [FamilySearch, DGS 119291057](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119291057).

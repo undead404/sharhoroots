@@ -5,16 +5,19 @@ status: queued
 created: 2026-12-08
 article_value: high
 targets:
+  - content/registrar/Biliany-orthodox-John-Theologian.md
   - content/registrar/Dzhuryn-orthodox-Intercession.md
   - content/registrar/Dzhuryn-orthodox-Marymas.md
   - content/registrar/Holynchyntsi-orthodox-Demetrius.md
   - content/registrar/Khomenky-orthodox-Mary-Conception.md
   - content/registrar/Kopystyryn-orthodox-Paraskeva.md
   - content/registrar/Krasne-catholic.md
+  - content/registrar/Lopatyntsi-orthodox-Intercession.md
   - content/registrar/Lozova-orthodox-Nicholas.md
   - content/registrar/Movchany-catholic.md
   - content/registrar/Pokutyne-orthodox-Michael.md
   - content/registrar/Politanky-orthodox-Michael-miracle.md
+  - content/registrar/Pysarivka-orthodox-Intercession.md
   - content/registrar/Rakhny-Lisovi-orthodox-Marymas.md
   - content/registrar/Rudanske-orthodox-Dormition.md
   - content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md
@@ -119,6 +122,8 @@ targets:
 | [Сапіжанка](../content/settlement/Sapizhanka.md#1901) | Посилання у заголовку цитованого опису села. Звірити відстані до станцій, переказ про заснування й назву Забіженець, чисельність та заняття мешканців. |
 
 Попереднє [завдання про джуринське міністерське училище](research-dzhuryn-school-1881-source.md) встановило сторінки 1042–1043 для твердження про школу. Воно охоплює окреме твердження й дає локатор розділу про Джурин.
+
+Для [церкви Святого Івана Богослова в Білянах](../content/registrar/Biliany-orthodox-John-Theologian.md#1743) звірити згадку про дозвіл на спорудження храму 1743 року. У [статті про церкву Покрови Богородиці в Лопатинцях](../content/registrar/Lopatyntsi-orthodox-Intercession.md#історія) звірити розділи 1863, 1880, 1881, 1885, 1888 і 1901 років про школу, храми та парафіяльні будівлі. У [статті про церкву Покрови Богородиці в Писарівці](../content/registrar/Pysarivka-orthodox-Intercession.md#історія) звірити згадки за 1765 і 1901 роки, зокрема посвяту попередньої церкви. У цих місцях посилання на статтю Вікіпедії про видання стоїть при історичних твердженнях і не дає номера сторінки.
 
 ## Пошук і джерела
 

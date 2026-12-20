@@ -28,15 +28,15 @@ type: PlaceOfWorship
 
 | Роки      | Архівна справа   | Посилання                                                                                                                   | Примітка |
 | --------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929501)                   | Підшивка |
-| 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                   | Підшивка |
-| 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                   | Підшивка |
-| 1807      | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                   | Підшивка |
-| 1811      | ДАХмО-315-1-6945 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                   | Підшивка |
-| 1812      | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                   | Підшивка |
-| 1816      | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                   | Підшивка |
+| 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929501)                   | Підшивка |
+| 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                   | Підшивка |
+| 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643)                   | Підшивка |
+| 1807      | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926757)                   | Підшивка |
+| 1811      | ДАХмО-315-1-6945 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929669)                   | Підшивка |
+| 1812      | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929799)                   | Підшивка |
+| 1816      | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929709)                   | Підшивка |
 | 1835      | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link) | Підшивка |
-| 1850-1859 | ДАХмО-315-1-8090 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324266)                   |          |
+| 1850-1859 | ДАХмО-315-1-8090 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324266)                   |          |
 | 1882-1886 | ДАВіО-904-26-67  |                                                                                                                             |          |
 | 1887-1894 | ДАВіО-904-26-93  |                                                                                                                             |          |
 | 1895-1900 | ДАВіО-904-26-136 |                                                                                                                             |          |
@@ -48,33 +48,33 @@ type: PlaceOfWorship
 | Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
 | ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
 | 1812 | ДАВіО-800-1-16    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oct4gf1XmEPfJl18FGyTtt-OL4ivEVMD?usp=drive_link), ДАВіО - Synology                                    | Підшивка |
-| 1820 | ДАХмО-315-1-7071  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085)  | Підшивка |
-| 1823 | ДАХмО-315-1-7195  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120)  | Підшивка |
-| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
-| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
-| 1861 | ДАХмО-315-1-8560  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8560), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459694)  | Підшивка |
+| 1820 | ДАХмО-315-1-7071  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082085)  | Підшивка |
+| 1823 | ДАХмО-315-1-7195  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082120)  | Підшивка |
+| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
+| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
+| 1861 | ДАХмО-315-1-8560  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8560), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459694)  | Підшивка |
 | 1862 | ДАХмО-315-1-8589  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8589)                                                                                                             | Підшивка |
-| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
-| 1883 | ДАХмО-315-1-12345 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/12345), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119741267) | Підшивка |
+| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
+| 1883 | ДАХмО-315-1-12345 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/12345), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119741267) | Підшивка |
 
 ## Дотичні справи
 
 | Час | Архівна справа | Назва | Посилання | Примітка |
 | --- | -------------- | ----- | --------- | -------- |
-| 1859 | ДАХмО-315-1-3103 | Справа за проханням парафіян Будного про дозвіл на ремонт церкви[^dakhmo-315-1-3103-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118893629) | 4 арк. |
-| 1859 | ДАХмО-315-1-4602 | Лист Могилівського повітового предводителя дворянства й журнал засідання консисторії про отримання плану та межової книги церковних земель Будного[^dakhmo-315-1-4602-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118893899) | 4 арк. |
-| 1875-1877 | ДАХмО-315-1-10935 | Справа за обвинуваченням священника церкви Будного Красовського у вимаганні грошей з парафіян за треби[^dakhmo-315-1-10935-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478894) | 36 арк. |
-| 1899-1901 | ДАХмО-315-1-11230 | Справа за скаргою селян Будного на священника Євгенія Петринського щодо вимагання плати за треби[^dakhmo-315-1-11230-case] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478312) | 75 арк. |
+| 1859 | ДАХмО-315-1-3103 | Справа за проханням парафіян Будного про дозвіл на ремонт церкви[^dakhmo-315-1-3103-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118893629) | 4 арк. |
+| 1859 | ДАХмО-315-1-4602 | Лист Могилівського повітового предводителя дворянства й журнал засідання консисторії про отримання плану та межової книги церковних земель Будного[^dakhmo-315-1-4602-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118893899) | 4 арк. |
+| 1875-1877 | ДАХмО-315-1-10935 | Справа за обвинуваченням священника церкви Будного Красовського у вимаганні грошей з парафіян за треби[^dakhmo-315-1-10935-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478894) | 36 арк. |
+| 1899-1901 | ДАХмО-315-1-11230 | Справа за скаргою селян Будного на священника Євгенія Петринського щодо вимагання плати за треби[^dakhmo-315-1-11230-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478312) | 75 арк. |
 
-[^dakhmo-315-1-3103-case]: ДАХмО, ф. 315, оп. 1, спр. 3103. Обкладинка справи 3-го господарського столу Подільської духовної консисторії називає заявниками парафіян Будного Могилівського повіту. Справу за обкладинкою відкрито 19 січня й закінчено 24 лютого 1859 року. [FamilySearch, DGS 118893629](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118893629).
+[^dakhmo-315-1-3103-case]: ДАХмО, ф. 315, оп. 1, спр. 3103. Обкладинка справи 3-го господарського столу Подільської духовної консисторії називає заявниками парафіян Будного Могилівського повіту. Справу за обкладинкою відкрито 19 січня й закінчено 24 лютого 1859 року. [FamilySearch, DGS 118893629](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118893629).
 
-[^dakhmo-315-1-4602-case]: ДАХмО, ф. 315, оп. 1, спр. 4602. За обкладинкою справу 4-го столу Подільської духовної консисторії відкрито 23 лютого й закінчено 30 березня 1859 року. На обкладинці зазначено церковні землі Будного Могилівського повіту. [FamilySearch, DGS 118893899](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=118893899).
+[^dakhmo-315-1-4602-case]: ДАХмО, ф. 315, оп. 1, спр. 4602. За обкладинкою справу 4-го столу Подільської духовної консисторії відкрито 23 лютого й закінчено 30 березня 1859 року. На обкладинці зазначено церковні землі Будного Могилівського повіту. [FamilySearch, DGS 118893899](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118893899).
 
-[^dakhmo-315-1-10935-case]: ДАХмО, ф. 315, оп. 1, спр. 10935. За обкладинкою справу 4-го судового столу Подільської духовної консисторії відкрито 1 липня 1875 року й закінчено 21 квітня 1877 року. Красовського на обкладинці названо священником церкви Будного Могилівського повіту. [FamilySearch, DGS 119478894](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478894).
+[^dakhmo-315-1-10935-case]: ДАХмО, ф. 315, оп. 1, спр. 10935. За обкладинкою справу 4-го судового столу Подільської духовної консисторії відкрито 1 липня 1875 року й закінчено 21 квітня 1877 року. Красовського на обкладинці названо священником церкви Будного Могилівського повіту. [FamilySearch, DGS 119478894](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478894).
 
-[^dakhmo-315-1-11230-case]: ДАХмО, ф. 315, оп. 1, спр. 11230. За обкладинкою справу 4-го судового столу Подільської духовної консисторії відкрито 22 травня 1899 року й закінчено 12 січня 1901 року. На кадрі 2, с. 1, наведено реєстраційний № 7185 і позначку від 22 травня 1899 року. [FamilySearch, DGS 119478312](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478312).
+[^dakhmo-315-1-11230-case]: ДАХмО, ф. 315, оп. 1, спр. 11230. За обкладинкою справу 4-го судового столу Подільської духовної консисторії відкрито 22 травня 1899 року й закінчено 12 січня 1901 року. На кадрі 2, с. 1, наведено реєстраційний № 7185 і позначку від 22 травня 1899 року. [FamilySearch, DGS 119478312](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478312).
 
 ## Історія
 

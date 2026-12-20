@@ -39,7 +39,7 @@ targets:
 
 ### Опрацьовані документи
 
-**ДАХмО-281-1-5689.** Читання обкладинки, надане користувачем 17 грудня 2026 року. [FamilySearch, DGS 122383276](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=122383276).
+**ДАХмО-281-1-5689.** Читання обкладинки, надане користувачем 17 грудня 2026 року. [FamilySearch, DGS 122383276](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=122383276).
 
 > Прокурор Каменец-Подольского окружного суда.
 > Дело по обвинению мещанина м. Шаргорода, Могилёвского у, Рущинского А. в сбыте фальшивой монеты.
@@ -47,7 +47,7 @@ targets:
 > Окончено: 13 декабря 1999 года.
 > На 36 листах
 
-**ДАХмО-281-1-5690.** Читання обкладинки, надане користувачем 17 грудня 2026 року. [FamilySearch, DGS 122383278](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=122383278).
+**ДАХмО-281-1-5690.** Читання обкладинки, надане користувачем 17 грудня 2026 року. [FamilySearch, DGS 122383278](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=122383278).
 
 > Прокурор Каменец-Подольского окружного суда.
 > Дело

@@ -48,7 +48,7 @@ inspected:
 
 ## Пошук і цитування
 
-NARA RG 85, серія T715, плівка 3341, томи 7642–7643, 1–2 серпня 1923 року. У FamilySearch це група DGS 7672409, 984 кадри, колекція `New York, Passenger Arrival Lists (Ellis Island)`. Обидві картки відносять записи до с. 24 списку й посилаються на кадр 52. [Каталог NARA T715](https://www.archives.gov/files/research/microfilm/t715.pdf) · [Колекція FamilySearch](https://www.familysearch.org/en/search/collection/1368704)
+NARA RG 85, серія T715, плівка 3341, томи 7642–7643, 1–2 серпня 1923 року. У FamilySearch це група DGS 7672409, 984 кадри, колекція `New York, Passenger Arrival Lists (Ellis Island)`. Обидві картки відносять записи до с. 24 списку й посилаються на кадр 52. [Каталог NARA T715](https://www.archives.gov/files/research/microfilm/t715.pdf) · [Колекція FamilySearch](https://www.familysearch.org/uk/search/collection/1368704)
 
 ## Корисні локатори
 

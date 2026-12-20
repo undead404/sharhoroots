@@ -11,9 +11,54 @@ tags:
 title: Церква Чуда Архістратига Михаїла (Деребчин)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Derebchyn|Деребчин]] (нова частина)
+
+## Метричні книги
+
+| Роки      | Архівна справа    | Посилання                                                                                                                                                                       | Примітка |
+| --------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1800      | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                                                                       | Підшивка |
+| 1806      | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643)                                                                       | Підшивка |
+| 1807      | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926757)                                                                       | Підшивка |
+| 1811      | ДАХмО-315-1-6945  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929669)                                                                       | Підшивка |
+| 1812      | ДАХмО-315-1-6961  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929799)                                                                       | Підшивка |
+| 1816      | ДАХмО-315-1-7021  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929709)                                                                       | Підшивка |
+| 1822-1862 | ДАХмО-315-1-7157  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115085974)                                                                       |          |
+| 1855      | ДАХмО-315-1-8325  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459530)                                                                       | Підшивка |
+| 1862      | ДАХмО-315-1-8585  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8585)                                                                                                            | Підшивка |
+| 1863-1874 | ДАВіО-904-26-18   |                                                                                                                                                                                 |          |
+| 1865      | ДАХмО-315-1-8684  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8684), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459831) | Підшивка |
+| 1872      | ДАХмО-315-1-11835 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478513)                                                                       | Підшивка |
+| 1875-1885 | ДАВіО-904-26-48   |                                                                                                                                                                                 |          |
+| 1886-1898 | ДАВіО-904-26-86   |                                                                                                                                                                                 |          |
+| 1899-1905 | ДАВіО-904-26-170  |                                                                                                                                                                                 |          |
+| 1906-1911 | ДАВіО-904-26-199  |                                                                                                                                                                                 |          |
+| 1912-1918 | ДАВіО-904-26-230  |                                                                                                                                                                                 |          |
+
+## Сповідні розписи
+
+| Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
+| ---- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
+| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
+| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083867) | Підшивка |
+| 1831 | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115086147) | Підшивка |
+| 1861 | ДАХмО-315-1-8563 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8563), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459870) | Підшивка |
+
+## Дотичні справи
+
+| Час       | Архівна справа    | Назва                                                                                                                                                                    | Посилання                                                                                                 |
+| :-------- | :---------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- |
+| 1802-1805 | ДАХмО-315-1-1716  | Справа про рукоположення в священники села Деребчина, Ямпільського повіту Барицького Федора.                                                                             | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118775411) |
+| 1844      | ДАХмО-315-1-254   | Указ св.Синоду, відношення обер-прокурора та журнал засідання констисторії про дозвіл молоти зерно на поміщицькому млині для причту села Деребчина, Ямпільського повіту. | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118464014) |
+| 1858      | ДАХмО-315-1-4548  | Справа про отримання планів на церковні землі сіл Федорівки, Деребчина, Строїнців і Писарівки Руської Ямпільського повіту                                                | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118895595) |
+| 1887-1890 | ДАХмО-315-1-11664 | Книга для запису витрат грошових сум по церкві села Деребчина Ямпільського повіту за 1887-1890 рр                                                                        | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119643627) |
+
+[^topo-1799-225]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 225, опис села Дерепчин; у примітці редактора ототожнено з Деребчином Шаргородського району.
 
 ## Історія
 
@@ -87,46 +132,3 @@ type: PlaceOfWorship
 > Будівлі причтові облаштовані в 1885 р..
 >
 > У парафії від 60-х років існує міністерське однокласне училище.
-
-## Метричні книги
-
-| Роки      | Архівна справа    | Посилання                                                                                                                                                                       | Примітка |
-| --------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1800      | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                       | Підшивка |
-| 1806      | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                       | Підшивка |
-| 1807      | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                       | Підшивка |
-| 1811      | ДАХмО-315-1-6945  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                       | Підшивка |
-| 1812      | ДАХмО-315-1-6961  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                       | Підшивка |
-| 1816      | ДАХмО-315-1-7021  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                       | Підшивка |
-| 1822-1862 | ДАХмО-315-1-7157  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115085974)                                                                       |          |
-| 1855      | ДАХмО-315-1-8325  | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459530)                                                                       | Підшивка |
-| 1862      | ДАХмО-315-1-8585  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8585)                                                                                                            | Підшивка |
-| 1863-1874 | ДАВіО-904-26-18   |                                                                                                                                                                                 |          |
-| 1865      | ДАХмО-315-1-8684  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8684), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459831) | Підшивка |
-| 1872      | ДАХмО-315-1-11835 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119478513)                                                                       | Підшивка |
-| 1875-1885 | ДАВіО-904-26-48   |                                                                                                                                                                                 |          |
-| 1886-1898 | ДАВіО-904-26-86   |                                                                                                                                                                                 |          |
-| 1899-1905 | ДАВіО-904-26-170  |                                                                                                                                                                                 |          |
-| 1906-1911 | ДАВіО-904-26-199  |                                                                                                                                                                                 |          |
-| 1912-1918 | ДАВіО-904-26-230  |                                                                                                                                                                                 |          |
-
-## Сповідні розписи
-
-| Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
-| ---- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
-| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
-| 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083867) | Підшивка |
-| 1831 | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086147) | Підшивка |
-| 1861 | ДАХмО-315-1-8563 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8563), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115459870) | Підшивка |
-
-## Дотичні справи
-
-| Час       | Архівна справа    | Назва                                                                                                                                                                    | Посилання                                                                                                 |
-| :-------- | :---------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- |
-| 1802-1805 | ДАХмО-315-1-1716  | Справа про рукоположення в священники села Деребчина, Ямпільського повіту Барицького Федора.                                                                             | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118775411) |
-| 1844      | ДАХмО-315-1-254   | Указ св.Синоду, відношення обер-прокурора та журнал засідання констисторії про дозвіл молоти зерно на поміщицькому млині для причту села Деребчина, Ямпільського повіту. | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118464014) |
-| 1858      | ДАХмО-315-1-4548  | Справа про отримання планів на церковні землі сіл Федорівки, Деребчина, Строїнців і Писарівки Руської Ямпільського повіту                                                | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118895595) |
-| 1887-1890 | ДАХмО-315-1-11664 | Книга для запису витрат грошових сум по церкві села Деребчина Ямпільського повіту за 1887-1890 рр                                                                        | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119643627) |
-
-[^topo-1799-225]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 225, опис села Дерепчин; у примітці редактора ототожнено з Деребчином Шаргородського району.
