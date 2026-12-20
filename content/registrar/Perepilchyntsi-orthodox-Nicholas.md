@@ -11,9 +11,52 @@ tags:
 title: Церква Святого Миколая (Перепільчинці)
 type: PlaceOfWorship
 ---
-## Парафія
+## Територія
+
+<span id="парафія"></span>
 
 - [[Perepilchyntsi|Перепільчинці]]
+
+## Метричні книги
+
+| Роки                 | Архівна справа   | Посилання                                                                                                                                                                                                                                           | Примітка                 |
+| -------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
+| 1795-1802            | ДАВіО-513-1-1    |                                                                                                                                                                                                                                                     |                          |
+| 1797                 | ДАХмО-315-1-6711 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929754)                                                                                                                                           | Підшивка                 |
+| 1800                 | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                                                                                           | Підшивка                 |
+| 1806                 | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                                                                                           | Підшивка                 |
+| 1807                 | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                                                                                           | Підшивка                 |
+| 1811                 | ДАХмО-315-1-6945 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                                                                                           | Підшивка                 |
+| 1812                 | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                                                                                           | Підшивка                 |
+| 1816                 | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                                                                                           | Підшивка                 |
+| 1831                 | ДАХмО-315-1-7354 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086145)                                                                                                                                           | Підшивка                 |
+| 1835                 | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                                                                                         | Підшивка                 |
+| 1858                 | ДАХмО-315-1-8430 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115460205)                                                                                                                                           | Підшивка                 |
+| 1878-1887            | ДАВіО-904-26-57  | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1UTLnCFTessFtpqQeC0yCd8_wAsoI-PIL?usp=drive_link)                                                                                                                         |                          |
+| 1888-1897            | ДАВіО-904-26-99  | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/99), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1-hM-AXJYPFNB-UWPGtqCmzwPn-ucMorq?usp=drive_link)  | Номер вивірено за описом |
+| 1898-1904, 1921-1922 | ДАВіО-904-26-148 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/148), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1HEyd1skzq3tl01tWFHadaI9V92cmHTNp?usp=drive_link) |                          |
+| 1905-1910            | ДАВіО-904-26-192 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/192)                                                                                                                              |                          |
+| 1911-1919            | ДАВіО-904-26-225 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/225), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1GnWq7rkbXsD_zk-0VvN--tUEEEzky-mo?usp=drive_link) |                          |
+
+## Сповідні розписи
+
+| Роки | Архівна справа    | Посилання                                                                                                                                                                                                                         | Примітка |
+| ---- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1812 | ДАВіО-800-1-16    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oct4gf1XmEPfJl18FGyTtt-OL4ivEVMD?usp=drive_link), ДАВіО - Synology                                                                                     | Підшивка |
+| 1820 | ДАХмО-315-1-7071  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085)                                                   | Підшивка |
+| 1823 | ДАХмО-315-1-7195  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120)                                                   | Підшивка |
+| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862)                                                   | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848)                                                   | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120)                                                   | Підшивка |
+| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273)                                                   | Підшивка |
+| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119644156)                                                  | Підшивка |
+
+## Дотичні справи
+
+| Час | Архівна справа | Назва | Посилання | Примітка |
+| --- | -------------- | ----- | --------- | -------- |
+| 1843-1846 | ДАВіО-472-1-1181 | Справа про встановлення меж земель, що належать церкві с. Перепільчинець |           | |
+| 1849-1850 | ДАХмО-196-1-12487 | Справа про землі церкви в Перепільчинцях[^dakhmo-196-1-12487-cover] | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=125003241) | 2 арк. |
 
 ## Історія
 
@@ -64,42 +107,4 @@ type: PlaceOfWorship
 >
 > Церк.-параф. школа від 1864 року; вміщена в окремій будівлі, збудованій у 1867 р..
 
-## Метричні книги
-
-| Роки                 | Архівна справа   | Посилання                                                                                                                                                                                                                                           | Примітка                 |
-| -------------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
-| 1795-1802            | ДАВіО-513-1-1    |                                                                                                                                                                                                                                                     |                          |
-| 1797                 | ДАХмО-315-1-6711 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929754)                                                                                                                                           | Підшивка                 |
-| 1800                 | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929778)                                                                                                                                           | Підшивка                 |
-| 1806                 | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929643)                                                                                                                                           | Підшивка                 |
-| 1807                 | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114926757)                                                                                                                                           | Підшивка                 |
-| 1811                 | ДАХмО-315-1-6945 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929669)                                                                                                                                           | Підшивка                 |
-| 1812                 | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929799)                                                                                                                                           | Підшивка                 |
-| 1816                 | ДАХмО-315-1-7021 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=114929709)                                                                                                                                           | Підшивка                 |
-| 1831                 | ДАХмО-315-1-7354 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115086145)                                                                                                                                           | Підшивка                 |
-| 1835                 | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                                                                                         | Підшивка                 |
-| 1858                 | ДАХмО-315-1-8430 | [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115460205)                                                                                                                                           | Підшивка                 |
-| 1878-1887            | ДАВіО-904-26-57  | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1UTLnCFTessFtpqQeC0yCd8_wAsoI-PIL?usp=drive_link)                                                                                                                         |                          |
-| 1888-1897            | ДАВіО-904-26-99  | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/99), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1-hM-AXJYPFNB-UWPGtqCmzwPn-ucMorq?usp=drive_link)  | Номер вивірено за описом |
-| 1898-1904, 1921-1922 | ДАВіО-904-26-148 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/148), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1HEyd1skzq3tl01tWFHadaI9V92cmHTNp?usp=drive_link) |                          |
-| 1905-1910            | ДАВіО-904-26-192 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/192)                                                                                                                              |                          |
-| 1911-1919            | ДАВіО-904-26-225 | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/225), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1GnWq7rkbXsD_zk-0VvN--tUEEEzky-mo?usp=drive_link) |                          |
-
-## Сповідні розписи
-
-| Роки | Архівна справа    | Посилання                                                                                                                                                                                                                         | Примітка |
-| ---- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1812 | ДАВіО-800-1-16    | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1oct4gf1XmEPfJl18FGyTtt-OL4ivEVMD?usp=drive_link), ДАВіО - Synology                                                                                     | Підшивка |
-| 1820 | ДАХмО-315-1-7071  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082085)                                                   | Підшивка |
-| 1823 | ДАХмО-315-1-7195  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115082120)                                                   | Підшивка |
-| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083862)                                                   | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115083848)                                                   | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115206120)                                                   | Підшивка |
-| 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=115324273)                                                   | Підшивка |
-| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=119644156)                                                  | Підшивка |
-
-## Дотичні справи
-
-| Час       | Архівна справа   | Назва                                                                    | Посилання |
-| --------- | ---------------- | ------------------------------------------------------------------------ | --------- |
-| 1843-1846 | ДАВіО-472-1-1181 | Справа про встановлення меж земель, що належать церкві с. Перепільчинець |           |
+[^dakhmo-196-1-12487-cover]: ДАХмО, ф. 196, оп. 1, спр. 12487. За обкладинкою справу 2-го апеляційного столу Подільської палати цивільного суду щодо земель церкви Перепільчинців Ямпільського повіту відкрито 22 грудня 1849 року й закінчено 27 грудня 1850 року. [FamilySearch, DGS 125003241](https://www.familysearch.org/en/records/images/search-results?imageGroupNumbers=125003241).
