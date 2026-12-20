@@ -7,7 +7,7 @@ type: "primary"
 language: "німецька"
 url: "https://data.onb.ac.at/ANNO/vll19180613?seite=7"
 access: "open"
-last_checked: "2026-12-19"
+last_checked: "2026-12-20"
 inspected:
   - locator: "ANNO_vll19180613, кадр 7, мітка сторінки 7, ділянки IIIF 1383,1259,1323,393"
     basis: machine_only
@@ -15,6 +15,9 @@ inspected:
   - locator: "Oö Landesbibliothek, AC08513816_Verlustliste_Nr_0680, с. 7, кадр 00000007, OCR, рядки 110–112"
     basis: machine_only
     note: "Каталог установлює номер 680 і дату 13.06.1918. OCR бібліотеки на іншій цифровій копії відтворює той самий запис і число 1876. Діакритика імені та пунктуація при Gorond відрізняються від Tesseract на копії ANNO. Друкований рядок за зображенням не звірено."
+  - locator: "GenTeam, Verlustliste, db54, запис Bányász János із посиланням на № 680, 13.06.1918, с. 7"
+    basis: catalog
+    note: "Індексний запис підтримує читання 1876 у позиції року народження й відрізняє Горонд у домашній юрисдикції від Шаргорода в повідомленні про полон. Походить з тієї самої друкованої сторінки."
 ---
 
 # Шаргород у записі про полон Яноша Баняса у «Verlustliste»
@@ -33,6 +36,7 @@ inspected:
 
 - [Ділянка 1383,1259,1323,393](https://digital.onb.ac.at/rep/access/ANNO_vll19180613/image/00000007.jpg?hash=5af078d29f1681712425827dbabec13c59557c6cc26019236e3808fe2e928319329f9ab8be9a5ac9e0a47e3475ae&iiif=/ANNO_vll19180613/00000007.jpg/1383,1259,1323,393/529,/0/default.jpg). Запис Баняса серед сусідніх рядків із подібними прізвищами.
 - [Копія Oö Landesbibliothek, с. 7](https://digi.landesbibliothek.at/viewer/image/AC08513816_Verlustliste_Nr_0680/7/). Відкритий [OCR с. 7](https://digi.landesbibliothek.at/viewer/api/v1/records/AC08513816_Verlustliste_Nr_0680/files/plaintext/00000007.xml), рядки 110–112, повторює число `1876`. Це додаткова машинна підтримка читання числа в позиції року народження.
+- [GenTeam, Verlustliste](https://www.genteam.at/en/military/db54?view=db&id=54), точний іменний пошук `Bányász` + `János`, результат із локатором № 680, 13.06.1918, с. 7. Індекс також подає `1876`. Цифри в друкованому рядку ще потребують звірення.
 
 ## Пов’язані дослідження
 
