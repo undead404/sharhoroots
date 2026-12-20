@@ -42,6 +42,10 @@ type: Place
 
 В описі справи ЦДІАК-442-1-7548 за 1848 рік Шаргород уже названо містечком Могилівського повіту.[^sharhorod-cdiak-442-1-7548] Точний день переходу й акт, яким змінили межу, залишаються невідомими.
 
+На 1 січня 1972 року Шаргород мав статус селища міського типу й був центром [[Sharhorod-raion|Шаргородського району]] і Шаргородської селищної ради.[^atu-1972-sharhorod]
+
+[^atu-1972-sharhorod]: Відділ в питаннях роботи Рад Президії Верховної Ради Української РСР. [*Українська РСР. Адміністративно-територіальний поділ на 1 січня 1972 року*](https://omeka.nibu.kyiv.ua/files/original/707276f81ccfbcac0dfa0ffe00574863c5634008.pdf#page=37). Київ, Видавництво політичної літератури України, 1973. С. 33, «Шаргородський район», Шаргородська селищна рада, № 1442. Порядок переліку рад і їхніх центрів — с. 3.
+
 [^sereda-tt808-doc3]: «Опис адміністративного поділу України» (TT.d. 808) // Олександр Середа. [*Османсько-українська дипломатія в документах XVII–XVIII ст.*](https://www.academia.edu/39171026/). Київ–Стамбул, 2018. Док. 3, с. 52–53, 57–58, 66–68.
 [^kolodziejczyk-tt805-sharhorod]: Даріуш Колодзєйчик. [*Podole pod panowaniem tureckim. Ejalet Kamieniecki 1672–1699*](https://cieplowizja.pl/brozbar/brozbar30/ejalet/zycie.html). Варшава, 1994. Розд. 1, табл. 1 (підпорядкування нахії), табл. 4 (рядок Шаргорода) та пояснення методу підрахунку населення.
 [^sharhorod-uezd-transfer-1848]: Марія Дмитрієнко, Юрій Савчук. [*Короткий нарис міської геральдики Поділля*](https://history.org.ua/JournALL/Preprint/1994/4.pdf#page=29). Київ: Інститут історії України НАН України, 1994. С. 29. Евеліна Скрабач-Нейман. [*Szlachta powiatu mohylowskiego guberni podolskiej w latach 1795-1849. Uwarstwienie majątkowe*](https://bip.upjp2.edu.pl/nauka/postepowania-doktorskie/dyscyplina-historia/rozprawa-doktorska-mgr-lic-ewelina-skrabacz-nejman-4.html?preview=1&version_id=2). Краків, 2025. С. 30, 115, 168, прим. 119 і 336.

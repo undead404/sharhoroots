@@ -193,7 +193,7 @@ targets:
 | [Слобода-Мурафська](../content/settlement/Sloboda-Murafska.md) | `Слобода-Мурафська`, `Слобода-Новомурафська` | Купчишин |
 | [Соснівка](../content/settlement/Sosnivka.md) | `Соснівка` | — |
 | [Старий Деребчин](../content/settlement/Staryi-Derebchyn.md) | `Старий Деребчин`, `Старый Деребчин` | — |
-| [Таранів](../content/settlement/Taraniv.md) | `Таранів` | — |
+| [Таранів](../content/settlement/Taranove.md) | `Таранів` | — |
 | [Травна](../content/settlement/Travna.md) | `Травна` | Бернацький |
 | [Хутір Добровольського](../content/settlement/Khutir-Dobrovolskoho.md) | `Хутір Добровольського` | — |
 | [Хутір Дячковського](../content/settlement/Khutir-Diachkovskoho.md) | `Хутір Дячковського` | — |

@@ -192,7 +192,7 @@ targets:
 | [Слобода-Мурафська](../content/settlement/Sloboda-Murafska.md) | `Sloboda Murafska`, `sloboda-murafska`, `Слобода-Мурафська`, `Слобода-Новомурафська`, `sloboda-novomurafska` |
 | [Соснівка](../content/settlement/Sosnivka.md) | `sosnivka`, `Соснівка` |
 | [Старий Деребчин](../content/settlement/Staryi-Derebchyn.md) | `staryi derebchyn`, `Staryi-Derebchyn`, `Старий Деребчин`, `Старый Деребчин` |
-| [Таранів](../content/settlement/Taraniv.md) | `taraniv`, `Таранів` |
+| [Таранів](../content/settlement/Taranove.md) | `taraniv`, `Таранів` |
 | [Травна](../content/settlement/Travna.md) | `travna`, `Травна` |
 | [Хутір Добровольського](../content/settlement/Khutir-Dobrovolskoho.md) | `khutir dobrovolskoho`, `Khutir-Dobrovolskoho`, `Хутір Добровольського` |
 | [Хутір Дячковського](../content/settlement/Khutir-Diachkovskoho.md) | `khutir diachkovskoho`, `Khutir-Diachkovskoho`, `Хутір Дячковського` |
