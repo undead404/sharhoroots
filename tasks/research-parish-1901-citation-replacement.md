@@ -9,12 +9,14 @@ targets:
   - content/registrar/Dzhuryn-orthodox-Intercession.md
   - content/registrar/Dzhuryn-orthodox-Marymas.md
   - content/registrar/Holynchyntsi-orthodox-Demetrius.md
+  - content/registrar/Ivashkivtsi-orthodox-Marymas.md
   - content/registrar/Khomenky-orthodox-Mary-Conception.md
   - content/registrar/Kopystyryn-orthodox-Paraskeva.md
   - content/registrar/Krasne-catholic.md
   - content/registrar/Lopatyntsi-orthodox-Intercession.md
   - content/registrar/Lozova-orthodox-Nicholas.md
   - content/registrar/Movchany-catholic.md
+  - content/registrar/Nosykivka-orthodox-Nicholas.md
   - content/registrar/Pokutyne-orthodox-Michael.md
   - content/registrar/Politanky-orthodox-Michael-miracle.md
   - content/registrar/Pysarivka-orthodox-Intercession.md
@@ -32,6 +34,7 @@ targets:
   - content/settlement/Holynchyntsi.md
   - content/settlement/Hrelivka.md
   - content/settlement/Hybalivka.md
+  - content/settlement/Ivashkivtsi.md
   - content/settlement/Kalytynka.md
   - content/settlement/Khomenky.md
   - content/settlement/Klekotyna.md
@@ -88,6 +91,7 @@ targets:
 | [Церква Покрови Богородиці, Джурин](../content/registrar/Dzhuryn-orthodox-Intercession.md) | Підрозділи 1764, 1868, 1894, 1899 і 1901 років. Храм, школа, причт і цитований опис |
 | [Церква Різдва Богородиці, Джурин](../content/registrar/Dzhuryn-orthodox-Marymas.md) | Цитата про передмістя, відокремлення парафії, храм, причт і школу |
 | [Церква Святого Димитрія, Голинчинці](../content/registrar/Holynchyntsi-orthodox-Demetrius.md) | Підрозділи 1866, 1868, 1873, 1883 і 1901 років. Храм, причтові будинки й школа |
+| [Івашківці](../content/settlement/Ivashkivtsi.md#1901), [Церква Різдва Богородиці](../content/registrar/Ivashkivtsi-orthodox-Marymas.md#1901) | Спільне посилання на Вікіпедію супроводжує уривки про місцевість, населення та заняття, а також про храм і школу. У [попередньому зіставленні однойменних сіл](research-ivashkivtsi-early-name-identification.md#опрацьовані-документи) непідтверджений OCR вказує на № 878, с. 705 (НІБУ, PDF 733). За цим локатором звірити обидва уривки. |
 | [Церква Зачаття Святої Анни, Хоменки](../content/registrar/Khomenky-orthodox-Mary-Conception.md) | Підрозділи 1830, 1843, 1867, 1868 і 1901 років. Два храми, школа й цитований опис |
 | [Церква Святої Параскеви, Копистирин](../content/registrar/Kopystyryn-orthodox-Paraskeva.md#історія) | У підрозділах 1863, 1866, 1867, 1869, 1898, 1899 і 1901 років та сама сторінка Вікіпедії стоїть при відомостях про храм, школу, об’єднання парафій, причт та цитований опис. Звірити кожне твердження з примірником НІБУ. |
 | [Костел Святого Антонія, Красне](../content/registrar/Krasne-catholic.md#історія) | Цитований опис мурованого костелу, датування його спорудження 1830 роком і чисельність парафіян (2852 особи). Посилання на Вікіпедію супроводжує цитату, потрібна звірка в примірнику НІБУ. |
@@ -102,7 +106,7 @@ targets:
 | [Калитинка](../content/settlement/Kalytynka.md#1799) | Уривок видання 1901 року після довідки за 1885 рік. Звірити опис місцевості, відстані до станцій і чисельність парафіян 1899 року. |
 | [Конатківці](../content/settlement/Konatkivtsi.md#1901) | Цитований поселенський опис рельєфу, храму, населення та занять. Після уривка є згадка про знахідки кераміки на церковній землі. |
 | [Козлівка](../content/settlement/Kozlivka.md#1901) | Посилання на статтю Вікіпедії про видання супроводжує цитату про школу грамоти від 1892 року. Звірити згадку в примірнику НІБУ. |
-| [Носиківка](../content/settlement/Nosykivka.md#1901) | Цитований опис під назвою «Насековка с.» про місце, частини села, землевласників, населення й заняття. Посилання на Вікіпедію супроводжує весь уривок. |
+| [Носиківка](../content/settlement/Nosykivka.md#1901), [Церква Святого Миколая](../content/registrar/Nosykivka-orthodox-Nicholas.md#історія) | Посилання на Вікіпедію супроводжує опис «Насековка с.» і парафіяльні відомості в підрозділах 1861, 1883, 1884 і 1901 років. Звірити поселенський опис, школу, перебудову храму, причтові будівлі та цитований опис парафії. |
 | [Плебанівка](../content/settlement/Plebanivka.md#1901) | Цитований поселенський опис місцевості, частин села, назви Княжа Лука, володіння шаргородських ксьондзів і населення парафії. |
 | [Політанки](../content/settlement/Politanky.md#історія) | Опис села, історія маєтку, заняття й конфесійний склад населення. У записі джерела ідентифіковано [опис № 1370, с. 1046–1047, PDF 1074–1075](https://omeka.nibu.kyiv.ua/files/original/9ee8e43960b6c32928414a518130b61374301f38.pdf#page=1074). Звірити з ним відомості, перенесені з колишнього витягу до хронології. |
 | [Церква Чуда Архістратига Михаїла, Політанки](../content/registrar/Politanky-orthodox-Michael-miracle.md#історія) | За тим самим описом № 1370 звірити переказ про давню церкву, відомості про перебудову, іконостас, духовенство, причтові будинки й школу. |

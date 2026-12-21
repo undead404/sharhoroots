@@ -18,12 +18,15 @@ type: PlaceOfWorship
 
 ## Метричні книги
 
-Каталог наводить записи про народження, шлюби та смерті за обидва зазначені роки.[^dakhmo-kataloh-semenivka-dmytrivska]
+Зведений каталог ДАХмО наводить записи про народження, шлюби та смерті за 1800 і 1826 роки.[^dakhmo-kataloh-semenivka-dmytrivska]
 
 | Роки | Архівна справа | Посилання | Примітка |
 | --- | --- | --- | --- |
 | 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                   | Підшивка |
 | 1826      | ДАХмО-315-1-7296  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083863)                                                                        | Підшивка |
+|  | ЦДІАК-224-1-1145 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52223#file-1508743), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=110622101) | Крайні роки потребують звірки[^tsdiak-224-1-1145-catalog] |
+
+[^tsdiak-224-1-1145-catalog]: [Картка справи 1145](https://archium.cdiak.archives.gov.ua/files/52223/), ЦДІАК, ф. 224, оп. 1. 20 арк. Поле «Дати» подає 1792 і 1790 роки саме в такому порядку.
 
 ## Сповідні розписи
 

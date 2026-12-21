@@ -23,6 +23,7 @@ type: PlaceOfWorship
 
 | Роки      | Архівна справа    | Посилання                                                                                                                                                                       | Примітка |
 | --------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1785-1799 | ЦДІАК-224-1-1472 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52550#file-1534039), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=110032735) | 26 арк.[^tsdiak-224-1-1472-catalog] |
 | 1800      | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                                                                       | Підшивка |
 | 1806      | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643)                                                                       | Підшивка |
 | 1807      | ДАХмО-315-1-6874  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926757)                                                                       | Підшивка |
@@ -37,6 +38,8 @@ type: PlaceOfWorship
 | 1872      | ДАХмО-315-1-11835 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478513)                                                                       | Підшивка |
 | 1894-1908 | ДАВіО-904-26-166  |                                                                                                                                                                                 |          |
 | 1909-1921 | ДАВіО-904-26-213  |                                                                                                                                                                                 |          |
+
+[^tsdiak-224-1-1472-catalog]: [Картка справи 1472](https://archium.cdiak.archives.gov.ua/files/52550/), ЦДІАК, ф. 224, оп. 1. Крайні роки та обсяг за каталожною карткою.
 
 ## Сповідні розписи
 

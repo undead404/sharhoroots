@@ -20,6 +20,7 @@ type: PlaceOfWorship
 
 | Роки            | Архівна справа    | Посилання                                                                                                                                                                        | Примітка                                                        |
 | --------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| 1760-1822 | ЦДІАК-224-2-141 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/119168#file-2507713), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=004810397_007_M9S8-MPZ) | 132 арк.[^tsdiak-224-2-141-catalog] |
 | 1796            | ДАХмО-315-1-6679  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926675)                                                                        | Підшивка                                                        |
 | 1798            | ДАХмО-315-1-6735  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929549)                                                                        | Підшивка                                                        |
 | 1800            | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                                                                        | Підшивка                                                        |
@@ -37,6 +38,8 @@ type: PlaceOfWorship
 | 1874-1889       | ДАВіО-904-26-46   |                                                                                                                                                                                  |                                                                 |
 | 1890-1900       | ДАВіО-904-26-112  |                                                                                                                                                                                  |                                                                 |
 | 1905, 1907-1922 | ДАВіО-904-26-194  |                                                                                                                                                                                  | 1905 і 1907-1921 лише народження, 1922 лише народження і смерть |
+
+[^tsdiak-224-2-141-catalog]: [Картка справи 141](https://archium.cdiak.archives.gov.ua/files/119168/), ЦДІАК, ф. 224, оп. 2. Крайні роки та обсяг за каталожною карткою.
 
 ## Сповідні розписи
 

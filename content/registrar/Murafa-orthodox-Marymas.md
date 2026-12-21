@@ -18,4 +18,6 @@ type: PlaceOfWorship
 
 | Роки      | Архівна справа  | Посилання                                                                                                                                                                             | Примітка |
 | --------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1761-1782 | ЦДІАК-224-1-861 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51939/), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=109987515) |          |
+| 1786-1817 | ЦДІАК-224-1-861 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51939/), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=109987515) | Належність до цієї парафії потребує звірки.[^tsdiak-224-1-861-catalog] |
+
+[^tsdiak-224-1-861-catalog]: [Картка справи 861](https://archium.cdiak.archives.gov.ua/files/51939/), ЦДІАК, ф. 224, оп. 1. Заголовок називає церкву Святого Миколая містечка Мурафи Могилівського повіту. Крайні роки за карткою — 1786–1817.

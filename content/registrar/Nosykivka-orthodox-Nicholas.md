@@ -20,6 +20,7 @@ type: PlaceOfWorship
 
 | Роки      | Архівна справа   | Посилання                                                                                                                   | Примітка |
 | --------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 1728-1771 | ЦДІАК-224-2-127 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/119158#file-2508476), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=004810396_008_M9S8-MQ5) | 92 арк.[^tsdiak-224-2-127-catalog] |
 | 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                   | Підшивка |
 | 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643)                   | Підшивка |
 | 1807      | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926757)                   | Підшивка |
@@ -38,6 +39,8 @@ type: PlaceOfWorship
 | 1905-1909 | ДАВіО-904-26-190 |                                                                                                                             |          |
 | 1910-1914 | ДАВіО-904-26-217 |                                                                                                                             |          |
 | 1915-1919 | ДАВіО-904-26-252 |                                                                                                                             |          |
+
+[^tsdiak-224-2-127-catalog]: [Картка справи 127](https://archium.cdiak.archives.gov.ua/files/119158/), ЦДІАК, ф. 224, оп. 2. Крайні роки та обсяг за каталожною карткою.
 
 ## Сповідні розписи
 
