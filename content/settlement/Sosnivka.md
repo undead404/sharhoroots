@@ -50,6 +50,9 @@ type: Place
 
 Дослідниця Александра Анусік згадує [[Sosnivka-sugar-factory|цукроварню]] в **Соснівці** серед маєтностей Юлії з Потоцьких Браницької. Довідники 1895 і 1913 років пов’язують завод при [[Shostakivka|Шостаківці]] з тією самою власницею.[^anusik-industrialization-p106][^sosnivka-calendar1895][^sosnivka-directory1913] На початку 1917 року завод записано за княгинею Любомирською.[^sosnivka-industry1917] Межі промислового осередку й поселення залишаються невизначеними.
 
+Адресний покажчик *Rocznik Wsi Polskiej* за 1913 рік називає при Соснівці Леона Городецького з поштою в [[Sharhorod|Шаргороді]].[^rocznik-wsi-1913-p59-sosnivka] Імовірно, йдеться про Лева Станіславовича Городецького, якого адрес-календар 1895 року називає керівником цукроварні. У довіднику 1913 року директора зазначено як «Городецький Л.».[^sosnivka-calendar1895][^sosnivka-directory1913]
+
+[^rocznik-wsi-1913-p59-sosnivka]: [*Rocznik Wsi Polskiej*](https://jbc.bj.uj.edu.pl/Content/1023856/NDIGCZAS103311_1913_001.pdf?handler=pdf#page=325), опрацював A. Laskowski. Варшава, 1913. С. 59 (PDF 325), адресний покажчик, Подільська губернія, рядок «Gorodecki Leon, Sosnówka, p. Szargoród».
 [^anusik-industrialization-p106]: Александра Анусік, [«Rola ziemiaństwa polskiego w industrializacji Ukrainy w drugiej połowie XIX wieku»](https://czasopisma.uni.lodz.pl/histspol/article/download/21854/21857#page=10), 2010, с. 106, прим. 29.
 [^sosnivka-calendar1895]: Віктор Гульдман, [*Подольский адрес-календарь*](https://www.otkudarodom.ua/sites/default/files/pdfs/1895_podolskiy_adres-kalendar.pdf#page=160). Кам’янець-Подільський, 1895. Друк. с. 311 (PDF 160), відділ А, Могилів-Подільський повіт, запис № 3.
 [^sosnivka-directory1913]: [*Весь Юго-Западный край*](https://elib.nlu.org.ua/object.html?id=7492). Київ, 1913. С. 1027, [слайд 1097](https://elib.nlu.org.ua/files/Disk2//000000007492/jpg/1097.jpg), запис про Шостаківку.
