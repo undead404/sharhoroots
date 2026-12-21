@@ -306,4 +306,5 @@ type: Place
 
 ## Посилання та література
 
+- Інна Гороф’янюк. [«Із спостережень над подільсько-поліськими паралелями в дендролексиці»](https://nasplib.isofts.kiev.ua/server/api/core/bitstreams/27576de2-07d4-4084-975b-ca010ae0a1f8/content#page=9). Дослідження говіркових назв дерев і кущів. Перепільчинці у списку обстежених говірок під № 36 (PDF-стор. 9).
 - [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VIII/5). Варшава, т. VIII, с. 5, гасло «Perepilczyńce».
