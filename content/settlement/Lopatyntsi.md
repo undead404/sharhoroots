@@ -228,6 +228,10 @@ type: Place
 > [!figure]- ШІ-візуалізація
 > ![[Pasted image 20260806111547.png]]
 
+## Посилання та література
+
+- [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=805). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 805.
+
 [^dakhmo-230-1-656-date]: [Родові списки дворян Ямпільського повіту](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128616469). ДАХмО, ф. 230, оп. 1, спр. 656, кадр 1, обкладинка: без дат, не раніше 1800 року.
 
 [^dakhmo-230-1-656-39]: [Родові списки дворян Ямпільського повіту](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128616469). ДАХмО, ф. 230, оп. 1, спр. 656, кадр 39, сторінка 38.

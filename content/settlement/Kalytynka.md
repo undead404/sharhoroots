@@ -181,6 +181,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=792). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 792.
+
 - Зразки одягу з Калитинки в музеї «Кровець». [Жіноча сорочка](https://krovets.ua/item/kro-1251), [спідниця](https://krovets.ua/item/kro-2951) та [бунда](https://krovets.ua/item/kro-3598).
 
 [^dakhmo-230-1-660-8-52]: [Іменний список дворян Ямпільського повіту за 1904 рік](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128616468). ДАХмО, ф. 230, оп. 1, спр. 660, кадр 8, стор. 6, запис №52.

@@ -58,5 +58,7 @@ type: Place
 
 ## Посилання та література
 
+- [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=812). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 812.
+
 - [«Rolle, Antoni Józef»](https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CR%5CO%5CRolleAntoniJI9zef.htm). Біографія історика й лікаря Антонія-Юзефа Ролле в *Internet Encyclopedia of Ukraine*. У довідці Генріхівку біля Шаргорода ототожнено з Ролею.
 - Антоній-Юзеф Ролле. [*Zameczki podolskie na kresach multańskich*](https://archive.org/details/dbc.wroc.pl.013191/page/259/mode/2up). 2-ге вид., т. III. Варшава й Краків, 1880. Початок розділу «Szarogród», с. 259–264.
