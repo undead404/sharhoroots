@@ -15,5 +15,6 @@
         "Stara"
     ],
     "editor.formatOnSave": true,
-    "cSpell.enabled": false
+    "cSpell.enabled": false,
+    "js/ts.tsdk.path": "node_modules/typescript"
 }
