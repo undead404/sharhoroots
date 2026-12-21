@@ -335,6 +335,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IV/129). Варшава, т. IV, с. 129, гасла про Клекотину й річку Клекотинку.
+
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=792). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 792.
 
 [^dakhmo-230-1-660-3-6]: [Іменний список дворян Ямпільського повіту за 1904 рік](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128616468). ДАХмО, ф. 230, оп. 1, спр. 660, кадр 3, стор. 2, запис №6.

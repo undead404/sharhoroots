@@ -297,3 +297,7 @@ type: Place
 [^dakhmo-230-1-656-93]: [Родові списки дворян Ямпільського повіту](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128616469). ДАХмО, ф. 230, оп. 1, спр. 656, кадр 93, сторінка 92.
 [^rizzi-zannoni-1772-sheet19]: Джованні Антоніо Ріцці-Дзанноні. [Карта Поділля](https://sbc.org.pl/Content/37480/PDF/37480.pdf#page=1). Париж, 1772. Сілезька бібліотека, O 1508 VI, арк. 19, східна частина між Дністром і Південним Бугом.
 [^ekster-1800-sheet1]: Карл Екстер. Карта Подільської губернії, рукопис, 1800. Російська державна бібліотека, КГР, Ко 111/I-25, [цифрова копія, арк. 1](https://viewer.rsl.ru/ru/rsl01009628153?page=1&rotate=0&theme=black&inversion=off), ділянка довкола Шаргорода й Мурафи.
+
+## Посилання та література
+
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VIII/5). Варшава, т. VIII, с. 5, гасло «Perepilczyńce».

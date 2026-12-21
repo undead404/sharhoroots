@@ -724,6 +724,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/765). Варшава, т. V, с. 765, гасло «Łozowa», п. 1, про село Сербівської волості.
+
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=801). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 801.
 
 - [[Sharhorod-raion#1943 — список ідентифікацій на вінницьких ексгумаціях|Записи про мешканців у списку ідентифікацій під час вінницьких ексгумацій 1943 року]].

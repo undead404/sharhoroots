@@ -148,3 +148,7 @@ type: Place
 [^magomedov-2022-p77-264]: Борис Магомедов. [*Пам’ятки черняхівської культури Вінницької області*](https://irbis-nbuv.gov.ua/E_LIB/PDF/ukr0011939.pdf#page=79). Київ, Інститут археології НАН України, 2022. ISBN 978-617-7810-31-4. С. 77, запис № 264 (PDF-сторінка 79).
 
 [^davio-298-1-22-preview]: ДАВіО. [Фонди давніх актів (справи)](https://arhivevin.quickconnect.to/d/s/601850164686135543/HilseGDQ3uBlFHFLxGSBuJhFaveRF0GR-TLbAKK12Wwg_). У теці `0298` відкрийте `010298-01-00022`. У контекстному меню файла (наприклад, `IMG_0822.JPG`) виберіть «Preview» (попередній перегляд).
+
+## Посилання та література
+
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VI/666). Варшава, т. VI, с. 666, окреме гасло «Morafska słobódka».

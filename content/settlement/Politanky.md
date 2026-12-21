@@ -398,6 +398,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VIII/596). Варшава, т. VIII, с. 596, гасло «Politanki». На шляху до Лозової — гасла про корчми [«Okopa»](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VII/432), т. VII, с. 432, та [«Wydra»](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_XIV/77), т. XIV, с. 77, п. 1.
+
 ### Спільноти місцевих
 
 - [Політанки мої чарівні - Facebook](https://www.facebook.com/groups/291173418748853)

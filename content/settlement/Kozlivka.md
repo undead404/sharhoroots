@@ -190,6 +190,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IV/564). Варшава, т. IV, с. 564, гасло «Kozłówka», п. 1.
+
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=796). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 796.
 
 - [[Sharhorod-raion#1943 — список ідентифікацій на вінницьких ексгумаціях|Записи про мешканців у списку ідентифікацій під час вінницьких ексгумацій 1943 року]].

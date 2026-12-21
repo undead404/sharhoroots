@@ -150,3 +150,7 @@ type: Place
 [^dakhmo-281-1-3837-case]: ДАХмО, ф. 281, оп. 1, спр. 3837. За обкладинкою справу прокурора Кам’янець-Подільського окружного суду відкрито 30 жовтня 1893 року й закінчено 21 грудня 1893 року. У проханні (кадр 12, арк. 8) заявниця назвала обвинуваченого селянином Дерев’янок Шаргородської волості. [FamilySearch, DGS 121926038](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=121926038).
 
 [^davio-copy-register-01-a2853]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2853`.
+
+## Посилання та література
+
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_II/6). Варшава, т. II, с. 6, гасло про Дерев’янки й сусідні хутори.

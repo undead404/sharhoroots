@@ -583,6 +583,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_I/960). Варшава, т. I, с. 960, гасло про Деребчин і окреме гідрографічне гасло про Деребчинку. Додаткове гасло про село — [т. XV, ч. 1, 1900, с. 403](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_XV_cz.1/403).
+
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=782). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 782.
 
 - [[Sharhorod-raion#1943 — список ідентифікацій на вінницьких ексгумаціях|Записи про мешканців у списку ідентифікацій під час вінницьких ексгумацій 1943 року]].

@@ -404,3 +404,7 @@ type: Place
 [^davio-copy-register-01-a2842]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2842`.
 
 [^davio-copy-register-01-a2855]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 01.xlsx, аркуш `2026-06-01_10-59-07`, комірка `A2855`.
+
+## Посилання та література
+
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_XI/803). Варшава, т. XI, с. 803, гасло «Szarogród», запис про Слободу-Шаргородську з Барабаївкою.

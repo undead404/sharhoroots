@@ -77,6 +77,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_XI/803). Варшава, т. XI, с. 803, гасло «Szarogród», запис про Юридику.
+
 - [Географічна картотека ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_). Рубрика «Шаргородська Юридика» у папці `089-с. Шабастівка-Шершні/06` (ярлик `06.txt`).
 
 [^davio-fond-r-5395]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=118), 2015, с. 118, запис Р-5395. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-5395.

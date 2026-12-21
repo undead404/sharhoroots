@@ -417,3 +417,7 @@ type: Place
 [^ekster-podolia-1800]: Карл Екстер. [Карта Подольской губернии: 1800-го года](https://viewer.rsl.ru/ru/rsl01009628153?page=1&rotate=0&theme=black&inversion=off). Рукопис, Ко 111/I-25, арк. 1. Цифрова копія оригіналу, ділянка біля Конатківців.
 
 [^davio-fond-r-4660]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4660. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4660.
+
+## Посилання та література
+
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IV/322). Варшава, т. IV, с. 322, гасло «Konatkowce» про Конатківці біля витоків Дерли.

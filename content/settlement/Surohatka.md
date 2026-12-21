@@ -94,4 +94,6 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_XI/599). Варшава, т. XI, с. 599, гасло «Surrogatka».
+
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=814). Вінниця, 2008. Початок рубрики «Сурогатки» в мартирологу на с. 814.

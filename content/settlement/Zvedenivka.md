@@ -305,6 +305,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_XIV/681). Варшава, т. XIV, с. 681, гасло про Зведенівку Ямпільського повіту.
+
 - Покажчик свідчень про Голодомор подає для Зведенівки посилання «Укр. голокост», Ю. Мицик, 2007, т. 4, с. 31–32. [Картка Зведенівки у *Famine Web Map*](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/master_Holod_Interviews/MapServer/0/751).
 
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=789). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 789.

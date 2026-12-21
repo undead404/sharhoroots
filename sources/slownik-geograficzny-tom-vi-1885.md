@@ -1,3 +1,21 @@
+---
+schema_version: 1
+id: SRC-slownik-geograficzny-tom-vi-1885
+title: "Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich, tom VI"
+type: reference
+date: "1885"
+language: "польська"
+url: "https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VI/"
+local_copy: "books/Tom VI.txt"
+access: open
+last_checked: "2026-12-21"
+parent: SRC-slownik-geograficzny-1880-1902
+inspected:
+  - locator: "Друк. с. 665–666, Morachwa (річка й містечко) і Morafska słobódka"
+    basis: machine_only
+    note: "Посторінковий OCR ICM, локальний Tesseract pol і наявний текстовий експорт. Склад волості, маєткового ключа і католицької парафії подано в різних уривках."
+---
+
 # Географічний словник, том VI (1885)
 
 ## Видання й локальна копія
@@ -32,3 +50,5 @@
 - Цільові статті: `content/settlement/Murafa.md`, `content/settlement/Nova-Murafa.md`.
 
 Решту тому не опрацьовано. Запис слугує для повторного пошуку й не підтверджує всі твердження текстового експорту.
+
+2026-12-21. Посторінкове машинне читання [с. 665](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VI/665) охоплює гасло про річку Мурафу та початок статті про містечко, зокрема склад волості. [С. 666](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VI/666) містить продовження статті, перелік Старомурафського ключа, католицьку парафію та окреме гасло `Morafska słobódka`. Той самий розподіл відтворило локальне розпізнавання офіційних сканів, Tesseract `pol`. Обидва тексти мають статус машинного читання. [Уся серія](slownik-geograficzny-1880-1902.md), [зіставлення з місцевими джерелами](../tasks/research-sharhorod-area-site-icm-historical-editions.md#докази-й-відповідь).

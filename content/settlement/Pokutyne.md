@@ -202,6 +202,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VIII/560). Варшава, т. VIII, с. 560, гасло про Покутине з відомостями про Калитинку.
+
 - Усна історія сільської культури 1920–1930-х років, проєкт Вільяма Нолла (1993–1995). У *Famine Web Map* до Покутиного віднесено чотири інтерв’ю, які записала Антоніна Палагнюк.
   - [Картка аудіофайлу № 108](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/106).
   - [Картка аудіофайлу № 109](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/107).

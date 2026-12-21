@@ -61,6 +61,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IV/415). Варшава, т. IV, с. 415, гасло «Koropownia».
+
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=801). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 801.
 
 [^davio-r4422-1-42-occupation]: ДАВіО, ф. Р-4422, оп. 1, спр. 42, [післявоєнне районне зведення](https://inspector.duckarchive.com/archives/%D0%94%D0%90%D0%92%D1%96%D0%9E/%D0%A04422/1/42), с. 2, № 13 «Кропивня», кадр `00004.JPG`.

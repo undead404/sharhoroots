@@ -181,6 +181,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_III/699). Варшава, т. III, с. 699, гасло про Калитинку.
+
 - Усна історія сільської культури 1920–1930-х років, проєкт Вільяма Нолла (1993–1995). У *Famine Web Map* до Калитинки віднесено одне інтерв’ю, яке записала Антоніна Палагнюк. [Картка аудіофайлу № 107](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/105).
 
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=792). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 792.

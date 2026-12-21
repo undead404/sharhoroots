@@ -57,3 +57,7 @@ type: Place
 [^barabaivka-kreditor-shelter]: Зіновій Кредитор, переказ спогаду матері Дори у [*The Bells of Memory: Memories kept for future generations*](https://www.beithallel-israel.org/wp-content/uploads/2020/06/The-Bells-of-Memory-1.pdf#page=385), упорядник Яків Хельмер. Об’єднання «Зікарон», 2016. С. 387 (PDF-стор. 385), уривок про перехід через Мурашку й схованку в підвалі.
 
 [^opys-1799-222]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 222; також примітка редактора на цій сторінці.
+
+## Посилання та література
+
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_XI/803). Варшава, т. XI, с. 803, гасло «Szarogród», запис про Слободу-Шаргородську з Барабаївкою.

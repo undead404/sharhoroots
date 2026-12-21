@@ -100,7 +100,7 @@ type: Place
 
 Географічний словник зараховує **Пеньківку** до [[Murafa|старомурафського маєткового ключа]]. Довідник того самого року називає Мурафську Пеньківку колишнім власницьким селом. Яких саме земель села могла стосуватися конфіскація старомурафського маєтку, невідомо.[^sgkp-murafa-estate][^penkivka-1885-estate-status]
 
-[^sgkp-murafa-estate]: «Morachwa» // *Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*. Т. VI. Варшава, 1885. За передруком Марціна Коваля [«Murafa - Kościół pod wezwaniem Niepokalanego Poczęcia Najświętszej Maryi Panny»](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-jampolski/murafa), 25 серпня 2022 р., абзац про власників і склад ключа після розповіді про ярмарки.
+[^sgkp-murafa-estate]: «Morachwa» // *Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*. Т. VI. Варшава, 1885. За передруком Марціна Коваля [«Murafa - Kościół pod wezwaniem Niepokalanego Poczęcia Najświętszej Maryi Panny»](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-jampolski/murafa), 25 серпня 2022 р., абзац про власників і склад ключа після розповіді про ярмарки. [С. 666 у цифровій копії видання](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VI/666), абзац про склад маєтку.
 
 [^penkivka-1885-estate-status]: Центральний статистичний комітет. [*Волости и важнейшие селения Европейской России. Выпуск III: Губернии Малороссийские и Юго-Западные*](https://archive.org/details/MostImportantVillagesEuropeanRussia/1885.Vivser_Vyp_3_Gubernii_Malorossiyskie_I_Yugo-Zapadnye_1885/page/n143/mode/2up). Санкт-Петербург, 1885. № 1507, Мурафська Пеньківка.
 
@@ -337,6 +337,8 @@ type: Place
 | 1916 | ДАВіО-65-2-303 | Справа про заповіт селянина Олександра Яковича Дихтяра на користь доньки Ірини Олександрівни Степанковської. У заповіті зазначено будинок і 3 дес. 1565 кв. саж. землі при Пеньківці[^davio-65-2-303-will] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=123130885) | 2 арк. |
 
 ## Посилання та література
+
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VIII/92). Варшава, т. VIII, с. 92, гасло «Pieńkówka», п. 1, про Мурафську Пеньківку, її волость і винокурню.
 
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=812). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 812.
 

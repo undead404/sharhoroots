@@ -210,3 +210,7 @@ type: Place
 [^davio-guide-2015-r-4847]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=307), 2015, с. 307, запис Р-4847.
 
 [^davio-guide-2015-r-4848]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=307), 2015, с. 307, запис Р-4848.
+
+## Посилання та література
+
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VIII/788). Варшава, т. VIII, с. 788, гасло «Popielówka», п. 1, про Попелівку біля Зведенівки.

@@ -74,7 +74,7 @@ type: Place
 
 Географічний словник 1885 року згадує **Заячківку** під назвою Заянчки як передмістя [[Murafa|Старої Мурафи]] та зараховує її до старомурафського маєткового ключа. Яких саме земель Заячківки могла стосуватися конфіскація маєтку після 1831 року, невідомо.[^sgkp-murafa-estate]
 
-[^sgkp-murafa-estate]: «Morachwa» // *Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*. Т. VI. Варшава, 1885. За передруком Марціна Коваля [«Murafa - Kościół pod wezwaniem Niepokalanego Poczęcia Najświętszej Maryi Panny»](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-jampolski/murafa), 25 серпня 2022 р., початковий абзац і абзац про склад ключа після розповіді про ярмарки.
+[^sgkp-murafa-estate]: «Morachwa» // *Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*. Т. VI. Варшава, 1885. За передруком Марціна Коваля [«Murafa - Kościół pod wezwaniem Niepokalanego Poczęcia Najświętszej Maryi Panny»](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-jampolski/murafa), 25 серпня 2022 р., початковий абзац і абзац про склад ключа після розповіді про ярмарки. [С. 666 у цифровій копії видання](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VI/666), абзац про склад маєтку.
 
 ### 1913 — відомість про сільські громади
 
@@ -128,5 +128,7 @@ type: Place
 [^ekster-podolia-1800]: Карл Екстер. [Карта Подольской губернии: 1800-го года](https://viewer.rsl.ru/ru/rsl01009628153?page=1&rotate=0&theme=black&inversion=off). Рукопис, Ко 111/I-25, арк. 1. Цифрова копія оригіналу, ділянка біля Заячківки.
 
 ## Посилання та література
+
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_XIV/288). Варшава, т. XIV, с. 288, гасло «Zajączkówka», п. 1, про Заячківку над Клекотинкою.
 
 - [[Sharhorod-raion#1943 — список ідентифікацій на вінницьких ексгумаціях|Записи про мешканців у списку ідентифікацій під час вінницьких ексгумацій 1943 року]].

@@ -293,6 +293,8 @@ type: Place
 
 ## Посилання та література
 
+- [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_III/69). Варшава, т. III, с. 69, гасло про Гибалівку, п. 1.
+
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=778). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 778.
 
 [^dakhmo-230-1-138-566]: ДАХмО, ф. 230, оп. 1, спр. 138, [іменний список спадкових дворян Могилівського повіту від 6 липня 1835 року](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128612486), кадр 130, стор. 130, запис №566; цифрова копія FamilySearch, DGS 128612486.
