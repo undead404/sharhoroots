@@ -1154,6 +1154,15 @@ ESJF подає для довоєнної ділянки кладовища [[Dz
 
 ## Посилання та література
 
+- Усна історія сільської культури 1920–1930-х років, проєкт Вільяма Нолла (1993–1995). У *Famine Web Map* до Джурина віднесено сім інтерв’ю, які записала Антоніна Палагнюк.
+  - [Картка аудіофайлу № 110](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/108).
+  - [Картка аудіофайлу № 111](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/109).
+  - [Картка аудіофайлу № 112](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/110).
+  - [Картка аудіофайлу № 117](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/115).
+  - [Картка аудіофайлу № 120](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/118).
+  - [Картка аудіофайлу № 124](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/122).
+  - [Картка аудіофайлу № 125](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/123).
+
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=786). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 786.
 
 - Зразки одягу й рушників із Джурина в музеї «Кровець». [Жіноча сорочка](https://krovets.ua/item/kro-2322), [тканий рушник](https://krovets.ua/item/kro-2372) та [вишитий рушник](https://krovets.ua/item/kro-3641).

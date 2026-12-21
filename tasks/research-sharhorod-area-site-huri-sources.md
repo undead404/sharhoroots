@@ -1,17 +1,26 @@
 ---
 title: "Які нові відомості про поселення Шаргородщини дає пошук на ресурсі «Sources on Ukraine Гарвардського українського наукового інституту»?"
 type: ResearchTask
-status: queued
+status: done
 created: 2026-12-07
 article_value: high
-targets: []
+targets:
+  - content/administrative-division/Sharhorod-raion.md
+  - content/settlement/Dzhuryn.md
+  - content/settlement/Kalytynka.md
+  - content/settlement/Plebanivka.md
+  - content/settlement/Pokutyne.md
+  - content/settlement/Zvedenivka.md
 ---
 
 # Які нові відомості про поселення Шаргородщини дає пошук на ресурсі «Sources on Ukraine Гарвардського українського наукового інституту»?
 
 ## Поточний стан
 
-- **Наступна дія:** Зібрати робочий перелік поселень із `content/settlement/`, звірити їхню належність до району перед реформою 2020 року й визначити, які матеріали та режими пошуку доступні на цьому ресурсі.
+- **Установлено / докази:** В атласі MAPA знайдено [12 аудіокарток](#усна-історія-сільської-культури-19201930-х-років), [два пошукові локатори друкованих свідчень](#покажчик-друкованих-свідчень), [показники району 1933 року](#районний-рядок-атласу) і [дві непідтверджені зачіпки щодо переходу парафій](#картки-переходу-православних-парафій).
+- **Покриття й вичерпані маршрути:** Зіставлено 62 поселення передреформеного району з 98 картками ресурсів Fontes. Переглянуто доступні місцеві записи у відповідних шарах MAPA. [Охоплення й межі](#вебпошук).
+- **Відкрито / залежність:** Для вивчення змісту потрібні копії аудіо й зазначених сторінок друкованих свідчень. Для церковних переходів потрібні первісне повідомлення або документи громад. [Межі доступу](#заблокований-доступ--запит-до-людини) · [Завдання про аудіозаписи](research-noll-interviews-kalytynka-pokutyne-dzhuryn.md) · [Завдання про парафії](research-budne-popelivka-parish-transfer-2019.md).
+- **Застосовано:** У п’яти статтях поселень додано пошукові посилання, в статті району — оцінку надсмертності 1933 року. Перевірено схему й Markdown шести статей, локатори та два джерельні записи. [Редакційні рішення](#редакційні-рішення).
 
 ## Питання
 
@@ -38,11 +47,93 @@ targets: []
 
 ### Вебпошук
 
+21 грудня 2026 року. Робочий перелік узято з [таблиці району за переліком ЦВК від 21 березня 2020 року](../content/administrative-division/Sharhorod-raion.md#ради-й-поселення-перед-реформою-2020-року). Усі 62 рядки зіставлено з відповідними статтями в `content/settlement/` і їхніми координатами. Старі й нові Мурафи, інші історичні поселення та сусідні адміністративні центри використовувалися як пошукові орієнтири. У дореформеному списку Шпикова немає.
+
+- **Поля і фільтри Fontes.** [Browse Resources](https://sources-ukraine.huri.share.library.harvard.edu/items/browse?collection=1) показує одну колекцію «Open Access Sources for Ukrainian History». Загальний пошук приймає ключове слово. Розширений пошук має AND, OR і умови на поля Title, Description, Creator, Date, Format, Language, Identifier, Category, English Title, Regional Focus, Keywords, Archive Frequency, User Notes, URL, а також відбір за колекцією, тегами й позначкою Featured. Теги відрізняються від значень поля Regional Focus. Власного пошуку по географічних точках або текстах документів у Fontes не виявлено. Запити `Шаргород`, `Мурафа`, `Szarogród` у вбудованому пошуку дали 0. Контроль `Vinnytsia`, фільтр `Regional Focus contains Vinnytsia` та тег `Vinnytsia` дали записи № 15, 19 і 63. Доменні запити `Шаргород Мурафа Джурин Шпиків Вінниця` та `Sharhorod Murafa Dzhuryn Shpykiv Vinnytsia Podolia` привели до регіональних ресурсів і фасетів, без поселенського запису.
+- **Повний експорт метаданих.** `/api/collections` повернув одну публічну колекцію. Дві сторінки `/api/items?collection=1&per_page=50&page=1` і `page=2` дали 50 + 48 унікальних записів, заголовок `Omeka-Total-Results: 98`. У назвах, описах і решті публічних полів шукали цілі слова або послідовності слів після зведення регістру, апострофів і розділових знаків. Пошук охопив 62 сучасні назви з таблиці, 62 латинкові форми з назв файлів, 244 різні додаткові ключі з `aliases` 62 статей і [всіх 18 історичних груп ранішого огляду](research-sharhorod-area-site-diasporiana.md#точні-групи-історичних-форм-і-юрисдикцій). Польські, російські, румунські, єврейські й латинкові варіанти взято з уже записаних джерел і запитів. Технічні ключі зі статей використовувалися для пошуку, історичні ототожнення з них не виводилися.
+- **Адміністративні ключі.** Додатково зіставлено `Шаргородський район`, `Шаргородский район`, `Старо-Мурафський район`, `Старомурафський район`, `Шаргородська округа`, `Вінницька округа`, `Вінницький окружний адміністративний відділ`, `Винницкий окружной административный отдел`, `Брацлавське воєводство`, `Подільське воєводство`, `województwo podolskie`, `Palatinatus Podoliae`, `Podolė`, `Šarhorodas`, `Vinnytsia`, `Vinnitsa`, `Podolia`, `Podillia`, `Podillya`, `Поділля`, `Вінниччина`, `Вінницька область`, `Державний архів Вінницької області`, `0196`, `6023`. За поселенськими назвами в експорті збігів не було. Усі збіги додаткової серії зосереджені в № 15, 19 і 63. Це спостереження про картки ресурсів та їхню індексацію.
+- **Карти з точками.** Для [шару аудіопокажчика](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0) вивантажено всі 126 записів, зіставлено українські й англійські поля села, райони та координати. [Покажчик друкованих свідчень](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/master_Holod_Interviews/MapServer/0) перевірено за 143 записами регіонального фільтра Вінниччини та Шаргородського району і незалежним просторовим запитом. [Шар переходів парафій](https://maps-huri-ws.net/arcgis/rest/services/religion/church_con_static/MapServer/0) перевірено за 79 картками з міткою `Вінницька` і тим самим просторовим запитом. Прямокутник охоплює координати всіх 62 статей із запасом, `27.91,48.59,28.53,48.94` у WGS 84. [Historic Podillya](research-sharhorod-area-medieval-toponyms.md#покриття-historic-podillya) вже має поіменну перевірку тих самих 62 поселень.
+
+#### Перевірка змісту покажчика й межі охоплення
+
+| Записи Fontes | Опрацьована частина і межі |
+| --- | --- |
+| [№ 19](https://sources-ukraine.huri.share.library.harvard.edu/items/show/19), ДАВіО | Локатор `OARUH_00049`, поля Description і URL. Опис називає 0196 і 6023 та пояснює окреме зберігання описів і справ. Це вже відомий маршрут для перевірки [Р-196-1-736](research-krasne-raion-1926-composition.md), а докладніший попередній перегляд архіву встановив також відкриті теки 6021 і 6129. [Опис фактично переглянутих тек](research-sharhorod-area-site-davio.md#відкриті-теки-описів-та-справ) |
+| [№ 15](https://sources-ukraine.huri.share.library.harvard.edu/items/show/15), [№ 63](https://sources-ukraine.huri.share.library.harvard.edu/items/show/63) | Регіональні збіги в картках «Document exhibitions» ЦДІАК та репозитаріїв ELibUkr. Метадані не називають локального документа, опису або тому. Окремий пошук по ЦДІАК і репозитаріях до цього огляду не включено. |
+| [№ 26](https://sources-ukraine.huri.share.library.harvard.edu/items/show/26), [№ 98](https://sources-ukraine.huri.share.library.harvard.edu/items/show/98), [№ 92](https://sources-ukraine.huri.share.library.harvard.edu/items/show/92) | Раніше опрацьовані [карта свідчень Музею Голодомору](research-sharhorod-area-site-holodomor-victims-map.md), [архів і видання музею](research-sharhorod-area-site-holodomor-museum.md) та [«Імена самостійної України»](research-sharhorod-area-site-geroika.md). Використано наявне покриття. |
+| [№ 33](https://sources-ukraine.huri.share.library.harvard.edu/items/show/33), [№ 91](https://sources-ukraine.huri.share.library.harvard.edu/items/show/91) | Перевірено усні свідчення, вебкарту Голодомору й «Transfer of Parishes». У MAPA зіставлено рівні даних розділів про населення, хлібозаготівлі, колективізацію й адміністративні межі. Загальні карти розподілу втрат та опитувань не дають свідчень про окремі села. Для чорних дощок використано [відомий первинний локатор Голинчинців](research-holynchyntsi-blacklist-1932-1933.md). Зображення карт із тематичних галерей та «Map Archive», фотоархів, інші тематичні й сучасні карти в цій перевірці не читано. |
+| [№ 88](https://sources-ukraine.huri.share.library.harvard.edu/items/show/88), [№ 90](https://sources-ukraine.huri.share.library.harvard.edu/items/show/90) | Переглянуто назви та описи всіх 18 видимих позицій [української колекції СБУ в Hidden Galleries](https://hiddengalleries.eu/digitalarchive/s/en/item-set/418) і перелік документів і записів у [Sitemap Protestant Communities in the USSR](https://www.dhi.ac.uk/protestantizm/sitemap/). Цільової місцевості в описах не визначено. Матеріали подано вибірково. Зображення, аудіо й повні тексти в цих двох добірках не перевірялися. |
+| [№ 23](https://sources-ukraine.huri.share.library.harvard.edu/items/show/23), [№ 25](https://sources-ukraine.huri.share.library.harvard.edu/items/show/25), [№ 37](https://sources-ukraine.huri.share.library.harvard.edu/items/show/37), [№ 39](https://sources-ukraine.huri.share.library.harvard.edu/items/show/39), [№ 69](https://sources-ukraine.huri.share.library.harvard.edu/items/show/69), [№ 93](https://sources-ukraine.huri.share.library.harvard.edu/items/show/93) | Описані в Fontes правові, книжкові, документальні та архівні ресурси зіставлено з уже опрацьованими [законодавством](research-sharhorod-area-site-rada-legislation.md), [Diasporiana](research-sharhorod-area-site-diasporiana.md), [Інститутом історії України](research-sharhorod-area-site-history-institute.md), [«Чтивом»](research-sharhorod-area-site-chtyvo.md), [ДАХмО](research-sharhorod-area-site-dahmo.md) й [Інститутом археології](research-sharhorod-area-site-archaeology-institute.md). Портал архівів та Бабин Яр також мають [окремий огляд порталу](research-sharhorod-area-site-archives-portal.md) і [огляд колекції](research-sharhorod-area-site-babyn-yar.md). |
+| Решта записів | Назви й описи перевірено у повному експорті. Загальноукраїнські книжкові, газетні, іменні, музейні й архівні збірки (зокрема Libraria, «Україніка», Яд Вашем, USHMM, YIVO, Український мартиролог, ЦДАВО) мають власні бази або завдання. Тільки збіг широкої теми чи періоду в Fontes не дає локатора до оригіналу. Для регіонально вузьких добірок про інші території, тематичних добірок без місцевої прив’язки та загальних порталів окремого пошуку поза Fontes не виконували. |
+
 ### Опрацьовані документи
+
+- [*Fontes: Open Access Sources for Ukrainian History*](https://sources-ukraine.huri.share.library.harvard.edu/), розділ «About Fontes», [Advanced Search](https://sources-ukraine.huri.share.library.harvard.edu/items/search) і публічний експорт [колекції 1, с. 1](https://sources-ukraine.huri.share.library.harvard.edu/api/items?collection=1&per_page=50&page=1) та [с. 2](https://sources-ukraine.huri.share.library.harvard.edu/api/items?collection=1&per_page=50&page=2). Прочитано назви, описи, регіональні позначення та маршрути до джерел. Це покажчик сайтів, у якому одиниця опису — ресурс або колекція.
+- HURI, [*The Great Famine Project*](https://www.gis.huri.harvard.edu/great-famine-project) і [*Famine Web Map*](https://www.gis.huri.harvard.edu/famine-web-map), маршрут від [запису Fontes № 91](https://sources-ukraine.huri.share.library.harvard.edu/items/show/91). Прочитано інституційний опис, конфігурацію вебкарти `bdee2d8bbd1f4899a3a21ab013244c8c` і записи публічних шарів за наведеними нижче локаторами. Поля шару передані з бази без OCR. Видання і записи, на які посилаються атрибути, мають окремі межі перевірки. [Джерельний запис](../sources/huri-famine-web-map.md).
+- HURI, [*Transfer of Parishes*](https://www.gis.huri.harvard.edu/transfer-parishes), опис джерела даних РІСУ, конфігурація вебкарти `322ff53397d642c98ee7145737f90a4a` і табличні атрибути шару 0. [Джерельний запис](../sources/huri-transfer-of-parishes.md).
 
 ### Заблокований доступ / запит до людини
 
+- [Запис Fontes № 33](https://sources-ukraine.huri.share.library.harvard.edu/items/show/33) веде на [стару адресу проєкту в Університеті Саскачевану](https://drc.usask.ca/projects/pcuh/aransformation/ukr/index.php). Вбудований браузер відкрив повідомлення DRC «Content not found» з поясненням про міграцію матеріалів. Командний запит до зразка [аудіофайлу № 107](https://drc.usask.ca/projects/pcuh/transformation/audio/107%20-%20William%20Noll%20Project%201993-1995-Vinnytsia%20Oblast%20-%20Dudnyk%20Domna.mp3) отримав 403, навігацію до цього файла вбудований браузер заблокував. Публічні картографічні описи збереглися. Для дослідження змісту потрібні діюча адреса аудіо або копії конкретних файлів за номерами нижче. Дати відновлення доступу ресурс не назвав.
+- Для друкованих свідчень про Плебанівку та Зведенівку вікно карти показує лише значення `Document`. Діючого посилання до саме цих сторінок у картці шару й матеріалах проєкту не встановлено. [Спільне коротке посилання](https://goo.gl/BFwv3J) для двох місцевих карток переходу парафій повернуло 404. [«Українська революція: архівні хроніки» за Fontes № 87](https://sources-ukraine.huri.share.library.harvard.edu/items/show/87) у вебінструменті показала перевірку reCAPTCHA. У самій картці Fontes є хронологічна побудова добірки, конкретного місцевого документа немає.
+
 ## Докази й відповідь
+
+### Усна історія сільської культури 1920–1930-х років
+
+Шар MAPA «Oral History of Ukrainian Village Culture of the 1920-30s» містить 126 точкових записів. Дванадцять із них мають назви Калитинки, Покутиного або Джурина та координати відповідних поселень. В усіх 12 картках є регіональна мітка `Вінничина`, Ямпільський повіт у полі повіту на 1922 рік (`F1922_povit_UKR`) і Шаргородський район у полях району на 1933 рік та сучасного району за версією шару. В усіх у полі інтерв’юерки зазначена Антоніна Палагнюк. Назви файлів відносять записи до проєкту Вільяма Нолла 1993–1995 років, що збігається з описом Fontes № 33. Прив’язка `village_UKR` може позначати місце опитування чи проживання, а час і місце конкретних подій з’ясовуються за аудіо. Роки народження в двох картках пізніші за 1933 рік. Картки файлів № 109 і 122 із Покутиного стосуються двох оповідачок із різними по батькові й роками народження. Імена двох оповідачів, які можуть бути живими, залишено у вихідному каталозі. Для пошуку досить номерів файлів і карток.
+
+| Поселення | № файла | Ім’я в картці | Запис ArcGIS |
+| --- | --- | --- | --- |
+| Калитинка | 107 | Домна Федорівна Дудник | [105](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/105) |
+| Покутине | 108 | Параска Іванівна Любичанківська | [106](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/106) |
+| Покутине | 109 | У картці | [107](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/107) |
+| Покутине | 121 | Соломія Пилипівна Кравчук | [119](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/119) |
+| Покутине | 122 | Марія Василівна Палагнюк | [120](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/120) |
+| Джурин | 110 | У картці | [108](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/108) |
+| Джурин | 111 | Григорій Васильович Трач | [109](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/109) |
+| Джурин | 112 | Надія Михайлівна Вуйц | [110](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/110) |
+| Джурин | 117 | Ядвіга Василівна Некрутяк | [115](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/115) |
+| Джурин | 120 | Марія Олексіївна Мудра | [118](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/118) |
+| Джурин | 124 | Наталка Тарасівна Урбанська | [122](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/122) |
+| Джурин | 125 | Марія Василівна Волошина | [123](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/123) |
+
+Номери та імена відрізняються від записів Дмитра Кулібаби й В. В. Антипенко 2002–2003 років, уже відомих [з дослідження джуринських свідчень](research-dzhuryn-holodomor-testimony-origins.md). Музейні матеріали про Голодомор у Калитинці й Покутиному [зафіксовано окремо](research-sharhorod-area-site-holodomor-museum.md#охоплення-за-поселеннями). Виявлені картки дають нові адреси пошуку аудіо.
+
+### Покажчик друкованих свідчень
+
+В іншому шарі тієї самої карти, «Testimonies» (`master_Holod_Interviews`, підшар 0), є дві місцеві точки з районною міткою `Sharhorods’kyj` і відповідними координатами. Це зведені бібліографічно-тематичні записи про вже видані свідчення. Їх слід відрізняти від карток аудіо проєкту Нолла.
+
+| Поселення | Що вказано в полі `Document` | Запис |
+| --- | --- | --- |
+| Плебанівка | `Пам’ятьнароду.Книга1.С.342-343;581-582;`, кількість опитаних 2 | [719](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/master_Holod_Interviews/MapServer/0/719) |
+| Зведенівка | `Укр.голокост:Ю.Мицик,2007.Vol.4.P.31-32`, кількість опитаних 1 | [751](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/master_Holod_Interviews/MapServer/0/751) |
+
+Картки дають сторінки для пошуку. Назву й видання позиції «Пам’ять народу» варто звірити за титулом примірника, а віднесення самих спогадів до відповідного села — за текстом. У цих рядках карти поля `Raion_1932` і `HistoricTimeFrame` порожні. Для Зведенівки тогочасний адміністративний контекст встановлюється окремо: сільраду передали зі складу Брацлавського району до відновленого Шпиківського 1933 року. [Звірка за постановою](research-shpykiv-raion-1931-1933-transition.md).
+
+### Районний рядок атласу
+
+У тематичних шарах *The Great Famine Project* є рядок `Ray-1933-04-59`, `ID3304=59`, `OBJECTID=133`, Шаргородський район Вінницької області. Поля відносять геометрію до 1 квітня — 14 грудня 1933 року. [Шар колективізації, підшар 4](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/master_collect/MapServer/4/133) позначає 67,6% колективізованих господарств, поле `collect_percent_oct_dec_1932` має підпис «Collectivized Households in 1932, %». [Галерея колективізації](https://www.gis.huri.harvard.edu/collectivization) називає джерелом статистичний довідник за редакцією О. Асаткіна. У полях хлібозаготівель 1932–1933 років стоять план 7392 т і фактична заготівля 7662 т, 103,6% плану. [Галерея хлібозаготівель](https://www.gis.huri.harvard.edu/procurement-and-grain-loans) називає збірник документів Р. Я. Пирога і довідник 1933 року.
+
+Шар [«Rural Direct Famine Losses, 1933, per 1000; raions»](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/master_losses/MapServer/5/133) показує оцінку 143,6 на тисячу сільського населення. Підшар [4](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/master_losses/MapServer/4/133) подає 139,3 на тисячу всього населення, підшари [7](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/master_losses/MapServer/7/133) і [8](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/master_losses/MapServer/8/133) — абсолютні оцінки 11743 і 11649. Суфікс `1933_1934` у полях відрізняється від датування підшарів. У налаштуваннях вікон цих чотирьох шарів величини явно підписані як втрати 1933 року. [Методична сторінка](https://www.gis.huri.harvard.edu/demographic-research#about-the-ptoukha-institute) описує демографічну реконструкцію та розрізняє надлишкову смертність і дефіцит народжень. Показники слід атрибутувати атласу як оцінки прямих втрат району в межах його картографічної основи, яка відрізняється від переліку 62 поселень перед реформою 2020 року.
+
+### Картки переходу православних парафій
+
+Шар *Transfer of Parishes* побудовано на даних РІСУ для проміжку від середини грудня 2018 до 17 березня 2019 року. За сучасними координатами два його записи місцеві. Обидва датовано 11 січня 2019 року, обидва називають ієрея Михаїла Івченка і вказують спільне коротке посилання, яке нині повертає 404. Читання карток певне. Спільне посилання й повторення деталей залишають залежність між записами і юридичний перебіг подій відкритими.
+
+| Запис | Атрибути й звірка місця |
+| --- | --- |
+| [50](https://maps-huri-ws.net/arcgis/rest/services/religion/church_con_static/MapServer/0/50) | «Будне, храм святого великомученика Дмитра Солунського», 48.717996, 28.016537. Координати збігаються з точкою [церкви Святого Димитрія](../content/registrar/Budne-orthodox-Demetrius.md). |
+| [51](https://maps-huri-ws.net/arcgis/rest/services/religion/church_con_static/MapServer/0/51) | «Зведенівка, Свято-Миколаївський храм (Попелівка)», 48.713299, 28.409316. У картці прямо зазначено північну частину Зведенівки й назву Попелівка. У місцевій документації є окрема [попелівська церква Святого Миколая](../content/registrar/Popelivka-orthodox-Nicholas.md) та [зведенівська церква Успіння Богородиці](../content/registrar/Zvedenivka-orthodox-Dormition.md). Зібрані раніше єпархіальне повідомлення про перехід у 2019 році та згадка ОВА про повернення споруди у 2023 році не звірені до тотожності з Миколаївським храмом. [Попередня збірка свідчень](research-sharhorod-christian-violence-1991-2026.md#опрацьовані-документи), [запис звітів ОВА](../sources/vinnytsia-ova-religious-network-reports.md). |
+
+У тому самому прямокутнику є [запис 261](https://maps-huri-ws.net/arcgis/rest/services/religion/church_con_static/MapServer/0/261) про Біляни Чернівецького району, поза переліком 62. У картці збереглося спростування первісної звістки про перехід і дата вилучення з переліку 5 лютого 2019 року. За координатами відсіяно однойменні Пеньківку (№ 97, 49.371811, 28.272675) та Писарівку (№ 183, 49.196065, 28.601501), чиї точки лежать поза цільовими селами. Для решти сіл ці перевірки визначають лише покриття вибірки шару.
+
+### Редакційні рішення
+
+- Додано посилання на дванадцять аудіокарток із номерами файлів до розділів «Посилання та література» [Калитинки](../content/settlement/Kalytynka.md#посилання-та-література), [Покутиного](../content/settlement/Pokutyne.md#посилання-та-література) та [Джурина](../content/settlement/Dzhuryn.md#посилання-та-література). Відомості про зміст інтерв’ю потребують доступу до аудіо. [Окреме завдання для записів проєкту Нолла](research-noll-interviews-kalytynka-pokutyne-dzhuryn.md).
+- Внесено посторінкові посилання з покажчика MAPA до розділів «Посилання та література» [Плебанівки](../content/settlement/Plebanivka.md#посилання-та-література) й [Зведенівки](../content/settlement/Zvedenivka.md#посилання-та-література). Для цитування змісту потрібні титули й зазначені сторінки обох видань.
+- До [статті Шаргородського району](../content/administrative-division/Sharhorod-raion.md#голодомор-19321933-років) додано оцінку надсмертності від голоду за 1933 рік і датування меж району на карті. Показники колективізації й заготівель залишено вище до звірки періодів, методів укладання та охоплення з уже опублікованими рядами. Абсолютні оцінки втрат потребують окремої звірки полів і методики.
+- Картки про Будне й Попелівку залишено в [записі джерела](../sources/huri-transfer-of-parishes.md). Для підтвердження виду події й тотожності громад потрібні первісне повідомлення або документи з посвятою, адресою чи ідентифікатором. [Окреме завдання про церковні переходи](research-budne-popelivka-parish-transfer-2019.md).
 
 ## Критерій завершення
 

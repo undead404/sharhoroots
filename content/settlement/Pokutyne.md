@@ -202,6 +202,12 @@ type: Place
 
 ## Посилання та література
 
+- Усна історія сільської культури 1920–1930-х років, проєкт Вільяма Нолла (1993–1995). У *Famine Web Map* до Покутиного віднесено чотири інтерв’ю, які записала Антоніна Палагнюк.
+  - [Картка аудіофайлу № 108](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/106).
+  - [Картка аудіофайлу № 109](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/107).
+  - [Картка аудіофайлу № 121](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/119).
+  - [Картка аудіофайлу № 122](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/120).
+
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=812). Вінниця, 2008. Початок рубрики «Покутино» в мартирологу на с. 812.
 
 - [Чоловічий сачок із Покутиного](https://krovets.ua/item/kro-1185) в каталозі музею «Кровець».
