@@ -1623,7 +1623,11 @@ type: Place
 
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=807). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 807.
 
+- Леон Бялковський. [*Podole w XVI wieku : rysy społeczne i gospodarcze*](https://archive.org/details/podolew16wiekury00biakuoft). Варшава, 1920. Для пошуку згадок поріччя Мурахви — [кадри n77–n78](https://archive.org/details/podolew16wiekury00biakuoft/page/n77/mode/2up).
+
 - Наполеон Орда. [*Murachwa (Gubernia Podolska)*](https://www.europeana.eu/en/item/455/_nnf281V), 1875. Ягеллонська бібліотека, 34201 IV Mag. Oddz. Graf., цифровий об’єкт 226194, позиція [47].
+
+- Університет Індіани, Archives of Historical and Ethnographic Yiddish Memories. У покажчику [MDV 307](https://archive.org/details/aheym-interview-mdv307-dv140g337-h415pz188) позначено фрагмент про Мурафу, s0002 (00:01:34–00:04:04).
 
 - Архів відеосвідчень про Голокост Фортунова. Мурафу Вінницької області зазначено в описах трьох інтерв’ю. Перегляд записів потребує дозволу архіву.
   - [Сильвія Л., HVT 0348](https://fortunoff.aviaryplatform.com/r/fq9q23r281) ([опис EHRI](https://portal.ehri-project.eu/units/us-005583-hvt_0348)).

@@ -1023,6 +1023,18 @@ type: Organization
 - Фаня Вайсман. [*Fanya Vaysman memoir*](https://collections.ushmm.org/search/catalog/irn500687). Меморіальний музей Голокосту США, 1995.A.0456. За описом музею, у восьмисторінковому рукописі від червня 1994 року авторка зі Шпикова згадує табір у Печері, Шаргородське гетто й переховування в лісі після втечі.
 - Доня Райх. [*Donya Raykh memoir*](https://collections.ushmm.org/search/catalog/irn501312). Меморіальний музей Голокосту США, 1996.A.0243. За описом музею, в односторінковому машинописі йдеться про перебування в неназваному селі й подальшу депортацію до Шаргорода.
 
+### Покажчик AHEYM
+
+Університет Індіани, [Archives of Historical and Ethnographic Yiddish Memories](https://archive.org/details/aheym-archives). Картки з фрагментами, які покажчик пов’язує із Шаргородом. Час указує початок відповідного сегмента.
+
+- [MDV 761](https://archive.org/details/aheym-interview-mdv761-h702qv92s-8w32rt33z), s0009 від 00:15:10.
+- [MDV 762](https://archive.org/details/aheym-interview-mdv762-h702qv92s-zp38x202c), s0011 від 00:49:21 та s0012 від 00:50:21.
+- [MDV 763](https://archive.org/details/aheym-interview-mdv763-h702qv92s-hh63th55d), s0001 від 00:00:00 та s0007–s0008 від 00:19:30.
+- [MDV 252](https://archive.org/details/aheym-interview-mdv252-1r66jp53x-zs25xx761), s0018 від 00:51:32.
+- [MDV 258](https://archive.org/details/aheym-interview-mdv258-1r66jp53x-wp9897077), s0004 від 00:18:13.
+- [MDV 276](https://archive.org/details/aheym-interview-mdv276-jm215987q-8049gt476), s0011 від 00:29:25.
+- [MDV 684](https://archive.org/details/aheym-interview-mdv684-k0698w669-nk323224x), s0004–s0005 від 00:18:09.
+
 ### Усні свідчення про Голокост
 
 За покажчиком Архіву візуальної історії Фундації Шоа станом на червень 2009 року 58 інтерв’ю записано в Шаргороді.[^brooks-2013-p35] За тематичним покажчиком цього ж архіву Шаргород обговорювали у 240 інтерв’ю про Голокост у Трансністрії.[^brooks-2013-p57]

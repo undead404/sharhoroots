@@ -249,3 +249,7 @@ type: AdministrativeArea
 [^davio-copy-register-00-a16938-a16979]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 00.xlsx, аркуш `2026-06-01_11-04-19`, комірки `A16938–A16979`.
 
 [^davio-copy-register-00-a19434-a19461]: ДАВіО. [*Книга обліку справ, на які створено цифрові копії*](https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww), 00.xlsx, аркуш `2026-06-01_11-04-19`, комірки `A19434–A19461`.
+
+## Посилання та література
+
+- [*Довідник адмінтерподілу УСРР за станом на 15 грудня 1935 р.*](https://archive.org/download/dov-admterpod-1936/DovAdmterpod_1936_text.pdf#page=130). Упорядник Г. К. Фартушний. Київ, «Радянське будівництво і право», 1936. Рубрика «Шпиківський район», сторінка 130 PDF.

@@ -437,6 +437,10 @@ type: PlaceOfWorship
 [^kanal33-sharhorod-florian-2021]: Роман Ковальський. [«425 років освячення цьогоріч Храму Святого Флоріана у Шаргороді! Він одне із 7 чудес Вінниччини...»](https://33kanal.com/news/130054.html). «33-й канал», 4 травня 2021 року, початкові абзаци зі словами Володимира Барецького.
 [^kanal33-sharhorod-year-of-christ-2021]: [5 див Хресної дороги та «Рік Христа» в Шаргороді](https://33kanal.com/news/147576.html). «33-й канал», 28 серпня 2021 року, абзаци «14 вересня 2022-го року…» і «Триває відновлення…».
 
+## Посилання та література
+
+- *Directorium Officii Divini ac Missarum ad usum Diæcesis Camenecensis*. Для пошуку запису «Szarogród» в таблицях парафій Кам’янецької дієцезії — [випуск на 1859 рік, кадри n99–n100](https://archive.org/details/dlibra.kul.pl.25097_V-6859_Directorium-Officii-/page/n100/mode/1up) і [випуск на 1860 рік, кадри n103–n104](https://archive.org/details/dlibra.kul.pl.25099_V-6859_Directorium-Officii-/page/n103/mode/2up).
+
 [^sharhorod-catholic-directory1913]: [*Весь Юго-Западный край: справочная и адресная книга по Киевской, Подольской и Волынской губерниям*](https://elib.nlu.org.ua/object.html?id=7492) / упоряд. М. В. Довнар-Запольський; за ред. А. І. Ярошевича. Київ: товариство Фіш і Вольсов, 1913. С. 1026, [слайд 1096](https://elib.nlu.org.ua/files/Disk2//000000007492/jpg/1096.jpg).
 
 [^dakhmo-230-1-150-1184]: ДАХмО, ф. 230, оп. 1, спр. 150, журнал вхідних документів за 1836 рік, арк. 310, № 1184; рішення від 24 вересня, № 2376. [FamilySearch, DGS 128612564](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128612564), кадр 312. Читання надане дослідником; два непевно прочитані слова прохання не використані для тлумачення руху книг.

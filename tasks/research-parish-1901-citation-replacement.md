@@ -10,6 +10,7 @@ targets:
   - content/registrar/Dzhuryn-orthodox-Marymas.md
   - content/registrar/Holynchyntsi-orthodox-Demetrius.md
   - content/registrar/Ivashkivtsi-orthodox-Marymas.md
+  - content/registrar/Kalynivka-orthodox-Onuphrius.md
   - content/registrar/Khomenky-orthodox-Mary-Conception.md
   - content/registrar/Kopystyryn-orthodox-Paraskeva.md
   - content/registrar/Krasne-catholic.md
@@ -92,6 +93,7 @@ targets:
 | [Церква Різдва Богородиці, Джурин](../content/registrar/Dzhuryn-orthodox-Marymas.md) | Цитата про передмістя, відокремлення парафії, храм, причт і школу |
 | [Церква Святого Димитрія, Голинчинці](../content/registrar/Holynchyntsi-orthodox-Demetrius.md) | Підрозділи 1866, 1868, 1873, 1883 і 1901 років. Храм, причтові будинки й школа |
 | [Івашківці](../content/settlement/Ivashkivtsi.md#1901), [Церква Різдва Богородиці](../content/registrar/Ivashkivtsi-orthodox-Marymas.md#1901) | Спільне посилання на Вікіпедію супроводжує уривки про місцевість, населення та заняття, а також про храм і школу. У [попередньому зіставленні однойменних сіл](research-ivashkivtsi-early-name-identification.md#опрацьовані-документи) непідтверджений OCR вказує на № 878, с. 705 (НІБУ, PDF 733). За цим локатором звірити обидва уривки. |
+| [Церква Святого Онуфрія, Калинівка](../content/registrar/Kalynivka-orthodox-Onuphrius.md#історія) | У підрозділах 1740, 1795, 1807, 1830, 1863, 1882, 1886, 1888, 1892 і 1901 років посилання супроводжує відомості про храми, школу, причтовий будинок, іконостас та цитований опис парафії. Ю. І. Блажевич відсилає до с. 598–600 репринту 2009 року у зв’язку з іконою святого Онуфрія. Звірити пагінацію й усі твердження за примірником видання 1901 року. [Збірник і локатор](../sources/mohyliv-podilskyi-conference-2015.md#корисні-локатори) · [Перевірка походження ікони](research-kalynivka-onuphrius-icon-provenance.md). |
 | [Церква Зачаття Святої Анни, Хоменки](../content/registrar/Khomenky-orthodox-Mary-Conception.md) | Підрозділи 1830, 1843, 1867, 1868 і 1901 років. Два храми, школа й цитований опис |
 | [Церква Святої Параскеви, Копистирин](../content/registrar/Kopystyryn-orthodox-Paraskeva.md#історія) | У підрозділах 1863, 1866, 1867, 1869, 1898, 1899 і 1901 років та сама сторінка Вікіпедії стоїть при відомостях про храм, школу, об’єднання парафій, причт та цитований опис. Звірити кожне твердження з примірником НІБУ. |
 | [Костел Святого Антонія, Красне](../content/registrar/Krasne-catholic.md#історія) | Цитований опис мурованого костелу, датування його спорудження 1830 роком і чисельність парафіян (2852 особи). Посилання на Вікіпедію супроводжує цитату, потрібна звірка в примірнику НІБУ. |
