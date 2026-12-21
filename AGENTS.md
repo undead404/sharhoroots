@@ -32,6 +32,7 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 | Operation | Load before doing it |
 | --- | --- |
 | Edit any article | [Vault editing rules](.agents/references/vault-editing.md) and [editorial policy](EDITORIAL.md) |
+| Draft or revise article prose that describes violence | [violence-prose](.agents/skills/violence-prose/SKILL.md) |
 | Research historical/genealogical claims | [research-facts](.agents/skills/research-facts/SKILL.md); check local tasks, sources, and books before searching |
 | Use Nysh's Світлиця, case notebook, source search, or developer feedback | [Nysh workflows](NYSH.md#світлиця) and [Nysh project rules](.agents/skills/research-facts/references/nysh-archival.md) |
 | Create a research task | [create-research-task](.agents/skills/create-research-task/SKILL.md) |
