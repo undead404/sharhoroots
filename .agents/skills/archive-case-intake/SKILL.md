@@ -35,7 +35,7 @@ Extract only what the payload supplies:
 - number of folios/sheets, if supplied;
 - every supplied scan or document URL.
 
-Preserve the archival identifier and its digits exactly; format separators to match nearby rows (for example, `ЦДІАК 442-1-2088` may be styled `ЦДІАК-442-1-2088`). Render the description in concise Ukrainian table wording; this is an editorial translation, not a verbatim archival title. Render foreign personal and place names in Ukrainian script, using established Ukrainian forms or consistent transliteration/transcription, and do not add the original foreign spelling alongside them. Retain important names, roles, places, dates, and the source's uncertainty or allegations; do not add facts or imply that a catalog description proves the described event occurred.
+Preserve the archive abbreviation, prefixes, letters, and digits exactly. Format separators to match nearby rows (for example, `ЦДІАК 442-1-2088` may be styled `ЦДІАК-442-1-2088`). Use concise Ukrainian descriptions in table rows and preserve the original wording when citing an exact catalogue title. Follow the [vault language rules](../../references/vault-editing.md) and relevant topic skills for personal and place names. Retain important names, roles, places, dates, and the source's uncertainty or allegations. A catalogue description alone establishes what the catalogue says about the event.
 
 For `Час` in a general related-case table, use one year or a year range, as specified by `related-cases-table`. For a census or tax revision listing people, use `Роки` as specified by `census-revision-table` (one year or a range). Strip day and month from full dates everywhere; for example, `6 жовтня 1836 — 4 лютого 1837` becomes `1836-1837`, while two full dates in the same year become that single year. Do not retain exact day/month dates in `Примітка`. Include a supplied folio count there; never infer a missing folio count.
 
@@ -76,7 +76,7 @@ After editing:
 - confirm rows are valid Markdown and the edited table follows the applicable skill's chronological order;
 - search the target tables again to confirm no duplicate archival reference was introduced;
 - confirm links match the submitted URLs and no URL was inferred;
-- confirm table wording is Ukrainian and foreign personal and place names are rendered in Ukrainian script, except when part of an exact publication title;
+- compare archive abbreviations and exact titles with the supplied data, and check descriptions and names against the vault language rules and relevant topic skills;
 - inspect the diff for accidental changes to unrelated prose, frontmatter, or table rows.
 
 Report the target articles and sections, any section created, duplicate rows merged/skipped, ambiguous targets left untouched, and checks run. Do not claim that scan contents were verified unless they were separately inspected.

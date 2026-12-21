@@ -42,7 +42,7 @@ For a new introduction or substantial narrative addition, route the assignment t
 ## Verify and report
 
 After editing, re-read the changed passages in context. Confirm that only justified destination articles changed, retained user-provided facts and uncertainty remain intact, document assertions were not promoted to established events merely through transcription confidence, and privacy decisions were applied. Check that any cross-page summary serves its own readers and that newly identified genealogical records are reachable from the affected settlement pages under [content-placement](../content-placement/SKILL.md). Check links touched by the edit and inspect the diff for unrelated changes.
-Confirm that all added reader-facing text is Ukrainian and that foreign personal and place names are rendered in Ukrainian script, except when part of an exact publication title.
+Check added text against the [vault language rules](../../references/vault-editing.md) and the relevant topic skills, including personal-name forms, exact titles, and archive abbreviations.
 
 Report:
 

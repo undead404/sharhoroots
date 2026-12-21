@@ -19,7 +19,7 @@ Use [edit-historical-prose](../edit-historical-prose/SKILL.md) for how to work w
 
 ## Editorial standard
 
-- Correct Ukrainian spelling, grammar, punctuation, agreement, word choice, and awkward or ambiguous phrasing. Apply the repository's `content/` language rule: authored reader-facing text is Ukrainian; foreign personal and place names are rendered in Ukrainian script; another language remains only in the exact title of an actual publication. Translate or summarize other foreign-language source wording rather than reproducing it.
+- Correct Ukrainian spelling, grammar, punctuation, agreement, word choice, and awkward or ambiguous phrasing. Apply the [vault language rules](../../references/vault-editing.md) and the relevant topic skills when editing names and titles.
 - Preserve every substantive proposition, name, date, relationship, attribution, citation, link, and useful qualification. Do not silently cut, add, rearrange, or relocate factual content. Do not turn an inference, possibility, oral tradition, or source-limited statement into an established fact.
 - Never make a statement stronger, broader, more precise, or more certain than before. Keep qualifiers such as *можливо* and *ймовірно* when they carry evidential meaning. If the intended meaning cannot be determined safely from the text and context, preserve the passage and report the ambiguity instead of resolving it by guesswork.
 - Preserve the article's heading hierarchy, chronology, Markdown structure, citations, Obsidian wikilinks, embeds, literal identifiers, archival codes, and URLs. Correct clear Ukrainian errors in reader-facing headings and labels without changing their scope or structure. Avoid opaque internal identifiers in reader-facing prose; if clarifying one would require changing what it refers to, flag it for a meaning pass instead.
@@ -34,6 +34,6 @@ Use [edit-historical-prose](../edit-historical-prose/SKILL.md) for how to work w
 
 - Do not perform historical verification or external research. Apply the [root evidence rules](../../../AGENTS.md#language-and-evidence). Preserve the scope of user-supplied facts, the attribution of document assertions, and any uncertainty. Route authorized historical verification through the [coordination workflow](../../references/research-editorial-workflow.md).
 - Do not change table data, archival identifiers, source locators, or URLs to make them look more regular. If wording work necessarily touches a specialized table's layout or contents, stop and follow the corresponding table skill before editing; leave non-wording changes for `/edit-meaning`.
-- Keep all authored `content/` reader-facing text in Ukrainian and preserve exact publication titles and literal identifiers. Preserve filenames, routes, and unrelated notes. For encountered external links, use [evaluate-external-source](../evaluate-external-source/SKILL.md).
+- Preserve filenames, routes, and unrelated notes. For encountered external links, use [evaluate-external-source](../evaluate-external-source/SKILL.md).
 
 Before finishing, reread each changed passage in context. Confirm the Ukrainian is correct and natural, the description is concise and aligned with the body, and no fact, evidence, structure, link, or degree of certainty has changed. Report the files edited and any meaning issue or ambiguity left for a separate pass.

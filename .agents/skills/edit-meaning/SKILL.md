@@ -56,7 +56,7 @@ Create a research task for a missing section only when there is a worthwhile, co
 ## Frontmatter, language, and structural boundaries
 
 - Load and follow `@content-frontmatter` whenever editing YAML frontmatter. Update only the `description` unless the user explicitly requests another metadata change. Keep it concise (about 150 characters or fewer where practical), accurate, Ukrainian, and evidence-aligned.
-- Write all authored reader-facing `content/` text in Ukrainian. Follow the repository's Ukrainian-script rendering for foreign personal and place names; retain another language only for the exact title of an actual publication. Preserve literal identifiers, archival references, URLs, citations, wikilinks, embeds, and machine-required syntax.
+- Apply the [vault language rules](../../references/vault-editing.md) and the relevant topic skills when editing names and titles. Preserve literal identifiers, archival references, URLs, citations, wikilinks, embeds, and machine-required syntax.
 - Do not edit unrelated articles or tasks, change published paths, create articles, or perform broad metadata or formatting sweeps. When an edit touches a specialized table, follow its required skill and preserve all existing information that remains in scope.
 
 ## Verify and report
