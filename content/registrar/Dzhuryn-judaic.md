@@ -636,6 +636,15 @@ type: Organization
 
 [^centropa-krais-tailoring]: Леонід Крайс, [інтерв’ю Еллі Левицькій](https://www.centropa.org/en/biography/leonid-krais), Київ, листопад 2002 року, Centropa. Розділ про війну, абзац, що починається зі згадки про партизанський рух 1943 року.
 
+### Свідчення родини Данкнерів і Ліпмана Кунштадта
+
+Родина Данкнерів пережила гетто в [[Dzhuryn|Джурині]], за викладом Стефана Крістіана Йонеску. В архіві Яд Вашем зберігається біографія Арманда (Ніні) Данкнера з уривками щоденника його сестри Ґертруди (Труде).[^ionescu-2025-dankner]
+
+Щоденник секретаря ради гетто [[#Рада, поліція та суд гетто|Ліпмана Кунштадта]] вийшов у Яд Вашем 2022 року. Для його свідчень про зустрічі з радянськими військовими після завершення окупації Йонеску відсилає до с. 514–550 видання.[^ionescu-2025-p260-kunstadt]
+
+[^ionescu-2025-dankner]: Стефан Крістіан Йонеску. [«Liberators, Partners, and Rapists: Jewish Women from Romania Encountering Red Army Soldiers around the End of World War II»](https://www.jstor.org/stable/jj.35003808.12) // *Shattered Liberation: Sexualized Violence Against Holocaust Survivors, 1943–1946*. Purdue University Press, 2025. С. 253–254, прим. 31, і с. 260, прим. 56. Біографія Арманда Данкнера з уривками щоденника Ґертруди Данкнер за прим. 31 — Yad Vashem Documents Archive, RG 0.33, File 9998, с. 139–140.
+[^ionescu-2025-p260-kunstadt]: Стефан Крістіан Йонеску. [«Liberators, Partners, and Rapists: Jewish Women from Romania Encountering Red Army Soldiers around the End of World War II»](https://www.jstor.org/stable/jj.35003808.12) // *Shattered Liberation: Sexualized Violence Against Holocaust Survivors, 1943–1946*. Purdue University Press, 2025. С. 260, прим. 53. Видання щоденника за приміткою — Lipman Kunstadt, *Diary from Hell in Transnistria, 1942–1944*. Yad Vashem, 2022. С. 514–550.
+
 ### Кладовище: обстеження й межі
 
 В описі обстеження кладовища **єврейського товариства Джурина**, яке М. Л. Фукс із Вінниці провів 18 жовтня 1994 року, зазначено, що ділянкою володіє муніципалітет, а її межі не змінювалися від 1939 року. Це відомості обстеження, а не документ про право власності чи затвердження меж.[^dzhuryn-survey-1994]
