@@ -1842,8 +1842,8 @@ type: Place
 
 [^jdc-shargorod-report-credit]: [*REPORT ON SHARGOROD KIEV GUBERNIA*](https://search.archives.jdc.org/multimedia/Documents/NY_AR2132/499-505/NY_AR2132_00796.pdf#page=1). JDC Archives, `NY AR192132 / 4 / 30 / 4 / 503`, Item 356901, PDF 1, абзац про кредит і початкову групу з п’яти осіб. У кошторисі рядок щодо позико-ощадного товариства містить разову суму 750, при якій грошову одиницю не зазначено.
 
-[^davio-r991-2-106-credit-p19]: ДАВіО, ф. Р-991, оп. 2, спр. 106, [опис справи в J-Doc](https://jdoc.org.il/items/show/2654), крайні дати справи 1925–1926. Доповідь про становище євреїв Могилівської округи, PDF-сторінка 19 (внутрішня с. 18), абзаци про позико-ощадне товариство та його правління.
-[^davio-r991-2-106-cash-fund-p19-p20]: ДАВіО, ф. Р-991, оп. 2, спр. 106, [опис справи в J-Doc](https://jdoc.org.il/items/show/2654), кінець PDF-сторінки 19 (внутрішня с. 18) і початок PDF-сторінки 20, абзац про касу взаємодопомоги.
+[^davio-r991-2-106-credit-p19]: ДАВіО, ф. Р-991, оп. 2, спр. 106, крайні дати справи 1925–1926. Доповідь про становище євреїв Могилівської округи, [PDF-сторінка 19](https://jdoc.org.il/files/original/d504422f507abdb31d2750adaba6bd7d.pdf#page=19) (внутрішня с. 18), абзаци про позико-ощадне товариство та його правління.
+[^davio-r991-2-106-cash-fund-p19-p20]: ДАВіО, ф. Р-991, оп. 2, спр. 106, [PDF-сторінки 19–20](https://jdoc.org.il/files/original/d504422f507abdb31d2750adaba6bd7d.pdf#page=19), кінець сторінки 19 (внутрішня с. 18) і початок сторінки 20, абзац про касу взаємодопомоги.
 
 [^jdc-shargorod-loan-kassa-1927]: [*American Jewish Joint Agricultural Corporation*](https://search.archives.jdc.org/multimedia/Documents/NY_AR2132/522-525c/NY_AR2132_00843.pdf#page=46). JDC Archives, New York 1921–1932, `NY AR192132 / 4 / 30 / 5 / 525b`, Item 359329, PDF 46, таблиця *JDC Loans to Loan Kassas*, рядок № 63 «Shargorodskiy L.K.».
 
@@ -1877,7 +1877,7 @@ type: Place
 
 [^imsu-sharhorod-literacy-p704]: В. І. Кравчук, М. Л. Нігальчук. «Шаргород». [*Історія міст і сіл Української РСР. Вінницька область*](https://history.org.ua/LiberUA/IMSU_VinObl_1972/IMSU_VinObl_1972.pdf#page=726). Київ, 1972. С. 704, абзац про освіту й громадське життя.
 [^mohyliv-okruha-1926-sharhorod-literacy]: ЦСУ УСРР. [*Матеріяли до опису округ УСРР. Могилівська округа*](https://commons.wikimedia.org/wiki/File:Матеріали_до_опису_округ_УСРР._Могилівська_округа._1926.djvu). Харків, 1926. С. 5, табл. 3, підрядок «В т. ч. Шаргород, посел. м. т.».
-[^davio-r991-2-106-literacy]: ДАВіО, ф. Р-991, оп. 2, спр. 106, [опис справи в J-Doc](https://jdoc.org.il/items/show/2654), PDF-сторінка 25 локальної копії, абзац про лікпункт.
+[^davio-r991-2-106-literacy]: ДАВіО, ф. Р-991, оп. 2, спр. 106, [PDF-сторінка 25](https://jdoc.org.il/files/original/d504422f507abdb31d2750adaba6bd7d.pdf#page=25), абзац про лікпункт.
 
 ### 1926 — населення, національність і рідна мова
 
@@ -2356,7 +2356,7 @@ type: Place
 
 Меїра Тайха, колишнього голову ради Шаргородського гетто, заарештували 22 квітня 1944 року. За довідником «Реабілітовані історією», йому висунули обвинувачення за ст. 54-2 Кримінального кодексу УРСР. 23 жовтня 1944 року Управління Народного комісаріату державної безпеки Вінницької області припинило справу. Підстава постанови лишається невідомою.[^reabit-vinnytsia-k5-p213-taikh]
 
-[^reabit-vinnytsia-k5-p213-taikh]: [*Реабілітовані історією. Вінницька область*](https://resource.history.org.ua/cgi-bin/eiu/history.exe?C21COM=2&I21DBN=ELIB&IMAGE_FILE_DOWNLOAD=0&Image_file_name=book/0013064.pdf&P21DBN=ELIB#page=213). Кн. 5. Київ, Центр ДЗК, 2015. С. 213, ліва колонка. У довіднику — Мейєр Мендельович Тайх, 1889 р. н. [Картка J-Doc № 2804](https://jdoc.org.il/items/show/2804) подає шифр ДАВіО, ф. Р-6023, оп. 4, спр. 633. Той самий шифр у [списку репресованих громадян ДАВіО](https://history.org.ua/LiberUA/SpReprGrVinObl_2015/SpReprGrVinObl_2015.pdf#page=560), PDF-стор. 560, № 28809, наведено біля імені Маєр Менделейович Тайх, 1890 р. н.
+[^reabit-vinnytsia-k5-p213-taikh]: [*Реабілітовані історією. Вінницька область*](https://resource.history.org.ua/cgi-bin/eiu/history.exe?C21COM=2&I21DBN=ELIB&IMAGE_FILE_DOWNLOAD=0&Image_file_name=book/0013064.pdf&P21DBN=ELIB#page=213). Кн. 5. Київ, Центр ДЗК, 2015. С. 213, ліва колонка. У довіднику — Мейєр Мендельович Тайх, 1889 р. н. У [списку репресованих громадян ДАВіО](https://history.org.ua/LiberUA/SpReprGrVinObl_2015/SpReprGrVinObl_2015.pdf#page=560), PDF-стор. 560, № 28809, наведено шифр ДАВіО, ф. Р-6023, оп. 4, спр. 633, біля імені Маєр Менделейович Тайх, 1890 р. н.
 
 ### Травень 1944 — оголошення про розшук священника
 
