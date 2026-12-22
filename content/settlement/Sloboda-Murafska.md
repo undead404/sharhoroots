@@ -135,6 +135,7 @@ type: Place
 | 1865-1875 | ДАХмО-315-1-1640  | Справа про перехід селянки м. Мурафи Ямпільського повіту Зелінської М.П. з православного віросповідання в католицизм.                              | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118774980) | Чорноострів, Браїлів, Шпиків |
 | 1902      | ЦДІАК-442-732-562 | Прохання селянина с. Слободи Ямпільського повіту А.І. Заграя про дозвіл придбати 4 дес. землі в Ямпільському повіті                                |                                                                                                           |                              |
 | 1922 | ДАВіО-Р40-1-200 | Статистичні відомості про трудову сільськогосподарську спілку в Слободі-Мурафській |  | Арк. 8 за [карткою Географічної картотеки ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_), `058-с. Немерче-Новокостянтинів/22/1677.jpg`. |
+| 1944 | JDC Archives, `NY AR193344 / 3 / 10 / 2 / 428`, Item 449962 | Списки осіб та адрес у СРСР у матеріалах «Джойнту» про посилки[^jdc-ussr-parcels-list64] | [JDC Archives](https://search.archives.jdc.org/multimedia/Documents/NY_AR3344/33-44_Admin_Orgs_Subj/AR33-44_00090/NY_AR3344_00090_00569.pdf#page=44) | Слобода-Мурафська Шаргородського району, PDF 44, список № 64, запис № 5616. |
 |  | РФП ВДПУ-1-26-110 | Аграрна культура та взаємини католиків і православних (опис змісту) |  | За оглядом Пірусів, спільна справа з матеріалами про шість місцевостей.[^pirus-2014-case110] |
 
 [^topohrafichnyi-opys-1799-214]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 214; також примітки редактора.
@@ -148,6 +149,8 @@ type: Place
 [^magomedov-2022-p77-264]: Борис Магомедов. [*Пам’ятки черняхівської культури Вінницької області*](https://irbis-nbuv.gov.ua/E_LIB/PDF/ukr0011939.pdf#page=79). Київ, Інститут археології НАН України, 2022. ISBN 978-617-7810-31-4. С. 77, запис № 264 (PDF-сторінка 79).
 
 [^davio-298-1-22-preview]: ДАВіО. [Фонди давніх актів (справи)](https://arhivevin.quickconnect.to/d/s/601850164686135543/HilseGDQ3uBlFHFLxGSBuJhFaveRF0GR-TLbAKK12Wwg_). У теці `0298` відкрийте `010298-01-00022`. У контекстному меню файла (наприклад, `IMG_0822.JPG`) виберіть «Preview» (попередній перегляд).
+
+[^jdc-ussr-parcels-list64]: [Картка JDC Archives, Item 449962](https://search.archives.jdc.org/notebook_ext.asp?item=449962&lang=ENG&menu=1&site=ideaalm) датує документ 27 червня 1944 року. У списку № 64 заголовок «NAMES AND ADDRESSES OF PERSONS IN SOVIET RUSSIA (cont'd 277)», адреса в записі № 5616 — «Ukr.SSR, Vinnitskaya obl. / Shargorodsky rayon / selo Sloboda-Murafskaya».
 
 ## Посилання та література
 
