@@ -133,6 +133,10 @@ type: Organization
 
 Інші архівні справи про погроми й арешти 1919 року та посилання на їхні скани наведено в [[Sharhorod#Дотичні справи|покажчику архівних справ Шаргорода]].
 
+Відомості про синагоги, бейт-мідраші, учителів і учнів хедерів Шаргорода описано в каталозі JewishGen під шифром CAHJP HM2/9380.1. Датування підшивки потребує звірення за документами.[^jewishgen-collection-1977] У тому самому покажчику є окрема підшивка про видачу свідоцтв учителям і утримувачам хедерів, зокрема в Шаргороді, за 1854–1856 роки.[^jewishgen-project-1020]
+
+Для пошуку матеріалів про кандидатів із Шаргорода до рабинської комісії при Міністерстві внутрішніх справ за 1856–1857 роки JewishGen наводить шифр копії CAHJP HM2/9224.5.[^jewishgen-project-1234]
+
 У покажчику мікрофільмів Меморіального музею Голокосту США до збірки документів ДАВіО за 1941–1943 роки для Шаргорода зазначено такі матеріали:
 
 - Мікрофільм 20 — список 46 місцевих і румунських євреїв, залучених до роботи в шаргородській майстерні.[^ushmm-rg31011m-reel20]
@@ -144,10 +148,31 @@ type: Organization
 
 | Час       | Архівна справа   | Назва                                                                                                                                                | Посилання                                                             | Примітка |
 | --------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | -------- |
+| 1753-1767 | ЦДІАЛ-181-2-991 | Податкове зобов’язання та матеріали про рабинів.[^jewishgen-project-796] | | Шаргород згадано в описі матеріалів про рабинів. |
+| 1854-1856 | ДАХмО-321-1-5 | Справи про штрафи за навчання єврейських дітей без дозволу.[^jewishgen-project-1021] | | Зокрема матеріали про Шаргород. |
 | 1855-1859 | ЦДІАК-442-90-428 | По відношенню Міністерства внутрішніх справ з додатком **Шаргородського єврейського товариства** про звільнення його від поставки недостачі рекрутів |                                                                       |  |
+| 1869 | ДАХмО-67-1-529 | Відомості про приватні єврейські школи й списки меламедів.[^jewishgen-project-1045] | | Зокрема матеріали про Шаргород. |
+| 1918-1920 | ДАВіО-Р4155-1-40 | Документи івритом.[^jewishgen-project-1072] | | Звернення громади Шаргорода по допомогу у відкритті школи з викладанням івритом і звернення організації «Кадіма» до міста. |
+| 1919 | ДАВіО-Р4155-1-20а | Листування та оголошення з фонду Могилів-Подільської єврейської громадської управи.[^jewishgen-project-1452] | | Матеріали про організацію громадських управ Шаргорода й Джурина. |
 | 1919      | ЦДАВО-3301-2-42  | Телеграма голови **єврейської громади** про погроми у м. Шаргород і м. Мурафа                                                                        | [ЦДАВО - Архіум](https://e-resource.tsdavo.gov.ua/file-viewer/21604/) |  |
 | 1940-1944 | USHMM RG-25.021M, File III-373 | Матеріали про табори в Могилеві, Шаргороді, Лучинці й Тульчині та дітей із Трансністрії |  | Підшивка. [Опис в Archival.name](https://archival.name/archives/inventories/?pl=%C8%98argorod). |
 | 1942-1944 | USHMM RG-25.021M, File III-689A | Допомога євреям, депортованим до Шаргорода |  | Відділ допомоги Центрального бюро румунських євреїв. [Опис в Archival.name](https://archival.name/archives/inventories/?pl=Sharhorod). |
+
+[^jewishgen-collection-1977]: JewishGen Ukraine Research Division, [колекція 1977](https://www.jewishgen.org/Ukraine/RES_collection.asp?id=1977), поля «Description» і «Time frame», CAHJP HM2/9380.1, 1854–1855. [проєкт 662](https://www.jewishgen.org/Ukraine/RES_project.asp?id=662) подає ті самі роки, [проєкт 660](https://www.jewishgen.org/Ukraine/RES_project.asp?id=660) під тим самим шифром вказує 1838 рік.
+
+[^jewishgen-project-1020]: JewishGen Ukraine Research Division, [проєкт 1020](https://www.jewishgen.org/Ukraine/RES_project.asp?id=1020), поле «Description». Копія CAHJP HM2/9380.2.
+
+[^jewishgen-project-1234]: JewishGen Ukraine Research Division, [проєкт 1234](https://www.jewishgen.org/Ukraine/RES_project.asp?id=1234), поле «Description». У картці також наведено позначення фонду «228-57», опис 1, справа 201, для ДАХмО.
+
+[^jewishgen-project-796]: JewishGen Ukraine Research Division, [проєкт 796](https://www.jewishgen.org/Ukraine/RES_project.asp?id=796), поле «Description». Збірка Лянцкоронських, ЦДІАЛ, ф. 181, оп. 2, спр. 991. У картці Шаргород названо «Szarogrod».
+
+[^jewishgen-project-1021]: JewishGen Ukraine Research Division, [проєкт 1021](https://www.jewishgen.org/Ukraine/RES_project.asp?id=1021), поле «Description». Шаргород серед названих містечок. Копія CAHJP HM2/9380.3.
+
+[^jewishgen-project-1045]: JewishGen Ukraine Research Division, [проєкт 1045](https://www.jewishgen.org/Ukraine/RES_project.asp?id=1045), поле «Description». Шаргород серед названих містечок. Копія CAHJP HM2/8880.4.
+
+[^jewishgen-project-1072]: JewishGen Ukraine Research Division, [проєкт 1072](https://www.jewishgen.org/Ukraine/RES_project.asp?id=1072), поле «Description». Опис картки називає два шаргородські звернення. Копія CAHJP HM2/9946.3, 1918–1920. Для цієї справи [запис 166239 у покажчику USHMM RG-31.075](https://collections.ushmm.org/search/catalog/irn36894?rsc=166239&cv=0) подає дату 18 травня 1920 року й обсяг 45 аркушів.
+
+[^jewishgen-project-1452]: JewishGen Ukraine Research Division, [проєкт 1452](https://www.jewishgen.org/Ukraine/RES_project.asp?id=1452), поле «Description». Опис картки називає матеріали про організацію управ Джурина й Шаргорода та звернення громади Мурафи. Копія CAHJP HM2/9944.3. Для цієї справи [запис 166285 у покажчику USHMM RG-31.075](https://collections.ushmm.org/search/catalog/irn36894?rsc=166285&cv=0) описує листування й оголошення Могилів-Подільської єврейської громади.
 
 [^ushmm-rg31011m-reel20]: Меморіальний музей Голокосту США. [*Vinnitsa Oblast Archive Records*, RG-31.011M](https://collections.ushmm.org/findingaids/RG-31.011M_01_fnd_en.pdf#page=10), с. 10, мікрофільм 20. Крайні дати збірки — на с. 1, умови перегляду — у [картці збірки](https://collections.ushmm.org/search/catalog/irn508288).
 

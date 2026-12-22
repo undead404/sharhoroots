@@ -521,6 +521,12 @@ type: Place
 
 [^imsu-1972-derebchyn-radhosp]: [*Історія міст і сіл Української РСР. Вінницька область*](https://history.org.ua/LiberUA/IMSU_VinObl_1972/IMSU_VinObl_1972.pdf#page=741). Київ, Головна редакція УРЕ АН УРСР, 1972. С. 719, довідка «Деребчин», другий абзац.
 
+### 1994 — огляд єврейського кладовища
+
+Під час огляду **Деребчина** 17 жовтня 1994 року М. Л. Фукс зафіксував на єврейському кладовищі пошкоджену огорожу й відсутність знака.[^jewishgen-cdp-ua01300101]
+
+[^jewishgen-cdp-ua01300101]: International Jewish Cemetery Project, [«DEREBCHIN»](https://cdp.jewishgen.org/eastern-europe/ukraine/derebchin), код UA01300101, опис огорожі, позначення ділянки та заключний абзац із датою огляду. У зведенні *Jewish Cemeteries, Synagogues, and Mass Grave Sites in Ukraine* (2005), [с. 120, PDF 129](https://www.jewishgen.org/bessarabia/files/JewishHistory/survey_ukraine_2005.pdf#page=129), цей код стоїть у рядку «Derebchyn».
+
 ### 2017 — Леонід Стрельник
 
 У Деребчині похований письменник і літературний критик **Леонід Петрович Стрельник**. Він помер 1 листопада 2017 року у Вінниці.[^esu-strelnyk]
