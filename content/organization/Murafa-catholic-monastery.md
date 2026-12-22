@@ -95,18 +95,30 @@ type: Organization
 
 ### 1825 — учні монастирського училища
 
-1825 року в училищі при домініканському монастирі навчалися 36 учнів. У візитаційних матеріалах за цей рік, за викладом Яна Щепаняка, зберігся їхній іменний список. Із шляхетських родин походили 32 учні, з міщанських — четверо. Усі учні походили з католицьких родин.[^szczepaniak-murafa-school-1825]
+1825 року в училищі при домініканському монастирі навчалися 36 учнів. У візитаційних матеріалах за цей рік, за викладом Яна Щепаняка, зберігся їхній іменний список. Із шляхетських родин походили 32 учні, з міщанських — четверо. Усі учні походили з католицьких родин.[^szczepaniak-murafa-school-1825] Заняття відбувалися у шпитальних будівлях.[^szczepaniak-murafa-school-premises-294]
 
-Близько 1830 року, за матеріалами візитації у викладі Щепаняка, учителем у Мурафі був Францішек Вілінський.[^szczepaniak-murafa-wilinski-303]
+Близько 1830 року в училищі навчалися 13 учнів, за зведенням Яна Щепаняка.[^szczepaniak-murafa-school-pupils-291] Домініканці наймали світського вчителя Францішека Вілінського.[^szczepaniak-murafa-wilinski-303]
 
 [^szczepaniak-murafa-school-1825]: Ян Щепаняк. [*Szkoły parafialne na Podolu ok. 1830 roku*](https://bibliotekanauki.pl/articles/669707.pdf#page=13). *Analecta Cracoviensia*, 2017, т. 49, с. 295 (PDF-сторінка 13), примітка 68, і [с. 297–298 (PDF-сторінки 15–16)](https://bibliotekanauki.pl/articles/669707.pdf#page=15). У примітці 68 надруковано ф. 865, оп. 2, спр. 2, арк. 51 зв.–52. У примітках 56 і 83 для суміжних відомостей про Мурафу вказано ф. 685 того самого опису й справи.
-[^szczepaniak-murafa-wilinski-303]: Ян Щепаняк. [*Szkoły parafialne na Podolu ok. 1830 roku*](https://bibliotekanauki.pl/articles/669707.pdf#page=21). *Analecta Cracoviensia*, 2017, т. 49, с. 303 (PDF-сторінка 21), примітка 154. Архівний шифр за публікацією — ДАХмО, ф. 685, оп. 2, спр. 4, арк. 404 зв.
+[^szczepaniak-murafa-school-premises-294]: Ян Щепаняк. [*Szkoły parafialne na Podolu ok. 1830 roku*](https://bibliotekanauki.pl/articles/669707.pdf#page=12). *Analecta Cracoviensia*, 2017, т. 49, с. 294 (PDF-сторінка 12), прим. 56. Архівний шифр за публікацією — ДАХмО, ф. 685, оп. 2, спр. 2, арк. 51 зв.
+[^szczepaniak-murafa-school-pupils-291]: Ян Щепаняк. [*Szkoły parafialne na Podolu ok. 1830 roku*](https://bibliotekanauki.pl/articles/669707.pdf#page=9). *Analecta Cracoviensia*, 2017, т. 49, с. 291 (PDF-сторінка 9), таблиця «Szkoły parafialne w diecezji kamienieckiej w 1821 i ok. 1830 r.», рядок «Murafa (dominikanie)», колонка «Uczniowie ok. 1830».
+[^szczepaniak-murafa-wilinski-303]: Ян Щепаняк. [*Szkoły parafialne na Podolu ok. 1830 roku*](https://bibliotekanauki.pl/articles/669707.pdf#page=21). *Analecta Cracoviensia*, 2017, т. 49, с. 303 (PDF-сторінка 21), примітка 154, і с. 306 (PDF-сторінка 24), абзац про вчителів при монастирях. Архівний шифр за публікацією — ДАХмО, ф. 685, оп. 2, спр. 4, арк. 404 зв.
 
 ### 1850 — ліквідація монастиря
 
 За Віталієм Росовським, російська влада ліквідувала Мурафський домініканський монастир 1850 року.[^rosowski-murafa-museum-391] У справі про ліквідацію обителі дослідник указав копію указу про закриття позаштатних монастирів і переведення ченців до інших конвентів та опис мурафської обителі від 22 серпня 1850 року.[^rosowski-murafa-closure-480] Після ліквідації монастиря його костел служив католицькій парафії.[^rosowski-murafa-museum-391]
 
 Лукін, Соколова й Хаймович датують закриття 1845 роком у розповіді про монастирський заїзд.[^murafa-inn-p217-218] Росовський указує на повідомлення про зміни в монастирських інвентарях за 1846–1849 роки, зокрема в Мурафі.[^rosowski-murafa-visits-479]
+
+### 1859–1866 — використання будівель після ліквідації
+
+У 1859 році будівлями колишньої обителі управляло відомство державного майна, а костелом користувалося католицьке духовенство. За описом 1859 року, який наводить історик Томаш Цесельський, настоятель займав дві кімнати з дев’ятнадцяти в колишньому монастирському корпусі. Губернська влада пропонувала після ремонту віддати решту приміщень під парафіяльну школу або склади й постій для війська.[^ciesielski-murafa-1859]
+
+У 1866 році в колишньому монастирському корпусі мешкали троє священників, а повітовий опис нарахував у ньому 25 кімнат. Чому числа в описах різняться, невідомо. В іншому будинку комплексу жили костельні службовці й містився шпиталь, а флігель на вулиці зі Старої до Нової Мурафи здавали в оренду.[^ciesielski-murafa-1866-description] Того ж року повітовий справник запропонував розмістити в корпусі поліцію, а у флігелі — публічну школу. Подільський губернатор волів передати комплекс війську. Якби військо відмовилося, він радив залишити головний корпус парафіяльному духовенству. Доля цих пропозицій невідома.[^ciesielski-murafa-1866-proposals]
+
+[^ciesielski-murafa-1859]: Томаш Цесельський. [«Stan techniczny i wykorzystanie niektórych zabudowań poklasztornych w guberniach podolskiej i kijowskiej pod koniec lat pięćdziesiątych i w latach sześćdziesiątych XIX w.»](https://bc.umcs.pl/Content/50123/czas21630_57_2024_50.pdf#page=13). *Res Historica*, 2024, № 57, с. 1261 (PDF-сторінка 13), прим. 37, і с. 1279–1280 (PDF-сторінки 31–32), прим. 89. За публікацією — РГИА, ф. 821, оп. 125, спр. 546, арк. 49 зв.–50, 50 зв.–51, 56 зв.
+[^ciesielski-murafa-1866-description]: Томаш Цесельський. [«Stan techniczny i wykorzystanie niektórych zabudowań poklasztornych w guberniach podolskiej i kijowskiej pod koniec lat pięćdziesiątych i w latach sześćdziesiątych XIX w.»](https://bc.umcs.pl/Content/50123/czas21630_57_2024_50.pdf#page=32). *Res Historica*, 2024, № 57, с. 1280–1281 (PDF-сторінки 32–33), прим. 90. За публікацією — ЦДІАК, ф. 442, оп. 99, спр. 201, арк. 34 зв.–38.
+[^ciesielski-murafa-1866-proposals]: Томаш Цесельський. [«Stan techniczny i wykorzystanie niektórych zabudowań poklasztornych w guberniach podolskiej i kijowskiej pod koniec lat pięćdziesiątych i w latach sześćdziesiątych XIX w.»](https://bc.umcs.pl/Content/50123/czas21630_57_2024_50.pdf#page=16). *Res Historica*, 2024, № 57, с. 1264–1265 (PDF-сторінки 16–17), прим. 48. За публікацією — ЦДІАК, ф. 442, оп. 99, спр. 201, арк. 26, 35, 36.
 
 ### Заїзд біля монастиря
 

@@ -345,6 +345,13 @@ type: PlaceOfWorship
 
 У схематизмі на 1831 рік серед вікаріїв названо **Яна Ґуссіка**, відомого також як **Гжегож Ґуссік**. За Яном Щепаняком, він походив із вірменської родини й був вікарієм у Шаргороді з 1823 року. На цій посаді він засвідчений і 1842 року. У 1845 році Ґуссік мешкав у Шаргороді на спочинку. Помер 1852 року.[^szczepaniak-clergy-gussik][^szczepaniak-schematyzm-gussik]
 
+### 1821 і близько 1830 року — парафіяльна школа
+
+У школі при римо-католицькій парафії Шаргорода навчалися 26 учнів 1821 року й 27 учнів близько 1830 року, за зведенням Яна Щепаняка.[^szczepaniak-sharhorod-school-pupils-291-292] Близько 1830 року в школі викладав світський учитель Стефан Моліковський. За матеріалами візитації, які опрацював Щепаняк, Моліковський не мав посвідчення шкільної влади на право викладати.[^szczepaniak-sharhorod-school-molikowski-302-304]
+
+[^szczepaniak-sharhorod-school-pupils-291-292]: Ян Щепаняк. [*Szkoły parafialne na Podolu ok. 1830 roku*](https://bibliotekanauki.pl/articles/669707.pdf#page=9). *Analecta Cracoviensia*, 2017, т. 49, с. 291–292 (PDF-сторінки 9–10), рядок «Szarogród» і примітка c до таблиці. Щепаняк наводить число за 1821 рік за Вавжинцем Марчинським, який в іншому місці повідомляв про відсутність шкіл у Могилівському деканаті. Для тодішньої деканатної належності парафії див. [[#1829 — перехід до Могилівського деканату|переведення 1829 року]].
+[^szczepaniak-sharhorod-school-molikowski-302-304]: Ян Щепаняк. [*Szkoły parafialne na Podolu ok. 1830 roku*](https://bibliotekanauki.pl/articles/669707.pdf#page=20). *Analecta Cracoviensia*, 2017, т. 49, с. 302 і 304 (PDF-сторінки 20 і 22), прим. 139 і 173. Архівний шифр за публікацією — ДАХмО, ф. 685, оп. 4, спр. 31, арк. 365 зв.–366.
+
 ### 1829 — перехід до Могилівського деканату
 
 За реконструкцією Яна Щепаняка, 1829 року парафію Святого Флоріана в [[Sharhorod|Шаргороді]] перевели з Ямпільського деканату до Могилівського, на території якого вона лежала. Схематизм Кам’янецької дієцезії на 1831 рік відображає стан на кінець 1830 року. Шаргородський костел зазначено в Могилівському деканаті серед храмів, де служило дієцезіальне духовенство. [[Murafa-catholic|Мурафський костел]] перебував у Ямпільському деканаті й був під опікою домініканців.[^szczepaniak-sharhorod-deanery-1829][^szczepaniak-schematyzm-sharhorod-deanery]
@@ -394,11 +401,15 @@ type: PlaceOfWorship
 
 Римо-католицьку громаду Шаргорода зареєстрували в управлінні обласного уповноваженого у справах релігійних культів у період 15–30 травня 1947 року, за даними Юзефа Шиманського. У відомчому обліку парафія налічувала 3479 вірних.[^szymanski-parish-registration-1947]
 
+15 грудня 1954 року член шаргородського парафіяльного комітету В. Беський попросив обласного уповноваженого у справах релігійних культів дозволити Вінцентію Варші постійно служити в парафії. До заяви він додав протокол зборів «двадцятки» — групи вірян, яка обирала комітет. Уповноважений радив відмовити, посилаючись на те, що Шаргород міг обслуговувати В. Даржицький із [[Murafa-catholic|Мурафи]].[^szymanski-2003-p180-beski]
+
 Священник А. Хоміцький почав служити в Шаргороді в 1955 році. За відомостями на 1962 рік, він постійно опікувався парафіями Шаргорода та [[Murafa-catholic|Мурафи]].[^szymanski-parish-priests-1955-1962]
 
 [^szymanski-gacak-160]: Юзеф Шиманський. [*Sytuacja i stan Kościoła katolickiego na Podolu (obwód winnicki) 1941-1964*](https://bibliotekanauki.pl/articles/1964003.pdf#page=12). *Studia Polonijne*, 2002, т. 23, с. 160 (PDF-сторінка 12), перший абзац.
 [^szymanski-parish-registration-1947]: Юзеф Шиманський. [*Sytuacja i stan Kościoła katolickiego na Podolu (obwód winnicki) 1941-1964*](https://bibliotekanauki.pl/articles/1964003.pdf#page=18). *Studia Polonijne*, 2002, т. 23, с. 166–167 (PDF-сторінки 18–19), примітка 101. Локатор за публікацією — ДАВіО, ф. Р-2700, оп. 7с, спр. 91, с. 18а–18б.
 [^szymanski-parish-priests-1955-1962]: Юзеф Шиманський. [*Sytuacja i stan Kościoła katolickiego na Podolu (obwód winnicki) 1941-1964*](https://bibliotekanauki.pl/articles/1964003.pdf#page=25). *Studia Polonijne*, 2002, т. 23, с. 173 (PDF-сторінка 25), примітка 128, ДАВіО, ф. П-136, оп. 42, спр. 211, с. 8 за публікацією. [С. 179 (PDF-сторінка 31)](https://bibliotekanauki.pl/articles/1964003.pdf#page=31), абзац про обслуговування парафій.
+
+[^szymanski-2003-p180-beski]: Юзеф Шиманський. [*Dwadcatki – organy wykonawcze organizacji religijnych w sowieckim systemie represji (obwód winnicki na Podolu, 1944–1964)*](https://theo-logos.pl/bitstreams/b90d6433-fc27-4e7d-8910-dbd4cc99696f/download#page=10). *Roczniki Teologiczne*, 2003, т. L, зош. 4, с. 180 (PDF-сторінка 10), прим. 44. За публікацією — ДАВіО, ф. П-136, оп. 40, спр. 272, с. 8–9.
 
 ### 1964 і 1976 — відвідування костелу
 
@@ -422,6 +433,12 @@ type: PlaceOfWorship
 [^moryc-calvary-project]: Януш Ципріан Мориць. [*Sztuka w służbie „geografii zbawienia” — uwagi o projekcie i początkach budowy kalwarii plenerowej w Szarogrodzie na Podolu*](https://bibliotekanauki.pl/articles/1807084.pdf#page=2). *Roczniki Kulturoznawcze*, 2017, т. 8, № 4, с. 146–147 (PDF-сторінки 2–3), «Історія санктуарію».
 [^moryc-calvary-site]: Януш Ципріан Мориць. [*Sztuka w służbie „geografii zbawienia” — uwagi o projekcie i początkach budowy kalwarii plenerowej w Szarogrodzie na Podolu*](https://bibliotekanauki.pl/articles/1807084.pdf#page=8). *Roczniki Kulturoznawcze*, 2017, т. 8, № 4, с. 152 (PDF-сторінка 8), абзац про вибір місця.
 [^moryc-calvary-dates]: Януш Ципріан Мориць. [*Sztuka w służbie „geografii zbawienia” — uwagi o projekcie i początkach budowy kalwarii plenerowej w Szarogrodzie na Podolu*](https://bibliotekanauki.pl/articles/1807084.pdf#page=16). *Roczniki Kulturoznawcze*, 2017, т. 8, № 4, с. 160–161 (PDF-сторінки 16–17), у примітці 62 дата закладення наріжного каменя.
+
+### 2015 — фрагмент органа на хорах
+
+У 2015 році на хорах костелу зберігалася лише частина органа — віндлада з кількома регістрами труб, за описом Світлани Іскри.[^iskra-organs-2015-p108]
+
+[^iskra-organs-2015-p108]: Світлана Іскра. [«Органне музикування на Поділлі: до питання становлення традиції»](http://dspace.tnpu.edu.ua/bitstream/123456789/6032/1/Iskra.pdf#page=4). *Наукові записки. Серія: Мистецтвознавство*, 2015, № 1 (вип. 33), с. 108 (PDF-сторінка 4), абзац про костел Святого Флоріана.
 
 ### 2017 — Санктуарій Страстей Господніх
 

@@ -22,6 +22,10 @@ type: Place
 > ![[Pasted image 20260725165740.png]]
 > *Шаргород 1872 року, літографія. [Antykwariat](https://sklep.antykwariat.biz/object/index/id/5645)*
 
+У Старому місті пагорб між Мурашкою та Ковбасною забудовували оселями ремісників і торговців. Крамниці й майстерні зазвичай містилися з боку вулиці, а житлові кімнати прибудовували вглиб ділянки. Для цих осель були характерні високі чотирисхилі дахи під керамічною черепицею, галерейки під широкими звисами й віконні ставні.[^smoliak-2020-p29-30-sharhorod]
+
+[^smoliak-2020-p29-30-sharhorod]: В. В. Смоляк, О. І. Хороша, А. С. Субін-Кожевнікова, Н. В. Козинюк. [*Народне зодчество на Вінниччині*](https://ir.lib.vntu.edu.ua/bitstreams/9ba82c22-c63a-4900-971e-c31987ed5f3f/download#page=29). Вінниця, УНІВЕРСУМ–Вінниця, 2020. С. 29–30 (PDF-сторінки 29–30), підрозділ 2.2 і підписи до рис. 2.18, 2.20–2.21.
+
 ## Реєстратори
 
 - юдеям – [[Sharhorod-judaic|Єврейське товариство Шаргорода]]
@@ -107,6 +111,12 @@ type: Place
 | 1888 | ДАВіО-331-1-12 |  | Посімейний список селян, відставних солдат і їх родин м. Шаргорода та передмістя Маслівки. Оригінал недоступний через дуст. **☠️ Фонд 331 — у переліку фондів із дустом** ([ДАВіО, с. 6](https://davio.gov.ua/pub/book/rdust.pdf#page=6)). За описом: 18 арк.; рік у заголовку не наведено ([опис ДАВіО, ф. 331, оп. 1](https://davio.gov.ua/funds/d/d331-1.pdf)). Вже готову цифрову копію можна замовити в архіву.[^davio-copy-register-01-a2850] |
 
 ## Історія
+
+### Шаргородський скарб ранньої чорноліської культури
+
+За повідомленням археолога Віктора Клочка, 2012 року на городищі поблизу Шаргорода знайшли скарб. До нього входили бронзові прикраси — шпилька зі спіральною голівкою, бляхи, лунниця й пластинчасті браслети, — а також бронзова втульчаста сокира лужицького типу та залізне вістря дротика. За металевими речами скарбу й керамікою городища Клочко відніс знахідку до раннього етапу чорноліської культури й датував її 1200–1100 роками до н. е.[^klochko-sharhorod-hoard-2016-p100]
+
+[^klochko-sharhorod-hoard-2016-p100]: В. І. Клочко. [«Про втульчасті сокири-кельти чорноліської культури»](https://ekmair.ukma.edu.ua/bitstream/123456789/11284/1/Klochko_Pro_vtulchasti-sokyry-kelty.pdf#page=1). *Археологія і давня історія України*, 2016, вип. 2 (19), с. 100 (PDF-сторінка 1), перші два абзаци основного тексту.
 
 ### 1579
 
@@ -1305,6 +1315,23 @@ type: Place
 На плантаціях князя Сангушка в Шаргороді вирощували буряки. Дописувач сільськогосподарської газети згадував, що 1871 року на ділянках, де худоба пошкодила посіви, буряки до осені майже всі пішли в стебло.[^zemledelcheskaia-gazeta-1877-01-15-p10]
 
 [^zemledelcheskaia-gazeta-1877-01-15-p10]: [*Земледѣльческая газета*](https://gpa.eastview.com/crl/irn/newspapers/zemg18770115-01.1.10), 15 січня 1877 року ст. ст., с. 10 за GPA, абзац про спостереження 1871 року на шаргородських плантаціях. Читання за машинним текстом GPA.
+
+### 1874–1912 — католицькі епітафії
+
+Дати й родинні відомості наведено за шаргородськими надгробними написами, які опублікувала Олена Гаврилюк.
+
+- **Теофіл Бєрнацький** народився 2 грудня 1800 року, помер 29 листопада 1874 року.[^havryliuk-2026-sharhorod-p100]
+- **Марія Раковська зі Стронських** померла 21 січня 1879 року у віці 33 років.[^havryliuk-2026-sharhorod-p100]
+- **Зофія Кєршновська** народилася 9 вересня 1816 року, померла 5 грудня 1897 року.[^havryliuk-2026-sharhorod-p98]
+- **Вацлав Соммерфельд** народився в грудні 1854 року, помер 22 липня 1900 року. В епітафії згадані його дружина й дочка, імен яких там не подано.[^havryliuk-2026-sharhorod-p103]
+- **Владислав Соммерфельд** народився 20 березня 1849 року, помер 11 січня 1912 року.[^havryliuk-2026-sharhorod-p97]
+- На пам’ятнику **Юзефи Кваснєвської з Бєрнацьких** дослідниця зафіксувала уривок епітафії без дат.[^havryliuk-2026-sharhorod-p103-104]
+
+[^havryliuk-2026-sharhorod-p100]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=100). *Studia Slavica*, 2026, т. XXX, № 1, с. 100 (PDF-сторінка 100), написи `Teofil Biernacki` і `Maryia z Strońskich Rakowska`.
+[^havryliuk-2026-sharhorod-p98]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=98). *Studia Slavica*, 2026, т. XXX, № 1, с. 98 (PDF-сторінка 98), напис `Zofia Kiersznowska`.
+[^havryliuk-2026-sharhorod-p103]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=103). *Studia Slavica*, 2026, т. XXX, № 1, с. 103 (PDF-сторінка 103), напис `Wacław Sommerfeld`.
+[^havryliuk-2026-sharhorod-p97]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=97). *Studia Slavica*, 2026, т. XXX, № 1, с. 97 (PDF-сторінка 97), напис `Władysław Sommerfeld`.
+[^havryliuk-2026-sharhorod-p103-104]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=103). *Studia Slavica*, 2026, т. XXX, № 1, с. 103–104 (PDF-сторінки 103–104), абзац про пам’ятник Юзефи Кваснєвської з Бєрнацьких і фрагмент її епітафії.
 
 ### 1878
 
