@@ -52,7 +52,7 @@ type: PlaceOfWorship
 | 1827 | ДАХмО-315-1-7298 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7298), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083867)                                                   | Підшивка |
 | 1831 | ДАХмО-315-1-7359 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7359), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115086147)                                                   | Підшивка |
 | 1859 | ДАХмО-315-1-8469 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8469), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459655)                                                   | Підшивка |
-| 1861 | ДАХмО-315-1-8563 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8563), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459870)                                                   | Підшивка |
+| 1861 | ДАХмО-315-1-8563 | [Корені](https://koreni.org.ua/DAKhmO-315-1-8563-Yukhymivka/1/), [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8563), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459870) | Підшивка, с. 788–796 за покажчиком Юхимівки |
 
 ## Дотичні справи
 
