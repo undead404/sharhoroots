@@ -391,6 +391,15 @@ type: Organization
 
 [^judaica-polnoye-son]: Моше Халламіш. *Jacob Joseph ben Zevi Ha-Kohen Katz of Polonnoye*. У: [*Encyclopaedia Judaica. Second Edition. Volume 11: Ja–Kas*](https://www.jevzajcg.me/enciklopedia/Encyclopaedia%20Judaica%2C%20v.%2011%20%28Ja-Kas%29.pdf#page=43). Кетер / Томсон Ґейл, 2007. С. 41 (PDF с. 43), біографічний абзац про Авраама Шимшона.
 
+### 1758 — Абрамко Рабінович
+
+13 квітня 1758 року священник Павло Антоній Пеньковський адресував єврейському мешканцеві Шаргорода Абрамкові Рабіновичу підтвердження, що взяв квитанцію на виплату 40 червоних злотих. За початком документа в каталозі Курницької бібліотеки, квитанцію підписав покійний на той час Лашковський, [[Sharhorod-catholic#До квітня 1758 року — декан Лашковський|шаргородський декан]] і томашпільський пробощ. За що мали виплатити гроші, з опублікованого уривка невідомо.[^bk-1233-f204-rabinovych]
+
+[[Sharhorod#1758–1765 — згадки про Рабіновича|Документ 1765 року]] згадує шаргородця на те саме прізвище. Чи йдеться про Абрамка, невідомо.[^bk-1252-2-f80-rabinovych]
+
+[^bk-1233-f204-rabinovych]: Biblioteka Kórnicka PAN, BK 1233. [*Rachunki, listy, kwity Świeykowskich, Mokrzyckiej, Benoit itd.*](https://platforma.bk.pan.pl/pl/search_results/256104), запис 256104, «Zawartość», арк. 204, інципіт і опис документа від 13 квітня 1758 року, `Starozakonemu Abramkowi Rabinowiczowi obywatelowi szarogrodzkiemu`.
+[^bk-1252-2-f80-rabinovych]: Biblioteka Kórnicka PAN, BK 1252/2. [*Akta sądowe bracławskie, winnickie z 18-19 w. z archiwum Świeykowskich.*](https://platforma.bk.pan.pl/pl/search_results/256128), запис 256128, «Zawartość», арк. 80, інципіт документа від 27 вересня 1765 року. Наведено лише прізвище.
+
 ### 1765 — податковий облік міста з приписаними поселеннями
 
 У розділі перепису Летичівського повіту Подільського воєводства від 27 лютого 1765 року серед представників [[Sharhorod|Шаргорода]] названі рабин Новах Михалович, квартальний Гершко Беркович і шкільник Сруль; також згадані шаргородські ревізори й кагальні представники.[^sharhorod-1765-people]

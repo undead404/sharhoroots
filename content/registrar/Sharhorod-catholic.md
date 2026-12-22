@@ -323,6 +323,12 @@ type: PlaceOfWorship
 
 [^rolle-pleban-income-p286-287]: Юзеф Ролле. [*Zameczki podolskie na kresach multańskich*](https://archive.org/details/dbc.wroc.pl.013191/page/286/mode/2up). 2-ге вид., т. III. Варшава — Краків, 1880. С. 286–287, прим. 1 на с. 287. Ролле посилається на рукопис візитації Вацлава Сераковського, с. 504–513.
 
+### До квітня 1758 року — декан Лашковський
+
+Священника Лашковського названо шаргородським деканом і [[Tomashpil-catholic|томашпільським пробощем]] у підтвердженні від 13 квітня 1758 року. На той час він уже помер. За інципітом у каталозі Курницької бібліотеки, він підписав квитанцію на виплату 40 червоних злотих, про яку йдеться у [[Sharhorod-judaic#1758 — Абрамко Рабінович|підтвердженні для шаргородця Абрамка Рабіновича]].[^bk-1233-f204-lashkovskyi]
+
+[^bk-1233-f204-lashkovskyi]: Biblioteka Kórnicka PAN, BK 1233. [*Rachunki, listy, kwity Świeykowskich, Mokrzyckiej, Benoit itd.*](https://platforma.bk.pan.pl/pl/search_results/256104), запис 256104, «Zawartość», арк. 204, інципіт від 13 квітня 1758 року, `SP. Imc Xiędza Laszkowskiego Dziekana Szarogrodz[kiego] Proboszcza Tomaszpolskiego`.
+
 ### 1785–1806 — вікарій Лукаш Улицький
 
 **Лукаш Улицький** прийняв священниче рукоположення в греко-унійному обряді 1785 року, перейшов на латинський обряд і служив вікарієм **Костелу Святого Флоріана** в 1785–1806 роках.[^szczepaniak-clergy-ulicki]
