@@ -317,3 +317,7 @@ type: Place
 
 - Інна Гороф’янюк. [«Із спостережень над подільсько-поліськими паралелями в дендролексиці»](https://nasplib.isofts.kiev.ua/server/api/core/bitstreams/27576de2-07d4-4084-975b-ca010ae0a1f8/content#page=9). Дослідження говіркових назв дерев і кущів. Перепільчинці у списку обстежених говірок під № 36 (PDF-стор. 9).
 - [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VIII/5). Варшава, т. VIII, с. 5, гасло «Perepilczyńce».
+
+- **Карта в покажчику аерофотознімання.** На карті, дату якої не встановлено, частково прочитаний підпис «Perepyl'chyn...», імовірно, позначає Перепільчинці. Від поселення показано дорогу на південний схід, що сполучається з дорогою, яка виходить із [[Rudanske|Руданського]] на північ.[^nara-rg373-48n027e-00452]
+
+[^nara-rg373-48n027e-00452]: NARA, RG 373, [*Overlay indexes for degree square 48N027E*](https://catalog.archives.gov/id/44222983?objectPage=3), NAID 44222983, M1765, рулон 250, цифровий об’єкт 44222986, файл `m1765-250-00452.jpg` (сторінка 3 із 69 у переглядачі).
