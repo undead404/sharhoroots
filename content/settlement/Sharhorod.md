@@ -2815,6 +2815,11 @@ type: Place
 
 - Леон Бялковський. [*Podole w XVI wieku : rysy społeczne i gospodarcze*](https://archive.org/details/podolew16wiekury00biakuoft). Варшава, 1920. Для пошуку згадок Шаргорода — [с. 42–43](https://archive.org/details/podolew16wiekury00biakuoft/page/n52/mode/2up) і [с. 177](https://archive.org/details/podolew16wiekury00biakuoft/page/n187/mode/1up).
 
+- Людвік Яновський. [*W promieniach Wilna i Krzemieńca*](https://www.epaveldas.lt/preview?id=LIBIS000000843779). Вільно, наклад книгарні Юзефа Завадського, 1923. У нарисі «Oświata na Rusi po rozbiorach» Шаргород згадано на [с. 238](https://www.epaveldas.lt/static/vavb-bucket/LIBIS000000843779/original/0324-LIBIS000000843779.jpg) серед міст, де закривали школи, та на [с. 243](https://www.epaveldas.lt/static/vavb-bucket/LIBIS000000843779/original/0329-LIBIS000000843779.jpg) у переліку подільських шкільних осередків.
+
+- [*Zorza Wileńska*](https://www.epaveldas.lt/static/kvb-bucket/C130002024408/C130002024408-1907-rugpj.9/original/0011-8E411FFEC8508F268EDBA059C84DDB66.jpg), № 32, 9 (22) серпня 1907 року. С. 381, кадр 0011, права колонка. Згадка про шаргородський ліс у хроніці Могилівського повіту.
+- [*Kuryer Litewski*](https://www.epaveldas.lt/static/lnb-bucket/C1B0004623536/C1B0004623536-1913-117/original/0004-C1B0004623536-1913-117.jpg), № 117, 23 травня (5 червня) 1913 року. Кадр 0004, рубрика «Z Rusi», замітка «Ze stosunków wiejskich na Podolu» про пожежу у фільварку поблизу Шаргорода.
+
 - [[Sharhorod-raion#1943 — список ідентифікацій на вінницьких ексгумаціях|Записи про мешканців у списку ідентифікацій під час вінницьких ексгумацій 1943 року]].
 
 - [[Sharhorod-judaic#Покажчик AHEYM|Картки усних свідчень і польових записів про Шаргород у покажчику AHEYM]].

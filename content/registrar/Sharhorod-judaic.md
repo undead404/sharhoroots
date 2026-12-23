@@ -1099,6 +1099,7 @@ type: Organization
 ## Посилання та література
 
 - Комітет єврейських делегацій. [*The pogroms in the Ukraine under the Ukrainian governments (1917–1920): historical survey with documents and photographs*](https://www.bibliotheque-numerique-aiu.org/idurl/1/16904). Лондон, Дж. Бейл і Даніельссон, 1927. Англомовне видання збірника про погроми. Шаргород — [с. 85, кадр 106](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000106&q=Shargorod) і [с. 87, кадр 108](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000108&q=Shargorod). [Додаток №42, кадри 240–241](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000240&q=Shargorod).
+- [*Эхо*](https://www.epaveldas.lt/static/lnb-bucket/LIBIS000000320564/LIBIS000000320564-1927-Nr243/original/0002-LIBIS000000320564-1927-Nr243.jpg), № 243 (2229), 26 жовтня 1927 року. С. 2, кадр 0002, кінець другої й початок третьої колонки. Шаргородський епізод у газетному висвітленні процесу Шварцбарда в Парижі.
 
 ### Шлюбний договір із Шаргорода
 
