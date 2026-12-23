@@ -326,6 +326,12 @@ type: Place
 
 - [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_II/673). Варшава, т. II, с. 673, гасло «Gołęczyńce» про Голинчинці Ямпільського повіту.
 
+- «Голинчинські „чудотворці“ перед судом». *Червоний край* (Вінниця), 1–4 липня 1925 року. Перегляд шпальт у LIBRARIA потребує доступу до видання.
+  - [№ 145, с. 2](https://libraria.ua/issues/1131/88564/?PageNumber=2&ArticleId=3308691)
+  - [№ 146, с. 2](https://libraria.ua/issues/1131/88613/?PageNumber=2&ArticleId=3310827)
+  - [№ 147, с. 2](https://libraria.ua/issues/1131/88610/?PageNumber=2&ArticleId=3310705)
+  - [№ 148, с. 5](https://libraria.ua/issues/1131/88575/?PageNumber=5&ArticleId=3309221)
+
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=781). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 781.
 
 - У каталозі музею «Кровець» є зразки одягу з Голинчинців, зокрема [жіноча сорочка](https://krovets.ua/item/kro-3595) і [спідниця](https://krovets.ua/item/kro-3597).
