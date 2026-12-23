@@ -1853,6 +1853,12 @@ type: Place
 [^sharhorod-eleven-school-1920s]: [Шаргород](https://eleven.co.il/diaspora/communities/14748/). Електронна єврейська енциклопедія; КЕЭ, т. 10, 2001, стовп. 65–67, абзац про населення від 1923 року й установи 1920-х років.
 [^sharhorod-yadvashem-school-yiddish]: [Стаття про Шаргород](https://wwv.yadvashem.org/yv/he/research/ghettos_encyclopedia/ghetto_details.asp?cid=1098). Енциклопедія гетто, Яд Вашем; перше речення абзацу про радянський період. Опрацьовано вебтекст івритом; точних років роботи школи в абзаці немає.
 
+### 1922–1942 — будинок Моше Шаєвича Рейфмана
+
+Шаргородський будинок кінця XIX століття, за підписом до світлини 1930-х років з архіву Алли Соколової, належав **Моше Шаєвичу Рейфману** з 1922 до 1942 року. Вхід із галереї вів до сіней. У підписі до своєї світлини 1998 року Соколова зазначає, що під час перебудови цей вхід заклали.[^sokolova-2005-p147-reifman]
+
+[^sokolova-2005-p147-reifman]: Алла Соколова. [«Contemporary images of the shtetl amongst the Ukrainian population of urban-type settlements and villages of Podolia»](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/86/09/2021758609/2021758609.pdf#page=148) // *Moving in the USSR. Western anomalies and Northern wilderness* / ред. Пекка Гакамієс. Гельсінкі, Finnish Literature Society, 2005. Studia Fennica Historica 10. ISBN 978-951-746-695-0. С. 147 (PDF-стор. 148), два підписи до світлин будинку. Ім’я власника у виданні — Moshe Shaevich Reifman.
+
 ### 1923 — відомості про обстеження «Джойнту»
 
 Станом на 6 лютого 1923 року «Джойнт» уже обстежив **Шаргород**, як повідомив Борис Боген.[^jdc-bogen-1923-podolia]
@@ -2500,6 +2506,16 @@ type: Place
 [^cvk-sharhorod-precinct-194]: ЦВК, [президентські вибори 2004 року, дільниці округу № 16](https://cvk.gov.ua/pls/vp2004/wp0291f84.html), № 194, приміщення і межі.
 [^cvk-sharhorod-addresses-2012-2019]: ЦВК, дільниці одномандатного виборчого округу № 15 на парламентських виборах [2012](https://www.cvk.gov.ua/pls/vnd2012/wp029pt001f01=900pid100=5pf7331=15.html) і [2019](https://www.cvk.gov.ua/pls/vnd2019/wp029pt001f01=919pid100=5pf7331=15.html) років, рядки № 051392–051395, адреси приміщень для голосування. У [таблиці президентських виборів у травні 2014 року](https://www.cvk.gov.ua/pls/vp2014/wp029pt001f01=702pid100=5pt005f01=16.html) в рядках № 051392–051394 наведено вул. Леніна, а в [таблиці парламентських виборів у жовтні 2014 року](https://www.cvk.gov.ua/pls/vnd2014/wp029pt001f01=910pid100=5pf7331=15.html) — вул. Героїв Майдану. Друга таблиця має позначку стану на 18 липня 2019 року.
 
+### Назви й орієнтири старого містечка за етнографічними записами
+
+Назву вулиці Шевчиків у Шаргороді Алла Соколова пов’язує з ремеслом її мешканців. Їдишем, за її описом, вулицю звали Ґойше ґас («неєврейська вулиця»). У тому ж описі Біржею названо невеликий майдан у центрі, де єврейські торговці обмінювалися новинами й домовлялися про угоди.[^sokolova-2005-pp149-150-toponyms]
+
+В інтерв’ю 2001 року Н. А. Лоянич пов’язує давній центр містечка з околицею старого суду, а М. В. Буряченко згадує олійню єврейки Песі.[^sokolova-2005-p151-toponyms]
+
+[^sokolova-2005-pp149-150-toponyms]: Алла Соколова. [«Contemporary images of the shtetl amongst the Ukrainian population of urban-type settlements and villages of Podolia»](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/86/09/2021758609/2021758609.pdf#page=150) // *Moving in the USSR. Western anomalies and Northern wilderness* / ред. Пекка Гакамієс. Гельсінкі, Finnish Literature Society, 2005. Studia Fennica Historica 10. ISBN 978-951-746-695-0. С. 149–150 (PDF-стор. 150–151), пасажі про Shevchikov, Goishe Gas і Stock Exchange. Назву майдану наведено в українському перекладі з видання.
+
+[^sokolova-2005-p151-toponyms]: Алла Соколова. [«Contemporary images of the shtetl amongst the Ukrainian population of urban-type settlements and villages of Podolia»](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/86/09/2021758609/2021758609.pdf#page=152) // *Moving in the USSR. Western anomalies and Northern wilderness* / ред. Пекка Гакамієс. Гельсінкі, Finnish Literature Society, 2005. Studia Fennica Historica 10. ISBN 978-951-746-695-0. С. 151 (PDF-стор. 152), записи розмов Н. А. Лоянич (N. A. Loyanich) і М. В. Буряченко (M. V. Buryachenko). В інтерв’ю про олійню орієнтир наведено як *near Yudki*, ім’я власниці — Pesia.
+
 ### 2006–2019 — фестиваль «Арт-містечко: Шаргород» і резиденція «Шаргород Рафінад»
 
 У 2006 році в **Шаргороді** відбувся перший фестиваль сучасного мистецтва «Арт-містечко: Шаргород», який ініціював Олександр Погорєльський. Мистецькі роботи з’явилися на стінах будинків Старого міста. Під час фестивалю також розписали фасад кінотеатру.[^cherdyntseva-2006-art-sharhorod]
@@ -2816,6 +2832,8 @@ type: Place
 - [Листівка з укріпленнями Шаргородського замку](https://www.europeana.eu/en/item/632/_nn5VhZd). Воєводська публічна бібліотека імені Ієроніма Лопацінського в Любліні, об’єкт 24597. За датуванням бібліотеки, близько 1905 року. [Лицьовий бік листівки](https://bc.wbp.lublin.pl/Content/24597/POCZ_U_272.jpg).
 
 - [*Арт-местечко: Шаргород: Международный фестиваль современного искусства, 10-20 августа 2006, Шаргород, Украина*](https://books.google.com/books?id=RUsVAQAAIAAJ). «Территория будущего», 2006. 260 с. ISBN 9785911290023. Бібліографічна картка Google Books.
+
+- **«Жайвір».** Зведений покажчик незалежної преси описує газету Шаргородської районної організації Руху, видану в Шаргороді 1992 року. За покажчиком, № 3 за 1992 рік був у фондах бібліотеки імені В. І. Вернадського, нині НБУВ. [Запис № 857 і легенда кодів комплектів](https://guides.loc.gov/ukrainian-independent-press-1988-1992/list-of-publications#s-lib-ctab-32446298-6).
 
 ### Назва Шаргород у газетних повідомленнях
 

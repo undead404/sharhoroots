@@ -1559,6 +1559,12 @@ type: Place
 
 [^murafa-cja-quito-42835]: Центр єврейського мистецтва, Єврейський університет у Єрусалимі. [Меморіал Голокосту в Кіто](https://cja.huji.ac.il/hmm/browser.php?id=42835&mode=set), об’єкт № 42835, правий перелік топонімів на зовнішній панелі в розділі написів, поля дати й замовника.
 
+### 2001 — спогади про містечкову забудову
+
+І. А. Крупляк пояснював сусідство єврейських родин у містечку бажанням жити поблизу рідних. Ю. С. Резнік згадував життя під спільним дахом і пов’язував його зі злагодою між сусідами. Обидві розмови записали в Мурафі 2001 року.[^sokolova-2005-p144-murafa]
+
+[^sokolova-2005-p144-murafa]: Алла Соколова. [«Contemporary images of the shtetl amongst the Ukrainian population of urban-type settlements and villages of Podolia»](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/86/09/2021758609/2021758609.pdf#page=145) // *Moving in the USSR. Western anomalies and Northern wilderness* / ред. Пекка Гакамієс. Гельсінкі, Finnish Literature Society, 2005. Studia Fennica Historica 10. ISBN 978-951-746-695-0. С. 144 (PDF-стор. 145), записи розмов з І. А. Крупляком (I. A. Kruplyak) і Ю. С. Резніком (Yu. S. Reznik). Рік запису встановлено за [прим. 25 на с. 157 (PDF-стор. 158)](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/75/86/09/2021758609/2021758609.pdf#page=158).
+
 ### Купальські звичаї
 
 За польовим записом, який переказує Валентина Гребеньова, на Купала в **Мурафі** влаштовували святковий обід із вареною картоплею та варениками з ягодами й обливалися водою. До свята ягід не їли.[^hrebenova-2021-p142]

@@ -23,7 +23,7 @@ inspected:
 
 ## Пошук і цитування
 
-Kimitaka Matsuzato. «Politics around Universal Education in Right-bank Ukraine in the Late Tsarist Period». У збірнику *The Tsar, The Empire, and The Nation: Dilemmas of Nationalization in Russia's Western Borderlands, 1905–1915*, ред. Darius Staliūnas і Yoko Aoshima. Central European University Press, 2021. С. 203–232. [Розділ](https://www.jstor.org/stable/10.7829/j.ctv2hvqghw.10) · [Збірник](https://www.jstor.org/stable/10.7829/j.ctv2hvqghw).
+Kimitaka Matsuzato. «Politics around Universal Education in Right-bank Ukraine in the Late Tsarist Period». У збірнику *The Tsar, The Empire, and The Nation: Dilemmas of Nationalization in Russia's Western Borderlands, 1905–1915*, ред. Darius Staliūnas і Yoko Aoshima. Central European University Press, 2021. С. 203–232. У повному PDF Бібліотеки Конгресу, ідентифікатор 2021013857, друкованим с. 214–218 відповідають PDF 221–225. Текстовий шар цих сторінок перевірено 23 грудня 2026 року. [Розділ](https://www.jstor.org/stable/10.7829/j.ctv2hvqghw.10) · [Збірник](https://www.jstor.org/stable/10.7829/j.ctv2hvqghw) · [PDF Бібліотеки Конгресу](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/21/01/38/57/2021013857/2021013857.pdf#page=221)
 
 ## Корисні локатори
 
