@@ -1,17 +1,29 @@
 ---
 title: "Які нові відомості про поселення Шаргородщини дає пошук на ресурсі «Мюнхенський центр оцифрування»?"
 type: ResearchTask
-status: queued
+status: done
 created: 2026-12-07
 article_value: high
-targets: []
+targets:
+  - content/settlement/Derebchyn.md
+  - content/settlement/Kalytynka.md
+  - content/settlement/Khomenky.md
+  - content/settlement/Mala-Derebchynka.md
+  - content/settlement/Murafa.md
+  - content/settlement/Rakhny-Lisovi.md
+  - content/settlement/Sharhorod.md
+  - content/settlement/Strilnyky.md
+  - content/settlement/Yaroshenka-station.md
 ---
 
 # Які нові відомості про поселення Шаргородщини дає пошук на ресурсі «Мюнхенський центр оцифрування»?
 
 ## Поточний стан
 
-- **Наступна дія:** Зібрати робочий перелік поселень із `content/settlement/`, звірити їхню належність до району перед реформою 2020 року й визначити, які матеріали та режими пошуку доступні на цьому ресурсі.
+- **Установлено / докази:** Зіставлено 62 населені пункти зі зрізу ЦВК від 21 березня 2020 року з відповідними статтями. Знахідки з точними локаторами дали доповнення до дев’яти статей. [Перелік ЦВК](../sources/cvk-sharhorod-settlements-2020.md#зіставлення) · [Докази й відповідь](#докази-й-відповідь) · [Редакційні рішення](#редакційні-рішення).
+- **Покриття й вичерпані маршрути:** Перевірено пошук у метаданих і розпізнаних текстах каталогу, газетному покажчику digiPress та в окремих томах. Зафіксовано опрацьовану частину широких видач і межі машинного читання сторінок та карт. [Запити й охоплення](#вебпошук).
+- **Відкрито / залежність:** Деякі написання, цифри й персональні ототожнення потребують ручного читання або іншого джерела. Доступ до каталогу, газетних випусків і IIIF дозволив завершити обмежений пошук. [Короткі машинні уривки](#короткі-машинні-уривки-для-звірення).
+- **Наступна дія:** Незалежні питання передано в задачі про [справу щодо викупної угоди в Хоменках](research-khomenky-redemption-agreement-state-council-1875.md) і [особу слухача зі Стрільників](research-strilnyky-ledochowski-hohenheim-1859-identity.md).
 
 ## Питання
 
@@ -37,11 +49,214 @@ targets: []
 
 ### Вебпошук
 
+- 23 грудня 2026 року. Територіальна основа — 62 поселення зі зрізу ЦВК від 21 березня 2020 року, звірені з 62 поселенськими статтями: 1 місто, 55 сіл і 6 селищ. Історичні назви взято з місцевих статей, [списків запитів AIU](research-sharhorod-area-site-aiu.md#точні-запити-за-поселеннями), [AGAD](research-sharhorod-area-site-agad.md#вебпошук) та документованих назв [Могилівського](../content/administrative-division/Mogilev-uezd.md) і [Ямпільського](../content/administrative-division/Yampol-uezd.md) повітів, [Подільського](../content/administrative-division/Podolian-voivodeship.md) і [Брацлавського](../content/administrative-division/Bratslav-voivodeship.md) воєводств. Колишні окремі місцевості всередині району включено за історичною назвою. Станцію Ярошенка перевірено за залізничною послідовністю й сучасним розташуванням у Пеньківці. Однойменне село й Біляни-Шаргородські були поза дореформеним переліком. [Джерело територіального списку](../sources/cvk-sharhorod-settlements-2020.md).
+- Локальними пошуками `digitale-sammlungen.de`, `bsb10930313`, `bsb11190066` у `tasks/`, `sources/`, `content/` і `books/` знайдено вже використаний том Длугоша та бібліографічну зачіпку до перекладу Петра Кречетнікова. Для порівняння з новими повідомленнями повторно використано [пошук австрійської преси](research-sharhorod-area-site-austrian-newspapers.md#докази-й-відповідь), [пошук Europeana](research-sharhorod-area-site-europeana.md#докази-й-відповідь), [історію Барської конфедерації](research-sharhorod-area-bar-confederation-1768-1772.md#докази-й-відповідь) та поселенські статті. Копії поза MDZ слугували лише через вже записані уривки й локатори.
+- Зовнішній вебпошук обмежено вузлом `digitale-sammlungen.de`. Перевірено, зокрема, `Schargorod Szarogród Podolien Podole`, `Dziuryn Murafa Podolien Karte`, `Подольская губерния Шаргород Подольские населенные места` та `Podole Ukraina Beauplan Jablonowski Słownik geograficzny`. Індексовані картки вивели на німецький переклад Боплана 1780 року і працю Зандрарта 1687 року. Широкий індекс вебпошуку використовувався для виявлення цифрових об’єктів і довідки.
+- У [загальному пошуку MDZ](https://www.digitale-sammlungen.de/en/search-help) використано публічний запит `GET /api/search` з параметрами `query`, `handler=simple-all`, `startPage=0`, `pageSize=50`, `ocrContext=1`. Для перевірки різниці режимів повторено окремі групи з `simple-metadata` та `simple-fulltext`. Кількість означає `numTotal` документів. Форми в лапках об’єднували через `OR`. Окремий регіональний перетин обмежував документ за другим набором форм, тому для ототожнення потрібен контекст самого уривка.
+- У [газетному індексі digiPress](https://digipress.digitale-sammlungen.de/help) виконано відкриті повнотекстові запити `GET /search/simple?q=…` без фільтра дати або газети. Додатково подавали `rows=50` для довших релевантних видач. Показані числа — випуски в результатах. Переглянуто до 50 перших газетних уривків у подовжених вибірках. В інших групах доступні перші 10 результатів і відібрані повні сторінки. Однакова згадка в кількох випусках може походити від однієї звістки.
+- Через [IIIF MDZ](https://www.digitale-sammlungen.de/de/schnittstellen) звіряли метадані, позначку друкованої сторінки, зображення і прив’язаний hOCR. OCR на сайті та локальний Tesseract 5.5.4 читають той самий примірник. Їхній збіг підвищує впевненість у читанні, а історична незалежність встановлюється за походженням самих джерел. Для томів із власним сервісом пошуку перевіряли збіги за окремими формами. Сервіс пошуку в томі повертає збіги окремих слів у довгому запиті.
+
+#### Групи назв і кількість результатів
+
+Номери 1–18 відповідають незміненим групам у [таблиці AIU](research-sharhorod-area-site-aiu.md#точні-запити-за-поселеннями). Разом з окремими групами Шаргорода, Мурафи й Джурина нижче вони охоплюють усі 62 точні назви ЦВК. Українські, російські, польські й німецькі варіанти становлять основні запити. До них додано французькі, румунські, латинські, єврейські, їдишні, литовські й турецькі форми, де їх підказували наявні місцеві записи або мова джерела. Окремі пошукові транслітерації не є засвідченими історичними назвами.
+
+| Група AIU | MDZ | MDZ із регіональним перетином | digiPress |
+| --- | ---: | ---: | ---: |
+| 1 | 15 | — | 0 |
+| 2 | 1613 | 108 | 30 |
+| 3 | 9 | — | 0 |
+| 4 | 314 | 32 | 0 |
+| 5 | 25 | — | 0 |
+| 6 | 2790 | 110 | 5 |
+| 7 | 15 | — | 0 |
+| 8 | 211 | 46 | 3 |
+| 9 | 21 | — | 0 |
+| 10 | 13 | — | 0 |
+| 11 | 20 | — | 0 |
+| 12 | 9 | — | 0 |
+| 13 | 6367 | 508 | 34 |
+| 14 | 691 | 97 | 23 |
+| 15 | 38 | — | 0 |
+| 16 | 37 | — | 0 |
+| 17 | 82 | 6 | 0 |
+| 18 | 24 | — | 0 |
+
+Регіональний перетин додає `AND ("Podole" OR "Podolien" OR "Podolie" OR "Podolia" OR "Подольская губерния" OR "Подолия" OR "Winnica" OR "Vinnytsia")`. Для звужених груп 2, 6, 13 і 14 вивантажено всі індексні рядки, а для решти достатньо першої сторінки в межах їхнього ліміту або зазначено вибірку з 50. Перевагу під час перегляду текстових збігів надано спільній появі місцевого топоніма і повітового, парафіяльного чи сусіднього орієнтира. Запити з загальними словами `Лиса`, `Поляна` та формами, які збігаються з прізвищами, дають багато сторонніх документів.
+
+| Окрема група | Точні форми через `OR` | MDZ | digiPress |
+| --- | --- | ---: | ---: |
+| Шаргород | `"Шаргород" OR "Шаргородъ" OR "Шариград" OR "Шарий град" OR "Шароґрод" OR "Качмазів" OR "Sharhorod" OR "Shargorod" OR "Scharhorod" OR "Schargorod" OR "Scharogorod" OR "Scharogrod" OR "Scharigrod" OR "Scharograd" OR "Chargorod" OR "Charogorod" OR "Szarogród" OR "Szarogrodu" OR "Szarogrodzie" OR "Sargorod" OR "Șargorod" OR "שארגאראד" OR "שארגראד"` | 542 | 18 |
+| Мурафа | `"Мурафа" OR "Морахва" OR "Мурахва" OR "Стара Мурафа" OR "Нова Мурафа" OR "Жданове" OR "Murafa" OR "Mourafa" OR "Murawfa" OR "Muracha" OR "Murachwa" OR "Morachwa" OR "Morafa" OR "Клокотин" OR "Nowa Murafa" OR "Murafa Veche" OR "Murafa Nouă" OR "מוראפע"` | 608 | 10 |
+| Джурин | `"Джурин" OR "Джуринъ" OR "Чурилів" OR "Dzhuryn" OR "Dzhurin" OR "Dziuryn" OR "Dżuryn" OR "Dżurin" OR "Jurin" OR "Jurîn" OR "Dschurin" OR "Djuryn" OR "Djurin" OR "Djourin" OR "Djourine" OR "Czuryłów" OR "Czuryłow" OR "דזשורין"` | 5031 | 147 |
+| Юрисдикції | `"Могилівський повіт" OR "Могилевский уезд" OR "Могилевскій уѣздъ" OR "Ямпільський повіт" OR "Ямпольский уезд" OR "Ямпольскій уѣздъ" OR "Шаргородська волость" OR "Мурафська волость" OR "Джуринська волость" OR "Шаргородський район" OR "Мурафський район" OR "Джуринський район" OR "powiat mohylowski" OR "powiat jampolski" OR "województwo bracławskie" OR "województwo podolskie" OR "Bezirk Mohilew" OR "Kreis Mohilew" OR "Kreis Jampol"` | 271 | 9 |
+| Колишні поселення й станція | `"Нова Мурафа" OR "Новая Мурафа" OR "Слобода-Мурафська" OR "Слобода-Новомурафська" OR "Morafska Słobódka" OR "Травна" OR "Заячківка" OR "Юридика" OR "Попелівка" OR "Popielówka" OR "Рекечинці" OR "Старий Деребчин" OR "Шостаківка" OR "Szostakówka" OR "Ярошенка" OR "Jaroszenka"` | 203 | 1 |
+| Литовські форми | `"Šarhorodas" OR "Šarhorod" OR "Šargorodas" OR "Podolė" OR "Braclavas"` | 2146 | 23 |
+| Латина Длугоша | `"Kopestrzin" OR "Kopostrzin"` | 8 | 0 |
+| Регіон і повітові центри | `"Поділля" OR "Подольская губерния" OR "Подольская губернія" OR "Подолия" OR "Podolien" OR "Podolische Gouvernement" OR "Gouvernement Podolien" OR "Podolisches Gouvernement" OR "Podole" OR "Podolie" OR "Podolia" OR "Mohilew am Dnjestr" OR "Mohilew-Podolsk" OR "Mohilev-Podolsk" OR "Mohylow Podolski" OR "Jampol am Dnjestr" OR "Winniza" OR "Winnitza" OR "Winnica" OR "Вінниця"` | 51316 | 8600 |
+| Контроль | `München` | 1717672 | 853596 |
+
+Запити Шаргорода, Мурафи, Джурина, юрисдикцій і латини Длугоша окремо в метаданих MDZ дали відповідно 0, 0, 106, 0 і 0. У повних текстах ті самі групи дали 542, 608, 4934, 271 і 8. Пошук у метаданих за Джурином переважно повертав записи за формою `Jurin`. У вибірковому перегляді знайдено, зокрема, англійського лікаря й автора Джеймса Джуріна. Вужчий газетний запит нижче без цієї форми має 0 збігів. Це межа газетної вибірки, а не результат для всіх видань MDZ.
+
+| Уточнена група | Запит | MDZ | З регіональним перетином |
+| --- | --- | ---: | ---: |
+| Шаргород | `"Шаргород" OR "Шаргородъ" OR "Шариград" OR "Sharhorod" OR "Shargorod" OR "Scharhorod" OR "Schargorod" OR "Scharogorod" OR "Scharogrod" OR "Chargorod" OR "Szarogród" OR "Szarogrodu" OR "Szarogrodzie" OR "Scharograd"` | 524 | 347 |
+| Мурафа | `"Стара Мурафа" OR "Нова Мурафа" OR "Murafa Veche" OR "Murafa Nouă" OR "Murachwa" OR "Mourafa" OR "Morachwa"` | 202 | 185 |
+| Джурин | `"Джурин" OR "Джуринъ" OR "Dzhuryn" OR "Dzhurin" OR "Dziuryn" OR "Dżuryn" OR "Dżurin" OR "Dschurin" OR "Djurin" OR "Czuryłów" OR "Czuryłow"` | 339 | 199 |
+| Копистирин | `("Kopystyryn" OR "Kopystyrin" OR "Kopystryn" OR "Kopestyn" OR "Kopestrzin" OR "Kopostrzin" OR "Копыстырин" OR "Копистирин" OR "Копестин")` | 15 | 14 |
+| Довідники | `"Список населенных мест Подольской губернии" OR "Подольский адрес-календарь" OR "Подольская епархия" OR "Słownik geograficzny Królestwa Polskiego" OR "Przewodnik po Podolu"` | 122 | — |
+| Регіональні карти | `("Podolien" OR "Podolie" OR "Podolia" OR "Podole") AND ("Karte" OR "carte" OR "Landkarte" OR "mappa")` | 28099 | — |
+
+Регіональний перетин для групи колишніх поселень і станції дав 24 записи. Документи за загальнорегіональними запитами відбирали за предметом і локальними назвами. Суцільного читання багатотомних видань та великих нерегіональних видач не проводили.
+
+#### Додаткові газетні й каталогові запити
+
+| Індекс | Точний запит | Збіги |
+| --- | --- | ---: |
+| digiPress | `"Джурин" OR "Джуринъ" OR "Чурилів" OR "Dzhuryn" OR "Dzhurin" OR "Dziuryn" OR "Dżuryn" OR "Dżurin" OR "Dschurin" OR "Djuryn" OR "Djurin" OR "Djourin" OR "Djourine" OR "Czuryłów" OR "Czuryłow" OR "Czuryn" OR "Dźuryn" OR "דזשורין"` | 0 |
+| digiPress | `"Rachny-Lesowskaja" OR "Jaroschinskaja" OR "Jaroschenska" OR "Rachni" OR "Рахны Лѣсовые" OR "Рахны Лесовые"` | 66 |
+| digiPress | `"Derepczyn" OR "Łopatyńce" OR "Iwaszkowce" OR "Księdzówka" OR "Perepilczyn" OR "Pieriepilczyniec" OR "Plebanów" OR "Kniazalanka" OR "Hołeczy" OR "Goliczyńce" OR "Groliczyńce"` | 42 |
+| digiPress | `"Kopistyrzyn" OR "Kopestyryn" OR "Pasynki" OR "Pisarówka" OR "Sadkowce" OR "Sapieżanka" OR "Pokutyn" OR "Juliampol" OR "Kalitynka" OR "Klekotyna" OR "Chomenki"` | 1 |
+| digiPress | `"Rzekiencz" OR "Rekiczy" OR "Rzeskieczy" OR "Joachimówka" OR "Jefimówka" OR "Muraffa" OR "Morchwa" OR "Szarogrodek" OR "Szarogrodensis"` | 0 |
+| digiPress | `"Шаргородская волость" OR "Мурафская волость" OR "Джуринская волость" OR "Шаргородский район" OR "Мурафский район" OR "Джуринский район"` | 0 |
+| digiPress | `"Şarigrad" OR "Şarograd" OR "Küçük İstanbul" OR "Podolya"` | 0 |
+| MDZ `simple-metadata` | `(Karte OR Mappa OR Tabula OR Carte) AND (Podolien OR Podolia OR Podole OR Podoliae OR Braclaw OR Bracław)` | 2 |
+| MDZ `simple-metadata` | `(Karte OR Mappa OR Tabula OR Carte) AND (Beauplan OR Winniza OR Winnitza OR Mohilew OR Mohylow OR Schargorod)` | 0 |
+| MDZ `simple-metadata` | `"Ukrainae Pars" OR "Palatinatus Podoliae" OR "Carte de la Podolie"` | 0 |
+| MDZ `simple-metadata` | `(Karte OR Mappa OR Tabula OR Carte) AND (Ukraine OR Ukrainae OR Ukrania) AND (Russland OR Polonia OR Pologne OR Polen OR Dniestr)` | 2 |
+| MDZ `simple-metadata` | `"General-Karte" AND (Russland OR Podolien) OR "Karte des europäischen Rußlands"` | 1 |
+| MDZ `simple-metadata` | `"Słownik geograficzny Królestwa Polskiego" OR "Statystyczne opisanie gubernii podolskiej" OR "Podolia, Wołyń, Ukraina" OR "Zameczki podolskie"` | 12 |
+| MDZ `simple-metadata` | `"Подольские населенные места" OR "Подольской губернии" OR "Подольской губерніи" OR "Могилевского уезда" OR "Подольская губерния"` | 0 |
+| MDZ `simple-metadata` | `"Stanisława Oświęcima dyaryusz" OR "Ulryka Werduma dyaryusz" OR "Bohdan Chmielnicki" OR "Żródła dziejowe" OR "Akta grodzkie i ziemskie"` | 21 |
+| MDZ `simple-fulltext` | `"Scharigrod" OR "Scharograd" OR "Scharogord" OR "Skarogrod" OR "Dschurin" OR "Rachni" OR "Rachny" OR "Jaroszenka"` | 246 |
+| MDZ `simple-fulltext` | `"Gołączy" OR "Gołynczy" OR "Hołeczy" OR "Golinczy" OR "Derepczyn" OR "Łopatyńce" OR "Iwaszkowce" OR "Księdzówka" OR "Perepilczyn" OR "Pieriepilczyniec" OR "Plebanów" OR "Kniazalanka"` | 771 |
+| MDZ `simple-fulltext` | `"Kopistyrzyn" OR "Kopestyryn" OR "Kopestrzin" OR "Kopostrzin" OR "Pasynki" OR "Pisarówka" OR "Sadkowce" OR "Sapieżanka" OR "Pokutyn" OR "Juliampol" OR "Kalitynka" OR "Klekotyna"` | 249 |
+| MDZ `simple-fulltext` | `"Rzekiencz" OR "Rekiczy" OR "Rzeskieczy" OR "Joachimówka" OR "Jefimówka" OR "Czuryn" OR "Dźuryn" OR "Dziuryn" OR "Muraffa" OR "Morchwa" OR "Szarogrodek" OR "Szarogrodensis"` | 279 |
+| MDZ `simple-fulltext` | `"Могилевскій уѣздъ" OR "Ямпольскій уѣздъ" OR "Шаргородская волость" OR "Мурафская волость" OR "Джуринская волость" OR "Шаргородский район" OR "Мурафский район" OR "Джуринский район"` | 45 |
+| MDZ `simple-fulltext` | `"Şarigrad" OR "Şarograd" OR "Šargorod" OR "Šarhorodas" OR "Podolya" OR "Braclavas"` | 37 |
+
+До 50 випусків взято для перегляду за уточненими газетними запитами. Ясна Поляна, інші Поляни й пошкоджені OCR форми німецького `Bühne` у видачі за `Budne` відсіяні за контекстом. Уточнена фраза `Rachny-Lesowskaja` повторно вивела на ту саму таблицю 1870 року. Історії про лікаря Джуріна або інші непідтверджені збіги не зведено до місцевого Джурина.
+
+#### Картографічна вибірка
+
+Пошук карт у MDZ обмежено `handler=simple-metadata`, `filter=type_content:"map"`. Це пошук за полями опису. Написи на картах перевіряли окремим локальним OCR різних частин відкритих аркушів з IIIF.
+
+| Запит | Картки |
+| --- | ---: |
+| `("Ukraine" OR "Vkraina" OR "Vkranie" OR "Ukranie" OR "Podolien" OR "Podolie" OR "Podolia" OR "Podole" OR "Подольская губерния" OR "Подольская губернія")` | 6 |
+| `("Bar" OR "Mohilew" OR "Mohylow" OR "Kaminiec Podolski" OR "Braclaw" OR "Brazlaw" OR "Winnica" OR "Winnitza" OR "Jampol") AND ("Polen" OR "Russland" OR "Podolien" OR "Podole" OR "Ukraine")` | 0 |
+| `("Beauplan" OR "Sandrart" OR "Seutter" OR "Homann") AND ("Ukraine" OR "Vkraina" OR "Polen" OR "Podolie" OR "Podolia")` | 6 |
+| `"Ucrainae" OR "Ukraina" OR "VKRAINAE" OR "Podoliae" OR "Podoliam" OR "Podolien" OR "Kaminiec" OR "Braclaviensis" OR "Palatinatus Podoliae" OR "Винница" OR "Подолия"` | 4 |
+| `"Osteuropa 1:300 000" AND ("Winniza" OR "Winnica" OR "Mogilew-Podolsk" OR "Mogilew Podolski" OR "Schmerinka" OR "Balta" OR "Proskuroff" OR "Bar")` | 2 |
+| `"Beauplan" OR "Delineatio Generalis Camporum Desertorum" OR "Delineatio specialis et accurata Ukrainae"` | 0 |
+
+Опрацьовано машинне читання одного аркуша кожного з трьох старих видань: [*Newer und fleissiger Abriß…*, 1620, кадр 1, Mapp. IX,0 h](https://www.digitale-sammlungen.de/en/view/bsb00114046?page=1), [*Regni Poloniae et Ducatus Lithuaniae…*, після 1695 за каталогом, кадр 1, 2 Mapp. 192](https://www.digitale-sammlungen.de/en/view/bsb00082132?page=1), [*Theatrum belli Rußorum Victoriis illustratum…*, 1730–1760 за каталогом, кадр 1, 2 Mapp. 168-2](https://www.digitale-sammlungen.de/en/view/bsb00109470?page=1). Карти регіонального масштабу близько 1:1 800 000, 1:3 000 000 і 1:2 000 000 відповідно. У тексті з повного аркуша трапляються ймовірні регіональні назви Бару та Вінниці. Локальний сектор за стійким машинним читанням визначити не вдалося. Відсутність розпізнаного напису не є перевіреною відсутністю напису на карті. Для повної топонімічної перевірки цих трьох аркушів потрібне ручне читання місцевого сектора.
+
+Два примірники [*Osteuropa 1:300 000, U 50 Proskuroff*, Mapp. II,45 e-U,50](https://www.digitale-sammlungen.de/en/view/bsb00093865?page=1) і [Mapp. II,82 l-U,50](https://www.digitale-sammlungen.de/en/view/bsb00111162?page=1), обидва 1943 року за MDZ, стосуються північного сусіднього аркуша. Оглянуто OCR заголовків і прикрайової схеми з позначеннями U50 та U49. Місцеві частини карти такого масштабу вже розглянуто за [U49](research-uvm-u49-kamieniec-podolski-1941-sharhorod.md#докази-й-відповідь) та [V49](research-uvm-v49-brazlaw-1943-sharhorod-east.md#докази-й-відповідь). У MDZ каталожні запити не виявили цих двох місцевих аркушів. У виданнях Боплана 1780 року й Зандрарта 1687 року перевіряли локальний текст індексом тому. Карти й ілюстрації в їхньому складі залишаються поза суцільним читанням.
+
+Лише за карткою відсіяно аркуш [S52 Lublin](https://www.digitale-sammlungen.de/en/details/bsb00110121) та оглядові карти [Священної Римської імперії, 1732](https://www.digitale-sammlungen.de/en/details/bsb00004744) і [1741](https://www.digitale-sammlungen.de/en/details/bsb00085085) за географічним охопленням. [Поштова карта Гоманна](https://www.digitale-sammlungen.de/en/details/bsb00046970) та [оглядова карта Московії](https://www.digitale-sammlungen.de/en/details/bsb00023509) лишилися в каталожній вибірці. Загальні описи цих об’єктів дають слабшу підставу для пошуку по місцевому сектору, ніж відібрані подільські аркуші.
+
 ### Опрацьовані документи
+
+- [*Zeitung des Vereins Deutscher Eisenbahnverwaltungen*](https://digipress.digitale-sammlungen.de/view/bsb10934039_00269_u001?page=6), 15 квітня 1870 року, с. 250–251, кадри випуску 6–7, кадри тому 0274–0275. Вступ, початок рубрики `B. Kiewer-Bahn` та рядки 87–90 станційного переліку. Зіставлено OCR MDZ і локальний Tesseract `frk+deu` зі сканів IIIF. [Джерельний запис](../sources/eisenbahn-zeitung-rakhny-yaroshenka-1870.md).
+- [*Münchner-Zeitungen, von denen Kriegs-, Friedens- und Staatsbegebenheiten, inn- und ausser Landes*](https://digipress.digitale-sammlungen.de/view/bsb10505641_00355_u001?page=4), 30 листопада 1747 року, с. 768, кадр випуску 4, кадр тому 0358. Звістка з початком `Aus Reußland wird berich-` перед заголовком `Aus Groß-Britannien`. Зіставлено OCR MDZ і локальний Tesseract `frk+deu` зі скану IIIF. Дані про авторство і первісне донесення відсутні в цьому уривку.
+- [*Nouvelles extraordinaires de divers endroits*](https://digipress.digitale-sammlungen.de/view/bsb10503183_00441_u001?page=5), 3 липня 1792 року, кадри випуску 5–6, кадри тому 0445–0446, польське повідомлення і публікація листа. [*Gazette nationale, ou le moniteur universel*](https://digipress.digitale-sammlungen.de/view/bsb10487369_00295_u001?page=1), 9 липня 1792 року, с. 795, кадр випуску 1, кадр тому 0295, рубрика `Pologne` і той самий лист. OCR MDZ зіставлено з локальним Tesseract `fra` для повідомлення у першому виданні та повідомлення й листа в другому.
+- [*Журналъ Министерства народнаго просвѣщенія*](https://www.digitale-sammlungen.de/en/view/bsb11046673?page=380), жовтень 1872 року, ч. CLXIII, відд. IV, с. 218–219, кадри 380–381. Початок подільського звіту й абзац про Деребчинське училище. OCR MDZ і локальний Tesseract `rus`. [Джерельний запис](../sources/zhurnal-ministerstva-prosveshcheniya-derebchyn-1872.md).
+- [*Университетскія извѣстія*](https://www.digitale-sammlungen.de/en/view/bsb11616363?page=488), Київ, 1893, збірний примірник № 1–3, с. 14, 16, кадри 488, 490. Сівба ярої пшениці в Деребчині. Того ж року збірний примірник [№ 4–6, с. 227–228](https://www.digitale-sammlungen.de/en/view/bsb11616364?page=505), кадри 505–506, дослід із буряком та авторське тлумачення. OCR MDZ, а на с. 14 і 227–228 також локальний Tesseract `rus`.
+- [Ян Длугош, *Historiae polonicae libri XII*](https://www.digitale-sammlungen.de/en/view/bsb10930313?page=494), Краків, 1877, т. IV, кн. XI, с. 488, кадр 494, повідомлення під 1432 роком і прим. 3. Повторно опрацьований hOCR MDZ дає `Morachwa`, `Kopestrzin` і в примітці `Kopostrzin`. Із [попереднім читанням](../sources/dlugosz-historiae-polonicae-4-1877.md) збігаються форми назви села. Нових відомостей до вже використаного джерела немає. У межах тому окремо шукали також `Kopestyn`, `Murafa`, `Murapha`, `Morapha`, `Podolia`, `Dziuryn`, `Czuryłów`, `Szarogrod`. Варіант `Morachwa` підтверджено в повному тексті кадру.
+- [Петро Кречетніков, *Radom i Bar 1767 - 1768*](https://www.digitale-sammlungen.de/en/details/bsb11190066), переклад К. Стольниковича-Хелмського, Познань, 1874, BSB `Polon. 72 w-14`. [IIIF](https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11190066/manifest) має 274 кадри з прив’язаним hOCR. У межах тому перевірено `Bar`, `Szarogród`, `Szarogrod`, `Szargrod`, `Murafa`, `Murachwa`, `Dziuryn`, `Dżuryn`, `Czuryłów`, `Czurylow`, `Smotrycki`, `Smotryckiego`, `Teodor`, `Sekinówka`, `Podole`, `Bracław`, `Mohylów`, `Jampol`, `Rachny`, `Chomenki`, `Strzelniki` і `klucz dziuryński`. У прим. 2, кадр 253, перекладач називає смотрицького старосту Теодором Потоцьким. Збіг за словом `klucz` на [с. 158, кадр 174](https://www.digitale-sammlungen.de/en/view/bsb11190066?page=174) відсилає до ключа для шифрування кореспонденції. Зіставлено також контексти збігів `Smotrycki`, `Podole`, `Bracław` і `Mohylów`. Для Джуринського ключа нового місцевого уривка у цій вибірці не встановлено. [Пов’язана джерельна зачіпка](research-dzhuryn-potocki-estate-sequestration-1768-1772.md#пошук-і-джерела).
+- [Ґійом Левассер де Боплан, *Beschreibung der Ukraine, der Krim, und deren Einwohner*](https://www.digitale-sammlungen.de/de/details/bsb10782002), Бреслау, 1780, 258 кадрів, і [Якоб фон Зандрарт, *Des Königreichs Pohlen Lands- Staats- und Zeit-Beschreibung*](https://www.digitale-sammlungen.de/de/details/bsb11098635), Зульцбах, 1687, 422 кадри. У двох томах шукали `Podolien`, `Podolia`, `Braclaw`, `Bratzlaw`, `Schargorod`, `Scharogorod`, `Scharigrod`, `Szarogrod`, `Sargorod`, `Murafa`, `Muracha`, `Murachwa`, `Morachwa`, `Dziuryn`, `Czuryłów`, `Tschurilow`, `Kopestrzin`, `Rachny`, `Winnica` і `Mohilow`. Індекс дав регіональні уривки Боплана на кадрах 58–59, 62, 106, 150 і 232 та Зандрарта на кадрах 25–26, 28, 107, 176, 181, 275–276, 279, 300, 379 і 392. У контекстах цих збігів немає впевненої нової назви цільового поселення.
 
 ### Заблокований доступ / запит до людини
 
+- Пряме відкриття сторінок `www.digitale-sammlungen.de/en/`, `/en/search-help`, `/en/collections` і довідки digiPress вебінструментом отримало Anubis `9e4edb5b6b850c41`. Вбудований браузер Codex повернув `Browser is not available: iab`. Звичайні відкриті HTTP-запити до пошуку порталу, газетного індексу та сервісів IIIF повернули дані. Раніший тайм-аут маніфесту `bsb11190066` для цього примірника більше не відтворився.
+- Зібрані читання друкованих сторінок мають машинну основу. Для точного відтворення непевних літер, стовпців і скорочень потрібне вузьке ручне звірення за вказаними кадрами. Зокрема, це варіант назви Ярошенської станції в дужках, дата листа Понятовського в заголовку першої французької публікації та скорочення в рядку № 118 опису справи про Хоменки.
+
 ## Докази й відповідь
+
+### Рахни-Лісові й станція Ярошенка у залізничному переліку 1870 року
+
+У фаховому виданні від 15 квітня 1870 року назви `Jaroschinskaja` і `Rachny-Lesowskaja` стоять у послідовних рядках № 88 і 89 після Жмеринки (`Schmerinka`, № 87) та перед `Jurkowskaja` (№ 90). Ця послідовність і друга частина назви Рахнів однозначно прив’язують записи до місцевих станцій. Рубрика `B. Kiewer-Bahn` починається з Києва як нульового пункту і закінчується в Бірзулі на 440-й версті. У рядках двох місцевих станцій наведено відповідно 273 і 293 версти. Обидва машинні читання підтримують ці цифри й основні форми назв. Додаткове написання в дужках у рядку 88 лишається непевним. Видання посилається на дані від дирекції залізниці в Одесі від 6 квітня для ліній, які будувалися. Під заголовком лінії сказано, що відкриття очікують найближчим часом. Дата фактичного відкриття станцій потребує іншого свідчення. Ранішої згадки цієї таблиці у статтях Рахнів-Лісових і станції Ярошенка не виявлено. [Друк. с. 250](https://digipress.digitale-sammlungen.de/view/bsb10934039_00269_u001?page=6), [с. 251](https://digipress.digitale-sammlungen.de/view/bsb10934039_00269_u001?page=7).
+
+### Шаргород у газетній звістці про гайдамацькі напади 1747 року
+
+Газета від 30 листопада 1747 року повідомляє про продовження гайдамацьких нападів в околицях Бару, Могилева й Шаргорода та їхнє поширення на частину Подільського воєводства. За звісткою, шляхта й інші заможні люди вивозили майно до Бару, Шаргорода та Брацлава. Обидва OCR передають `Szarogrod` у списку місцевостей з нападами та окремо в списку міст, куди люди втікали. Ідентифікацію підтримують сусідні топоніми і назва воєводства. Газета переказує звістку з Росії. Окремий напад у самому Шаргороді, його дату чи втрати в місті в уривку не названо. До наявних відомостей про гайдамаччину цей уривок додає повідомлення про напрямок втечі до Шаргорода. [Друк. с. 768, кадр випуску 4](https://digipress.digitale-sammlungen.de/view/bsb10505641_00355_u001?page=4).
+
+### Мурафа в надрукованому листі Юзефа Понятовського, червень 1792 року
+
+Французьке видання від 9 липня вміщує звістку з табору під Любаром від 15 червня і лист за підписом князя Юзефа Понятовського до російського генерала `Kochowsky`. У листі командувач згадує поведінку загону, який напав на `Murachwa`, у зв’язку з клопотанням про утримання полонених. У газетному вступі цьому загонові приписано насильство проти беззбройних мешканців. Суміжний опис примусу до підписів охоплює також інші місцевості. Точний день нападу, число потерпілих і конкретні місцеві дії в наведених реченнях не встановлено. [*Moniteur universel*, 9 липня, с. 795](https://digipress.digitale-sammlungen.de/view/bsb10487369_00295_u001?page=1).
+
+У виданні від 3 липня початок листа на кадрі 5 за OCR датований 9 червня, а фраза про напад на `Murachwa`, клопотання щодо полонених, пропозиція 500 дукатів для них та підпис стоять на кадрі 6. Написання дати й адресата в заголовку першого видання потребують ручного читання. Табірна звістка від 15 червня і дата листа позначають різні документи. Паралельне формулювання й підпис підтримують спільне походження друків. [Кадр 5](https://digipress.digitale-sammlungen.de/view/bsb10503183_00441_u001?page=5), [кадр 6](https://digipress.digitale-sammlungen.de/view/bsb10503183_00441_u001?page=6).
+
+Мурафську газетну згадку вже зафіксовано в [дослідженні Europeana](research-sharhorod-area-site-europeana.md#докази-й-відповідь) і [завданні про кампанію 1792 року](research-sharhorod-murafa-campaign-1792.md). Нові локатори дають продовження публікації на кадрі 6 та паралельний друк листа, який називає напад безпосередньо. Сам лист у французькому газетному відтворенні є свідченням воєнного часу від польського командувача, який звертався до супротивника. Рукопис листа й свідчення іншої сторони не опрацьовано. [Запис паралельного друку](../sources/moniteur-poniatowski-murafa-1792.md).
+
+### Деребчинське училище навесні 1872 року
+
+За звітом інспектора народних училищ другого району Подільської губернії, опублікованим у жовтневому випуску міністерського журналу, на час огляду в березні–квітні 1872 року в Деребчинському училищі не було штатного вчителя, але викладання тимчасово провадили інші особи. Інспектор оцінив успіхи учнів як слабкі й відніс посаду до фактично вакантних. На попередній сторінці зазначено час, район і обсяг інспекції. Назву читають обидва OCR, із переносом `Деребчин- / скомъ`. На цільовий Деребчин указують губернія й подільські сусідні училища, зокрема Муравське й Лугське. Звіт фіксує стан під час огляду. Він не називає року заснування, персоналу чи кількості учнів. Стаття про Деребчин не містить цього огляду. [Контекст, с. 218](https://www.digitale-sammlungen.de/en/view/bsb11046673?page=380), [абзац, с. 219](https://www.digitale-sammlungen.de/en/view/bsb11046673?page=381).
+
+### Деребчинське дослідне поле в агрономічному огляді 1893 року
+
+У київських *Университетских извѣстіях* Сергій Богданов навів порівняння рядової і розкидної сівби кількох сортів ярої пшениці на Деребчинському дослідному полі. Видання посилається на випуск 3 звіту поля за 1890 рік. Результати нормовано на десятину. У супровідному висновку рядовій сівбі приписано вищий урожай зерна й соломи. В іншій частині огляду, присвяченій успіхам сільського господарства 1891 року, описано місцеві досліди з удобренням цукрових буряків у Подільській губернії, наведено таблицю і висновки щодо селітри, фосфорних добрив і кісткового борошна. Джерело самого огляду для цієї таблиці — *Сельское Хозяйство и Лѣсоводство*, 1891, № 12. Ці два уривки доповнюють [наявну хронологію поля](../content/settlement/Derebchyn.md#18881903--дослідне-поле-й-арист-мас) окремими дослідами до середини 1890-х. Числа в колонках таблиць з пошкоджених машинних рядків не витягали. [С. 14](https://www.digitale-sammlungen.de/en/view/bsb11616363?page=488), [с. 16](https://www.digitale-sammlungen.de/en/view/bsb11616363?page=490), [с. 227](https://www.digitale-sammlungen.de/en/view/bsb11616364?page=505), [с. 228](https://www.digitale-sammlungen.de/en/view/bsb11616364?page=506).
+
+### Хоменки — геологічні публікації 1830–1831 років і опис справи 1875 року
+
+- **Граніт при Мурафі.** Едуард Ейхвальд на с. 87 *Naturhistorische Skizze von Lithauen, Volhynien und Podolien in geognostisch-mineralogischer, botanischer und zoologischer Hinsicht* (1830) описав вихід граніту на поверхню біля села `Chomenki` при річці `Murachwa`. Імовірне безпосереднє перекриття граніту грубозернистим морським вапняком є висновком автора. Зазначені дві версти відсилають до попередньої точки опису, а не є відстанню від села до річки. [Ейхвальд, с. 86–87, кадри 96–97](https://www.digitale-sammlungen.de/en/view/bsb10691419?page=97).
+- **Паралельний регіональний опис.** Фредерік Дюбуа де Монперре 1831 року назвав `Chomenki au bord de la Murachwa` серед місць виходу граніту на запропонованій ним третій лінії Волинсько-Подільського плато. На сторінці є посилання на Ейхвальда в сусідніх геологічних примітках. Самостійність саме хоменківського спостереження не встановлена. У двох виданнях поєднання назви села й річки дає місцеву прив’язку. OCR MDZ і локальний OCR прочитали відповідні рядки. [Дюбуа де Монперре, с. 6, кадр 42](https://www.digitale-sammlungen.de/en/view/bsb10225918?page=42).
+- **Опис справи про викупний договір.** У т. XV *Описи дѣлъ Архива Государственнаго Совѣта* (1911), с. 264 під рубрикою `Г. К. 1875 г.`, запис № 118 має назву про скасування викупного договору в маєтку поміщика Михайла Сабанського, с. Хоменки Могилівського повіту Подільської губернії. Поряд надруковано `Н. 15/х; В. у. 17/хи; лл. 31` за OCR MDZ. Номер, предмет, власник, село, повіт і 31 аркуш підтримані локальним OCR. Скорочення й дати в рядку потребують звірення. Наявні в [статті про Хоменки](../content/settlement/Khomenky.md#дотичні-справи) документи ДАХмО-196-6-662 та ДАХмО-123-1-610 стосуються викупу землі та виправлення помилок у викупній угоді раніше. У покажчику знайдено окремий локатор справи. Її зв’язок із цими двома справами й результат розгляду потребують тексту справи або рішення. [С. 263, кадр 273](https://www.digitale-sammlungen.de/en/view/bsb11173459?page=273), [с. 264, кадр 274](https://www.digitale-sammlungen.de/en/view/bsb11173459?page=274).
+
+### Стрільники — адреса слухача Гогенгаймської академії 1859 року
+
+У ювілейному покажчику *Die Angehörigen der K. württembergischen Akademie Hohenheim während des 75 jährigen Bestehens derselben von 1818 bis 1893* (1893), розд. II, підрозділ `Studierende der Akademie, a) Landwirte`, с. 50, рядок 2024, є `Graf Ledochowski, K.`, `Russland` і `Strzelniki, Podolien`. Остання форма стоїть у колонці `Heimatsort`. Рядок належить до групи `Sommersemester 1859`, яка починається вище на тій самій сторінці. За місцевим дослідженням Оксани Лобко один із власників частки Стрільників у 1859 році — Казимир Лєдоховський. Збіг іменного ініціала, прізвища, року та поселення підтримує цю можливу ідентифікацію. Покажчик не розкриває імені, не вказує народження в селі й не підтверджує завершення навчання. Ідентифікація потребує повного матрикуляційного запису або іншого персонального джерела. [С. 50, кадр 72](https://www.digitale-sammlungen.de/en/view/bsb11517776?page=72), [нащадкова й маєткова прив’язка в Лобко](../sources/lobko-ledochowski-family-2022.md#корисні-локатори).
+
+### Калитинка й Мала Деребчинка — іменні згадки
+
+- **Калитинка.** В оголошенні про мнемоніку у збірному томі *Нива* за 1901 рік під відгуком наведено ім’я священника та `с. КАЛИТИНКА, Подольск. губ.`. OCR MDZ передає `Священника Олимпъ Венгрженовскій`, локальне розпізнавання підтримує ім’я і прізвище з графічними похибками. Незмінений повний запис імені потребує ручного читання. Прив’язка села сильна за назвою й губернією. Це рекламна атрибуція відгуку. Вона не дає дати призначення, назви парафії чи документа про служіння. [С. 8, кадр 1574](https://www.digitale-sammlungen.de/en/view/bsb12059535?page=1574).
+- **Мала Деребчинка.** У реєстрі передплатників *Herbarz Polski* Адама Бонецького, ч. I, т. 12, видання 1908 року, під `Gumowski Ignacy` подано `Mała Derebczynka gub. podolska`. Заголовок і прохання до передплатників повідомити місце проживання містяться на попередньому кадрі. Обидва OCR підтримують ім’я й назву. Рядок фіксує вказану в реєстрі місцевість. Підстава для ототожнення з конкретною родиною, власником маєтку або іншим однойменним діячем відсутня. [Заголовок списку, кадр 413](https://www.digitale-sammlungen.de/en/view/bsb00162517?page=413), [рядок, кадр 414](https://www.digitale-sammlungen.de/en/view/bsb00162517?page=414).
+
+### Інші місцеві згадки преси й повторні публікації
+
+| Матеріал | Опрацьований уривок і межі |
+| --- | --- |
+| Шаргород, 1728 | У мюнхенському *Mercurii Relation* 27 березня під львівською датою 18 лютого повідомляють про конфлікт за участю Делі-султана. За звісткою, 7 тисяч татар прибули до `Szarogrod` просити захисту, після чого рушили далі разом із султаном. У тому самому повідомленні згадано наказ польським підрозділам поблизу міста. Звістка 10 квітня каже, що татари, які стали під захист коронного гетьмана, досі перебували в Шаргороді. Належність їх до тієї самої групи та чинне число людей залишаються відкритими. Раніше був відомий локатор березневого [віденського друку](research-sharhorod-area-site-austrian-newspapers.md#додаткові-зачіпки-з-локаторами). [27 березня, кадр 2 випуску / 0204 тому](https://digipress.digitale-sammlungen.de/view/bsb10505618_00203_u001?page=2), [10 квітня, кадр 2 / 0232](https://digipress.digitale-sammlungen.de/view/bsb10505618_00231_u001?page=2). |
+| Шаргород, 1764 | У додатку до *Gazette de Cologne* від 7 вересня сказано, що до козаків князя Четвертинського приєдналися козаки із Шаргорода і спільно вони розбили групу гайдамаків. Надруковано звістку з Польщі із згадками Вінниці й місцевості, яку OCR читає `Poberczow`. Датування події, точне прочитання останньої назви й імена шаргородців відкриті. Газетна атрибуція встановлює факт повідомлення про їхню участь. [Додаток, кадр випуску 5, кадр тому 0381](https://digipress.digitale-sammlungen.de/view/bsb10502440_00377_u001?page=5). |
+| Шаргород, лютий 1769 | *Bayreuther Zeitung* і *Gazette de Cologne* переказують звістку про Пуласького, варецького старосту та захоплення 600 козаків у Шаргороді. Близькі версії вже відомі з [Europeana](research-sharhorod-area-site-europeana.md#докази-й-відповідь) та [ANNO](research-sharhorod-area-site-austrian-newspapers.md#додаткові-зачіпки-з-локаторами). Окремо *Augsburger Postzeitung* стверджує, що молодшого Пуласького схопили біля Шаргорода й відвезли до Полонного. Точну особу та походження цієї останньої чутки не встановлено. [10 лютого, кадр 2 / 0072 тому](https://digipress.digitale-sammlungen.de/view/bsb10502445_00071_u001?page=2), [11 лютого, с. 98, кадр 2 / 0094](https://digipress.digitale-sammlungen.de/view/bsb10505356_00093_u001?page=2), [13 лютого, с. 14, кадр 2 / 0150](https://digipress.digitale-sammlungen.de/view/bsb10505138_00149_u001?page=2). |
+| Мурафа, 1769 | Аугсбурзький і мюнхенський випуски близькими словами переказують звістку про перехід Дністра, виведення мешканців та `Murachwa`, яка належала другому провідникові барських конфедератів. Разом із [віденською паралеллю](research-sharhorod-area-site-europeana.md#докази-й-відповідь) це газетна передача однієї звістки. Фраза не виділяє окремої кількості чи місця призначення виведених мурафців. Інша публікація з того року припускає можливість набрати в маєтку `Murachwa` 800 людей. У ній ідеться про оцінку можливого набору. [26 жовтня, кадр 2 / 0990](https://digipress.digitale-sammlungen.de/view/bsb10505138_00989_u001?page=2), [31 жовтня, кадр 4 / 0710](https://digipress.digitale-sammlungen.de/view/bsb10505667_00707_u001?page=4), [*Kurtz-gefasster historischer Nachrichten*, дод. 22, с. 448, кадр 4 / 0450](https://digipress.digitale-sammlungen.de/view/bsb10503136_00447_u001?page=4). |
+| Можливий омонім, 1770 | У *Münchner Zeitung* під назвою `Szarogrod` передано звістку про канонаду поблизу Бендер. Відстань подано як шість миль. Атрибуція до подільського Шаргорода непевна через географічну невідповідність. [31 серпня, кадр 2 / 0144](https://digipress.digitale-sammlungen.de/view/bsb10505669_00143_u001?page=2). |
+| Шаргород, аптекар Елькнер, 1821 | У переліку прибулих до Бреслау за 26 лютого в готелі «In den drei Bergen» записано `Apotheker Elkner von Szarogrod`. Це свідчення про особу з таким прізвищем і зазначеним місцем прибуття. Місце праці, ім’я й спорідненість із пізнішими аптекарями ще невідомі. Подільську атрибуцію підтримує незалежна згадка аптекаря з тим самим прізвищем у довіднику Шаргорода 1913 року й близька форма «Алькнер» у [каталозі справ містечка](../content/settlement/Sharhorod.md#дотичні-справи) 1846–1850 років. Часова відстань виключає ототожнення з особою зі списку 1913 року. [*Neue Breslauer Zeitung*, 28 лютого, с. 448, кадр 16 / 0452](https://digipress.digitale-sammlungen.de/view/bsb10505471_00437_u001?page=16). |
+| Шаргород, повідомлення про повстання 1863 року | *Passauer Zeitung* 20 березня переповідає відомі з [австрійського пошуку](research-sharhorod-area-site-austrian-newspapers.md#докази-й-відповідь) чутки про невеликі загони біля Шаргорода. Квітневі матеріали з Бамберга і словацькомовної газети наводять спростування ширшого повідомлення про повстання в околицях Бару та Шаргорода. Квітневе спростування саме по собі не визначає, що відбулося в березні. [20 березня, кадр 2 / 0336](https://digipress.digitale-sammlungen.de/view/bsb10487255_00335_u001?page=2), [8 квітня, с. 654, кадр 2 / 0658](https://digipress.digitale-sammlungen.de/view/bsb10541880_00657_u001?page=2), [10 квітня, с. 43, кадр 3 / 0125](https://digipress.digitale-sammlungen.de/view/bsb10487591_00123_u001?page=3). |
+| Шаргород, Мурафа й Голинчинці в *Przegląd Katolicki* | Березневий друк 1863 року повідомив про візитацію Шаргорода й Мурафи, вересневий — про фундацію мурафських домініканців 1627 року, тимчасове богослужіння в `Goliczyńce` і два села монастирського маєтку. Належність Голинчинців до монастиря підтверджують [раніші акти](../content/settlement/Holynchyntsi.md#історія). Точна дата й автор візитації потребують початку нарису. Допис 1873 року перелічує Шаргород серед прикладів церковного відновлення без дати окремих робіт. Допис 1874 року описує чернівецький костел над річкою Мурафою і окремо називає мурафський будинок пані Голкової, пов’язаний із колишньою професією настоятеля-будівничого. Освячення 15 липня в цьому дописі стосується чернівецького костелу. [26 березня 1863, с. 189, кадр 13](https://digipress.digitale-sammlungen.de/view/bsb10692480_00173_u001?page=13), [3 вересня 1863, с. 554, кадр 10](https://digipress.digitale-sammlungen.de/view/bsb10692480_00525_u001?page=10), [27 листопада 1873, с. 761, кадр 9](https://digipress.digitale-sammlungen.de/view/bsb11035474_00765_u001?page=9), [15 жовтня 1874, с. 666, кадр 10](https://digipress.digitale-sammlungen.de/view/bsb11180209_00669_u001?page=10). |
+
+У цій вибірці прочитано OCR MDZ і локальний OCR указаних газетних сторінок. Для спорідненості перевидань оцінено спільність деталей і формулювань. Згадки про загін Пуласького, мурафську звістку восени 1769 року та повстанські чутки 1863 року додають локатори й поширення відомих повідомлень. Серед нових іменних зачіпок вирізняється зв’язок Елькнера із Шаргородом у 1821 році. Остаточний висновок щодо його тотожності вимагає повного імені та іншого датованого документа.
+
+### Обсяг висновку
+
+За всіма 62 назвами виконувався пошук у загальному каталозі й digiPress. Повні уривки оцифрованих сторінок дали матеріали з історії Шаргорода, Мурафи, Рахнів-Лісових, станції Ярошенка, Деребчина, Хоменок, Стрільників, Калитинки й Малої Деребчинки. Ранній мурафський газетний матеріал додає також відомості про Голинчинці. Назви інших поселень у тестованих результатах дали омоніми, уже використані джерела або кандидати без сторінки з достатньою місцевою прив’язкою. Це висновок про опрацьовані видачі й вибрані сторінки. Неіндексовані скани, нерозпізнані картографічні написи, невиявлені діалектні форми і дальші сторінки широких видач лишаються відкритими. Основні режими пошуку спрацювали без залежності від доступу користувача.
+
+### Короткі машинні уривки для звірення
+
+Уривки наведено без виправлення окремих похибок розпізнавання. Це OCR відповідних місць, без підтвердженого ручного читання.
+
+| Місце | Сирий машинний рядок |
+| --- | --- |
+| Шаргород, 1747, с. 768, Tesseract `frk+deu` | `gend Bar, Mohilow , Szarogrod , und` та `Städte Bar, Szarogrod und Braßlau mit / ihren Habſeligkeiten flüchten`. [Кадр](https://digipress.digitale-sammlungen.de/view/bsb10505641_00355_u001?page=4). |
+| Мурафа, 1792, с. 795, Tesseract `fra` | `par la maniere dent s’eft conduit le détache- / ment, qui a attaque Murachwa, je m'adrefle à vous`. [Кадр](https://digipress.digitale-sammlungen.de/view/bsb10487369_00295_u001?page=1). |
+| Київська залізниця, 1870, с. 250–251, Tesseract `frk+deu` | `B. Kiewer-Bahn. / Eröffnung in nächster Bälde erwartet.` Рядки `88. Jaroschinskaja (sche) 273` і `89. Rachny-Lesowskaja 293`. [Початок рубрики](https://digipress.digitale-sammlungen.de/view/bsb10934039_00269_u001?page=6), [рядки](https://digipress.digitale-sammlungen.de/view/bsb10934039_00269_u001?page=7). |
+| Деребчин, 1872, с. 219, OCR MDZ | `Въ Крутянскомъ и Деребчин- / скомъ училищахъ не было учителей ; преподаваніемъ въ нихъ вре- / менно занимались лица`. [Кадр](https://www.digitale-sammlungen.de/en/view/bsb11046673?page=381). |
+| Хоменки, справа 1875 року, с. 264 видання 1911 року, OCR MDZ | `Объ уничтоженіи выкупнаго договора по имѣнію / помѣщика Михаила Сабанскаго , сел . Хоменки , Могилевскаго у . , / Подольской губ . Н. 15 / х ; В. у . 17 / хи ; лл . 31 .` [Кадр](https://www.digitale-sammlungen.de/en/view/bsb11173459?page=274). |
+| Стрільники, рядок 2024, с. 50 видання 1893 року, Tesseract `frk+deu+pol` | `2024. Graf Ledochowski, K.\| Russland \| Strzelniki, Poaolien`. [Кадр](https://www.digitale-sammlungen.de/en/view/bsb11517776?page=72). |
+
+### Редакційні рішення
+
+| Матеріал | Рішення |
+| --- | --- |
+| Київська залізниця, 1870 | До [Рахнів-Лісових](../content/settlement/Rakhny-Lisovi.md#1870--станція-в-переліку-залізниці-київ--бірзула) й [станції Ярошенка](../content/settlement/Yaroshenka-station.md#1870--станція-в-переліку-залізниці-київ--бірзула) додано відомості про станції в переліку ще до відкриття лінії. Непевне написання в дужках збережено в машинному уривку для майбутньої звірки. |
+| Шаргород, 1747, 1764 і 1821 | Додано газетні згадки про [втечу до міста](../content/settlement/Sharhorod.md#1747--газетна-звістка-про-втечу-до-шаргорода), [козаків із Шаргорода](../content/settlement/Sharhorod.md#1764--газетна-звістка-про-козаків-із-шаргорода) та [аптекаря Елькнера](../content/settlement/Sharhorod.md#1821--згадка-про-аптекаря-елькнера). У статті наведено зміст повідомлень із зазначенням джерела. |
+| Мурафа, 1792 | Додано [повідомлення про напад і згадку в листі Понятовського](../content/settlement/Murafa.md#1792--повідомлення-про-напад-на-мурафу). Частину містечка й день нападу за уривками встановити не вдалося. Дальше дослідження кампанії вже має [окреме завдання](research-sharhorod-murafa-campaign-1792.md). |
+| Деребчин, 1872 і 1890–1891 | Додано [стан училища під час огляду](../content/settlement/Derebchyn.md#1872--деребчинське-училище) й [два приклади роботи дослідного поля](../content/settlement/Derebchyn.md#18881903--дослідне-поле-й-арист-мас). Частина чисел із таблиць потребує звірення з відповідними стовпцями. |
+| Хоменки, 1830–1831 і 1875 | Додано [геологічні описи](../content/settlement/Khomenky.md#18301831--описи-виходу-граніту) і [локатор друкованого опису справи](../content/settlement/Khomenky.md#дотичні-справи). Архівний шифр і результат розгляду викупної угоди лишаються [окремою задачею](research-khomenky-redemption-agreement-state-council-1875.md). |
+| Стрільники, 1859 | Додано [згадку про К. Лєдоховського](../content/settlement/Strilnyky.md#1859--слухач-гогенгаймської-академії) з ініціалом із покажчика. Ототожнення з Казимиром Лєдоховським лишається [окремою задачею](research-strilnyky-ledochowski-hohenheim-1859-identity.md). |
+| Калитинка, 1901, і Мала Деребчинка, 1908 | Додано [рекламну згадку про священника, при імені якого зазначено Калитинку](../content/settlement/Kalytynka.md#1901--відгук-священника-в-пресі), і [згадку про Ігнація Ґумовського в реєстрі передплатників](../content/settlement/Mala-Derebchynka.md#1908--ігнацій-ґумовський-у-списку-передплатників). Уточнення вже відомих посилань на видання 1901 року в статтях Калитинки та її церкви внесено до [наявної задачі](research-parish-1901-citation-replacement.md). |
+| Решта газетної вибірки | Збережено локатори 1728 року для зіставлення повідомлень про різні групи та перевірки числа прибулих. Паралельні публікації 1769 і 1863 років доповнюють відомі згадки, а атрибуція `Szarogrod` у звістці 1770 року лишається непевною. Католицька преса зберігає зачіпки щодо автора й часу візитації, відправ у Голинчинцях і згадки про пані Голкову. [Газетні уривки й межі](#інші-місцеві-згадки-преси-й-повторні-публікації). |
+| Карти й давні друки | Збережено локатори перевірених примірників і межі пошуку. На перевірених картах не встановлено нового місцевого напису. Виявлені передруки давніх описів не додають до статей нового незалежного свідчення. [Пошук і перевірені примірники](#вебпошук). |
 
 ## Критерій завершення
 

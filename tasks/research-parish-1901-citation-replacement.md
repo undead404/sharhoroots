@@ -11,6 +11,7 @@ targets:
   - content/registrar/Holynchyntsi-orthodox-Demetrius.md
   - content/registrar/Ivashkivtsi-orthodox-Marymas.md
   - content/registrar/Kalynivka-orthodox-Onuphrius.md
+  - content/registrar/Kalytynka-orthodox-Demetrius.md
   - content/registrar/Khomenky-orthodox-Mary-Conception.md
   - content/registrar/Kopystyryn-orthodox-Paraskeva.md
   - content/registrar/Krasne-catholic.md
@@ -106,7 +107,7 @@ targets:
 | [Довжок](../content/settlement/Dovzhok.md#18341842--згадки-про-маєток) | Посилання на Вікіпедію супроводжує цитату після довідки 1885 року. Звірити опис розташування, переказ про назву, відомості про утворення парафії та чисельність мешканців. |
 | [Федорівка](../content/settlement/Fedorivka.md#1799) | Уривок видання 1901 року після відомостей за 1898 рік. Звірити опис місцевості, відстань до станції Ярошенка, переказ про переселенців із Тарасівки, чисельність парафіян і заняття мешканців. |
 | [Голинчинці](../content/settlement/Holynchyntsi.md), [Хоменки](../content/settlement/Khomenky.md), [Рахни-Лісові](../content/settlement/Rakhny-Lisovi.md) | Підрозділи 1901 року. Витяги з поселенських описів |
-| [Калитинка](../content/settlement/Kalytynka.md#1799) | Уривок видання 1901 року після довідки за 1885 рік. Звірити опис місцевості, відстані до станцій і чисельність парафіян 1899 року. |
+| [Калитинка](../content/settlement/Kalytynka.md#1799), [Церква Святого Димитрія](../content/registrar/Kalytynka-orthodox-Demetrius.md#історія) | У поселенській статті звірити опис місцевості, відстані до станцій і чисельність парафіян 1899 року. У підрозділах церкви «1772», «1857», «1874», «1880» і «1901» посилання на ту саму сторінку Вікіпедії супроводжує відомості про храм, будинки причту, парафіяльну школу та опис парафії. Звірити ці місця за виданням 1901 року. |
 | [Конатківці](../content/settlement/Konatkivtsi.md#1901) | Цитований поселенський опис рельєфу, храму, населення та занять. Після уривка є згадка про знахідки кераміки на церковній землі. |
 | [Козлівка](../content/settlement/Kozlivka.md#1901) | Посилання на статтю Вікіпедії про видання супроводжує цитату про школу грамоти від 1892 року. Звірити згадку в примірнику НІБУ. |
 | [Носиківка](../content/settlement/Nosykivka.md#1901), [Церква Святого Миколая](../content/registrar/Nosykivka-orthodox-Nicholas.md#історія) | Посилання на Вікіпедію супроводжує опис «Насековка с.» і парафіяльні відомості в підрозділах 1861, 1883, 1884 і 1901 років. Звірити поселенський опис, школу, перебудову храму, причтові будівлі та цитований опис парафії. |

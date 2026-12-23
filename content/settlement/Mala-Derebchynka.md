@@ -96,6 +96,12 @@ type: Place
 [^dziennik-kijowski-1906-025-p1]: [*Dziennik Kijowski*](https://jbc.bj.uj.edu.pl/Content/105253/PDF/NDIGCZAS001739_1906_025.pdf#page=1), Київ, рік I, № 25, 2 (15) березня 1906 року, с. 1 (PDF 1), оголошення «Groch Victoria» в лівій групі оголошень. Марку молотильного комплекту подано як «CLayton et Schuttlevorth».
 [^dziennik-kijowski-1907-152-p1]: [*Dziennik Kijowski*](https://jbc.bj.uj.edu.pl/Content/105051/PDF/NDIGCZAS001739_1907_152.pdf#page=1), Київ, рік II, № 152, 8 (21) липня 1907 року, с. 1 (PDF 1), оголошення «Zamówienia na nasiona pszenicy» ліворуч від середини сторінки.
 
+### 1908 — Ігнацій Ґумовський у списку передплатників
+
+У списку передплатників *Herbarz Polski* Адама Бонецького 1908 року при імені Ігнація Ґумовського зазначено Малу Деребчинку Подільської губернії.[^boniecki-herbarz-1908-mala-derebchynka]
+
+[^boniecki-herbarz-1908-mala-derebchynka]: Адам Бонецький. [*Herbarz Polski*](https://www.digitale-sammlungen.de/en/view/bsb00162517?page=413), ч. I, т. 12. Варшава, Gebethner i Wolff, 1908. Заголовок списку передплатників на кадрі 413. [Кадр 414](https://www.digitale-sammlungen.de/en/view/bsb00162517?page=414), запис «Gumowski Ignacy». Попереднє машинне читання.
+
 ### 1909 — відправлення дітей на літній відпочинок
 
 5 червня 1909 року відділ літнього відпочинку відправив 22 дівчини до маєтку Александровичів у Деребчинці. Про це відділ повідомив у звіті, надрукованому в київській газеті *Dziennik Kijowski*. За відомостями про володіння цієї родини, імовірно, йдеться про Малу Деребчинку.[^dziennik-kijowski-1909-136-p2][^dakhmo-230-1-660-6-1][^yampil-landowners-1913-p1076]
