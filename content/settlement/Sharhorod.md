@@ -2646,6 +2646,10 @@ type: Place
 
 ## Дотичні справи
 
+Для поіменного пошуку в румунських списках про переміщення євреїв можна скористатися покажчиком JewishGen *New Romanian Lists*. Після входу до [Global Search](https://www.jewishgen.org/search/Global_Search.php) виберіть `Holocaust Records`, `Town` і `Is Exactly` та введіть `Shargorod`. За номерами зображень у результатах можна знайти кадри копій документів ДАОО в Меморіальному музеї Голокосту США.[^jewishgen-new-romanian-lists-shargorod]
+
+[^jewishgen-new-romanian-lists-shargorod]: JewishGen, [*New Romanian Lists*](https://www.jewishgen.org/databases/holocaust/0199_New_Romanian_lists.html), опис і результати пошуку за `Shargorod`, с. 1. У полі `Evacuated From` є форми `Shargorod` (Source 1, List 30) і `Shargorod (Moghilev)` (Source 15, List 18). Цифрові копії ДАОО в [*Odessa Oblast Archives records*](https://collections.ushmm.org/search/catalog/irn507306), USHMM, RG-31.004M, мікрофільм 5, кадри 190 і 1803 відповідно. Дати окремих списків треба звіряти за документами.
+
 У покажчику мікрофільмів Меморіального музею Голокосту США до збірки документів ДАВіО за 1941–1943 роки на мікрофільмі 19 зазначено список 16 працівників шаргородської лікарні, серед яких були євреї й неєвреї.[^ushmm-rg31011m-reel19]
 
 Списки працівників шаргородської майстерні, іменні списки й квитанції євреїв з окупаційного періоду, а також справи про допомогу депортованим наведено в [[Sharhorod-judaic#Дотичні справи|покажчику єврейського товариства]].
@@ -2806,6 +2810,8 @@ type: Place
 [^jdc-ussr-parcels-list72]: [Картка JDC Archives, Item 449962](https://search.archives.jdc.org/notebook_ext.asp?item=449962&lang=ENG&menu=1&site=ideaalm) датує документ 27 червня 1944 року. У списку № 72 заголовок «NAMES AND ADDRESSES OF PERSONS IN USSR», адреса в записі № 6261 — «Vinnitskaya obl., m-ko Shargorod».
 
 ## Посилання та література
+
+- JewishGen, [*New Jewish Cemetery*, Shargorod (UKR-09635)](https://www.jewishgen.org/search/cemetery.php?id=UKR-09635). Картка кладовища в покажчику єврейських поховань JOWBR. Станом на оновлення від 3 серпня 2021 року в покажчику було 720 записів про поховання.
 
 - [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_XI/800). Варшава, т. XI, с. 800–803, гасло «Szarogród» з відомостями про місто, парафію, волость і маєтковий ключ.
 

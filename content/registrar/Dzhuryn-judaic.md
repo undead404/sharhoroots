@@ -16,6 +16,8 @@ type: Organization
 
 ## Метричні книги
 
+Записи про народження за 1839, 1844 і 1846 роки можна шукати на JewishGen. Після входу до [Global Search](https://www.jewishgen.org/search/Global_Search.php) виберіть `Ukraine`, `Town` і `Is Exactly` та введіть `Dzhurin`. Записи 1839 року є в наборі *Ukraine Births, Group 2*, а записи 1844 і 1846 років — у *Ukraine Births, Group 3*.[^jewishgen-dzhuryn-births-1839][^jewishgen-dzhuryn-births-1844][^jewishgen-dzhuryn-births-1846]
+
 | Роки       | Архівна справа     | Посилання                                                                                                              | Примітка                           |
 | ---------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
 | 1836, 1838 | ДАХмО-227-1-3081   | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/227/1/3081)                                                   | 1838 тільки шлюб                   |
@@ -23,13 +25,19 @@ type: Organization
 | 1841       | ДАХмО-227-1-3834   | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/227/1/3834)                                                   | Підшивка                           |
 | 1842       | ДАХмО-227-1-4088   | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/227/1/4088) | Підшивка, див. 11                  |
 | 1844       | ДАХмО-277-1-149    | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/277/1/149)                                                    | Підшивка, народження               |
-| 1846       | ДАХмО-227-2д-325   | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/227/2д/325)                                                   | Підшивка. Шлюб, розлучення, смерть |
+| 1846       | ДАХмО-227-2д-325   | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/227/2д/325)                                                   | Підшивка. Народження за покажчиком JewishGen,[^jewishgen-dzhuryn-births-1846] шлюби, розлучення, смерті |
 | 1848       | ДАХмО-227-1-7536   | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/227/1/7536)                                                   | Підшивка                           |
 | 1849       | ДАХмО-227-1-8023   | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/227/1/8023)                                                   | Підшивка                           |
 | 1851       | ДАХмО-227-1т2-490  |                                                                                                                        | Шлюб                               |
 | 1851       | ДАХмО-227-1т2-492  |                                                                                                                        | Народження                         |
 | 1851       | ДАХмО-227-1т2-496  |                                                                                                                        | Смерть                             |
 | 1852       | ДАХмО-227-1т2-1374 |                                                                                                                        | Народження                         |
+
+[^jewishgen-dzhuryn-births-1839]: JewishGen, [*Ukraine Births, Group 2*, рядок із номером 454](https://www.jewishgen.org/search/record-list.php?rec=5a447d17-fa54-4070-8ef3-ba73533594db_0001634), `Dzhurin / Yampolskiy / Podolskaya`, ДАХмО-227-1-3635, [зображення 697](https://data.jewishgen.org/imagedata/ukraine/Podolia_province/227-1-3635-T1/697.jpg).
+
+[^jewishgen-dzhuryn-births-1844]: JewishGen, [*Ukraine Births, Group 3*, запис за `Dzhurin Ravvin`](https://www.jewishgen.org/search/record-list.php?rec=b677b88f-242d-45e5-9e25-73d3466a387b_0299841), ДАХмО-277-1-149, [зображення 215](https://data.jewishgen.org/imagedata/ukraine/Proskurov_district%2F277-1-149%2F215.jpg).
+
+[^jewishgen-dzhuryn-births-1846]: JewishGen, [*Ukraine Births, Group 3*, запис М1](https://www.jewishgen.org/search/record-list.php?rec=b677b88f-242d-45e5-9e25-73d3466a387b_0368948), дата народження 2 січня 1846 року, місце й рік реєстрації `Джурин / 1846`, ДАХмО-227-2д-325, [зображення 129](https://data.jewishgen.org/imagedata/ukraine/Yampol_district%2F227-2d-325%2F129.jpg).
 
 ## Переписи та ревізії
 

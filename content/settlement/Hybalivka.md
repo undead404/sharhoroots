@@ -15,6 +15,9 @@ type: Place
 
 - православним – [[Hybalivka-orthodox-George|Церква Святого Георгія]]
 - католикам – у Шаргороді [[Sharhorod-catholic|Костел Святого Флоріана]]
+- євреям – у Шаргороді [[Sharhorod-judaic#Метричні книги|Єврейське товариство Шаргорода]] (засвідчено для трьох записів про народження 1846 року за покажчиком JewishGen).[^jewishgen-hybalivka-births-1846]
+
+[^jewishgen-hybalivka-births-1846]: JewishGen, *Ukrainian Births*. Після входу до [Global Search](https://www.jewishgen.org/search/Global_Search.php) виберіть `Ukraine`, `Town` і `Is Exactly` та введіть `Gibalovka`. У трьох рядках місце й рік реєстрації — `Shargorod / 1846`, номери записів — `F11`, `M65` і `M66`. Шифр у покажчику `KhRSA 227/2D/324` відповідає справі [ДАХмО-227-2д-324](https://uk.wikisource.org/wiki/Архів:ДАХмО/227/2д/324).
 
 ## Адміністративна належність
 

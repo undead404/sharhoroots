@@ -1118,6 +1118,10 @@ ESJF подає для довоєнної ділянки кладовища [[Dz
 
 ## Дотичні справи
 
+Для пошуку списків, у яких згадано Джурин і буковинські міста, скористайтеся покажчиком JewishGen *New Romanian Lists*. Після входу до [Global Search](https://www.jewishgen.org/search/Global_Search.php) виберіть `Holocaust Records`, `Town` і `Is Exactly` та введіть `Dzhurin`. У результатах є `Djurin` та `Djurin (Moghilev)` з номерами кадрів копій документів ДАОО в Меморіальному музеї Голокосту США.[^jewishgen-new-romanian-lists-dzhuryn]
+
+[^jewishgen-new-romanian-lists-dzhuryn]: JewishGen, [*New Romanian Lists*](https://www.jewishgen.org/databases/holocaust/0199_New_Romanian_lists.html), результати за `Dzhurin`, с. 1. У полі `Evacuated From` наведено `Djurin`, у полі `Evacuated To` — Радівці або Сірет (Source 16, List 111–117). В інших рядках у першому полі стоять Чернівці або Вижниця, у другому — `Djurin (Moghilev)` (Source 26, List 1–2, 4, 6–7). [*Odessa Oblast Archives records*](https://collections.ushmm.org/search/catalog/irn507306), USHMM, RG-31.004M, мікрофільм 1, кадр 281 і мікрофільм 4, кадр 2226 відповідно. Дати й обставини переміщень треба звіряти за документами.
+
 Іменні списки та квитанції, що охоплюють Джурин у роки окупації, наведено в [[Dzhuryn-judaic#Дотичні справи|покажчику єврейського товариства]].
 
 Скан документа на бланку джуринського рабина зі справи про допомогу єврейським біженцям на Поділлі доступний у [[Dzhuryn-judaic#Дотичні справи|покажчику архівних справ єврейського товариства]].

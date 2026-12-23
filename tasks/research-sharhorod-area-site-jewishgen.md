@@ -1,8 +1,7 @@
 ---
 title: "Які нові відомості про поселення Шаргородщини дає пошук на ресурсі «JewishGen»?"
 type: ResearchTask
-status: deferred
-not_before: "2026-12-23T06:00:52+02:00"
+status: done
 created: 2026-12-07
 article_value: high
 targets:
@@ -16,17 +15,17 @@ targets:
   - content/registrar/Nova-Murafa-judaic.md
   - content/settlement/Derebchyn.md
   - content/settlement/Rakhny-Lisovi.md
+  - content/settlement/Hybalivka.md
 ---
 
 # Які нові відомості про поселення Шаргородщини дає пошук на ресурсі «JewishGen»?
 
 ## Поточний стан
 
-- **Установлено / докази:** Знайдено дві польові анкети та нові архівні локатори для Шаргорода, Джурина й Мурафи. Відомості з відкритих джерел і придатні пошукові посилання внесено до [статей](#редакційне-рішення). Ідентифікатори, зіставлення та обмеження записано нижче.
-- **Покриття й вичерпані маршрути:** Зіставлено 62 дореформені поселення з відкритими територіальними покажчиками та виконано цільові пошуки за засвідченими варіантами назв. Окремо перевірено Communities, каталог і проєкти Ukraine RD, Cemetery Discovery Project, KehilaLinks та описи іменних наборів. Анонімну видачу Global Search перевірено до відповіді `401 NOT_LOGGED_IN`.
-- **Відкрито / залежність:** Для перевірки рядків із метричних та інших іменних наборів потрібні результати авторизованих запитів за місцем у JewishGen. Вбудований браузер у цьому сеансі недоступний. Придатність і фактичне охоплення іменних наборів лишаються відкритими.
-- **Повторна перевірка:** Відкладено на вісім годин за рішенням користувача. Після цього строку під час наступного запуску перевірити, чи доступна авторизована видача Global Search.
-- **Наступна дія:** Одержати результати першої серії запитів `Town / Is Exactly / Ukraine` за [інструкцією в журналі](#заблокований-доступ--запит-до-людини), звірити локатори й визначити обсяг наступної серії за наборами. Для архівної перевірки відкритих знахідок поставлено окремі завдання про [поховання біля Рахнів-Лісових](research-rakhny-lisovi-jewish-mass-grave-archive.md) і [список сиріт у Шаргороді](research-sharhorod-ghetto-orphans-ancel-245.md).
+- **Установлено / докази:** Після входу в JewishGen знайдено [локатори румунських списків](#румунські-списки-19401945-років) для Шаргорода, Джурина, Мурафи та Деребчина, [метричні й облікові покажчики](#метричні-індекси-і-списки-домогосподарств) зокрема для Гибалівки та картки [JOWBR](#тематичні-запити) Шаргорода й Мурафи. Знахідки розглянуто й внесено до статей за [редакційними рішеннями](#редакційне-рішення).
+- **Покриття й вичерпані маршрути:** Зіставлено 62 дореформені поселення з відкритими територіальними покажчиками. Після відновлення доступу виконано [поіменний пошук за шістьма пріоритетними поселеннями та додатковими назвами](#global-search-після-входу). Окремо перевірено видачу за тематичними наборами Голокосту й поховань.
+- **Відкрито / залежність:** Індекс установлює наявність і локатори рядків. Зміст окремих оригіналів, повнота списків і кількість різних людей за видачею лишаються невстановленими.
+- **Наступна дія:** Пошук і внесення підтверджених результатів завершено. Посилання на окремі завдання з перевірки оригіналів наведено в [редакційному рішенні](#редакційне-рішення).
 
 ## Питання
 
@@ -89,13 +88,99 @@ targets:
 
 ### Заблокований доступ / запит до людини
 
-- Повторну перевірку доступу відкладено до `2026-12-23T06:00:52+02:00` за київським часом. Досі потрібен вхід до JewishGen або результати авторизованих запитів.
+- Після відкладення до `2026-12-23T06:00:52+02:00` за київським часом повторно перевірено доступ 23.12.2026. Вбудований браузер відкрив Global Search із посиланням `Log in to JewishGen`. Перехід за ним до `/Auth0/login.php` показав перевірку безпеки Cloudflare, до форми входу перейти не вдалося. Умова відновлення роботи — вхід користувача до JewishGen у вбудованому браузері або надана видача авторизованих запитів. Час відновлення невідомий.
+- Пізніше 23.12.2026 користувач повідомив про вхід. На сторінці JewishGen підтверджено активний сеанс. Пошук можна продовжити в тому самому браузері.
 
-- [Global Search](https://www.jewishgen.org/search/Global_Search.php) не відкрився у вебінструменті. Прямий HTTPS повернув форму. Запит `Data Type = Town`, `Search Type = Is Exactly`, `Shargorod`, `Region / Collection = Ukraine` повернув оболонку результатів, фактична відповідь сервісу результатів — HTTP 401 `NOT_LOGGED_IN`. Для окремих детальних сторінок Communities прямий доступ переадресував на сторінку входу і повернув HTTP 403. Вбудований браузер у цьому сеансі недоступний (`Browser is not available: iab`). Повторювати анонімні поіменні запити до того ж сервісу немає підстав.
+- 22.12.2026 [Global Search](https://www.jewishgen.org/search/Global_Search.php) не відкрився у вебінструменті. Прямий HTTPS повернув форму. Запит `Data Type = Town`, `Search Type = Is Exactly`, `Shargorod`, `Region / Collection = Ukraine` повернув оболонку результатів, фактична відповідь сервісу результатів — HTTP 401 `NOT_LOGGED_IN`. Для окремих детальних сторінок Communities прямий доступ переадресував на сторінку входу і повернув HTTP 403. Під час цієї спроби вбудований браузер був недоступний (`Browser is not available: iab`). Повторювати анонімні поіменні запити до того ж сервісу немає підстав.
 - Мінімальна перевірка після входу в наявний обліковий запис: у Global Search обрати `Town`, `Is Exactly`, `Ukraine`, без обмеження років та без прізвища. Окремі перші запити `Shargorod`, `Dzhurin`, `Murafa`, `Yuliampil`, `Derebchin`, `Rachni-Lesov`. Якщо перша форма дає нуль або лише омонім, окремо звірити `Sharhorod / Szarogród`, `Dzhuryn / Djurin`, `Staraya Murafa / Novaya Murafa`, `Юліямпіль / Дубові Корчми` (за підтримки кирилиці), `Derebchyn / Derebcin`, `Rakhny-Lisovi / Rachnyj-Lisiv`. Для орфографічної розбіжності спробувати `Phonetically Like` окремим кроком і перевірити повіт, координати та дату. Перевірити відмінні колекції `Holocaust Records` і `Cemetery Records (JOWBR)` також окремими запитами для Шаргорода, Джурина й Мурафи. Мета першої партії — визначити, в яких саме наборах є локальні рядки для подальшого розширення. Потрібні точні назви наборів, кількість по кожному набору, поле та форма місця й дата, локатор оригіналу (архів, фонд, опис, справа, аркуш або том і сторінка), стабільний ID/URL, кількість переглянутих сторінок, видимий ліміт і точні налаштування для нуля. Для публічної нотатки достатньо локаторів без контактів і персональних даних живих.
 - [Документ Анчела № 245](https://hauster.de/data/Ancel/Ancel245.pdf): посилання від JewishGen не прочиталося вебінструментом, нормальний HTTPS дав помилку невідповідності імені сертифіката. Для фактичної перевірки достатньо с. 9–15 з уже доступного примірника тома V або копії цього документа, якщо вона є в користувача. Каталогова адреса придатна як навігація, підсумок або повнота списку не встановлені.
 
+### Global Search після входу
+
+23.12.2026 авторизований [Global Search](https://www.jewishgen.org/search/Global_Search.php) відкрив підсумок і сторінки записів. Для першої серії обрано `Town / Is Exactly / Ukraine`, один рядок критеріїв, без імені та років. Підсумок повертається на `/search-results.php` без параметрів запиту в адресі. Для відтворення потрібні форма й наведені нижче налаштування. За підказкою форми `Is Exactly` також використовує вбудовані синоніми, а кома задає альтернативи. Топонім може походити з місця реєстрації, проживання, народження, поховання, переселення або іншого індексованого поля.
+
+| Точний запит | Показано всього | Видача за групами |
+| --- | ---: | --- |
+| `Shargorod` | 41 075 | Ukraine 39 863, Bessarabia 370, Russia 14, United States 2, Holocaust 52, JOWBR 735. Сімейні дерева показано в окремій рубриці (39), їх не опрацьовано. |
+| `Dzhurin` | 1 607 | Ukraine 1 478, Bessarabia 100, Romania / Moldova 9, Holocaust 1, JOWBR 1. Окрема рубрика сімейних дерев (18). |
+| `Murafa` | 4 796 | Ukraine 3 850, Bessarabia 86, Romania / Moldova 1, Russia 6, JOWBR 782. Окрема рубрика сімейних дерев (37). |
+| `Yuliampil` | 0 | `No matching records`. |
+| `Derebchin` | 0 | `No matching records`. Тематичний запит `Holocaust Records` дав окремий позитивний результат. |
+| `Rachni-Lesov` | 0 | `No matching records`. |
+
+Внутрішні набори групи `Ukraine` у цих самих запитах, у порядку видачі. Посилання ведуть на опис серії. Поіменні списки відкриваються кнопками `List … records` у підсумку.
+
+| Набір | `Shargorod` | `Dzhurin` | `Murafa` |
+| --- | ---: | ---: | ---: |
+| [Ukraine Births, Group 2](https://www.jewishgen.org/databases/Ukraine/VitalRecs.htm) | 8 | 81 | 43 |
+| Ukraine Births, Group 3 | 9 381 | 679 | 297 |
+| Ukraine Deaths | 142 | 8 | 4 |
+| Ukraine Deaths, Group 2 | 5 018 | 375 | 221 |
+| Ukraine Marriages | 71 | 7 | 6 |
+| Ukraine Marriages and Divorces, Group 2 | 2 272 | 56 | 98 |
+| [Ukraine Revision Lists](https://jewishgen.org/databases/ukraine/Revision.html) | 3 829 | 20 | 12 |
+| Ukraine Revision Lists, Group 2 | 11 976 | 110 | 3 053 |
+| Ukrainian Births | 7 166 | 142 | 116 |
+
+- Інші набори для `Shargorod`, `Dzhurin` і `Murafa` відповідно. Bessarabia Birth Records — 132, 52, 56. Bessarabia Death Records — 53, 22, 6. Bessarabia Marriage and Divorce Records — 63, 26, 24. Лише Шаргород дав Bessarabia Out-of-Town Jews (119), Bessarabia Revision Lists (3) і Jewish Names in U.S. State Department Files (RG59) 1910-1929 (2). Bukovina (Austrian Empire/Romania/Ukraine) - Births — 0, 7, 1, Marriages — 0, 2, 0. Jewish Religious Personnel in the Russian Empire, 1853-1854 — 4, 0, 4, Vsia Rossiia 1895 Business Directory — 10, 0, 2. Із групи Голокосту для Шаргорода показано Lists of Romanian Jews from Bucovina and Bessarabia (51) і USC Shoah Foundation - Survivor Interviews (1), для Джурина USC Shoah Foundation (1).
+- Запити `Sharhorod, Szarogród` і `Dzhuryn, Djurin` за тих самих налаштувань дали 41 250 і 1 614 загальних збігів. Дев’ять наборів групи `Ukraine` дали ті самі числа по кожному набору, що й `Shargorod` та `Dzhurin`. Для `Staraya Murafa, Novaya Murafa, Murafa Stara, Murafa Novaya` форма дала 3 176 збігів, із них вісім наборів групи `Ukraine` (3 074). У порядку таблиці вище 43, 138, 0, 111, 1, 38, 7, 2 673, 63. Ці видачі перекриваються з основними написаннями.
+- `Юліямпіль, Дубові Корчми, Derebchyn, Derebcin, Rakhny-Lisovi, Rachnyj-Lisiv` у точному запиті і `Yuliampil, Derebchin, Rachni-Lesov` у `Phonetically Like / Ukraine` дали нуль. Кириличні форми введено разом з іншими варіантами. Їхню самостійну індексацію цей результат не встановлює.
+- Додатковий точний запит `Hybalivka, Gibalovka, Клекотина, Klekotyna, Klekotina, Kopystyryn, Копестин, Копистерин, Penkivka, Пеньківка, Мурафська Пеньківка, Yuliampol, Yuliyampol, Juliampol, Juljampol, Yuliampilske` дав у регіоні `Ukraine` загалом 6 збігів, серед них 3 історичні рядки набору Ukrainian Births. Усі три відтворено з `Gibalovka` окремо. Для того самого спільного запиту `Holocaust Records` і `Cemetery Records (JOWBR) / All Regions` дали нуль. Попереднє зіставлення 62 поселень належить до відкритих територіальних покажчиків. Авторизований етап охопив шість пріоритетних місць та додатковий запит із відомими варіантами для п'яти інших поселень. Суцільної вибірки всіх сіл за кожним можливим історичним варіантом і всіма типами записів немає.
+
+#### Тематичні запити
+
+У всіх рядках `Town / Is Exactly`, без імені й років. Для поховань залишено `All Regions`. Назви колекцій наведені у формі JewishGen.
+
+| Запит `Holocaust Records` | Набори й показані збіги |
+| --- | --- |
+| `Shargorod` (1 233) | Claims Conference, Romania 41, Geni.com Holocaust Projects 8, Jewish Refugees in Tashkent 12, Lists of Romanian Jews from Bucovina and Bessarabia 51, New Romanian Lists 198, USC Shoah Foundation - Survivor Interviews 904, Arolsen Archives Inquiries: Red Line Cards 19. |
+| `Dzhurin` (1 532) | Auschwitz Forced Laborers 1, Claims Conference, Romania 29, Geni.com Holocaust Projects 1, New Romanian Lists 877, USC Shoah Foundation - Survivor Interviews 612, Arolsen Archives Inquiries: Red Line Cards 12. |
+| `Murafa` (1 449) | Claims Conference, Romania 18, Dachau Concentration Camp Records 1, Geni.com Holocaust Projects 8, Jewish Families Deported from Dorohoi to Transnistria 5, Jewish Refugees in Tashkent 2, Mauthausen/Gusen Death Book 2, Morts en Déportation / Deaths During Deportation 1, New Romanian Lists 1 066, USC Shoah Foundation - Survivor Interviews 338, Arolsen Archives Inquiries: Red Line Cards 8. |
+| `Derebchin` (47), `Derebcin` (55), `Derebchyn` (3) | `Derebchin` — New Romanian Lists 7, USC Shoah Foundation - Survivor Interviews 40. `Derebcin` — New Romanian Lists 53, Claims Conference, Romania 2. `Derebchyn` — USC Shoah Foundation - Survivor Interviews 3. Спільний запит цих форм разом із `Yuliampil, Rachni-Lesov, Rakhny-Lisovi, Rachnyj-Lisiv` дав 102 (відповідно 60, 40 і 2 за трьома наборами). |
+| `Yuliampil, Юліямпіль, Дубові Корчми`; `Rachni-Lesov, Rakhny-Lisovi, Rachnyj-Lisiv` | Обидва запити дали `No matching records`. |
+
+| Запит `Cemetery Records (JOWBR)` | Групи, картки й перевірка |
+| --- | --- |
+| `Shargorod` (771) | Podolia 721, Romania - Bucovina 2. Інші групи Asia & The Middle East 1, North America & Caribbean 12, Central & South America 27, Oceania 8. На с. 1 із 15 в Podolia (50 із 721) знайдено [New Jewish Cemetery, Shargorod, `UKR-09635`](https://www.jewishgen.org/search/cemetery.php?id=UKR-09635) та один сторонній [збіг у Рашкові, `MOLD-06620`](https://www.jewishgen.org/search/cemetery.php?id=MOLD-06620). Власна картка шаргородського кладовища вказує 720 проіндексованих поховань, 0 світлин, упорядника Chesed Shel Emet і дату оновлення 03.08.2021. |
+| `Dzhurin` (3) | Tarnopol 1, Oceania 2. Єдиний європейський рядок `J_TARNOPOL_0000227` вказує на місце поховання [Chortkov, `UKR-03322`](https://www.jewishgen.org/search/cemetery.php?id=UKR-03322). Прив’язку самої могили до Джурина відхилено. Відкриту польову анкету Джурина CDP `UA01310101` перевірено окремо. |
+| `Murafa` (786) | Podolia 782, Russia 1, Oceania 3. На с. 1 із 16 у Podolia (50 із 782) рядки ведуть до [Murafa, `UKR-08135`](https://www.jewishgen.org/search/cemetery.php?id=UKR-08135). Картка показує 782 проіндексовані поховання, 0 світлин, упорядника Chesed Shel Emet і дату оновлення 21.01.2026. |
+
+`Historical Regions & Guberniyas` у видачі JOWBR є альтернативним групуванням тих самих наборів. Числа на картках стосуються обсягу індексу станом на позначене оновлення. Повноту реєстрації могил або збереження надгробків за ними не визначено.
+
 ## Докази й відповідь
+
+### Румунські списки 1940–1945 років
+
+[New Romanian Lists](https://www.jewishgen.org/databases/holocaust/0199_New_Romanian_lists.html) у Global Search відкривається через `Town / Is Exactly / Holocaust Records`. Опис колекції зазначає 72 837 рядків, укладача Edward Mitelsbach і мікрофільми [*Odessa Oblast Archives records*, USHMM `RG-31.004M`, `1995.A.0500`](https://collections.ushmm.org/search/catalog/irn507306) з оригіналами ДАОО. Картка USHMM підтверджує опис оригіналів і наявність 24 оцифрованих рулонів, встановлює дати 1941–1944 для збірки мікрофільмів. JewishGen подає ширший проміжок 1940–1945 для індексу. Кожен номер зображення вказує колекцію, рулон і номер кадру. Поля `Evacuated From` та `Evacuated To` прочитано у видачі. Різні документи могли повторно називати тих самих людей. Дати окремих прикладів потребують звірення документів. [Запис джерела](../sources/jewishgen-new-romanian-lists.md).
+
+| Місце | Звірені локатори у видачі New Romanian Lists |
+| --- | --- |
+| Шаргород | С. 1 (50 із 198, усього 4 сторінки). `Shargorod` у `Evacuated From`, `Source 1 / List 30 / RG-31.004M.0005.00000190.jpg`. `Shargorod (Moghilev)` у тому ж полі, наприклад `Source 15 / List 18 / RG-31.004M.0005.00001803.jpg`. |
+| Джурин | С. 1 (50 із 877, усього 18). `Djurin` у `Evacuated From`, `Rădăuţi` або `Siret` у `Evacuated To`, `Source 16 / List 111–117 / RG-31.004M.0001.00000281.jpg`. `Cernăuţi` або `Vijniţa` у `Evacuated From`, `Djurin (Moghilev)` у `Evacuated To`, наприклад `Source 26 / List 1–2, 4, 6–7 / RG-31.004M.0004.00002226.jpg`. |
+| Мурафа | С. 1 (50 із 1 066, усього 22). `Murafa` у `Evacuated From`, `Source 15 / List 222–223 / RG-31.004M.0001.00000278.jpg`. `Murafa` у `Evacuated From`, буковинські назви у `Evacuated To`, `Source 16 / List 73–78 / RG-31.004M.0001.00000281.jpg`. `Suceava`, `Banila / S` та інші назви у `Evacuated From`, `Murafa (Moghilev)` у `Evacuated To`, наприклад `Source 26 / List 1, 3–4, 6 / RG-31.004M.0004.00002227.jpg`. Видача не розмежовує Стару і Нову Мурафу в цих прикладах. |
+| Деребчин | Усі сім рядків точного `Derebchin` на єдиній сторінці. `Derebchin` у `Evacuated From`, `Source 15 / List 316 / RG-31.004M.0005.00001854.jpg`. Три рядки з початковою невпевненістю `Derbetin (Derebchin?)`, `Source 17 / List 258, 260–261 / RG-31.004M.0005.00001938.jpg`. `Sugar Plant` та `Ghetto Derebchin` у першому полі й `Derebchin` у другому, `Source 46 / List 119–121 / RG-31.004M.0006.00001304.jpg`. У першій сторінці спільного пошуку (50 із 60) серед рядків `Derebcin` переглянуто також `Source 16 / List 107–108 / RG-31.004M.0001.00000281.jpg` (у другому полі `Suceava`) і `Source 3 / List 1 / RG-31.004M.0009.00002415.pg` (у першому полі `Cernăuţi`). Закінчення `.pg` стоїть у самому індексі, цифровий кадр треба шукати за номером 2415. |
+
+Ці локатори доповнюють уже відому вибірку іншого документа з `RG-31.004M`, мікрофільм 4, кадр 2716, ДАОО-Р2242-1-1502, арк. 244, зі списком працівників у Трихатах. У [маніфесті мікрофільму 4](https://collections.ushmm.org/iiif-otmm/manifest/1995.A.0500/20932) звірено наявність позицій 2226 та 2227. Номер мікрофільму чи кадру не дає шифру справи або номера аркуша без звірення. Опис копіювання й точні написи вище взяті з тексту покажчика. Оригінали цих списків за рядками не прочитано, підрахунки, окремі долі, дати та види адміністративних заходів не встановлено. [Уже опрацьований список у Трихатах](../sources/dzhuryn-trihati-1943-folio-244-transcription.md).
+
+Для оригінального документа про Деребчин найближча зачіпка — мікрофільм 6, кадр 1304, позиції `119–121`. Потрібно встановити заголовок, дату й назви граф списку, за потреби за одним сусіднім кадром із заголовком. Тоді можна перевірити, що означають `Sugar Plant` і `Ghetto Derebchin` та чи документ пов’язаний з уже відомим переселенням або працею. [Завдання про Шібера](research-derebchyn-sugar-factory-schieber.md) має інший предмет і джерело (його особиста робота за фондом цукроварні ДАВіО-Р3239). Стаття Деребчина вже має відомості про переселення за Карпом і роботу Шібера за інтерв’ю. Тотожність цих епізодів зі списком кадру 1304 не встановлено.
+
+В окремому наборі [Lists of Romanian Jews from Bucovina and Bessarabia](https://www.jewishgen.org/databases/holocaust/RomaniatoTransnistriaDeportations.html) для `Shargorod` переглянуто с. 1 (50 із 51). У кожному з цих 50 рядків `Current Location` подано `Shargorod`, а окреме поле `Town` містить Дорохой та інші румунські населені пункти. Із загальної кількості 51 не виведено числа сиріт документа Анчела № 245. Для нього є [окрема перевірка](research-sharhorod-ghetto-orphans-ancel-245.md).
+
+### Метричні індекси і списки домогосподарств
+
+| Видача | Покриття, локатор і зіставлення |
+| --- | --- |
+| `Shargorod`, Ukraine Births, Group 3 | С. 1 (50 із 9 381, 188 сторінок), 1838 рік, `Shargorod / Vinnits / Podol` у графі `Town / Uyezd / Guberniya` і `Shargorod / 1838` у `Place Recorded / Year Recorded`. Перший [рядок M1](https://www.jewishgen.org/search/record-list.php?rec=b677b88f-242d-45e5-9e25-73d3466a387b_0012255) веде до [ДАХмО-227-1-3083, зображення 397](https://data.jewishgen.org/imagedata/ukraine/Podolia_province/227-1-3083/397.jpg). Справу вже наведено у [статті товариства](../content/registrar/Sharhorod-judaic.md#метричні-книги). |
+| `Dzhurin`, Ukraine Births, Group 2 | С. 1 (50 із 81, 2 сторінки), `Dzhurin / Yampolskiy / Podolskaya`, `DAKHMO 227-1-3635 T1`. Перший [рядок](https://www.jewishgen.org/search/record-list.php?rec=5a447d17-fa54-4070-8ef3-ba73533594db_0001634) вказує номер 454 і [зображення 697](https://data.jewishgen.org/imagedata/ukraine/Podolia_province/227-1-3635-T1/697.jpg). Це різні поля індексу. Зображення 697 уже наведено у [статті товариства](../content/registrar/Dzhuryn-judaic.md#метричні-книги) для підшивки 1839 року. |
+| `Dzhurin`, Ukraine Births, Group 3 | С. 1 (50 із 679, 14 сторінок) містить 40 рядків `Dzhurin Ravvin / Yampol / Podol`, [ДАХмО-277-1-149, зображення 215](https://data.jewishgen.org/imagedata/ukraine/Proskurov_district%2F277-1-149%2F215.jpg), перший [рядок](https://www.jewishgen.org/search/record-list.php?rec=b677b88f-242d-45e5-9e25-73d3466a387b_0299841). Ще 10 рядків `Dzhurin / Yampol / Podol` належать до ДАХмО-227-2д-325. В [окремому записі М1](https://www.jewishgen.org/search/record-list.php?rec=b677b88f-242d-45e5-9e25-73d3466a387b_0368948) прямо стоять дата народження `2-Янв-1846`, місце і рік реєстрації `Джурин / 1846` та [зображення 129](https://data.jewishgen.org/imagedata/ukraine/Yampol_district%2F227-2d-325%2F129.jpg). Це нова поіменна навігація до вже відомої справи, де [J-Roots](research-sharhorod-area-site-j-roots.md#локатори-вже-відомих-ямпільських-підшивок) дає кадр 128 для початку рубрики народжень, а [стаття товариства](../content/registrar/Dzhuryn-judaic.md#метричні-книги) в примітці за 1846 рік перелічує шлюб, розлучення і смерть. |
+| `Dzhurin`, Ukraine Revision Lists, Group 2 | С. 1 (50 із 110, 3 сторінки), `Dzhurin / Yampol / Podol`, `//1852`, ДАХмО-227-2д-621, [окремий рядок і зображення 90](https://www.jewishgen.org/search/record-list.php?rec=668804e1-5ba5-4884-b98a-263691a3f226_2511178). Інші рядки `Dzhurin / Yampol`, `//1852`, тієї ж справи дають [зображення 221](https://data.jewishgen.org/imagedata/ukraine/Podolia_province%2F227-2d-621%2F221.jpg), [приклад запису](https://www.jewishgen.org/search/record-list.php?rec=668804e1-5ba5-4884-b98a-263691a3f226_2511391). Окремий [рядок 28.04.1875](https://www.jewishgen.org/search/record-list.php?rec=668804e1-5ba5-4884-b98a-263691a3f226_0079580) `Dzhurin / Podolskaya / Podolskaya` веде до ДАХмО-226-80-1180, зображення 51. Вид документів у цих справах за картками рядків не встановлено. |
+| `Murafa`, Ukraine Revision Lists, Group 2 | С. 1 (50 із 3 053, 62 сторінки). У [рядку 1837 року](https://www.jewishgen.org/search/record-list.php?rec=668804e1-5ba5-4884-b98a-263691a3f226_2010171) поля містять `Мурафа / Ямполь / Подоль`, жіночу голову домогосподарства і ДАХмО-227-1-2750, [зображення 357](https://data.jewishgen.org/imagedata/ukraine/BerdichevMakhnov_district%2F227-1-2750%2F357.jpg). Каталог зображення має назву `BerdichevMakhnov_district`, тому для території й виду первинного документа потрібен початковий заголовок. Початкові рядки `Murafa Stara / Yampol / Podol`, `//1806` ведуть до [зображення 136](https://data.jewishgen.org/imagedata/ukraine/Podolia_province%2F225-1-503%2F136.jpg), [приклад рядка](https://www.jewishgen.org/search/record-list.php?rec=668804e1-5ba5-4884-b98a-263691a3f226_2503670). Тут є відповідність із [ДАХмО-225-1д-503, PDF 136](../sources/dahmo-225-1d-503.md#user-confirmed-readings), де користувач уже прочитав вступ Старої Мурафи. В індексі й шляху опущено `д`. Для відомого вступу Нової Мурафи (PDF 175) цим переглядом поіменного відповідника не встановлено. |
+
+Списки показували по 50 збігів на сторінку, з полем номера сторінки та `Next`. Межа перевірки наведена в кожному рядку, окремо відкриті записи вказані прямими посиланнями. Технічного ліміту на кількість сторінок у переглянутій оболонці не виявлено. Читання назв, років та шифрів стосується HTML-тексту JewishGen. Різницю нумерацій, шифрів, назв населених пунктів і категорій документів слід перевіряти за оригіналами. Статус переглянутих підшивок не поширюється на решту видачі.
+
+У наборі `Ukrainian Births` за `Gibalovka` переглянуто повну сторінку (3 із 3) і прочитано `Gibalovka / Mogilev / Podolskaya` в `Town / Ujezd / Guberniya`. Для трьох народжень 1846 року `Place Recorded / Year / Record #` дає `Shargorod / 1846` та номери `F11`, `M65`, `M66`. У сусідніх графах стоять відповідно `24/Feb/1846 / 10 Adar`, `26/Aug/1846 / 16 Elul`, `28/Aug/1846 / 18 Elul`. Архівна графа подає `KhRSA 227/2D/324`. [Відомий шифр ДАХмО-227-2д-324](https://uk.wikisource.org/wiki/Архів:ДАХмО/227/2д/324) уже є в [шаргородському покажчику метричних книг](../content/registrar/Sharhorod-judaic.md#метричні-книги). Прямої адреси, окремих ідентифікаторів рядків і номерів зображень сторінка не показала. Оригінальні записи тут не прочитано. Назва села, повіт і окремо вказане місце реєстрації узгоджуються з відомим місцевим зв’язком Гибалівки та Шаргорода. Графа `Town` не встановлює сама по собі місце проживання всіх названих родичів або повний обсяг реєстрації села.
+
+Шифр ДАХмО-227-2д-621 уже згадано в [завданні про шаргородських ремісників](research-sharhorod-artisan-households-1852-1856.md) за машинним покажчиком. Для Джурина новими є рядки й локатори, жанр документа ще не підтверджено. Шифр ДАХмО-227-1-2750 новий для місцевих записів, але призначення і заголовок документа лишаються відкритими. Для обох справ результат цього пошуку є адресою для архівної перевірки.
 
 ### Ділянки, яких бракувало в попередньому пошуку кладовищ
 
@@ -130,6 +215,16 @@ targets:
 | 1641, 1642 і `Dozorne (Dezhorin)` у 1072 | Роки, категорії та нумерацію метричних книг не перенесено до статті Джурина через невстановлене зіставлення шифрів і підшивок. Місцевість зі згадки `Dozorne (Dezhorin)` у справі 40 лишається непідтвердженою. |
 | [1809](https://www.jewishgen.org/Ukraine/RES_project.asp?id=1809) | Картка подає народження Шаргорода за 1848 рік, `CAHJP.Inv/9985, CD 853.27` і `227/1/58`. У статті для народжень 1848–1849 років наведено ДАХмО-277-1-58, для 1848 року окремо є ДАХмО-227-1д-311. Новий рядок потребує звірення шифрів і меж копій. [Наявне завдання про книгу народжень](research-sharhorod-jewish-birth-register-1848-1849-villages.md). |
 | 1469, 780, 582 і повторні підшивки | Повторні архівні посилання залишено в дослідницькому записі. Доступ до видань і сканів уже наведено в статтях про Мурафу та єврейське товариство Шаргорода. |
+
+#### Знахідки після входу до Global Search
+
+| Знахідка | Рішення |
+| --- | --- |
+| *New Romanian Lists* | Інструкції з пошуку й точні номери мікрофільмів та кадрів додано до «Дотичних справ» у [Шаргороді](../content/settlement/Sharhorod.md#дотичні-справи), [Джурині](../content/settlement/Dzhuryn.md#дотичні-справи), [Мурафі](../content/settlement/Murafa.md#дотичні-справи) та [Деребчині](../content/settlement/Derebchyn.md#дотичні-справи). Поля вибуття й прибуття атрибутовано покажчику. Значення граф оригіналу деребчинського кадру 1304 перевірятиметься за [окремим завданням](research-derebchyn-romanian-list-source-46.md). Непевну форму `Derbetin (Derebchin?)` залишено в дослідницькому записі. |
+| JOWBR `UKR-09635`, `UKR-08135` | Посилання на картки додано до [Шаргорода](../content/settlement/Sharhorod.md#посилання-та-література) і [розділу про кладовище Мурафи](../content/settlement/Murafa.md#17621765--ранні-поховання-на-єврейському-кладовищі). Числа атрибутовано карткам покажчика. Єдиний європейський рядок у пошуку `Dzhurin` веде до поховання в Чорткові, тому нової навігації для джуринського кладовища він не дає. |
+| Метричні покажчики | До покажчиків єврейських товариств [Шаргорода](../content/registrar/Sharhorod-judaic.md#метричні-книги) та [Джурина](../content/registrar/Dzhuryn-judaic.md#метричні-книги) додано інструкції, назви наборів та приклади індексних локаторів. У Джурині для 1846 року уточнено, що є також записи про народження у ДАХмО-227-2д-325. Три записи, пов'язані з Гибалівкою, пов'язано з шаргородською підшивкою ДАХмО-227-2д-324 та наведено в [реєстраторах села](../content/settlement/Hybalivka.md#реєстратори). |
+| *Ukraine Revision Lists, Group 2* | Додано доступ до покажчика 1806 року в [статті товариства Старої Мурафи](../content/registrar/Stara-Murafa-judaic.md#переписи-та-ревізії). Для нових локаторів створено завдання про [Джурин 1852 року](research-dzhuryn-household-records-1852.md) та [Мурафу 1837 року](research-murafa-household-record-1837.md). Рядок `Dzhurin / Podolskaya / Podolskaya` 1875 року лишено в доказах до надійного ототожнення місця і визначення виду документа. |
+| Інші поіменні набори | Для набору *Lists of Romanian Jews from Bucovina and Bessarabia* у Шаргороді вже є посилання біля документа № 245. Решта неперевірених поіменно збігів лишається в журналі з назвами наборів і налаштуваннями пошуку. Досліджені індексні рядки використано для навігації. Нових біографічних ототожнень за ними не встановлено. |
 
 ## Критерій завершення
 
