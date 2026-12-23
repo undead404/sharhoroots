@@ -2829,7 +2829,6 @@ type: Place
 
 - **Картотека в’язнів гетто Державного архіву Одеської області.** У [переліку картотек станом на 1 січня 2013 року](https://archive.od.gov.ua/wp-content/old-files/PUBLIC/metod/mt12_bilousova_nda.pdf#page=8) Шаргород названо серед восьми гетто, охоплених картотекою за 1941–1944 роки. Додаток 1 до методичних рекомендацій Лілії Білоусової, с. 16 (PDF-стор. 8), рядок 18, рубрика «Стіл довідок». Умови доступу слід уточнити в архіві.
 - [Географічна картотека ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_). Рубрика «Шаргород» у папці `089-с. Шабастівка-Шершні/05` (ярлик `05.txt`).
-- Околиці Шаргорода на двоверстовій карті (1:84 000). [Аркуш XXXVII–25 «Чернівці»](https://easteurotopo.org/indices/view/view.php?map=s84index&section=Chernevtsy).
 - [Єврейські будинки Шаргорода](https://cja.huji.ac.il/browser.php?id=59203&mode=set). Центр єврейського мистецтва, Єврейський університет у Єрусалимі, об’єкт № 59203. П’ять зображень, атрибуція за каталогом — Віталій Камозін, 2026 рік.
 
 - Світлини Карела Цудліна про повсякденне життя Шаргорода, травень 2002 року за каталогом. [*Three ducks waddle past a Jewish home in Sharhorod.*](https://search.archives.jdc.org/notebook_ext.asp?item=165277&lang=ENG&menu=1&site=ideaalm) (`NY_28117`, Item 165277) і [*An elderly woman in a long floral dress stands outside her home.*](https://search.archives.jdc.org/notebook_ext.asp?item=165320&lang=ENG&menu=1&site=ideaalm) (`NY_28160`, Item 165320). JDC Archives, Photo Collection.
@@ -2839,6 +2838,18 @@ type: Place
 - [*Арт-местечко: Шаргород: Международный фестиваль современного искусства, 10-20 августа 2006, Шаргород, Украина*](https://books.google.com/books?id=RUsVAQAAIAAJ). «Территория будущего», 2006. 260 с. ISBN 9785911290023. Бібліографічна картка Google Books.
 
 - **«Жайвір».** Зведений покажчик незалежної преси описує газету Шаргородської районної організації Руху, видану в Шаргороді 1992 року. За покажчиком, № 3 за 1992 рік був у фондах бібліотеки імені В. І. Вернадського, нині НБУВ. [Запис № 857 і легенда кодів комплектів](https://guides.loc.gov/ukrainian-independent-press-1988-1992/list-of-publications#s-lib-ctab-32446298-6).
+
+### Історичні карти
+
+- Околиці Шаргорода на двоверстовій карті (1:84 000). [Аркуш XXXVII–25 «Чернівці»](https://easteurotopo.org/indices/view/view.php?map=s84index&section=Chernevtsy).
+- Оперативна карта, 1:300 000. Аркуш 98 «Kamieniec Podolski». [Відбиток 1929 року](http://maps.mapywig.org/m/WIG_maps/series/300K/98_KAMIENIEC_PODOLSKI_1929.jpg) і [відбиток 1943 року](http://maps.mapywig.org/m/WIG_maps/series/300K/98_KAMIENIEC_PODOLSKI_1943_nn4scr4_BN_Sygn.ZZK_S-24_335_A.jpg), роки за каталогом Mapster. Скани Archiwum Map WIG.
+- Топографічна карта РСЧА, 1:50 000. [Аркуш M-35-117-В «М. Шаргород»](<http://maps.mapywig.org/m/Russian_and_Soviet_maps/series/050K/RKKA050_M-35-117-C_M._SHargorod_(2-35)_1935_UInd-VAC9619-000881@1938036.jpg>), 1935 рік за каталогом Mapster. Цифрова копія Indiana University Libraries. Рамка охоплює також сучасні центри Мурафи й Клекотини.
+
+Скани інших аркушів РСЧА 1:50 000 доступні в бібліографіях поселень.
+
+- На північ від Шаргорода — [[Andriivka#Посилання та література|M-35-117-А (Андріївка)]] і [[Penkivka#Посилання та література|M-35-117-Б (Пеньківка)]].
+- На схід — [[Dzhuryn#Посилання та література|M-35-117-Г (Джурин)]] і [[Yuliampilske#Посилання та література|M-35-118-В (Юліямпільське)]].
+- На південь — [[Lisnychivka#Посилання та література|M-35-129-А (Лісничівка)]] і [[Pokutyne#Посилання та література|M-35-129-Б (Покутине)]].
 
 ### Назва Шаргород у газетних повідомленнях
 

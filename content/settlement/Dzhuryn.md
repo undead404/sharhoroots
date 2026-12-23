@@ -1185,6 +1185,8 @@ ESJF подає для довоєнної ділянки кладовища [[Dz
 
 ## Посилання та література
 
+- Топографічна карта РСЧА, 1:50 000. [Аркуш M-35-117-Г «М. Джурин»](<http://maps.mapywig.org/m/Russian_and_Soviet_maps/series/050K/RKKA050_M-35-117-D_M._Dzhurin_(VII-34)_1934_UInd-VAC9619-000882@1938037.jpg>), 1934 рік за каталогом Mapster. Цифрова копія Indiana University Libraries. Рамка охоплює також сучасні центри Деребчина й Рахнів-Лісових.
+
 - Усна історія сільської культури 1920–1930-х років, проєкт Вільяма Нолла (1993–1995). У *Famine Web Map* до Джурина віднесено сім інтерв’ю, які записала Антоніна Палагнюк.
   - [Картка аудіофайлу № 110](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/108).
   - [Картка аудіофайлу № 111](https://maps-huri-ws.net/arcgis/rest/services/famine_maps/Testimonies/MapServer/0/109).

@@ -341,6 +341,8 @@ type: Place
 
 ## Посилання та література
 
+- Топографічна карта РСЧА, 1:50 000. [Аркуш M-35-117-Б «М. Красное»](<http://maps.mapywig.org/m/Russian_and_Soviet_maps/series/050K/RKKA050_M-35-117-B_M._Krasnoe_(VI-34)_1934_UInd-VAC9619-000880@1938035.jpg>), 1934 рік за каталогом Mapster. Цифрова копія Indiana University Libraries.
+
 - [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VIII/92). Варшава, т. VIII, с. 92, гасло «Pieńkówka», п. 1, про Мурафську Пеньківку, її волость і винокурню.
 
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=812). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 812.

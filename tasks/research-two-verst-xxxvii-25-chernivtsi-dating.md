@@ -35,6 +35,7 @@ targets:
 
 - [Картка XXXVII–25 «Чернівці»](https://easteurotopo.org/indices/view/view.php?map=s84index&section=Chernevtsy) · [Повний TIFF із позарамковими полями](https://easteurotopo.org/images/s84_western_Russia/XXXVII-25_s84_Chernevtsy_LC_1912.tif).
 - [Опрацювання порталу й розподіл сучасних точок між аркушами](research-sharhorod-area-site-east-euro-topo.md#докази-й-відповідь) · [Суміжний XXXVI–25 «Красне»](research-two-verst-xxxvi-25-krasne.md) для зіставлення полів рамки й відтинку біля Володимирки.
+- Для порівняння шукати польський аркуш 1:100 000 `XXXVII 25 / A54±B47 «Czerniejowce»`, 1925 рік і 600 dpi за точковим результатом Mapster `uni=-1534256`. Повний відбиток потрібен для звірки рамки й матеріалів укладання. [Каталожна зачіпка](research-sharhorod-area-site-mapster.md#інші-каталожні-зачіпки-й-зіставлення).
 
 ## Запис дослідження
 

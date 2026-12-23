@@ -32,6 +32,7 @@ targets:
 ## Пошук і джерела
 
 - [Картка L5 «Вінниця»](https://easteurotopo.org/indices/view/view.php?map=okr&section=Winnica) · [Повний TIFF](https://easteurotopo.org/images/Operationskarte-R/Operationskarte-R_L5_Winnica_RCIN_1912.tif).
+- Mapster повертає рядок L5 «Winnica» з датою 1915 року у видачі `uni=-1534256`. Пошукати відповідний відбиток і, якщо він доступний, зіставити місцеві шляхи та позарамкові дані з примірником 1912 року. [Каталожний локатор](research-sharhorod-area-site-mapster.md#інші-каталожні-зачіпки-й-зіставлення).
 - Для зіставлення давніших маршрутів використати [читання B9 «Брацлав»](../sources/carte-russie-europeenne-b9-bratslav.md#шляхи).
 
 ## Запис дослідження

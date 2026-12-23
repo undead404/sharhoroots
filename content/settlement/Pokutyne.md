@@ -210,6 +210,8 @@ type: Place
 
 ## Посилання та література
 
+- Топографічна карта РСЧА, 1:50 000. [Аркуш M-35-129-Б «Антонивка»](<http://maps.mapywig.org/m/Russian_and_Soviet_maps/series/050K/RKKA050_M-35-129-B_Antonivka_(VIII-34)_1934_UInd-VAC9619-000889@1938044.jpg>), 1934 рік за каталогом Mapster. Цифрова копія Indiana University Libraries.
+
 - [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_VIII/560). Варшава, т. VIII, с. 560, гасло про Покутине з відомостями про Калитинку.
 
 - Усна історія сільської культури 1920–1930-х років, проєкт Вільяма Нолла (1993–1995). У *Famine Web Map* до Покутиного віднесено чотири інтерв’ю, які записала Антоніна Палагнюк.
