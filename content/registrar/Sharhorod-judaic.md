@@ -1109,6 +1109,12 @@ type: Organization
 - Комітет єврейських делегацій. [*The pogroms in the Ukraine under the Ukrainian governments (1917–1920): historical survey with documents and photographs*](https://www.bibliotheque-numerique-aiu.org/idurl/1/16904). Лондон, Дж. Бейл і Даніельссон, 1927. Англомовне видання збірника про погроми. Шаргород — [с. 85, кадр 106](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000106&q=Shargorod) і [с. 87, кадр 108](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000108&q=Shargorod). [Додаток №42, кадри 240–241](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000240&q=Shargorod).
 - [*Эхо*](https://www.epaveldas.lt/static/lnb-bucket/LIBIS000000320564/LIBIS000000320564-1927-Nr243/original/0002-LIBIS000000320564-1927-Nr243.jpg), № 243 (2229), 26 жовтня 1927 року. С. 2, кадр 0002, кінець другої й початок третьої колонки. Шаргородський епізод у газетному висвітленні процесу Шварцбарда в Парижі.
 
+### Газетні матеріали
+
+- Шаргород у звіті про розподіл книжок і навчальних посібників. Дві публікації того самого звіту — [*Разсвѣтъ*, 23 вересня 1880 року, сторінка 7 у переглядачі](https://www.nli.org.il/en/newspapers/razvet/1880/09/23/01/article/4) та [*РУССКІЙ ЕВРЕЙ*, 10 листопада 1880 року, сторінка 18 у переглядачі](https://www.nli.org.il/en/newspapers/russki/1880/11/10/01/article/16).
+- [«Намъ пишутъ»](https://www.nli.org.il/en/newspapers/russki/1882/12/13/01/article/7). *РУССКІЙ ЕВРЕЙ*, 13 грудня 1882 року, сторінка 9 у переглядачі. Кореспонденція зі Шаргорода про призов.
+- [Повідомлення про гетто Трансністрії зі згадкою про Шаргород](https://www.nli.org.il/en/newspapers/morgnfreiheit/1943/08/31/01/article/25). *מארגן פרייהייט*, Нью-Йорк, № 337, 31 серпня 1943 року, с. 3.
+
 ### Шлюбний договір із Шаргорода
 
 - [Кетуба з Шаргорода](https://www.europeana.eu/en/item/318/marc_nli_000301539). Національна бібліотека Ізраїлю, запис `marc:nli:000301539`, цифровий файл `FL58164936`. Опис подає дату 25 кіслева 5704 року й зазначає 1943 рік, а заголовок картки Europeana датує документ 1944 роком.

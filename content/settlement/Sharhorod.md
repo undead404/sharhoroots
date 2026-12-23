@@ -2859,7 +2859,13 @@ type: Place
 - [*Zorza Wileńska*](https://www.epaveldas.lt/static/kvb-bucket/C130002024408/C130002024408-1907-rugpj.9/original/0011-8E411FFEC8508F268EDBA059C84DDB66.jpg), № 32, 9 (22) серпня 1907 року. С. 381, кадр 0011, права колонка. Згадка про шаргородський ліс у хроніці Могилівського повіту.
 - [*Kuryer Litewski*](https://www.epaveldas.lt/static/lnb-bucket/C1B0004623536/C1B0004623536-1913-117/original/0004-C1B0004623536-1913-117.jpg), № 117, 23 травня (5 червня) 1913 року. Кадр 0004, рубрика «Z Rusi», замітка «Ze stosunków wiejskich na Podolu» про пожежу у фільварку поблизу Шаргорода.
 
+- [[Sharhorod-judaic#Газетні матеріали|Газетні матеріали про книжки й посібники 1880 року, призов 1882 року та Шаргородське гетто]].
+- [«אין שארגאראד»](https://www.nli.org.il/en/newspapers/morgnfreiheit/1947/08/03/01/article/59) («У Шаргороді»). *מארגן פרייהייט*, Нью-Йорк, № 8633, 3 серпня 1947 року, с. 10.
+- [Публікація про Шаргород](https://www.nli.org.il/en/newspapers/eynikayt/1947/10/18/01/article/18). *אייניקייט*, Москва, № 124, 18 жовтня 1947 року, с. 2.
+
 - [[Sharhorod-raion#1943 — список ідентифікацій на вінницьких ексгумаціях|Записи про мешканців у списку ідентифікацій під час вінницьких ексгумацій 1943 року]].
+
+- Мордехай Купер. [*די יידן פון מיין בענקשאפט : זכרונות פון מיין היימשטאט שארגאראד*](https://www.yiddishbookcenter.org/collections/yizkor-books/yzk-nybc209849/kuper-mordecai-di-yidn-fun-mayn-benkshaft-zikhroynes-fun-mayn-heymshtot-shargorod). Буенос-Айрес, Ḳiyem, 1968. Спогади про єврейське життя в Шаргороді. Розділ про театр їдишем починається на с. 312 за [англомовним змістом JewishGen](https://jewishgen.org/yizkor/Sharhorod/Sharhorod.html).
 
 - [[Sharhorod-judaic#Покажчик AHEYM|Картки усних свідчень і польових записів про Шаргород у покажчику AHEYM]].
 
