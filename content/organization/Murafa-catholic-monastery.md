@@ -2,6 +2,7 @@
 containedInPlace: Мурафа (Жмеринська)
 description: Історія мурафської обителі домініканців, її володінь, училища й заїзду для прочан.
 dissolutionDate: 1850
+foundingDate: 1627
 tags:
   - catholicism
   - monastery
