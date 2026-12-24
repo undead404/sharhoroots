@@ -52,7 +52,7 @@ type: PlaceOfWorship
 | 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848) | Підшивка |
 | 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120) | Підшивка |
 | 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324273) | Підшивка |
-| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818)                                   | Підшивка |
+| 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119644156)                                   | Підшивка |
 
 ## Дотичні справи
 
