@@ -1,0 +1,5462 @@
+[
+  {
+    "name": "Церква Святого Димитрія (Будне)",
+    "seat": "Будне",
+    "lat": 48.719116,
+    "lon": 28.010298,
+    "article": "content/registrar/Budne-orthodox-Demetrius.md",
+    "articles": [
+      "content/registrar/Budne-orthodox-Demetrius.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910
+        ],
+        "archive": "ДАВіО-904-26-175",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Budne-orthodox-Demetrius.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-221",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Budne-orthodox-Demetrius.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Чуда Архістратига Михаїла (Деребчин)",
+    "seat": "Деребчин",
+    "lat": 48.759907,
+    "lon": 28.336208,
+    "article": "content/registrar/Derebchyn-orthodox-Michael-Miracle.md",
+    "articles": [
+      "content/registrar/Derebchyn-orthodox-Michael-Miracle.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905
+        ],
+        "archive": "ДАВіО-904-26-170",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Derebchyn-orthodox-Michael-Miracle.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911
+        ],
+        "archive": "ДАВіО-904-26-199",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Derebchyn-orthodox-Michael-Miracle.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918
+        ],
+        "archive": "ДАВіО-904-26-230",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Derebchyn-orthodox-Michael-Miracle.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918
+    ],
+    "category": "добра",
+    "count": 18,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1919
+    ],
+    "reason": "Доступно років за описом — 18, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "label": "А"
+    }
+  },
+  {
+    "name": "Церква Собору Архістратига Михаїла (Деребчин)",
+    "seat": "Деребчин",
+    "lat": 48.759907,
+    "lon": 28.336208,
+    "article": "content/registrar/Derebchyn-orthodox-Michael-Sobor.md",
+    "articles": [
+      "content/registrar/Derebchyn-orthodox-Michael-Sobor.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902
+        ],
+        "archive": "ДАВіО-904-26-133",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Derebchyn-orthodox-Michael-Sobor.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912,
+          1913
+        ],
+        "archive": "ДАВіО-904-26-206",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Derebchyn-orthodox-Michael-Sobor.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1914,
+          1916,
+          1917,
+          1918
+        ],
+        "archive": "ДАВіО-904-26-243",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Derebchyn-orthodox-Michael-Sobor.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1916,
+      1917,
+      1918
+    ],
+    "category": "добра",
+    "count": 13,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1916,
+      1917,
+      1918
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1903,
+      1904,
+      1905,
+      1906,
+      1915,
+      1919
+    ],
+    "reason": "Доступно років за описом — 13, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "label": "Б"
+    }
+  },
+  {
+    "name": "Церква Преображення Господнього (Довжок)",
+    "seat": "Довжок",
+    "lat": 48.737282,
+    "lon": 28.2304055,
+    "article": "content/registrar/Dovzhok-orthodox-Transfiguration.md",
+    "articles": [
+      "content/registrar/Dovzhok-orthodox-Transfiguration.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906
+        ],
+        "archive": "ДАВіО-904-26-149",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Dovzhok-orthodox-Transfiguration.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912,
+          1913
+        ],
+        "archive": "ДАВіО-904-26-208",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Dovzhok-orthodox-Transfiguration.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-236",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Dovzhok-orthodox-Transfiguration.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Покрови Богородиці (Джурин)",
+    "seat": "Джурин",
+    "lat": 48.681271,
+    "lon": 28.292053,
+    "article": "content/registrar/Dzhuryn-orthodox-Intercession.md",
+    "articles": [
+      "content/registrar/Dzhuryn-orthodox-Intercession.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903
+        ],
+        "archive": "ДАВіО-904-26-124",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Dzhuryn-orthodox-Intercession.md",
+        "also_in": [
+          "content/registrar/Dzhuryn-orthodox-Marymas.md"
+        ]
+      },
+      {
+        "years": [
+          1911,
+          1912,
+          1913,
+          1914
+        ],
+        "archive": "ДАВіО-904-26-167",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Dzhuryn-orthodox-Intercession.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1911,
+      1912,
+      1913,
+      1914
+    ],
+    "category": "складна",
+    "count": 7,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1911,
+      1912,
+      1913,
+      1914
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Доступно років за описом — 7, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#ffce42",
+      "label": "А"
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Джурин)",
+    "seat": "Джурин",
+    "lat": 48.681271,
+    "lon": 28.292053,
+    "article": "content/registrar/Dzhuryn-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Dzhuryn-orthodox-Marymas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903
+        ],
+        "archive": "ДАВіО-904-26-124",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Dzhuryn-orthodox-Marymas.md",
+        "also_in": [
+          "content/registrar/Dzhuryn-orthodox-Intercession.md"
+        ]
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903
+    ],
+    "category": "проблемна",
+    "count": 3,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Доступно років за описом — 3, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#e24940",
+      "label": "Б"
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Федорівка)",
+    "seat": "Федорівка",
+    "lat": 48.8729348,
+    "lon": 28.1712942,
+    "article": "content/registrar/Fedorivka-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Fedorivka-orthodox-Marymas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905
+        ],
+        "archive": "ДАВіО-904-26-126",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Fedorivka-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912
+        ],
+        "archive": "ДАВіО-904-26-204",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Fedorivka-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1906
+        ],
+        "archive": "ДАХмО-315-1-12703",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744485"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Fedorivka-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-242",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Fedorivka-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913
+        ],
+        "archive": "ДАХмО-315-1-12822",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744527"
+        ],
+        "note": "Підшивка",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Fedorivka-orthodox-Marymas.md",
+        "also_in": [
+          "content/registrar/Klekotyna-orthodox-Dormition.md",
+          "content/registrar/Movchany-orthodox-Dormition.md",
+          "content/registrar/Murafa-orthodox-Cross.md",
+          "content/registrar/Mykhailivka-orthodox-Michael-Miracle.md",
+          "content/registrar/Pasynky-orthodox-Marymas.md",
+          "content/registrar/Penkivka-orthodox-Michael-miracle.md"
+        ]
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 2,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [
+      1906,
+      1913
+    ],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 2, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Святого Димитрія (Голинчинці)",
+    "seat": "Голинчинці",
+    "lat": 48.670547,
+    "lon": 28.390284,
+    "article": "content/registrar/Holynchyntsi-orthodox-Demetrius.md",
+    "articles": [
+      "content/registrar/Holynchyntsi-orthodox-Demetrius.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910
+        ],
+        "archive": "ДАВіО-904-26-185",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Holynchyntsi-orthodox-Demetrius.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-222",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Holynchyntsi-orthodox-Demetrius.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 14,
+    "online_count": 0,
+    "archived": [
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1912,
+      1913
+    ],
+    "reason": "Доступно років за описом — 14, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Святого Георгія (Гибалівка)",
+    "seat": "Гибалівка",
+    "lat": 48.725124,
+    "lon": 28.101273,
+    "article": "content/registrar/Hybalivka-orthodox-George.md",
+    "articles": [
+      "content/registrar/Hybalivka-orthodox-George.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909
+        ],
+        "archive": "ДАВіО-904-26-177",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Hybalivka-orthodox-George.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909
+    ],
+    "category": "складна",
+    "count": 9,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Доступно років за описом — 9, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#ffce42"
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Івашківці)",
+    "seat": "Івашківці",
+    "lat": 48.744282,
+    "lon": 27.945101,
+    "article": "content/registrar/Ivashkivtsi-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Ivashkivtsi-orthodox-Marymas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904
+        ],
+        "archive": "ДАВіО-904-26-146",
+        "links": [
+          "https://drive.google.com/drive/folders/1kgb5jmYjp9owbW95WDyIRrujpz_oCWuB?usp=drive_link"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Ivashkivtsi-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912
+        ],
+        "archive": "ДАВіО-904-26-188",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Ivashkivtsi-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-237",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Ivashkivtsi-orthodox-Marymas.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 4,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [
+      1901,
+      1902,
+      1903,
+      1904
+    ],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 4, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Святого Онуфрія (Калинівка)",
+    "seat": "Калинівка",
+    "lat": 48.750206,
+    "lon": 28.025709,
+    "article": "content/registrar/Kalynivka-orthodox-Onuphrius.md",
+    "articles": [
+      "content/registrar/Kalynivka-orthodox-Onuphrius.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909
+        ],
+        "archive": "ДАВіО-904-26-179",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Kalynivka-orthodox-Onuphrius.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1910,
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-214",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Kalynivka-orthodox-Onuphrius.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 18,
+    "online_count": 0,
+    "archived": [
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901
+    ],
+    "reason": "Доступно років за описом — 18, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Святого Димитрія (Калитинка)",
+    "seat": "Калитинка",
+    "lat": 48.626305,
+    "lon": 28.253429,
+    "article": "content/registrar/Kalytynka-orthodox-Demetrius.md",
+    "articles": [
+      "content/registrar/Kalytynka-orthodox-Demetrius.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903
+        ],
+        "archive": "ДАВіО-904-26-153",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Kalytynka-orthodox-Demetrius.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910
+        ],
+        "archive": "ДАВіО-904-26-186",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Kalytynka-orthodox-Demetrius.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-256а",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Kalytynka-orthodox-Demetrius.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1919
+    ],
+    "category": "добра",
+    "count": 18,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1918
+    ],
+    "reason": "Доступно років за описом — 18, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Зачаття Святої Анни (Хоменки)",
+    "seat": "Хоменки",
+    "lat": 48.693247,
+    "lon": 28.2308213,
+    "article": "content/registrar/Khomenky-orthodox-Mary-Conception.md",
+    "articles": [
+      "content/registrar/Khomenky-orthodox-Mary-Conception.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904
+        ],
+        "archive": "ДАВіО-904-26-69",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Khomenky-orthodox-Mary-Conception.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1905,
+          1906
+        ],
+        "archive": "ДАВіО-904-26-163",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Khomenky-orthodox-Mary-Conception.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1907,
+          1908,
+          1909,
+          1910,
+          1911
+        ],
+        "archive": "ДАВіО-904-26-210",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Khomenky-orthodox-Mary-Conception.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1912,
+          1913,
+          1914
+        ],
+        "archive": "ДАВіО-904-26-234",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Khomenky-orthodox-Mary-Conception.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1915,
+          1916,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-251",
+        "links": [],
+        "note": "1920 лише народження і шлюб",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Khomenky-orthodox-Mary-Conception.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 18,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1917
+    ],
+    "reason": "Доступно років за описом — 18, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Вознесіння Господнього (Клекотина)",
+    "seat": "Клекотина",
+    "lat": 48.7963173,
+    "lon": 28.2202716,
+    "article": "content/registrar/Klekotyna-orthodox-Ascension.md",
+    "articles": [
+      "content/registrar/Klekotyna-orthodox-Ascension.md"
+    ],
+    "records": [],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "поза вибіркою",
+    "count": 0,
+    "online_count": 0,
+    "archived": [],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Припинила діяльність 1830 року.",
+    "caution": "",
+    "visible": false,
+    "style": {
+      "fill": "#aaa"
+    }
+  },
+  {
+    "name": "Церква Успіння Богородиці (Клекотина)",
+    "seat": "Клекотина",
+    "lat": 48.7963173,
+    "lon": 28.2202716,
+    "article": "content/registrar/Klekotyna-orthodox-Dormition.md",
+    "articles": [
+      "content/registrar/Klekotyna-orthodox-Dormition.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902
+        ],
+        "archive": "ДАВіО-904-26-145",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Klekotyna-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1909,
+          1910,
+          1911,
+          1912,
+          1913
+        ],
+        "archive": "ДАВіО-904-26-212",
+        "links": [],
+        "note": "Крім смерті 1913",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Klekotyna-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913
+        ],
+        "archive": "ДАХмО-315-1-12822",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744527"
+        ],
+        "note": "Підшивка",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Klekotyna-orthodox-Dormition.md",
+        "also_in": [
+          "content/registrar/Fedorivka-orthodox-Marymas.md",
+          "content/registrar/Movchany-orthodox-Dormition.md",
+          "content/registrar/Murafa-orthodox-Cross.md",
+          "content/registrar/Mykhailivka-orthodox-Michael-Miracle.md",
+          "content/registrar/Pasynky-orthodox-Marymas.md",
+          "content/registrar/Penkivka-orthodox-Michael-miracle.md"
+        ]
+      },
+      {
+        "years": [
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-248",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Klekotyna-orthodox-Dormition.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1909,
+      1910,
+      1911,
+      1912,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 13,
+    "online_count": 1,
+    "archived": [
+      1901,
+      1902,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [
+      1913
+    ],
+    "excluded": [],
+    "undocumented": [
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908
+    ],
+    "reason": "Доступно років за описом — 13, з посиланням — 1, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Святого Миколая (Клекотина)",
+    "seat": "Клекотина",
+    "lat": 48.7963173,
+    "lon": 28.2202716,
+    "article": "content/registrar/Klekotyna-orthodox-Nicholas.md",
+    "articles": [
+      "content/registrar/Klekotyna-orthodox-Nicholas.md"
+    ],
+    "records": [],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "поза вибіркою",
+    "count": 0,
+    "online_count": 0,
+    "archived": [],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Закрита 1875 року. У Клекотині лишилася Успенська церква.",
+    "caution": "",
+    "visible": false,
+    "style": {
+      "fill": "#aaa"
+    }
+  },
+  {
+    "name": "Церква Святої Трійці (Клекотина)",
+    "seat": "Слобода-Мурафська",
+    "lat": 48.79410827376131,
+    "lon": 28.201663982473697,
+    "article": "content/registrar/Klekotyna-orthodox-Trinity.md",
+    "articles": [
+      "content/registrar/Klekotyna-orthodox-Trinity.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1910,
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-218",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Klekotyna-orthodox-Trinity.md",
+        "also_in": [
+          "content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md"
+        ]
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 10,
+    "online_count": 0,
+    "archived": [
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909
+    ],
+    "reason": "Доступно років за описом — 10, з посиланням — 0, виключено — 0. Імовірна Слобода-Мурафська. Справу 218 також подано для Слободи-Шаргородської.",
+    "caution": "Імовірна Слобода-Мурафська. Справу 218 також подано для Слободи-Шаргородської.",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "uncertain": true
+    }
+  },
+  {
+    "name": "Церква Воздвиження Хреста Господнього (Конатківці)",
+    "seat": "Конатківці",
+    "lat": 48.712181,
+    "lon": 27.94586,
+    "article": "content/registrar/Konatkivtsi-orthodox-Cross.md",
+    "articles": [
+      "content/registrar/Konatkivtsi-orthodox-Cross.md"
+    ],
+    "records": [],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "немає відомостей",
+    "count": 0,
+    "online_count": 0,
+    "archived": [],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "У статті немає відомостей про метрики за 1901–1919 роки.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#aab2b5"
+    }
+  },
+  {
+    "name": "Церква Покрови Богородиці (Копистирин)",
+    "seat": "Копистирин",
+    "lat": 48.847961,
+    "lon": 28.13427,
+    "article": "content/registrar/Kopystyryn-orthodox-Intercession.md",
+    "articles": [
+      "content/registrar/Kopystyryn-orthodox-Intercession.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912
+        ],
+        "archive": "ДАВіО-904-26-180",
+        "links": [],
+        "note": "Шлюб лише 1902, 1905-1910. Смерть лише 1905-1909, 1912",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Kopystyryn-orthodox-Intercession.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-239",
+        "links": [],
+        "note": "Шлюб лише 1914-1915, 1917-1920",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Kopystyryn-orthodox-Intercession.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 17,
+    "online_count": 0,
+    "archived": [
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1913
+    ],
+    "reason": "Доступно років за описом — 17, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "label": "А"
+    }
+  },
+  {
+    "name": "Церква Святої Параскеви (Копистирин)",
+    "seat": "Копистирин",
+    "lat": 48.847961,
+    "lon": 28.13427,
+    "article": "content/registrar/Kopystyryn-orthodox-Paraskeva.md",
+    "articles": [
+      "content/registrar/Kopystyryn-orthodox-Paraskeva.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905
+        ],
+        "archive": "ДАВіО-904-26-130",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Kopystyryn-orthodox-Paraskeva.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911
+        ],
+        "archive": "ДАВіО-904-26-200",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Kopystyryn-orthodox-Paraskeva.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-238",
+        "links": [],
+        "note": "За 1920 лише народження та шлюб",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Kopystyryn-orthodox-Paraskeva.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 18,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1912
+    ],
+    "reason": "Доступно років за описом — 18, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "label": "Б"
+    }
+  },
+  {
+    "name": "Церква Покрови Богородиці (Лопатинці)",
+    "seat": "Лопатинці",
+    "lat": 48.813786,
+    "lon": 28.366837,
+    "article": "content/registrar/Lopatyntsi-orthodox-Intercession.md",
+    "articles": [
+      "content/registrar/Lopatyntsi-orthodox-Intercession.md"
+    ],
+    "records": [],
+    "dust": [],
+    "lost": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "without_link": [],
+    "category": "проблемна",
+    "count": 0,
+    "online_count": 0,
+    "archived": [],
+    "online": [],
+    "excluded": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "undocumented": [],
+    "reason": "За повідомленням користувача, усі метричні книги втрачено. За 1901–1919 роки не збереглося жодного року записів.",
+    "historical_inventory": {
+      "archive": "ДАХмО-315-1-9319",
+      "url": "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119291058",
+      "source": "Клірова відомість Ямпільського повіту за 1916 рік, с. 6–7, за прочитанням користувача.",
+      "note": "С. 6 — Лопатинці. За с. 7 метричні книги зберігалися від 1822 року з прогалинами за 1837, 1846 і 1848 роки."
+    },
+    "loss_report": "За повідомленням користувача, усі метричні книги загинули.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#e24940"
+    }
+  },
+  {
+    "name": "Церква Покрови Богородиці (Лозова)",
+    "seat": "Лозова",
+    "lat": 48.671127,
+    "lon": 28.013542,
+    "article": "content/registrar/Lozova-orthodox-Intercession.md",
+    "articles": [
+      "content/registrar/Lozova-orthodox-Intercession.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905
+        ],
+        "archive": "ДАВіО-904-26-152",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Lozova-orthodox-Intercession.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912,
+          1913
+        ],
+        "archive": "ДАВіО-904-26-201",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Lozova-orthodox-Intercession.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-245",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Lozova-orthodox-Intercession.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "label": "А"
+    }
+  },
+  {
+    "name": "Церква Святого Миколая (Лозова)",
+    "seat": "Лозова",
+    "lat": 48.671127,
+    "lon": 28.013542,
+    "article": "content/registrar/Lozova-orthodox-Nicholas.md",
+    "articles": [
+      "content/registrar/Lozova-orthodox-Nicholas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911
+        ],
+        "archive": "ДАВіО-904-26-169",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Lozova-orthodox-Nicholas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-231",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Lozova-orthodox-Nicholas.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "label": "Б"
+    }
+  },
+  {
+    "name": "Церква Святого Івана Богослова (Мала Деребчинка)",
+    "seat": "Мала Деребчинка",
+    "lat": 48.7331566,
+    "lon": 28.3059812,
+    "article": "content/registrar/Mala-Derebchynka-orthodox-John-Theologian.md",
+    "articles": [
+      "content/registrar/Mala-Derebchynka-orthodox-John-Theologian.md"
+    ],
+    "records": [],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "поза вибіркою",
+    "count": 0,
+    "online_count": 0,
+    "archived": [],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "У 1901 році село належало до Соборно-Михайлівської парафії Деребчина.",
+    "caution": "",
+    "visible": false,
+    "style": {
+      "fill": "#aaa"
+    }
+  },
+  {
+    "name": "Церква Успіння Богородиці (Мовчани)",
+    "seat": "Мовчани",
+    "lat": 48.87583684675347,
+    "lon": 28.020518707860397,
+    "article": "content/registrar/Movchany-orthodox-Dormition.md",
+    "articles": [
+      "content/registrar/Movchany-orthodox-Dormition.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910
+        ],
+        "archive": "ДАВіО-904-34-50",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Movchany-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-34-68",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Movchany-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913
+        ],
+        "archive": "ДАХмО-315-1-12822",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744527"
+        ],
+        "note": "Підшивка",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Movchany-orthodox-Dormition.md",
+        "also_in": [
+          "content/registrar/Fedorivka-orthodox-Marymas.md",
+          "content/registrar/Klekotyna-orthodox-Dormition.md",
+          "content/registrar/Murafa-orthodox-Cross.md",
+          "content/registrar/Mykhailivka-orthodox-Michael-Miracle.md",
+          "content/registrar/Pasynky-orthodox-Marymas.md",
+          "content/registrar/Penkivka-orthodox-Michael-miracle.md"
+        ]
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 1,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [
+      1913
+    ],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 1, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Мовчани)",
+    "seat": "Мовчани",
+    "lat": 48.87583684675347,
+    "lon": 28.020518707860397,
+    "article": "content/registrar/Movchany-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Movchany-orthodox-Marymas.md"
+    ],
+    "records": [],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "поза вибіркою",
+    "count": 0,
+    "online_count": 0,
+    "archived": [],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Припинила діяльність 1899 року.",
+    "caution": "",
+    "visible": false,
+    "style": {
+      "fill": "#aaa"
+    }
+  },
+  {
+    "name": "Церква Воздвиження Хреста Господнього (Мурафа)",
+    "seat": "Мурафа",
+    "lat": 48.78062606936371,
+    "lon": 28.21857116229037,
+    "article": "content/registrar/Murafa-orthodox-Cross.md",
+    "articles": [
+      "content/registrar/Murafa-orthodox-Cross.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909
+        ],
+        "archive": "ДАВіО-904-26-178",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Murafa-orthodox-Cross.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1910,
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-216",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Murafa-orthodox-Cross.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913
+        ],
+        "archive": "ДАХмО-315-1-12822",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744527"
+        ],
+        "note": "Підшивка",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Murafa-orthodox-Cross.md",
+        "also_in": [
+          "content/registrar/Fedorivka-orthodox-Marymas.md",
+          "content/registrar/Klekotyna-orthodox-Dormition.md",
+          "content/registrar/Movchany-orthodox-Dormition.md",
+          "content/registrar/Mykhailivka-orthodox-Michael-Miracle.md",
+          "content/registrar/Pasynky-orthodox-Marymas.md",
+          "content/registrar/Penkivka-orthodox-Michael-miracle.md"
+        ]
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 1,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [
+      1913
+    ],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 1, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Мурафа)",
+    "seat": "Мурафа",
+    "lat": 48.78062606936371,
+    "lon": 28.21857116229037,
+    "article": "content/registrar/Murafa-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Murafa-orthodox-Marymas.md"
+    ],
+    "records": [],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "поза вибіркою",
+    "count": 0,
+    "online_count": 0,
+    "archived": [],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Непевна атрибуція за 1786–1817 роки. Діяльність у періоді не встановлена.",
+    "caution": "",
+    "visible": false,
+    "style": {
+      "fill": "#aaa"
+    }
+  },
+  {
+    "name": "Церква Чуда Архістратига Михаїла (Михайлівка)",
+    "seat": "Михайлівка",
+    "lat": 48.8056721,
+    "lon": 28.2931195,
+    "article": "content/registrar/Mykhailivka-orthodox-Michael-Miracle.md",
+    "articles": [
+      "content/registrar/Mykhailivka-orthodox-Michael-Miracle.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912
+        ],
+        "archive": "ДАВіО-904-26-181",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Mykhailivka-orthodox-Michael-Miracle.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913
+        ],
+        "archive": "ДАХмО-315-1-12822",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744527"
+        ],
+        "note": "Підшивка",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Mykhailivka-orthodox-Michael-Miracle.md",
+        "also_in": [
+          "content/registrar/Fedorivka-orthodox-Marymas.md",
+          "content/registrar/Klekotyna-orthodox-Dormition.md",
+          "content/registrar/Movchany-orthodox-Dormition.md",
+          "content/registrar/Murafa-orthodox-Cross.md",
+          "content/registrar/Pasynky-orthodox-Marymas.md",
+          "content/registrar/Penkivka-orthodox-Michael-miracle.md"
+        ]
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912
+    ],
+    "category": "добра",
+    "count": 11,
+    "online_count": 1,
+    "archived": [
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913
+    ],
+    "online": [
+      1913
+    ],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Доступно років за описом — 11, з посиланням — 1, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Святого Миколая Чудотворця (Носиківка)",
+    "seat": "Носиківка",
+    "lat": 48.8076634,
+    "lon": 28.0525568,
+    "article": "content/registrar/Nosykivka-orthodox-Nicholas.md",
+    "articles": [
+      "content/registrar/Nosykivka-orthodox-Nicholas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904
+        ],
+        "archive": "ДАВіО-904-26-156",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Nosykivka-orthodox-Nicholas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1905,
+          1906,
+          1907,
+          1908,
+          1909
+        ],
+        "archive": "ДАВіО-904-26-190",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Nosykivka-orthodox-Nicholas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1910,
+          1911,
+          1912,
+          1913,
+          1914
+        ],
+        "archive": "ДАВіО-904-26-217",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Nosykivka-orthodox-Nicholas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-252",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Nosykivka-orthodox-Nicholas.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Пасинки)",
+    "seat": "Пасинки",
+    "lat": 48.876801,
+    "lon": 28.081739,
+    "article": "content/registrar/Pasynky-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Pasynky-orthodox-Marymas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1903,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911
+        ],
+        "archive": "ДАВіО-904-26-182",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Pasynky-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-228",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Pasynky-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913
+        ],
+        "archive": "ДАХмО-315-1-12822",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744527"
+        ],
+        "note": "Підшивка",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Pasynky-orthodox-Marymas.md",
+        "also_in": [
+          "content/registrar/Fedorivka-orthodox-Marymas.md",
+          "content/registrar/Klekotyna-orthodox-Dormition.md",
+          "content/registrar/Movchany-orthodox-Dormition.md",
+          "content/registrar/Murafa-orthodox-Cross.md",
+          "content/registrar/Mykhailivka-orthodox-Michael-Miracle.md",
+          "content/registrar/Penkivka-orthodox-Michael-miracle.md"
+        ]
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1903,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 16,
+    "online_count": 1,
+    "archived": [
+      1903,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [
+      1913
+    ],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1904
+    ],
+    "reason": "Доступно років за описом — 16, з посиланням — 1, виключено — 0. У 1901 році приписана до Мовчан. Рахуємо власну серію книг.",
+    "caution": "У 1901 році приписана до Мовчан. Рахуємо власну серію книг.",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "uncertain": true
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Пеньківка)",
+    "seat": "Пеньківка",
+    "lat": 48.8956571,
+    "lon": 28.2624516,
+    "article": "content/registrar/Penkivka-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Penkivka-orthodox-Marymas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905
+        ],
+        "archive": "ДАВіО-904-26-154",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Penkivka-orthodox-Marymas.md",
+        "also_in": [
+          "content/registrar/Teklivka-orthodox-Marymas.md"
+        ]
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905
+    ],
+    "category": "складна",
+    "count": 5,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Доступно років за описом — 5, з посиланням — 0, виключено — 0. Існування окремої парафії непевне. Справа 154 також у Теклівці.",
+    "caution": "Існування окремої парафії непевне. Справа 154 також у Теклівці.",
+    "visible": true,
+    "style": {
+      "fill": "#ffce42",
+      "label": "А",
+      "uncertain": true
+    }
+  },
+  {
+    "name": "Церква Чуда Архістратига Михаїла (Пеньківка)",
+    "seat": "Пеньківка",
+    "lat": 48.8956571,
+    "lon": 28.2624516,
+    "article": "content/registrar/Penkivka-orthodox-Michael-miracle.md",
+    "articles": [
+      "content/registrar/Penkivka-orthodox-Michael-miracle.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904
+        ],
+        "archive": "ДАВіО-904-26-143",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Penkivka-orthodox-Michael-miracle.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910
+        ],
+        "archive": "ДАВіО-904-26-191",
+        "links": [
+          "https://drive.google.com/drive/folders/1ll7FI7J1yTupvqqXPug0Rq8VMmOANkwj?usp=drive_link"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Penkivka-orthodox-Michael-miracle.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911,
+          1912,
+          1913,
+          1914,
+          1915
+        ],
+        "archive": "ДАВіО-904-26-224",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Penkivka-orthodox-Michael-miracle.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913
+        ],
+        "archive": "ДАХмО-315-1-12822",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744527"
+        ],
+        "note": "Підшивка",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Penkivka-orthodox-Michael-miracle.md",
+        "also_in": [
+          "content/registrar/Fedorivka-orthodox-Marymas.md",
+          "content/registrar/Klekotyna-orthodox-Dormition.md",
+          "content/registrar/Movchany-orthodox-Dormition.md",
+          "content/registrar/Murafa-orthodox-Cross.md",
+          "content/registrar/Mykhailivka-orthodox-Michael-Miracle.md",
+          "content/registrar/Pasynky-orthodox-Marymas.md"
+        ]
+      },
+      {
+        "years": [
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-254",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Penkivka-orthodox-Michael-miracle.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1911,
+      1912,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 7,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1913
+    ],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 7, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "label": "Б"
+    }
+  },
+  {
+    "name": "Церква Святого Миколая (Перепільчинці)",
+    "seat": "Перепільчинці",
+    "lat": 48.83182,
+    "lon": 27.94956,
+    "article": "content/registrar/Perepilchyntsi-orthodox-Nicholas.md",
+    "articles": [
+      "content/registrar/Perepilchyntsi-orthodox-Nicholas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904
+        ],
+        "archive": "ДАВіО-904-26-148",
+        "links": [
+          "https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/148",
+          "https://drive.google.com/drive/folders/1HEyd1skzq3tl01tWFHadaI9V92cmHTNp?usp=drive_link"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Perepilchyntsi-orthodox-Nicholas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910
+        ],
+        "archive": "ДАВіО-904-26-192",
+        "links": [
+          "https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/192"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Perepilchyntsi-orthodox-Nicholas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-225",
+        "links": [
+          "https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/225",
+          "https://drive.google.com/drive/folders/1GnWq7rkbXsD_zk-0VvN--tUEEEzky-mo?usp=drive_link"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Perepilchyntsi-orthodox-Nicholas.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "ідеальна",
+    "count": 19,
+    "online_count": 19,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 19, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#008565"
+    }
+  },
+  {
+    "name": "Церква Покрови Богородиці (Плебанівка)",
+    "seat": "Плебанівка",
+    "lat": 48.794727,
+    "lon": 28.00721,
+    "article": "content/registrar/Plebanivka-orthodox-Intercession.md",
+    "articles": [
+      "content/registrar/Plebanivka-orthodox-Intercession.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910
+        ],
+        "archive": "ДАВіО-904-26-171",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Plebanivka-orthodox-Intercession.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-226",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Plebanivka-orthodox-Intercession.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Святого Михаїла (Покутине)",
+    "seat": "Покутине",
+    "lat": 48.636372,
+    "lon": 28.263224,
+    "article": "content/registrar/Pokutyne-orthodox-Michael.md",
+    "articles": [
+      "content/registrar/Pokutyne-orthodox-Michael.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1905,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-194",
+        "links": [],
+        "note": "1905 і 1907-1921 лише народження, 1922 лише народження і смерть",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Pokutyne-orthodox-Michael.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1905,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 14,
+    "online_count": 0,
+    "archived": [
+      1905,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1906
+    ],
+    "reason": "Доступно років за описом — 14, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Чуда Архістратига Михаїла (Політанки)",
+    "seat": "Політанки",
+    "lat": 48.637852,
+    "lon": 28.12775,
+    "article": "content/registrar/Politanky-orthodox-Michael-miracle.md",
+    "articles": [
+      "content/registrar/Politanky-orthodox-Michael-miracle.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904
+        ],
+        "archive": "ДАВіО-904-26-160",
+        "links": [
+          "https://koreni.org.ua/DAViO-904-26-160/1/",
+          "https://photos.app.goo.gl/CuV3JFFyC6QE31LH9"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Politanky-orthodox-Michael-miracle.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-196",
+        "links": [
+          "https://koreni.org.ua/DAViO-904-26-196/1/",
+          "https://photos.app.goo.gl/wxyVm3cKFE4mccpR8"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Politanky-orthodox-Michael-miracle.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-241",
+        "links": [
+          "https://koreni.org.ua/DAViO-904-26-241/1/",
+          "https://photos.app.goo.gl/u6gTvvX9DoRMN6pD9"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Politanky-orthodox-Michael-miracle.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "ідеальна",
+    "count": 19,
+    "online_count": 19,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 19, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#008565"
+    }
+  },
+  {
+    "name": "Церква Святого Миколая (Попелівка)",
+    "seat": "Попелівка",
+    "lat": 48.71197305714913,
+    "lon": 28.403389705784118,
+    "article": "content/registrar/Popelivka-orthodox-Nicholas.md",
+    "articles": [
+      "content/registrar/Popelivka-orthodox-Nicholas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912
+        ],
+        "archive": "ДАВіО-904-26-197",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Popelivka-orthodox-Nicholas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1914,
+          1915,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-247",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Popelivka-orthodox-Nicholas.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1914,
+      1915,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 13,
+    "online_count": 0,
+    "archived": [
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1914,
+      1915,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1913,
+      1916
+    ],
+    "reason": "Доступно років за описом — 13, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Покрови Богородиці (Писарівка)",
+    "seat": "Писарівка",
+    "lat": 48.673515,
+    "lon": 28.128754,
+    "article": "content/registrar/Pysarivka-orthodox-Intercession.md",
+    "articles": [
+      "content/registrar/Pysarivka-orthodox-Intercession.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904
+        ],
+        "archive": "ДАВіО-904-26-157",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Pysarivka-orthodox-Intercession.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1905,
+          1906,
+          1907,
+          1908
+        ],
+        "archive": "ДАВіО-904-26-193",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Pysarivka-orthodox-Intercession.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-232",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Pysarivka-orthodox-Intercession.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 15,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1909,
+      1910,
+      1911,
+      1917
+    ],
+    "reason": "Доступно років за описом — 15, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Рахни-Лісові)",
+    "seat": "Рахни-Лісові",
+    "lat": 48.781792,
+    "lon": 28.480291,
+    "article": "content/registrar/Rakhny-Lisovi-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Rakhny-Lisovi-orthodox-Marymas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1906
+        ],
+        "archive": "ДАХмО-315-1-12700",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744433"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Rakhny-Lisovi-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1910,
+          1914,
+          1917
+        ],
+        "archive": "ДАВіО-904-26-219",
+        "links": [
+          "https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/219",
+          "https://drive.google.com/drive/folders/1uOo0wxXaILJrlpa6sZJgJflCsjokSP4R?usp=drive_link"
+        ],
+        "note": "1914 лише народження",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Rakhny-Lisovi-orthodox-Marymas.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "проблемна",
+    "count": 4,
+    "online_count": 4,
+    "archived": [
+      1906,
+      1910,
+      1914,
+      1917
+    ],
+    "online": [
+      1906,
+      1910,
+      1914,
+      1917
+    ],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1907,
+      1908,
+      1909,
+      1911,
+      1912,
+      1913,
+      1915,
+      1916,
+      1918,
+      1919
+    ],
+    "reason": "Доступно років за описом — 4, з посиланням — 4, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#e24940"
+    }
+  },
+  {
+    "name": "Церква Святого Миколая (Рекечинці)",
+    "seat": "Рекечинці",
+    "lat": 48.69299241102945,
+    "lon": 28.23922522777336,
+    "article": "content/registrar/Rekechyntsi-orthodox-Nicholas.md",
+    "articles": [
+      "content/registrar/Rekechyntsi-orthodox-Nicholas.md"
+    ],
+    "records": [],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "поза вибіркою",
+    "count": 0,
+    "online_count": 0,
+    "archived": [],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Припинила діяльність 1829 року.",
+    "caution": "",
+    "visible": false,
+    "style": {
+      "fill": "#aaa"
+    }
+  },
+  {
+    "name": "Церква Покрови Богородиці (Розкіш)",
+    "seat": "Розкіш",
+    "lat": 48.77396045051697,
+    "lon": 28.060033196415848,
+    "article": "content/registrar/Rozkish-orthodox-Intercession.md",
+    "articles": [
+      "content/registrar/Rozkish-orthodox-Intercession.md"
+    ],
+    "records": [],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "поза вибіркою",
+    "count": 0,
+    "online_count": 0,
+    "archived": [],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Колишня церква за описом 1901 року, див. статтю поселення.",
+    "caution": "",
+    "visible": false,
+    "style": {
+      "fill": "#aaa"
+    }
+  },
+  {
+    "name": "Церква Успіння Богородиці (Руданське)",
+    "seat": "Руданське",
+    "lat": 48.777672,
+    "lon": 27.938709,
+    "article": "content/registrar/Rudanske-orthodox-Dormition.md",
+    "articles": [
+      "content/registrar/Rudanske-orthodox-Dormition.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904
+        ],
+        "archive": "ДАВіО-904-26-159",
+        "links": [
+          "https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/159",
+          "https://drive.google.com/drive/folders/186Yd9GHumdC8uKbYKKTR7eFOckmfPiak?usp=drive_link"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Rudanske-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911
+        ],
+        "archive": "ДАВіО-904-26-198",
+        "links": [
+          "https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/198",
+          "https://drive.google.com/drive/folders/1D_RB8OajHL3_H0x5xBIbMX_3XjuYnxUx?usp=drive_link"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Rudanske-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918
+        ],
+        "archive": "ДАВіО-904-26-235",
+        "links": [
+          "https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/235",
+          "https://drive.google.com/drive/folders/1Dd5Il1kww52xSeIO6ktvZ3upMp82Ex96?usp=drive_link"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Rudanske-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1919
+        ],
+        "archive": "ДАВіО-904-26-255",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Rudanske-orthodox-Dormition.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1919
+    ],
+    "category": "ідеальна",
+    "count": 19,
+    "online_count": 18,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918
+    ],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 18, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#008565"
+    }
+  },
+  {
+    "name": "Церква Успіння Богородиці (Садківці)",
+    "seat": "Садківці",
+    "lat": 48.631046,
+    "lon": 28.230274,
+    "article": "content/registrar/Sadkivtsi-orthodox-Dormition.md",
+    "articles": [
+      "content/registrar/Sadkivtsi-orthodox-Dormition.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901
+        ],
+        "archive": "ДАВіО-904-26-72",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sadkivtsi-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1901,
+          1902
+        ],
+        "archive": "ДАВіО-904-26-161",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sadkivtsi-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910
+        ],
+        "archive": "ДАВіО-904-26-183",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sadkivtsi-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911,
+          1912,
+          1913,
+          1914,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-227",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sadkivtsi-orthodox-Dormition.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 18,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1915
+    ],
+    "reason": "Доступно років за описом — 18, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Святого Івана Богослова (Сапіжанка)",
+    "seat": "Сапіжанка",
+    "lat": 48.640209,
+    "lon": 28.300131,
+    "article": "content/registrar/Sapizhanka-orthodox-John-Theologian.md",
+    "articles": [
+      "content/registrar/Sapizhanka-orthodox-John-Theologian.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905
+        ],
+        "archive": "ДАВіО-904-26-172",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sapizhanka-orthodox-John-Theologian.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1906,
+          1907,
+          1909,
+          1910,
+          1911
+        ],
+        "archive": "ДАВіО-904-26-202",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sapizhanka-orthodox-John-Theologian.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918
+        ],
+        "archive": "ДАВіО-904-26-233",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sapizhanka-orthodox-John-Theologian.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918
+    ],
+    "category": "добра",
+    "count": 17,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1908,
+      1919
+    ],
+    "reason": "Доступно років за описом — 17, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Святого Димитрія (Семенівка)",
+    "seat": "Семенівка",
+    "lat": 48.789845,
+    "lon": 28.342495,
+    "article": "content/registrar/Semenivka-orthodox-Demetrius.md",
+    "articles": [
+      "content/registrar/Semenivka-orthodox-Demetrius.md"
+    ],
+    "records": [],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "поза вибіркою",
+    "count": 0,
+    "online_count": 0,
+    "archived": [],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "У 1901 році належала до Михайлівки, див. статтю поселення.",
+    "caution": "",
+    "visible": false,
+    "style": {
+      "fill": "#aaa"
+    }
+  },
+  {
+    "name": "Церква Івана Предтечі (Шаргород)",
+    "seat": "Шаргород",
+    "lat": 48.73338391113247,
+    "lon": 28.084181691251786,
+    "article": "content/registrar/Sharhorod-orthodox-John-Forerunner.md",
+    "articles": [
+      "content/registrar/Sharhorod-orthodox-John-Forerunner.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904
+        ],
+        "archive": "ДАВіО-904-26-162",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sharhorod-orthodox-John-Forerunner.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1905,
+          1906,
+          1907
+        ],
+        "archive": "ДАВіО-904-26-187",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sharhorod-orthodox-John-Forerunner.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911,
+          1912,
+          1913,
+          1914,
+          1915
+        ],
+        "archive": "ДАВіО-904-26-220",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sharhorod-orthodox-John-Forerunner.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915
+    ],
+    "category": "добра",
+    "count": 12,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1908,
+      1909,
+      1910,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Доступно років за описом — 12, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Слобода-Шаргородська)",
+    "seat": "Слобода-Шаргородська",
+    "lat": 48.731033,
+    "lon": 28.072109,
+    "article": "content/registrar/Sloboda-Sharhorodska-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Sloboda-Sharhorodska-orthodox-Marymas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906
+        ],
+        "archive": "ДАВіО-904-26-138",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sloboda-Sharhorodska-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912,
+          1913
+        ],
+        "archive": "ДАВіО-904-26-209",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sloboda-Sharhorodska-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-249",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sloboda-Sharhorodska-orthodox-Marymas.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "label": "А"
+    }
+  },
+  {
+    "name": "Церква Святої Трійці (Слобода-Шаргородська)",
+    "seat": "Слобода-Шаргородська",
+    "lat": 48.731033,
+    "lon": 28.072109,
+    "article": "content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md",
+    "articles": [
+      "content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902
+        ],
+        "archive": "ДАВіО-904-26-141",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909
+        ],
+        "archive": "ДАВіО-904-26-184",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1910,
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-218",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Sloboda-Sharhorodska-orthodox-Trinity.md",
+        "also_in": [
+          "content/registrar/Klekotyna-orthodox-Trinity.md"
+        ]
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "label": "Б"
+    }
+  },
+  {
+    "name": "Церква Святого Івана Богослова (Стрільники)",
+    "seat": "Стрільники",
+    "lat": 48.793346,
+    "lon": 28.409977,
+    "article": "content/registrar/Strilnyky-orthodox-John-Theologian.md",
+    "articles": [
+      "content/registrar/Strilnyky-orthodox-John-Theologian.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908
+        ],
+        "archive": "ДАВіО-904-26-173",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Strilnyky-orthodox-John-Theologian.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908
+    ],
+    "category": "складна",
+    "count": 8,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Доступно років за описом — 8, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#ffce42"
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Теклівка)",
+    "seat": "Теклівка",
+    "lat": 48.673409,
+    "lon": 28.063444,
+    "article": "content/registrar/Teklivka-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Teklivka-orthodox-Marymas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905
+        ],
+        "archive": "ДАВіО-904-26-154",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Teklivka-orthodox-Marymas.md",
+        "also_in": [
+          "content/registrar/Penkivka-orthodox-Marymas.md"
+        ]
+      },
+      {
+        "years": [
+          1906,
+          1907,
+          1908,
+          1909,
+          1910,
+          1911,
+          1912,
+          1913,
+          1914
+        ],
+        "archive": "ДАВіО-904-26-203",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Teklivka-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-250",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Teklivka-orthodox-Marymas.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0. Приписна церква з окремими книгами. Статус самостійної парафії непевний.",
+    "caution": "Приписна церква з окремими книгами. Статус самостійної парафії непевний.",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965",
+      "uncertain": true
+    }
+  },
+  {
+    "name": "Церква Святих Косми та Дем'яна (Вербівка)",
+    "seat": "Вербівка",
+    "lat": 48.701672,
+    "lon": 28.358873,
+    "article": "content/registrar/Verbivka-orthodox-Cosmas-Damian.md",
+    "articles": [
+      "content/registrar/Verbivka-orthodox-Cosmas-Damian.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908,
+          1909,
+          1910
+        ],
+        "archive": "ДАВіО-904-26-176",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Verbivka-orthodox-Cosmas-Damian.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-223",
+        "links": [],
+        "note": "1920-1921 лише народження та смерть",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Verbivka-orthodox-Cosmas-Damian.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Різдва Богородиці (Юхимівка)",
+    "seat": "Юхимівка",
+    "lat": 48.843151,
+    "lon": 28.253401,
+    "article": "content/registrar/Yukhymivka-orthodox-Marymas.md",
+    "articles": [
+      "content/registrar/Yukhymivka-orthodox-Marymas.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1901,
+          1902,
+          1903,
+          1904,
+          1905,
+          1906,
+          1907,
+          1908
+        ],
+        "archive": "ДАВіО-904-26-166",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Yukhymivka-orthodox-Marymas.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1909,
+          1910,
+          1911,
+          1912,
+          1913,
+          1914,
+          1915,
+          1916,
+          1917,
+          1918,
+          1919
+        ],
+        "archive": "ДАВіО-904-26-213",
+        "links": [],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Yukhymivka-orthodox-Marymas.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "category": "добра",
+    "count": 19,
+    "online_count": 0,
+    "archived": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1905,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "online": [],
+    "excluded": [],
+    "undocumented": [],
+    "reason": "Доступно років за описом — 19, з посиланням — 0, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#9ad965"
+    }
+  },
+  {
+    "name": "Церква Успіння Богородиці (Зведенівка)",
+    "seat": "Зведенівка",
+    "lat": 48.710151,
+    "lon": 28.4120852,
+    "article": "content/registrar/Zvedenivka-orthodox-Dormition.md",
+    "articles": [
+      "content/registrar/Zvedenivka-orthodox-Dormition.md"
+    ],
+    "records": [
+      {
+        "years": [
+          1905
+        ],
+        "archive": "ДАХмО-315-1-12658",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744313"
+        ],
+        "note": "",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Zvedenivka-orthodox-Dormition.md",
+        "also_in": []
+      },
+      {
+        "years": [
+          1911
+        ],
+        "archive": "ДАХмО-315-1-12769",
+        "links": [
+          "https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119744500"
+        ],
+        "note": "Підшивка",
+        "lost": false,
+        "dust": false,
+        "article": "content/registrar/Zvedenivka-orthodox-Dormition.md",
+        "also_in": []
+      }
+    ],
+    "dust": [],
+    "lost": [],
+    "without_link": [],
+    "category": "проблемна",
+    "count": 2,
+    "online_count": 2,
+    "archived": [
+      1905,
+      1911
+    ],
+    "online": [
+      1905,
+      1911
+    ],
+    "excluded": [],
+    "undocumented": [
+      1901,
+      1902,
+      1903,
+      1904,
+      1906,
+      1907,
+      1908,
+      1909,
+      1910,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917,
+      1918,
+      1919
+    ],
+    "reason": "Доступно років за описом — 2, з посиланням — 2, виключено — 0.",
+    "caution": "",
+    "visible": true,
+    "style": {
+      "fill": "#e24940"
+    }
+  }
+]

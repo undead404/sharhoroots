@@ -99,7 +99,8 @@ and `Дотичні справи`. The other registered directories place `Іс�
 those archival sections. Each H2 that appears must match the listed heading,
 appear once, and contain meaningful content directly or in subsections.
 Introductory content may precede the first H2. A file in `registrar/` must
-include a nonempty `Територія` as its first H2. Subsections can use arbitrary
+include a nonempty `Територія` as its first H2. The collection overview
+`content/registrar/index.md` is exempt from this schema. Subsections can use arbitrary
 names and successive heading levels within an H2. Quartz generates `Примітки`
 from Markdown footnotes.
 

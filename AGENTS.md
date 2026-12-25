@@ -56,6 +56,7 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 | Build or preview Sharhoroots | [Quartz maintenance](QUARTZ.md) |
 | Find article illustrations | [find-illustration](.agents/skills/find-illustration/SKILL.md) |
 | Run or write any Python | [python-tools](.agents/skills/python-tools/SKILL.md); prefer it for ad hoc processing when existing tools are insufficient |
+| Generate thematic maps of the Sharhorod area or refresh their local layers | [generate-map](.agents/skills/generate-map/SKILL.md) |
 | Invoke command workflows or maintain skills/configuration | [Agent setup](.agents/references/agent-setup.md); preserve explicit-only invocation policies |
 | Run tooling or finish an edit | [Verification rules](.agents/references/verification.md); use focused checks for Markdown-only changes |
 

@@ -242,6 +242,23 @@ test("reports the line in the source, including frontmatter", () => {
   );
 });
 
+test("exempts only the registrar collection root from the registrar schema", () => {
+  const body = frontmatter + withSections("Інше");
+  assert.deepEqual(validateContentSchema("content/registrar/index.md", body), {
+    errors: [],
+  });
+  for (const path of [
+    "content/registrar/church.md",
+    "content/registrar/sub/index.md",
+  ]) {
+    const { errors } = validateContentSchema(path, body);
+    assert.ok(
+      errors.some((error) => error.includes("«Територія»")),
+      path,
+    );
+  }
+});
+
 test("skips root files and unregistered directories", () => {
   for (const file of [
     "content/index.md",

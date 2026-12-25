@@ -215,6 +215,9 @@ export function validateContentSchema(
   file: string,
   contents: string,
 ): { directory?: string; errors: string[] } {
+  // The registrar directory's landing page describes the collection as a whole.
+  if (file === "content/registrar/index.md") return { errors: [] };
+
   const [root, directory, ...rest] = file.split("/");
   if (root !== "content" || rest.length === 0 || !file.endsWith(".md")) {
     return { errors: [] };
