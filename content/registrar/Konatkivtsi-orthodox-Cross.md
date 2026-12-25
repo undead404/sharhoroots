@@ -33,6 +33,9 @@ type: PlaceOfWorship
 | 1851-1860                       | ДАХмО-315-1-8181 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115627731)                                                                                                                                          |                                             |
 | 1871-1873, 1876-1880            | ДАВіО-904-26-39  | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/39), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1Jo0mM-HscpQmgrpmtg5h6rh_KRawzZCC?usp=drive_link) | 1871 і 1878 без смерті, 1874 без народження |
 | 1890-1896                       | ДАВіО-904-26-75  | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%92%D1%96%D0%9E/904/26/75), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1JnRXWO5zfz5lyZpz77vLCOiUXqeI0HOd?usp=drive_link) |                                             |
+| 1897-1920                       | ДАВіО-904-26-168 |                                                                                                                                                                                                                                                    | 199 арк.[^davio-904-26-168] |
+
+[^davio-904-26-168]: У заголовку справи в описі — «по Космо-Воздвиженській церкві с. Конатковець».
 
 ## Сповідні розписи
 

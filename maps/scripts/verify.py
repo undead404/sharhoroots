@@ -44,7 +44,13 @@ def verify():
     visible = [p for p in points if p["visible"]]
     by_seat = {p["seat"]: p for p in visible}
     assert all(p["seat"] != "Біляни" for p in points)
-    assert by_seat["Конатківці"]["category"] == "немає відомостей"
+    konatkivtsi = by_seat["Конатківці"]
+    assert konatkivtsi["archived"] == list(range(1901, 1920))
+    assert konatkivtsi["category"] == "добра" and not konatkivtsi["online"]
+    assert any(row["archive"] == "ДАВіО-904-26-168" for row in konatkivtsi["records"])
+    penkivka = [p for p in visible if p["seat"] == "Пеньківка"]
+    assert len(penkivka) == 1 and penkivka[0]["category"] == "добра"
+    assert "Михаїла" in penkivka[0]["name"] and "label" not in penkivka[0]["style"]
     lost = by_seat["Лопатинці"]
     assert lost["category"] == "проблемна" and lost["count"] == 0
     assert lost["lost"] == list(range(1901, 1920)) and not lost["online"]

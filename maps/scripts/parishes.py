@@ -88,8 +88,12 @@ def classify(rows, *, reported_loss=False):
                 reason=reason)
 
 
-# Editorial exceptions use the registrar article as the audit trail.
+# Period exclusions and attribution notes are retained in the exported layer.
 OUTSIDE = {
+    "Penkivka-orthodox-Marymas": (
+        "За уточненням упорядника, церква Різдва Богородиці вже не діяла в досліджуваний період. "
+        "Справу 154 також подано для Теклівки."
+    ),
     "Klekotyna-orthodox-Nicholas": "Закрита 1875 року. У Клекотині лишилася Успенська церква.",
     "Murafa-orthodox-Marymas": "Непевна атрибуція за 1786–1817 роки. Діяльність у періоді не встановлена.",
     "Rozkish-orthodox-Intercession": "Колишня церква за описом 1901 року, див. статтю поселення.",
@@ -97,7 +101,6 @@ OUTSIDE = {
     "Mala-Derebchynka-orthodox-John-Theologian": "У 1901 році село належало до Соборно-Михайлівської парафії Деребчина.",
 }
 CAUTIONS = {
-    "Penkivka-orthodox-Marymas": "Існування окремої парафії непевне. Справа 154 також у Теклівці.",
     "Klekotyna-orthodox-Trinity": "Імовірна Слобода-Мурафська. Справу 218 також подано для Слободи-Шаргородської.",
     "Teklivka-orthodox-Marymas": "Приписна церква з окремими книгами. Статус самостійної парафії непевний.",
     "Pasynky-orthodox-Marymas": "У 1901 році приписана до Мовчан. Рахуємо власну серію книг.",
