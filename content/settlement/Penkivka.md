@@ -171,7 +171,7 @@ type: Place
 
 [^chasopysy-podillia-zirnytsia-p19]: [*Часописи Поділля*](https://nibu.kyiv.ua/elfond/chasopis_podilly_uccp_1927/chasopis_podilly_uccp_1927.pdf#page=23) / за ред. В. Отамановського. Вінниця, 1927–1928. С. 19 (PDF-стор. 23), історичний огляд.
 
-[^chasopysy-podillia-zirnytsia-pdf72]: [*Часописи Поділля*](https://nibu.kyiv.ua/elfond/chasopis_podilly_uccp_1927/chasopis_podilly_uccp_1927.pdf#page=72) / за ред. В. Отамановського. Вінниця, 1927–1928. PDF-стор. 72, опис газети за 1908 рік.
+[^chasopysy-podillia-zirnytsia-pdf72]: [*Часописи Поділля*](https://nibu.kyiv.ua/elfond/chasopis_podilly_uccp_1927/chasopis_podilly_uccp_1927.pdf#page=72) / за ред. В. Отамановського. Вінниця, 1927–1928. PDF-стор. 72, опис газети за 1908 рік. НБУВ. [*Газети України 1816–2016 років*](https://irbis-nbuv.gov.ua/cgi-bin/irbis_vgf/cgiirbis_64.exe?C21COM=F&I21DBN=GAZU&P21DBN=GAZU&S21CNR=20&Z21ID=), покажчик «Місце видання», «ПЕНЬКІВКА», опис «Світової зірниці» за 1906–1909 роки. У каталозі Пеньківку вказано як місце видання з № 2 від 14 грудня 1908 року.
 
 [^chasopysy-podillia-zirnytsia-pdf75]: [*Часописи Поділля*](https://nibu.kyiv.ua/elfond/chasopis_podilly_uccp_1927/chasopis_podilly_uccp_1927.pdf#page=75) / за ред. В. Отамановського. Вінниця, 1927–1928. PDF-стор. 75, опис газети за 1910 рік.
 
