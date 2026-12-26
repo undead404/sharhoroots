@@ -1758,6 +1758,8 @@ type: Place
 
 ## Посилання та література
 
+- *Genealogie Kresowe*. У покажчиках до списків шляхти Подільської губернії 1840 року виберіть «Murafa (miasteczko)». У справі [ЦДІАК-481-1-63](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-63-gubernia-podolska-1840-i-rodzaj/) це запис № 2 (кадр 160), у справі [ЦДІАК-481-1-64](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-64-gubernia-podolska-1840-i-i-ii-rodzaj/) — № 3 (кадр 6), № 3 (кадр 156), № 21 (кадр 178) і № 28 (кадр 184). Останній запис можна знайти й за назвою [[Nova-Murafa|Нової Мурафи]].
+
 - [«שטעדט און שטעדטלעך»](https://www.nli.org.il/en/newspapers/unzerleben/1915/02/05/01/article/19). *אונזער לעבען*, № 20, 5 лютого 1915 року, с. 3. У рубриці є кореспонденція про військовослужбовця з Мурафи.
 - [Повідомлення про допомогу в Трансністрії зі згадкою про Мурафу](https://www.nli.org.il/en/newspapers/hzh/1943/11/30/01/article/18). *הצפה*, 30 листопада 1943 року, с. 2.
 - [Повідомлення про дітей із Трансністрії зі згадками про Мурафу й Шаргород](https://www.nli.org.il/en/newspapers/dav/1944/08/17/01/article/22). *דבר*, 17 серпня 1944 року, с. 2.

@@ -2950,6 +2950,8 @@ type: Place
 
 ## Посилання та література
 
+- *Genealogie Kresowe*. У польських покажчиках до списків шляхти Подільської губернії 1840 року шукайте «Szarogród (miasteczko)». У справі [ЦДІАК-481-1-62](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-62-gubernia-podolska-1840-ii-rodzaj/) за фільтром «pow. jampolski» є записи № 317 (кадр 160) і № 437 (кадр 220), у справі [ЦДІАК-481-1-63](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-63-gubernia-podolska-1840-i-rodzaj/) за фільтром «pow. mohylowski» — № 2 (кадр 110), № 77 (кадр 282) і № 84 (кадр 284). У покажчику до справи [ЦДІАК-481-1-64](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-64-gubernia-podolska-1840-i-i-ii-rodzaj/) є також гасло «Futor Szarogrodzki» (№ 15, кадр 84).
+
 - *Малі міста України. Вінницька область* / Державна наукова архітектурно-будівельна бібліотека імені В. Г. Заболотного, укладачі Д. О. Мироненко, С. М. Кайнова й О. В. Углова. Київ, 2016. 343 с. Шаргород зазначено серед міст, історію та архітектуру яких охоплює покажчик. [Бібліографічний опис НІБУ, № 318, с. 72–73](https://omeka.nibu.kyiv.ua/files/original/2d1d0dc9a02863a13ab6d0262eacc8a9168710b2.pdf#page=73).
 
 - JewishGen, [*New Jewish Cemetery*, Shargorod (UKR-09635)](https://www.jewishgen.org/search/cemetery.php?id=UKR-09635). Картка кладовища в покажчику єврейських поховань JOWBR. Станом на оновлення від 3 серпня 2021 року в покажчику було 720 записів про поховання.

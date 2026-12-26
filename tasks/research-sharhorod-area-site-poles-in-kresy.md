@@ -1,17 +1,26 @@
 ---
 title: "Які нові відомості про поселення Шаргородщини дає пошук на ресурсі «Genealogie Kresowe»?"
 type: ResearchTask
-status: queued
+status: blocked
 created: 2026-12-07
 article_value: high
-targets: []
+targets:
+  - content/registrar/Sharhorod-catholic.md
+  - content/settlement/Sharhorod.md
+  - content/settlement/Murafa.md
+  - content/settlement/Nova-Murafa.md
 ---
 
 # Які нові відомості про поселення Шаргородщини дає пошук на ресурсі «Genealogie Kresowe»?
 
 ## Поточний стан
 
-- **Наступна дія:** Зібрати робочий перелік поселень із `content/settlement/`, звірити їхню належність до району перед реформою 2020 року й визначити, які матеріали та режими пошуку доступні на цьому ресурсі.
+- **Установлено / докази:** [Каталог метрик](../sources/genealogie-kresowe-podolia-metryki.md) дав виправлення шифру шлюбів Шаргорода 1852 року. [Три списки шляхти](../sources/genealogie-kresowe-podolia-481-1840.md) дають номери записів і кадрів. У розділі «Докази й відповідь» зібрано сім актів із локаторами та обмеженнями читання.
+- **Покриття й вичерпані маршрути:** [Журнал](#перехресний-пошук-26122026) доповнює алфавітний перегляд 31 023 гасел і чотирьох парафіяльних таблиць. Перевірено пошук за поселеннями, окремий архів Качановського, судові резюме та три покажчики справ ф. 481. Обмеження доступу до алфавіту зняте. Залишилися територіальна звірка омонімів і перевірка актів за рукописами.
+- **Відкрито / залежність:** Отримано [попереднє читання акта 479](#попереднє-читання-акта-479). У ньому двічі простежується назва Szarygrod. Читач непевний навіть щодо неї. Потрібна звірка слів перед обома згадками й після другої, щоб установити, з яким місцем пов’язано втікачів і яку дію вчинено в місті. ЦДІАК України, ф. 40, оп. 1, спр. 1, арк. 108 зв., № 6, [Кадр 0111](https://drive.google.com/file/d/1wZIuPZIlVhw3bc4oLkugRbIyvtDoXkGU/view), ліворуч, рядки 2–7.
+- **Наступна дія:** Після звірки повернутися до акта 479, потім до решти шести уривків нижче. Для додаткових локаторів почати з 38-1-31, № 190, звірити територіальні прив’язки з текстом і реєстром проєкту. Продовжити повнотекстовий відбір за рештою місцевих форм та в описах утрачених книг. Звірити решту гасел за журналом.
+
+Окремі перевірки за архівними описами внесено до черги. Див. [Мурафу, 1837](research-murafa-catholic-marriages-1837.md) і [Мовчани, 1883](research-movchany-catholic-1883-second-register.md).
 
 ## Питання
 
@@ -33,15 +42,165 @@ targets: []
 
 ## Запис дослідження
 
-Тут фіксувати невдалі спроби доступу й технічні обмеження.
+Режим — систематичний пошук. Спершу скласти перелік поселень району станом до реформи 2020 року та опис доступних колекцій Genealogie Kresowe. Для кожної застосовної колекції перевірити всі відповідні поселення за засвідченими назвами та адміністративними прив’язками до кінця видачі або покажчика. Для кожної місцевої згадки звірити парафію, походження, шифр і новизну для проєкту. Записати межі доступу, пропуски та їх причини.
 
 ### Вебпошук
 
+- 26.12.2026. На домені `site:genealogie-kresowe.pl` окремі запити за мовами й повітами: `Шаргород Мурафа Могилівський Ямпільський`, `Шаргородъ Мурафа Могилевский Ямпольский`, `"Szarogród" "Murafa" "Jampolski"`, `"Szarygród" "Bracław" "Winnica"`. До церковних таблиць додалися окремі гасла Morachwa та Murafa. Вибірку видимого тексту використано для пошуку локаторів, вебвидача може бути неповною.
+- Польською на `site:genealogie-kresowe.pl/ksiegi/miejscowosci/` запити групами слів у лапках, поділ рискою означає окремий запит. Парафія Szarogród — `Szarogród Budne Chomeńki / Derewianki Dołhowce Hebalowka / Iwaszkowce Konatkowce Koropownia / Kozłowka Łozowa Millerówka / Szarogród Nosikówka Perepelczyńce / Pisarzówka Plebanówka Politańki / Sadkowce Słoboda Szarogród / Teklowka Szarogród`. Парафія Murafa — `Murafa Derebczyn Derebczynka / Dłużek Fedorowka Golenczyńce / Joachimowka Ksiądzowka Michałowka / Paciorowa Pieńkowa Sapieżanka Semenowka`. Суміжні — `Mołczany Kopysterzyn Pasynki Andrejowka / Krasne Łopatyńce Rachny Lasowe / Strzelniki Zwedenowka Czernecze / Dżuryn Czuryłów Szarogród`. Серед повернутих уривків варто звірити [44-1-5](https://genealogie-kresowe.pl/ksiegi/44-1-5/indeks-miejscowosci.html), Rachny Lasowe, 745 і 852, а також [Sadkowce](https://genealogie-kresowe.pl/ksiegi/miejscowosci/sadkowce.html) (зокрема № 200) і [Derebczyn](https://genealogie-kresowe.pl/ksiegi/miejscowosci/derebczyn.html) (зокрема сумнівне № 523). Вебпошук за спільними термінами не замінює звірки окремих гасел. Окремих результатів для кириличних запитів встановити не вдалося.
+
+2026-12-26. Робоча матриця — усі 62 рядки [зрізу ЦВК 21.03.2020](../sources/cvk-sharhorod-settlements-2020.md) з відповідними статтями, звірені з [порівнянням 2013 і 2020 років](research-sharhorod-raion-prereform-council-affiliations.md). Пошук обмежено сайтом і переходами до оригіналів. Початкові одиниці до перевірки — меню та покажчики сайту, далі всі місцеві гілки до останнього запису, включно з уже відомими з проєкту метриками, книгами судів і Подільським дворянським депутатським зібранням. Звіряти за шифром і номером акта, відрізняти описи від прочитаних оригіналів.
+
 ### Опрацьовані документи
+
+**Алфавітний покажчик, перевірено 31 023 гасла за 29 розділами.** Вбудований браузер координатора 26.12.2026 дав свіжіший зріз, ніж статичний покажчик вебінструмента з 30 598 гаслами. Літера й кількість записів до кінця сторінки:
+
+- A 213, B 2527, C 1549, Ć 4, D 1205, E 36, F 222, G 398, H 1389, I 277, J 984.
+- K 4114, L 866, Ł 756, M 1982, N 762, O 974, P 2218, R 1325.
+- S 3958, Ś 145, T 1147, U 280, V 8, W 1902, X 4, Y 2, Z 1377, Ż 399.
+
+Для відбору польських гасел за початком слова, малими буквами без діакритики, ł → l, застосовано вираз:
+
+```text
+^(szarog|szaryg|szarajg|czarog|szarh|andrzejow|andrejow|andryjow|andrijow|aryst|babi[n]|borows|jozefow|budne|budna|wierbow|wlodzim|hebal|hybal|hibal|golincz|golencz|mil[l]?erow|mielar|dereb|derewian|dzur|czury|dluz|dubink|zweden|iw[aá]szk|kalinow|kalit|kleko|kozl[oó]w|konatk|kanatk|kunat|kopyst|kopist|koropown|kropi|lozow|lopaty|pacior|michalow|muraf|murach|morach|moraf|muraff|moraff|chomen|nosik|nosy|nasik|pasyn|pienk|perepel|pisarz|pleban|pokut|politan|polan|rachn|rola$|dolhow|sadkow|sapiez|semen|sloboda|strzel|surogat|teklow|fedor|juliamp|dubowe karcz|joach|jarow|czernec|lesnic|lukasz|myszow|myszyw|olchy|adamowka|zolty|szpikowk|slob[oó]d|nowa muraf|stara muraf|szarygr|zweden|molczan)
+```
+
+Кандидати й лічильники гасел наведено для звірки. Одна позиція буває посиланням одразу на кілька актів. Позначки парафій перевірено в таблицях вище за відповідною назвою, запис у судовій книзі окремо потребує територіального підтвердження.
+
+- A–J: Adamówka 7, Andrejówka 2, Andrijówka 8, Andryjówka 9, Andrzejówka 5, Babin 24, Chomenki 1, Czuryłów 3, Derebczyn 4, Derebczynek 1, Dłużek 6, Dubinka 1, Dubinki 6, Dżuryn 1, Fedorówka 15, Iwaszkowce 6, Jarowa 5, Jarówka 2, Józefówka 12.
+- K–M: Kalinówka 26, Kalitynka 1, Kopistrzyn 1, Kopysterzyn 1, Kopystyrzyn 2, Kozłówka 5, Łopatyńce 6, Łozowa 8, Łukaszówka 13, Michałówka 19, Mołczanów 11, Morachówka 1, Morachwa 8, Moraffa 1, Murachwa 10, Murafa 7.
+- P–Ż і Stara Murafa: Pasynki 1, Pieńkówka 3, Pisarzówka 7, Pisarzówka alias Derenkowa 1, Pisarzówka Słoboda 1, Plebanówka 3, Pokutyna 1, Rachny 3, Rachny Lasowe 1, Rachny Polne 1, Rachny Polowe 2, Rachny Sobie 1, Sadkowce 4, Semeniówka 1, Semenówka 13, Stara Murafa 1, Strzelczyńce 1, Szarogród 15, Szarygród 1, Teklówka 5, Zwedenówka 2.
+- Лише парафіяльна прив’язка: Budne, Czernecze, Derebczynka, Derewianki, Dołhowce, Golenczyńce, Hebalowka, Joachimowka, Jarowa Słoboda, Konatkowce, Koropownia, Łukaszowa, Millerówka, Nasikówka, Paciorowa, Perepelczyńce, Pieńkowa, Politańki, Sapieżanka, Semenijówka, Szarogródka. Зіставляти окремо Derebczynek та Derebczynka, Pieńkówka та Pieńkowa. Варіанти з українських описів і назви хуторів, яких немає в польському покажчику, потребують повнотекстового проходу.
+
+**Перші розгорнуті картки в браузері.** Позначка «?» належить покажчику. Однойменні села ще треба розрізнити за текстами актів. Запис після двокрапки — акт.
+
+- Derebczyn — 44-1-4:523 [?] Потоцький та Уруський, 44-1-5:852 Уруський [?], 38-1-36:43 Брацлавське воєводство, 37-1-50:12 Новомурафський тракт разом із Derebczynek. Chomenki — 2-1-1:217 [?] село. Dżuryn — 44-1-4:512 [?] містечко Ю. Потоцького.
+- Dłużek — 44-1-5:46, 697, 959 (квит), 38-1-26:16, 50, 57 (шлюбна угода), 38-1-29:300 (отаман Ємець), 38-1-33:105, 154, 248, 38-1-35:229, 230, 37-1-47:9 (королівщина). Зв’язок усіх цих записів із Довжком потребує розмежування однойменних сіл.
+- Kopistrzyn — 44-1-5:839 [?], Kopysterzyn — 38-1-37:214 Брацлавське воєводство, Kopystyrzyn — 44-1-5:838c постій війська [?], 38-1-37:218 Поділля.
+- Morachówka — 2-1-180:416 село. Morachwa — 44-1-4:138 [?] Потоцький та козаки, 40-1-1:356, 389, 40-1-2:143, 177, 243 (річка), 38-1-22:50 парафія Донецького, 38-1-36:209 село кам’янецького каштеляна, 38-1-37:213 волость при Шаргороді, 37-1-48:15 комісія, 37-1-50:12 спірне містечко (також Moraffa 1755). Повтор в актах про Шаргород і Мурафу враховувати один раз.
+- [Murafa](https://genealogie-kresowe.pl/ksiegi/miejscowosci/murafa.html), 7 книг до кінця. 44-1-4:23, 102, 117, 248, 594 та 44-1-5:248, 803, 819, 820, 838d, 863, 870, 871, 919, 953 перевіряти з наявним реєстром. Інші — 44-1-13:2 і 15 (губернатор Цибульський), 38-1-37:213 [?], 37-1-47:36, 37-1-50:12, 3-1-6:405 (прикордонна річка, самостійної локалізації поселення не дає).
+
+- **Архівні переліки.** У [Archiwa](https://genealogie-kresowe.pl/genealogie/archiwa/) перелік архівних установ за містами від Києва до Тернополя. [Обидві системи розташування](https://genealogie-kresowe.pl/genealogie/projekty/archiwum-kaczanowskiego/kolekcja-cdiak-966-1-inwentarz/) [архіву Качановського](https://genealogie-kresowe.pl/genealogie/projekty/archiwum-kaczanowskiego/inwentarz-archiwum-kaczanowskiego-wg-kaczanowskiego/) переглянуто до останніх записів 966-1-184 і 966-1-6, по 187 рядків із заголовками. За `Szarog|Muraf|Morach|Jampol|Winnic|Mohyl|Podol|Bracł` без урахування регістру є дві згадки на губернському рівні, 966-1-118 (т. 29, зокрема листування й документи з депутатських зібрань), 966-1-169 (Подільська губернія, 1817? D–G). Місцевого шифру за поселенням у цих заголовках немає. Ще перевірити окремий пошук проєкту за текстом.
+- **Подільське дворянське депутатське зібрання.** Відкрито рубрики 01, 02, 03, 04 і Księgi Rodowodowe. У двох середніх рубриках огляд, у книгах — пошук від трьох літер і фільтр томів. [04 WYKAZY I REJESTRY SZLACHTY](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/podolska-deputacja-szlachecka/04-wykazy-i-rejestry-szlachty/04-wykazy-i-rejestry-szlachty/) — від 0230-01-0001 до 0230-03-0016a. [Опис](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/podolska-deputacja-szlachecka/inwentarze-fond-230/inwentarze-fond-230/), далі «01 INWENTARZE - FOND 230», пошук по всій текстовій таблиці з 2094 рядками вебподання, `Шаргород`, `Мурафа`, `Szarogr`, `Muraf` без збігу. `Могилевск`, `Могилёвск`, `Ямпол` дають повітові записи. Звірено з проєктом раніше знайдені справи ДАХмО ф. 230, оп. 1, спр. 5, 43, 44, 60, 89, 138, 148, 207, 537, 652, 656, 658 і 660. Аркушів справ заново не читано. Для майбутнього відбору за повітом збережено ще такі орієнтири без певної згадки села:
+
+  - Оп. 1, спр. 494 і 519, могилівський наглядач сільських запасних магазинів і листування з повітовим предводителем.
+  - Оп. 2, спр. 87 і 90, списки дворян із недостатніми доказами для затвердження, Ямпільський і Могилівський повіти відповідно.
+  - Оп. 3, спр. 126, списки за повітами 1860 року.
+  - Оп. 5, спр. 83, ямпільські дворяни віком 16–30 років поза службою. До встановлення локальних рядків це загальні заголовки.
+
+- [Genealogie Kresowe](https://genealogie-kresowe.pl/), Marcin Kowal, стан лічильників 23.12.2026. Перегляд 26.12.2026. У меню є метрики, шляхетські генеалогії, судові книги, архіви, джерела, новини, галереї, підпроєкти Kaczanowski, Serbinowscy, Kosteccy. Загальний пошук за прізвищем, місцем і шифром охоплює також статті. Покажчики самих прізвищ і подкасти не утворюють окремої вибірки за поселенням. Домен у запитах — `genealogie-kresowe.pl`.
+- **Метричний покажчик, первинний перегляд завершено.** Перебрано від A до Ż всі 281 елемент `li[data-w]` на головній (включно з порожніми переліками, попри напис «164 parafie»). Зіставлення з усіма 62 назвами ЦВК та варіантами у відповідних статтях, польські форми перевірено за повними переліками, українські — також в описах. Місцеві прив’язки за Подільською губернією, Могилівським і Ямпільським деканатами. Зокрема, Iwaszkowce при Michałkowce і Struga, Bielany при Snitków та Rachny при Granów не зараховано за самим збігом. Для Kopajgród і Tomaszpol додатково прочитано «Wsie parafii» до Wołodiowce та Wielka Rusawa відповідно. Ksiondzowka при Tomaszpol може відповідати Вербівці, що раніше звалася Ксьондзівкою. Версію Томашпільської парафії вже фіксує [стаття про Вербівку](../content/settlement/Verbivka.md) разом із давнішою Мурафською парафією 1789 року.
+- **Судові книги, частково.** [Staropolskie Księgi Sądowe](https://genealogie-kresowe.pl/ksiegi/), 65 книг з транскрипціями, 34 128 актів за лічильником 23.12.2026. [Алфавітний покажчик](https://genealogie-kresowe.pl/ksiegi/miejscowosci/) містить 30 598 гасел із судових книг та описів XIX ст., додатково пов’язує назви з парафіями. Є окремі пошуки за місцем, особою й текстом акта. Заголовки індексу та польські пояснення залежать від машинної обробки Claude. Зіставляти з текстом акта і сканом.
+- [Szarogród, Szarogrod](https://genealogie-kresowe.pl/ksiegi/miejscowosci/szarogrod.html), прочитано до кінця, 15 позицій у 14 книгах. Нижче шифр ЦДІАК і номери актів за покажчиком, одна позиція може містити кілька актів. Це локатори для перевірки. Виписки про Мурафу з вінницьких книг уже зібрано [окремо](../sources/cdiak-44-murafa-court-mentions-1768-1770.md), для зіставлення також використано завдання про [відбудову](research-sharhorod-area-recovery-1699-1730.md) й [маєтки](research-sharhorod-area-estate-ownership-1699-1793.md).
+
+| Книга | Номери за покажчиком Szarogród |
+| --- | --- |
+| 44-1-3 | 180, 285, 411, 412, 456 |
+| 44-1-4 | 290, 459, 475, 486, 594 |
+| 44-1-5 | 51, 510, 838g |
+| 40-1-1 | 479 |
+| 2-1-72 | 473, 877 |
+| 38-1-27 | 60 (Czarogrod, сумнівна форма) |
+| 38-1-28 | 120, 188, 191 |
+| 38-1-33 | 423 |
+| 38-1-36 | 1253 (Szaraygrod) |
+| 38-1-37 | 213, 214 |
+| 37-1-50 | 18 |
+| 3-1-6 | 315 (знак питання в покажчику) |
+| 28-1-142 | 570 (знак питання в покажчику) |
+| KAC 17 | 98, опис Житомирської книги 1646 року, пошук `szarogrodzcy` в тексті вебверсії без збігу |
+
+### Продовження перегляду карток
+
+Наступні картки браузера після відновлення доступу, той самий формат шифрів і номерів. Вказані поза межею району однойменні гасла допомагають звірити відбір.
+
+- Pasynki — 44-1-4:486 у Шаргородському ключі. Szarygród — 40-1-2:242, 243 військо і продаж збіжжя та меду, разом із Sadkowce, для яких ще 40-1-1:447 містечко, 44-1-3:200 разом із Kalitynka [?] Вінницького повіту, 3-1-17:237 сумнівне.
+- Zwedenówka — 44-1-4:512, 521 [?] напад і 44-1-5:663, 745, 787, 801, 852. Rachny Lasowe — 44-1-5:745, 852. Без означення Rachny — 44-1-3:76, 341, 360, 44-1-4:444 Жебровський, 44-1-5:325, 326, 327, 357, 787, 801, 838, 847. Не ототожнювати автоматично з Rachny Polne 44-1-4:121, 166, Polowe 44-1-3:363, 44-1-4:24, Sobie 44-1-3:363.
+- Murachwa — 44-1-3:75, 356, 44-1-4:408, 414, 44-1-5:300, 308, 529, 530, 549, 620, 621 (Januszgród), 40-1-2:154 річка, 2-1-160:344, 38-1-25:182 річка, 38-1-28:188, 38-1-36:43 Nowa, 38-1-37:41, 37-1-50:12 разом зі Stara Murafa.
+- Plebanówka — 38-1-36:541 Теребовля, 28-1-140:145 і 28-1-143:479 Володимир, відсіяно. Pieńkówka — 44-1-4:303, 408, 414 Томашпіль, 44-1-5:2, 785, 870, 37-1-50:12 Новомурафський тракт.
+- Pisarzówka — Вінницьке староство або непевні гасла. 44-1-3:363, 366, 44-1-4:54, 368, 394, 395, 44-1-5:640, 857, 44-1-6:63, 2-1-2:601, 3-1-29:4218, 4530, 21-1-209:302, alias Derenkowa 44-1-3:490, Słoboda 3-1-29:1314.
+- Pokutyna [?] Поділля 38-1-37:252, Strzelczyńce 38-1-26:211, Teklówka 2-1-68:259, 2-1-170:46, 59, 60, 255, R2, 2-1-171:691, 2-1-179:390, 443, 3-1-29:672.
+- Łopatyńce — 44-1-3:44, 363, 490, 44-1-5:817, 40-1-1:141, 21-1-208:55, 21-1-209:581, KAC 16:79. Łozowa — 44-1-3:363, 44-1-5:454, 590, 809, 810, 2-1-179:445, 38-1-36:1145, 37-1-52:34, 3-1-17:309, 21-1-207:86, 226, KAC 2040:V/22.
+- Kozłówka — 2-1-72:473, 2-1-180:37, 38-1-34:199, 37-1-47:11, 28-1-140:92. Iwaszkowce — 40-1-1:2, 44, 348, 40-1-2:131, 136, 2-1-172:2335, 2-1-179:657, 38-1-30:72, 73, 38-1-37:92.
+
+Алфавітний перегляд доповнено нижче результатами перехресного пошуку. Номери актів поза розділом доказів збережено як кандидати для зіставлення з текстом.
+
+Прямі запити до `/ksiegi/`, `/ksiegi/miejscowosci/` і `indeks.js?v=202612231753` повернули HTTP 403, вебінструмент відкрив рубрики й частину покажчиків. У браузері координатора весь алфавіт доступний, тимчасову перерву після J (код 1015) подолано. Повторна тимчасова затримка минула. Рубрику 06 відкрито у вбудованому браузері.
 
 ### Заблокований доступ / запит до людини
 
+Тимчасове обмеження минуло. Усі розділи алфавіту доступні. Отримано непевне читання першого уривка. Для решти уривків див. точні номери кадрів і рядків нижче.
+
 ## Докази й відповідь
+
+**Пасинки й Мовчани, 26 вересня 1768 року.** [Вінницька ґродська книга, ч. 17, акт 486](https://genealogie-kresowe.pl/ksiegi/44-1-4/czesc-17.html#akt-486), ЦДІАК України, ф. 44, оп. 1, спр. 4, арк. 302 зв., [кадр 0306 ліворуч](https://drive.google.com/file/d/12jzgNIEwumakp3A6CIy22wV1NYiOZUdT/view), файл `0044_0001_0004_0306.jpg`. Перевірено текст публікації, рядки 1–20. Ключова для локалізації фраза в рядках 9–11, за неперевіреним машинним читанням, — «Mołczan in vicinitate z Dobrami Pasynkami w Wwie Podol. a Kluczu Szarogrodzkim». Сусідство Мовчан підтверджує прив’язку саме до цих Пасинок. У рядках 5–7 виступає представник летичівського стольника Анджея Ґодземби Варденського. У рядках 12–17 він закидає Станіславові Раковському, посесору Мовчан, загін табуна з пасинецької землі до Мовчан і потраву вівса, гречки та проса свиньми. Це зміст заяви сторони. Для Пасинок нова точна зачіпка про Шаргородський ключ і користування землею. Звірити на кадрі рядки 5–17, зокрема непевне прізвище представника.
+
+**Рахни-Лісові, Зведенівка та Деребчин, 1770 рік.** Звірено з наявними згадками про [контракт 1766 року](../content/settlement/Zvedenivka.md) та [записи 1789 року](../content/settlement/Rakhny-Lisovi.md). Два додаткові локатори у ф. 44, оп. 1, спр. 5 ЦДІАК України, машинне читання.
+
+- [Ч. 19, № 745](https://genealogie-kresowe.pl/ksiegi/44-1-5/czesc-19.html#akt-745), Вінниця, 11 червня 1770 року, арк. 438, [0440 праворуч](https://drive.google.com/file/d/1KSRLRhBTLhIY-QtVqMcBHSIjnpDy4GE5/view), рядки 15–17. Поруч із Рахнами-Лісовими та Зведенівкою в описі посесії форма середньої назви непевна. Возний звітує про клопотання щодо випису маніфесту. Перевірити разом із № 663.
+- [Ч. 22, № 852](https://genealogie-kresowe.pl/ksiegi/44-1-5/czesc-22.html#akt-852), Вінниця, 23 липня 1770 року, арк. 521, [0523 праворуч](https://drive.google.com/file/d/1u0sGw0Oqy2RGJQzujuS94pM8nqthxpoa/view), рядки 13–20. Разом із волинським скарбником Юзефом Урбановським перелічено Rachnow Lasowych, Słedziow і Zwedenowki. На [арк. 521 зв., 0524 ліворуч](https://drive.google.com/file/d/1RQixA68jlhh0y85zgvk_zYkI-AlV_OOE/view), рядки 3–8, спір за сіножать між людьми з боку Рахнів та Деребчина. У друкованому резюме Міхал Яворський представляє Теодора Потоцького, відчитання Деребчина редактор позначає сумнівом. У даті другого огляду 25 [?] липня є суперечність із датою заяви. Комплекс сіл відрізняє Рахни-Лісові від Рахнів-Польових. Перевірити обидва кадри й суміжні № 787, 801 перед висновком про зміну посесора. Номери файлів звірено за шаблоном `0044_0001_0005_NNNN.jpg`.
+
+**Три додаткові локатори до історії Шаргорода.** Перевірено текст відповідних місць машинної транскрипції, дати й сигнатури за видавцем, а для пов’язаних зображень — назви файлів на Google Drive. ЦДІАК України, ф. 38, оп. 1, Кам’янецька ґродська книга, пізніші копії.
+
+- [Спр. 27, № 60](https://genealogie-kresowe.pl/ksiegi/38-1-27/czesc-02.html#akt-60), 12 травня 1654 року, арк. 39 зв., [0040 ліворуч](https://drive.google.com/file/d/1RISc-d_rlEvY01q8zOtCivIJetiIcWuU/view), рядки 4–11. Володимир Стрільницький засвідчує документ із датою 28 квітня у «Czarogrod». Ототожнення з Шаргородом належить упоряднику, потребує перевірки.
+- [Спр. 33, № 423](https://genealogie-kresowe.pl/ksiegi/38-1-33/czesc-11.html#akt-423), 13 серпня 1668 року, арк. 320 зв., рядки 15–18, і арк. 321, рядки 1–2, [0321](https://drive.google.com/file/d/1emcAcDn_nhwm3O9Y5YnokVsuembRCq5d/view). В одній розписці фігурують орендар із непевним ім’ям та шаргородський міщанин, імовірно Петро Матурка. В обох випадках назва міста в прикметниковій формі. До перевірки читання імен і сум не покладатися на редакторський заголовок.
+- [Спр. 36, № 1253](https://genealogie-kresowe.pl/ksiegi/38-1-36/czesc-16.html#akt-1253), 20 січня 1703 року, [0254 праворуч](https://drive.google.com/file/d/1H-dt8LOvWoOVT1PP8XEX54KgjbJR0vQM/view), арк. 254, маргінальний № 504, рядки 4–7. Після основного запису окрема коротка вказівка на реєстр збитків у селі `Hruszemiowce [?]` при Шаргороді, ім’я Юзефа Потоцького. Знак питання, закреслення та уривчастість залишають відкритими ототожнення села й характер прав Потоцького. Зіставляти зі [справою про права на маєток](research-sharhorod-area-estate-ownership-1699-1793.md).
+
+Латинські й польські рукописи за цими посиланнями потребують людського звірення. Назви файлів збігаються із шифрами і номерами кадрів. Ця звірка підтверджує місце пошуку. З одного акта можна отримати кілька географічних гасел, а переклад, резюме й машинна транскрипція мають одне походження.
+
+**Римо-католицькі книги.** Зведення й локатори збережено в [записі каталогу](../sources/genealogie-kresowe-podolia-metryki.md). На кожній зі сторінок прочитано обидва списки (польський та український під «MIEJSCOWOŚCI», а також польський «Wsie parafii») і всі рядки між «Archiwum / Rok / Chrzty / Śluby / Pogrzeby» та кінцем таблиці. Нижче вказано число рядків без заголовка. Парафіяльні списки різняться, не мають спільної дати й не засвідчують запис про кожне село в кожній книзі. Порівняно шифри з відповідними переліками в `content/registrar/`. Посилання «Moja kolekcja kopii ksiąg metrykalnych» ведуть до приватної збірки Марціна Коваля з публічним доступом. Зіставлено текстові метадані видимих тек і назви файлів. Шифр у назві цифрової копії потребує окремої архівної звірки.
+
+- [Szarogród](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-mohylowski/szarogrod/), 106 рядків. Зокрема, Budne, Chomeńki, Derewianki, Dołhowce (Довгівці, нині Руданське), Hebalowka, Iwaszkowce, Konatkowce, Koropownia, Kozłowka, Łozowa, Millerówka, Nasikówka, Perepelczyńce, Pisarzówka, Plebanówka, Politańki, Sadkowce, Słoboda, Szarogród, Teklowka. Український перелік додає хутір Мишівське. Рядок 1852, **Śluby**, ДАХмО 685-2-957. У [збірці](https://drive.google.com/drive/folders/1G919b2hUjlrNoL1-oW1NYpa5ilRc8sGR) відкрито [1852 M Szarogrod 685-2-957](https://drive.google.com/drive/folders/1Dqx_CmJUgpURmiWcQONF6hnfd0_3OWZg), 19 назв від `685-2-957_0061.JPG` до `685-2-957_0079.JPG`. У статті Sharhorod-catholic те саме посилання під 685-2-967. Окрема тека «1861 Z Szarogrod 685-2-967» пояснює можливе змішання з іншою позицією. Для 1844, Chrzty, у таблиці 685-5-11, натомість [тека](https://drive.google.com/drive/folders/1MQ8sItvmG03zYqVIslAXzjpeGyy33_rN) і назви від `685-5-10_0000.JPG` до `685-5-10_0032.JPG` збігаються з 685-5-10 у статті.
+- [Murafa](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-jampolski/murafa/), 80 рядків. Зіставлено Adamowka, Derebczyn, Derebczynka, Dłużek, Fedorowka, Golenczyńce, Joachimowka, Ksiądzowka, Michałowka, Morachwa (Murafa), Paciorowa, Pieńkowa, Popielowka, Sapieżanka, Semenowka, Tarasowka. Український перелік додає Клекотину й Юліямпіль. Рядок 1837, Śluby, ДАЖО 178-51-396 відсутній у Murafa-catholic. Серед [13 тек](https://drive.google.com/drive/folders/1ZBGv0NeROMvTszPjiY8IytAeQjVcpBjK) відповідника немає. Вже відомі книги ВКМ і перекази «Słownika geograficznego» про маєток та конфіскацію вдруге не враховано.
+- [Krasne](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-jampolski/krasne/), 55 рядків. Łopatyńce, Rachny Lasowe, Strzelniki, Zwedenowka, Czernecze (Чернече потребує перевірки за місцем). У рядку 1909 Pogrzeby вказано 904-1-38, а в двох інших графах 904-11-38. У [збірці](https://drive.google.com/drive/folders/1UGcsF2kP4GVZLPTkayIBklUnJGcan60h) [тека всіх трьох видів записів](https://drive.google.com/drive/folders/1mGAGDg6Wudrh7kY8LP4YCsAWV4jSWXSX) підписана 904-11-38 як у Krasne-catholic, видимі файли 00283–00332 без шифру. Пропуск цифри ймовірний.
+- [Mołczany](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-jampolski/molczany/), 55 рядків. Andrejowka, Kopysterzyn, Pasynki. Для 1883 в усіх трьох колонках ДАВіО 904-10-5 і 904-34-22. Перший шифр уже в Movchany-catholic. Другий потребує звірки, серед [10 тек](https://drive.google.com/drive/folders/19MABYkzyir1YCF8DfaadMeyviXiRZZOL) матеріалів з цією датою немає.
+
+**Шаргород, 1666 рік.** У [частині 12, акт 479](https://genealogie-kresowe.pl/ksiegi/40-1-1/czesc-12.html#akt-479) прочитано часткову машинну транскрипцію латиномовної чернетки Летичівського ґродського суду, ЦДІАК України, ф. 40, оп. 1, спр. 1, арк. 108 зв., № 6. Новий для статті локатор. У рядках 2–4 ідеться про вимогу летичівського війта Яна Карсніцького до посесорів маєтків покійного Яна Замойського з приводу невидачі втікачів («subditorum profugorum de oppido Szarygród»). У рядках 5–7 вказано понеділок перед св. Андрієм 1666 року (29 листопада), місце «in oppido Szarygród apud Proconsulem» та відсутність копії на час нотатки. Дата самої нотатки [17 I 1667] реконструйована укладачем. Переказ може змішувати напрям втечі й місце вручення позову. [Кадр 0111](https://drive.google.com/file/d/1wZIuPZIlVhw3bc4oLkugRbIyvtDoXkGU/view) підтверджено за назвою `040-01-0001_0111.jpeg`.
+
+### Попереднє читання акта 479
+
+Кадр 0111, файл `040-01-0001_0111.jpeg`, ліва сторінка, № 6. Читання, надане в чаті, збережено дослівно. Читач висловив непевність щодо більшості слів, за можливим винятком Szarygrod. Межі рядків у відповіді не позначено.
+
+```text
+...feps non extradonis subvitors otugor de oppo Szarygrod pinten R.G.P. Clemeztiu de ...driboz recognita gon tona secunda in rigdia testi Puntionis Bem exepta Ano Dni v666 exe eho in oppo Szarygrod apud codanty Proconsulem ecisis oppi posiat et positione... ens publicaust sint furius copia dartur gris adu no est powecta
+```
+
+Застереження читача: «(I'm not sure of most of these words except maybe Szarygrod)».
+
+У першому місці читач подав `de oppo Szarygrod`, у другому — `in oppo Szarygrod apud codanty Proconsulem`. Неперевірена машинна транскрипція Genealogie Kresowe дає відповідно `subditorum profugorum de oppido Szarygród` і `in oppido Szarygród apud Proconsulem`. У другому фрагменті перед `Proconsulem` читач бачить додаткове слово. Його не розгортаємо. Для першої згадки важливо встановити, з якими словами граматично пов’язане `de oppo`. Для другої треба звірити дієслово після назви урядника. Обидві прив’язки можуть співіснувати в одному акті. Підстав вважати напрям утечі чи місце вручення позову встановленими поки бракує.
+
+Для повторної звірки досить двох коротких місць. У рядку 4 перевірити від `non extradonis` до першого `Szarygrod`, у рядках 6–7 — від `in oppo` до `publicaust` за орієнтирами попереднього читання. Звірити, чи в першому місці є означення підданих, а в другому — дієслово оголошення позову. Навіть якщо підтвердиться читання «з Шаргорода», пункт призначення втікачів потребуватиме окремого свідчення.
+
+### Подільська губернія, списки шляхти 1840 року
+
+26.12.2026. На порталі відкрито три сторінки комісії, переглянуто до кінця відповідно 447, 408 і 164 географічні гасла та розкрито 41 картку за назвами, варіантами й повітами. Це транскрипції та пошукові прив’язки укладача. Після назви подано номер запису / кадр за сайтом. Номери повторюються в різних розділах. Список осіб може пов’язувати кілька поселень з одним записом. Кількість результатів не є числом мешканців.
+
+- [ЦДІАК України, ф. 481, оп. 1, спр. 62](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-62-gubernia-podolska-1840-ii-rodzaj/), список № 3, 1805–1840. Szarogród (miasteczko), pow. jampolski 317/160 і 437/220. Другий запис також chutor szarogrodzki. Розподіл за повітом проживання запровадив укладач покажчика.
+- У тій же справі Dżuryn 175/92, Golenczyńce 653/340, Kopysterzyn 600/308, Kopystyrzyn 714/376, Księdzówka 493/252, Łozowa 490/252, Michałówka 53/32, 74/44, 86/48, 104/58, Pasynki 293/148 і 760/400, Pisarzówka 751/396, Rachny Lasowe 458/232, 480/248, 481/248, 482/248, 631/324, Sadkowce 225/114, Teklówka 414/208.
+- [Спр. 63](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-63-gubernia-podolska-1840-i-rodzaj/), I вид. Szarogród (miasteczko), pow. mohylowski 2/110, 77/282 та 84/284. Перший результат має заголовок «powiat lityński», два останні належать до розділу доказів шляхетства за 1823–1832 роки. Перед висновком про повіт треба звірити рубрики на сканах.
+- У спр. 63 Adamówka 3/174, Andrejówka 10/131, Derebczyn 58/56, Fedorówka 133/303, Klekotyna 38/77, Konatkowce 19/184, Kopystyryn 12/166, 22/186, 19/210 і 163/317, Kozłówka 11/140 і 6/176, Murafa (miasteczko) 2/160, Pasynki 51/267, Politanki 14/221 і 89/286, Tarasówka 48/48.
+- [Спр. 64](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-64-gubernia-podolska-1840-i-i-ii-rodzaj/), списки № 2. Futor Szarogrodzki 15/84 має той самий локатор, що й Huta Kraśniańska i Krasne. Murafa (miasteczko) 3/6, 3/156, 21/178 та 28/184. Останній запис також під Nowa Murafa. Kopystyryn 14/97, Plebanówka 7/145 і Tarasówka 54/211.
+- Для контролю омонімії переглянуто Kozłów у справах 62 і 63, Krasne, Rachny Polowe та Słoboda Józefowska у справі 63, Huta Mołczańska та Krasne у справі 64. Без прив’язки до конкретного поселення їх відкладено. Перевірка за шифрами в межах проєкту не виявила попереднього опрацювання цих трьох списків. Фільтр «Szukaj w spisie» дає цілий сімейний запис. Роль особи та її місце проживання звіряти за відповідним рядком оригіналу.
+
+### Перехресний пошук 26.12.2026
+
+Загальний пошук на [головній сторінці](https://genealogie-kresowe.pl/) з поточними лічильниками від 23.12.2026. Перевірено 160 окремих запитів у полі «Szukaj nazwiska, miejscowości, sygnatury». Кожен варіант вводили окремо без лапок. Прізвища, збіги за частиною слова та збіги в сторонніх повітах самі собою не дають ідентифікації. Пошук за повітом виводить також інші поселення, тому окремо перевірено три повні покажчики вище.
+
+- Без результату в загальній формі (25): `Juliampol Kozaryńce Hibalówka Słoboda_Murafska Słoboda_Szarogrodzka Sapieżynka Penkówka Rachny_Leśne Kopysteryn Słoboda_Derebczyńska Arystówka Babina_Dolina Borowskie Wierbówka Włodzimierka Hryłówka Mała_Derebczynka Malownicze Nosikówka Rudańskie Surogatka Myszowskie Siniożupanniki Juliampolskie Zwedenie`. Нижня риска позначає пробіл.
+- З видачею, включно з омонімами, A–J: `Adamówka Adamow Andrejówka Babin Budne Chomeń Chomenki Chomeńki Czuryłów Dereb Derebczyn Derebczynka Derebczynek Derewianka Derewianki Dłużek Dołhowce Dubinki Dżury Dżuryn Fedorow Fedorówka Golencz Golenczyńce Hebal Hebalowka Iwaszk Iwaszkowce Jampol Jaroszówka Jarowa Jarówka Jarowe Joachimowka Joachimówka Józefówka`.
+- K–P: `Kality Kalitynka Kalitynce Kalinówka Klekot Klekotyna Konatkowce Kopysty Kopysterzyn Kopystyrzyn Kopystyrzyń Koropownia Kozłow Kozlowka Kozłówka Krasne Krasno Krasnosiółka Kropiwna Ksiądz Ksiądzowka Księdzówka Leśniczówka Łopatyn Łopatyńce Łozowa Łozówka Łukaszówka Michałow Michałowka Michałówka Miller Millerówka Mohylów Mołczany Morachwa Mowczany Murach Murachwa Muraf Murafa Muraw Nasik Nasikówka Nowa_Murafa Olchy Paciorowa Pasyn Pasynki Perepel Perepelczyńce Pienkówka Pieńkowa Pieńkówka Pisarzow Pisarzówka Plebanówka Pokutyna Polana Politańki Politanki Popielowka Popielówka`.
+- R–Ż: `Rachn Rachny Rachny_Lasowe Rachny_Polowe Rola Sadkowce Sadkówka Sapież Sapieżanka Semenijówka Semenow Semenowka Semenówka Słoboda Słoboda_Rachnowiecka Stara_Murafa Strzelczyńce Strzelnik Strzelniki Szarogr Szarogrod Szarogród Szarogrodzki Szarogródka Szarogrodzka Szarygród Szpików Tarasówka Teklow Teklowka Teklówka Wojtowce Wozni Wozniowce Zdanowka Zwed Zwedenówka Żdanówka`. Контрольна кількість — 135 додатних відповідей з урахуванням скорочених основ і форм із діакритикою та без неї. Точний приклад різних наслідків становлять Pasynki у двох шляхетських справах і відсутність цієї форми у пошуку резюме актів.
+- [Архів Качановського](https://kaczanowski.genealogie-kresowe.pl/szukaj/index.html), ЦДІАК України, ф. 966. Ті самі запити з фільтром «wszystko», без обмеження початком слова. Відбір за видимою категорією «miejscowość». Контроль Sieburczyn дає 11 позицій. Збіги за Łozowa (т. 123, спр. 178, 0191 і 0192), Budne (т. 98, спр. 100, 0049 і далі), Kalinówka (там само, 0160 і далі), Dubinki (т. 102, спр. 108, 0018) та Strzelniki (т. 104, спр. 99, 0082 і далі) залишено без прив’язки до району. Для Krasne та Babin у т. 52, спр. 24, див. 0066, 0070 та 0116 відповідно. Інші кандидати — Słoboda, Rola, Mohylów, Strzelnik, Kozłow, Michałow, Wozni, Kality, Chomeń, Adamow, Muraw, Krasno. Широкі запити давали й частини інших слів. Доступні підказки не розрізняють усіх омонімів. Проба рубрики Подільського зібрання «06 Różne» до кінця підсторінки `06-rozne/06-rozne/` дала лише вступ без переліку одиниць.
+- [Пошук в актах](https://genealogie-kresowe.pl/ksiegi/akty.html), усі книги й старі описи, без прапорця точного слова. 59 027 позицій у базі на 23.12.2026. Пошук охоплює перекази й описи втрачених книг. До 160 запитів додано основи та відмінкові форми `Szarogrodz Szarogro Szarygro Muraw Murachw Morachw Muraf Derepcz Rachnow Zweden Szarogrodzk Szarogrodzkiego Szarogrodzkim` і `Podolska Szarogród`. Повтори зведено. Зафіксовано кількість відповідей. Кандидатів добирали за прив’язкою до поселень, зокрема за назвами сусідніх сіл. Широкі видачі опрацьовано частково. Загальні основи Rola (1975), Michałow (1471) та Kozłow (835) повертають і прізвища. Потрібен відбір за контекстом. Повтори в книгах шукати за шифром та номером акта.
+- Szarogród має 22 збіги, з них один в описах утрачених книг. Із 21 посилання на акти додатково до картки міста перевірити 38-1-31, № 190. За Szarogrodz — 11, за Szarygród — 2 (40-1-2, № 242 і 243), за Muraf — 21, зокрема 44-1-5, № 264. За Rachny Lasowe — 44-1-5, № 745 і 801. За Zwedenówka — 44-1-4, № 521 і 44-1-5, № 663, 745 і 787. За Strzelniki — 44-1-3, № 470. За Mołczany — 38-1-33, № 658. Пошук за гаслом, польський переказ і оцифрований текст мають різні межі.
+- Додатково розкриті картки. Adamówka, Andrijówka, Andryjówka, Dubinka, Jarówka, Józefówka й Chomenki без однозначної територіальної вказівки. Andrejówka та Andrzejówka в 37-1-47, № 23 стосуються куманівських маєтків. Jarowa 38-1-37, № 148 належить до Кам’янецького повіту. Dubinki 44-1-3, № 112 і 38-1-26, № 161 вказують на Литву. Bielany 28-1-142, № 462 — під Варшавою. Для Mołczanów частина згадок стосується Волині, Mowczany 3-1-29, № 4260 потребує локалізації. Mołczany 44-1-4, № 486 перевірено разом із Пасинками.
+- Додаткові кандидати для звірки. Babin 38-1-36, № 990. Czuryłów 44-1-3, № 63, маєток Потоцького, 37-1-48, № 15 і 37-1-50, № 12. Fedorówka 44-1-3, № 480 і 37-1-50, № 15. Kalinówka 44-1-3, № 69, 44-1-4, № 37, 54, 628, 44-1-5, № 81, 416, 452, 453 (Янівський ключ), 40-1-1, № 596. Łukaszówka 44-1-3, № 141 і 362 (Дешківці), 44-1-4, № 108, 185, 309, 318, 432, 559, 561, 563, 44-1-5, № 665, 680, 729, 733, 737, 840, 841, 842, 908 (Ворцелль). Michałówka 37-1-50, № 12 при Ярузі, переглянути також вінницькі книги 44-1-3–5. Semeniówka 2-1-180, № 682 при Гостомелі, Semenówka 44-1-5, № 583 потребує уточнення. Popielówka 44-1-5, № 747, 37-1-50, № 12. Близькість написання до назви поселення в парафіяльному списку не засвідчує тотожності.
+
+### Редакційні рішення
+
+- У [шаргородському покажчику шлюбів](../content/registrar/Sharhorod-catholic.md) за 1852 рік шифр уточнено до ДАХмО-685-2-957 за каталогом і назвами 19 файлів. Тека смертей за 1861 рік має окремий номер 967. За 1844 рік у Шаргороді й 1909 рік у Красному залишено шифри, що збігаються з теками. Недатовані списки сіл не дають підстав змінити датування парафіяльного обліку.
+- У розділах «Посилання та література» статей про [Шаргород](../content/settlement/Sharhorod.md), [Мурафу](../content/settlement/Murafa.md) й [Нову Мурафу](../content/settlement/Nova-Murafa.md) додано переходи до покажчиків ф. 481 і номери записів та кадрів. Інші назви зберігаються в журналі для розмежування однойменних поселень та перевірки ролей людей за записами. Гасла міста й хутора опрацьовувати окремо.
+- Судові згадки лишено тут до ручної звірки. У справі 44-1-4, № 486 потрібно підтвердити назви сіл і місце події. У справі 44-1-5, № 745 і 852 звірити назви та послідовність оглядів. У кам’янецьких записах слід з’ясувати ототожнення Czarogrod, ім’я міщанина й назву села у реєстрі збитків. У летичівському записі слід установити напрям утечі та місце вручення позову. До звірки збіг шифру й назви кадру підтверджує тільки локатор.
 
 ## Критерій завершення
 
