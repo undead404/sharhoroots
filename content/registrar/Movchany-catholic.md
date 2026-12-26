@@ -26,6 +26,10 @@ type: PlaceOfWorship
 - Пилипи Борівські
 - Телелинці
 
+У переліку 1850 року серед сіл Мовчанської парафії згадано [[Andriivka|Андріївку]], [[Kopystyryn|Копистирин]] і [[Pasynky|Пасинки]].[^movchany-1850-75]
+
+[^movchany-1850-75]: [Перелік римо-католицьких парафій і поселень Кам’янецької дієцезії](https://polona.pl/item-view/831bfbe8-3143-4737-b962-f14ceec37036?page=16). Київ, 1850, с. 9, п. 75. Попереднє читання назв за машинним розпізнаванням Polona.
+
 ## Метричні книги
 
 | Роки      | Архівна справа   | Посилання                                                                                                                                                                                                                                                                                                                                                                            | Примітка   |
@@ -101,13 +105,26 @@ type: PlaceOfWorship
 
 ### 1830 — Ямпільський деканат
 
-Наприкінці 1830 року костел у Мовчанах належав до Ямпільського деканату Кам’янецької дієцезії. Схематизм на 1831 рік зараховує його до храмів, де служило дієцезіальне духовенство.[^szczepaniak-schematyzm-1831-movchany-deanery]
+Наприкінці 1830 року костел у Мовчанах належав до Ямпільського деканату Кам’янецької дієцезії. Схематизм на 1831 рік зараховує його до храмів, де служило дієцезіальне духовенство.[^szczepaniak-schematyzm-1831-movchany-deanery] За підрахунками Яна Щепаняка, близько 1830 року Мовчани були єдиним селом Ямпільського деканату, де стояв парафіяльний костел.[^szczepaniak-movchany-161]
 
 [^szczepaniak-schematyzm-1831-movchany-deanery]: Ян Щепаняк, упорядник. [*Diecezja kamieniecka w 1830 roku w świetle schematyzmu na 1831 rok (1). Schematyzm – edycja źródła*](https://czasopisma.upjp2.edu.pl/textusetstudia/article/download/4016/3871/6246#page=36). *Textus et Studia*, 2020, № 3 (23). С. 114–115 (PDF-стор. 36–37), Ямпільський деканат, поз. 6, і прим. 153 упорядника.
+
+[^szczepaniak-movchany-161]: Ян Щепаняк. [*Diecezja kamieniecka około 1830 roku – parafie i dekanaty, kościoły i kaplice*](https://bibliotekanauki.pl/articles/669673.pdf#page=11). *Analecta Cracoviensia*, 2015, т. 47, с. 161 (PDF-сторінка 11), примітка 32 з посиланням на ДАХмО, ф. 685, оп. 4, спр. 31, арк. 309.
+
+### 1880 — звістка про колишнього настоятеля
+
+Ксьондз Теофіл Ставінський був настоятелем у Мовчанах після служіння в Маньківцях. Звідси він перейшов до [[Murafa-catholic#1880 — колишній настоятель Теофіл Ставінський|Мурафи]], де був також ямпільським деканом.[^stawinski-movchany-1882] Уже в жовтні 1880 року часопис *Kłosy* називав Ставінського колишнім мурафським настоятелем і капеланом у Печері.[^stawinski-movchany-1880]
+
+[^stawinski-movchany-1882]: [*Przegląd Katolicki*](https://polona.pl/item-view/42018d3d-4c8f-44ab-8bb8-5ca126a8174d?page=8), № 22, 1 червня 1882 року, кадр 9, «Kronika kościelna», некролог Теофіла Ставінського. Попереднє машинне читання Polona.
+[^stawinski-movchany-1880]: [*Kłosy*](https://polona.pl/item-view/39a189e8-bba1-4f6b-9ac3-9fc678d484c8?page=11), т. 31, № 798, 14 жовтня 1880 року, с. 252, згадка про каноніка Ставінського перед описом відвідин палацу. Попереднє машинне читання Polona.
 
 ### 1880–1886 — служіння Ришарда Роземберга
 
 За транскрипцією його мурафського епітафія, ксьондз [[Murafa-catholic#1886–1907 — Ришард Роземберг|Ришард Роземберг]] служив у Мовчанах від 1880 до 1886 року.[^havryliuk-rozemberg-204]
+
+За спогадами Мар’яна Токаржевського, ксьондз Ришард Розенберг роками залишався в Мовчанах, бо російський уряд раз у раз відмовлявся погодити його призначення настоятелем у Мурафі. За іменем і послідовністю парафій це, ймовірно, Ришард Роземберг.[^tokarzewski-murafa-movchany]
+
+[^tokarzewski-murafa-movchany]: Мар’ян Токаржевський. [*Przyczynek do historji męczeństwa Kościoła Rzymsko-Katolickiego w diecezjach kamienieckiej i łucko-żytomierskiej (1863-1930 r.)*](https://polona.pl/item-view/dbbe9054-a47a-4190-9fa0-9760dec121a3?page=15), 1931, розд. II, кадр 16, абзац про Ришарда Розенберга й відмови в призначенні. У [*Straż przednia : (ze wspomnień i notatek)*](https://polona.pl/item-view/871c5514-12db-4d48-ab49-dbb28e39cf7e?page=31), 1925, кадр 32, розд. II, той самий автор згадує мурафського ксьондза Розенберга як сусіда й порадника на початку свого служіння. Попереднє машинне читання Polona.
 
 [^havryliuk-rozemberg-204]: Олена Гаврилюк. [*Nazwy miejscowe w strukturze inskrypcji nagrobnych na wiejskich nekropoliach historycznego Podola*](https://bibliotekanauki.pl/articles/2034247.pdf#page=12). *Zeszyty Wiejskie*, 2021, № 27, с. 204 (PDF-сторінка 12), транскрипція мурафського епітафія.
 

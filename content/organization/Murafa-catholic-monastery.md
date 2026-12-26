@@ -124,6 +124,12 @@ type: Organization
 
 [^ambros-murafa-1803-1815]: Міхал Амброс. «Zarys statystyczny szkół Wydziału Wileńskiego» // *Ateneum Wileńskie*, 1939, річник XIV, зошит 1, с. 145–231. Парафіяльні школи, Ямпільський повіт (*pow. Jampolski*), рядок «Murachwa Dominikanów». [С. 210, 1803–1808 роки](https://www.epaveldas.lt/static/lnb-bucket/LIBIS000000858202/LIBIS000000858202-1939-Nr14/original/0214-LIBIS000000858202-1939-Nr14.jpg) і [с. 211, 1809–1815 роки](https://www.epaveldas.lt/static/lnb-bucket/LIBIS000000858202/LIBIS000000858202-1939-Nr14/original/0215-LIBIS000000858202-1939-Nr14.jpg).
 
+### 1820–1824 — школа й мешканці монастиря
+
+Домініканці власним коштом утримували школу. За Яном Мареком Ґіжицьким, 1820 року в ній нарахували 28 учнів, а 1824 року в монастирі мешкали четверо ченців.[^gizycki-murafa-192-school]
+
+[^gizycki-murafa-192-school]: Ян Марек Ґіжицький (Волиняк). [*Wykaz klasztorów dominikańskich prowincyi ruskiej*](https://polona.pl/item-view/27d80541-939a-4695-898a-b8caae250078?page=203), ч. II, с. 192, гасло про Мурафу, абзац про школу й прим. 2. У каталозі Polona примірник датовано 1923 роком. Попереднє машинне читання Polona.
+
 ### 1825 — учні монастирського училища
 
 1825 року в училищі при домініканському монастирі навчалися 36 учнів. У візитаційних матеріалах за цей рік, за викладом Яна Щепаняка, зберігся їхній іменний список. Із шляхетських родин походили 32 учні, з міщанських — четверо. Усі учні походили з католицьких родин.[^szczepaniak-murafa-school-1825] Заняття відбувалися у шпитальних будівлях.[^szczepaniak-murafa-school-premises-294]
@@ -135,9 +141,20 @@ type: Organization
 [^szczepaniak-murafa-school-pupils-291]: Ян Щепаняк. [*Szkoły parafialne na Podolu ok. 1830 roku*](https://bibliotekanauki.pl/articles/669707.pdf#page=9). *Analecta Cracoviensia*, 2017, т. 49, с. 291 (PDF-сторінка 9), таблиця «Szkoły parafialne w diecezji kamienieckiej w 1821 i ok. 1830 r.», рядок «Murafa (dominikanie)», колонка «Uczniowie ok. 1830».
 [^szczepaniak-murafa-wilinski-303]: Ян Щепаняк. [*Szkoły parafialne na Podolu ok. 1830 roku*](https://bibliotekanauki.pl/articles/669707.pdf#page=21). *Analecta Cracoviensia*, 2017, т. 49, с. 303 (PDF-сторінка 21), примітка 154, і с. 306 (PDF-сторінка 24), абзац про вчителів при монастирях. Архівний шифр за публікацією — ДАХмО, ф. 685, оп. 2, спр. 4, арк. 404 зв.
 
+### 1839 — склад конвенту
+
+За переліком Яна Марека Ґіжицького, до мурафського конвенту 1839 року належали двадцятеро домініканців. Один із них був адміністратором костелу в Тульчині.[^gizycki-murafa-192-convent]
+
+[^gizycki-murafa-192-convent]: Ян Марек Ґіжицький (Волиняк). [*Wykaz klasztorów dominikańskich prowincyi ruskiej*](https://polona.pl/item-view/27d80541-939a-4695-898a-b8caae250078?page=203), ч. II, с. 192, початок переліку за 1839 рік, поз. 2 і прим. 3. Автор посилається на видання ордену 1839 року у Вільні. Попереднє машинне читання Polona.
+
 ### 1850 — ліквідація монастиря
 
 За Віталієм Росовським, російська влада ліквідувала Мурафський домініканський монастир 1850 року.[^rosowski-murafa-museum-391] У справі про ліквідацію обителі дослідник указав копію указу про закриття позаштатних монастирів і переведення ченців до інших конвентів та опис мурафської обителі від 22 серпня 1850 року.[^rosowski-murafa-closure-480] Після ліквідації монастиря його костел служив католицькій парафії.[^rosowski-murafa-museum-391]
+
+6 липня 1850 року міністр внутрішніх справ повідомив духовну колегію в Петербурзі про наказ імператора ліквідувати 21 монастир. До переліку ввійшов і Мурафський домініканський монастир.[^murafa-1850-minister] Могилівський архієпископ Ігнатій Головінський у листі до папи Пія IX від 10 травня 1851 року датував указ 6/18 липня 1850 року. До виконавчого декрету для Кам’янецької дієцезії архієпископ Мурафи не включив, бо на той час обитель уже закрили.[^murafa-1851-letter]
+
+[^murafa-1850-minister]: [*Esposizione documentata sulle costanti cure del sommo pontifice Pio IX a riparo dei mali che soffre la chiesa cattolica nei dominii di Russia e Polonia*](https://polona.pl/item-view/cb1fd756-7b4f-4349-b176-cd8a20ca1d13?page=104), 1866, документ XVII, заголовок і п. 15. Попереднє машинне читання Polona.
+[^murafa-1851-letter]: [*L'Église en Pologne*](https://polona.pl/item-view/76f82b4a-a602-4e57-ae96-1eb8ad8bdc60?page=186), 1868, с. 65, заголовок документа XVIII, [с. 71](https://polona.pl/item-view/76f82b4a-a602-4e57-ae96-1eb8ad8bdc60?page=192), перелік монастирів і пояснення щодо Кам’янецької дієцезії. Попереднє машинне читання Polona.
 
 Лукін, Соколова й Хаймович датують закриття 1845 роком у розповіді про монастирський заїзд.[^murafa-inn-p217-218] Росовський указує на повідомлення про зміни в монастирських інвентарях за 1846–1849 роки, зокрема в Мурафі.[^rosowski-murafa-visits-479]
 

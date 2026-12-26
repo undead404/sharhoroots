@@ -79,6 +79,12 @@ type: Place
 
 [^klekotyna-osmulskyi-plan]: ДАХмО, ф. 196, оп. 1, спр. 5687, купча від 2 липня 1856 р., с. 1 зв. і 2, [FamilySearch, DGS 123988462](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=123988462), локальний кадр `123988462_00005.jpeg`.
 
+### 1858 — пропозиція продажу частини села
+
+У лютому 1858 року *Kronika Wiadomości Krajowych i Zagranicznych* назвала частину Клекотини й [[Sloboda-Murafska|Слободу-Новомурафську]] серед маєтків Ямпільського повіту, виставлених на продаж.[^kronika-1858-47-sale]
+
+[^kronika-1858-47-sale]: [*Kronika Wiadomości Krajowych i Zagranicznych*](https://polona.pl/item-view/29f757b7-ebeb-4184-a710-905c2a4dfadb?page=1), 19 лютого 1858 року, № 47, перелік маєтків Подільської губернії, рядок Ямпільського повіту. Попереднє машинне читання Polona. Назви передано як «Słoboda-Nowomurafowską» і «Klekotyniec».
+
 ### 1885
 
 > [!quote] ["Волости и важнейшие селения Евр. России, вып. III" (1885)](https://archive.org/details/MostImportantVillagesEuropeanRussia/1885.Vivser_Vyp_3_Gubernii_Malorossiyskie_I_Yugo-Zapadnye_1885/page/n148/mode/2up) — с. 283, № 1500

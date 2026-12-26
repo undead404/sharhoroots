@@ -8,7 +8,7 @@ type: primary
 language: "латинська; польська"
 url: "https://pbio.akademia.mil.pl/akademia-sztabu-generalnego/archiwum-jana-zamoyskiego-kanclerza-i-hetmana-wielkiego-koronnego-tom-4-1585-1588/"
 local_copy: "books/archiwum-jana-zamoyskiego-4-1948.pdf"
-last_checked: "2026-11-23"
+last_checked: "2026-12-26"
 artifacts:
   - path: sources/texts/archiwum-jana-zamoyskiego-4-1948/p412-414-text.txt
     kind: extracted_text
@@ -21,6 +21,9 @@ artifacts:
     provenance: "2026-11-23 pdftotext -layout із тієї самої локальної копії; помилки текстового шару не виправляли"
     status: source_text
 inspected:
+  - locator: "Додаток III, с. 420, № 28, Polona page460.txt, рядки 26–33"
+    basis: machine_only
+    note: "OCR Polona, рушій невідомий. Регест привілею на Пасинкове, заголовок 14 V 1587, відсилання до актів Барського староства, пояснення Passynkowce (dziś Pasynki). Попереднє читання."
   - locator: "Титул; с. 412–414 / PDF 445–447, документ III.15"
     basis: source_text
     note: "Прочитано друковану публікацію акта 28.10.1585: міське право за зразком Бара, апеляції, двадцятирічна пільга щодо платежів власнику з оборонним обов’язком, наступні повинності, конфесійна норма, Лука Серний і свідки. Рукопису не переглядали; пошкодження й помилки текстового шару не усунуті."
@@ -40,6 +43,7 @@ inspected:
 ## Корисні локатори
 
 - **III.15**, с. 412–414: *Zamoyski funduje Szarogród*, Замостя, 28 жовтня 1585 року. Видання посилається на пергаментний документ 518 Бібліотеки ординації Замойських; це шифр за публікацією, сучасного місця зберігання не встановлено. Виконавець на місці — `Lucae Serny`, королівський ротмістр і керівник заснування замку та міста.
+- **III.28**, [с. 420 у Polona](https://polona.pl/item-view/f5832dd6-290b-480a-8453-5ae3c88c090a?page=460). Видавець указав на Кам’янецькі земські книги, № 3617, арк. 153. У примітці до регесту згадано внесення до книг у четвер після свята святого Станіслава. У [завданні про Пасинки](../tasks/research-pasynky-pasynkivtsi-tract-name.md) потрібно звірити дату з публікацією акта № CLII.
 - **III.34**, с. 422–424: *Przywilej Zygmunta III dla Szarogrodu*, Краків, 26 січня 1588 року. Локатор видання: AGAD, Metryka Koronna 134, k. 222v–224. Його підтверджує регест № 225 у *Sumariusz Metryki Koronnej*, нова серія, т. III, Краків, 2004, с. 96; [PDF Ягеллонського університету](https://ruj.uj.edu.pl/server/api/core/bitstreams/fc2bb6c9-922a-40e1-ae54-19bb0bd52621/content), локальна копія `books/sumariusz-metryki-koronnej-3-2004.pdf`. Прочитано саме регест, не рукопис MK 134.
 
 ## Пов’язані дослідження

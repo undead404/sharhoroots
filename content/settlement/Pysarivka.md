@@ -84,6 +84,10 @@ type: Place
 
 Згідно з [кліровим розписом 1873 року](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119336110), Писарівка належить поміщику-католику Вацлаву Маньковському, який там не живе.
 
+У виданому 1883 року посібнику з вівчарства Юліуш Сипневський описав отару Вацлава Маньковського біля [[Dzhuryn|Джурина]]. Тут розводили овець породи негретті. Сипневський подав назви Моївки й Писарівки разом, тож невідомо, у якому саме селі тримали овець.[^sypniewski-1883-p95]
+
+[^sypniewski-1883-p95]: Юліуш Сипневський. [*Owczarstwo*](https://polona.pl/item-view/62705ed3-6931-4927-a9c0-854717afca05?page=106). 1883. С. 95, запис «Moja (Pisarzówka) p. Dżurynem», Вацлав Маньковський.
+
 > [!quote] ["Волости и важнейшие селения Евр. России, вып. III" (1885)](https://archive.org/details/MostImportantVillagesEuropeanRussia/1885.Vivser_Vyp_3_Gubernii_Malorossiyskie_I_Yugo-Zapadnye_1885/page/n143/mode/2up) – № 1560
 > Колишнє власницьке село на річці Мурафі (*очевидна помилка – Писарівка стоїть на Мурашці – прим. В.П.*).
 >

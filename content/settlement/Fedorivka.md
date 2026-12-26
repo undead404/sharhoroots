@@ -71,6 +71,13 @@ type: Place
 >
 > Православна церква, школа, водний млин.
 
+У звітах каси імені Юзефа Мяновського за 1888 і 1894 роки серед її засновників названо Станіслава Орликовського з Федорівки Подільської губернії.[^orlikowski-fedorivka-mianowski]
+
+У березні 1890 року з федорівського маєтку через станцію Ярошенка пропонували на продаж 50 пудів червоної конюшини без повитиці.[^gazeta-rolnicza-fedorivka-1890]
+
+[^orlikowski-fedorivka-mianowski]: *Sprawozdanie z czynności Komitetu Zarządzającego Kasą Pomocy dla Osób Pracujących na Polu Naukowem imienia D-ra Józefa Mianowskiego*, [за 1888 рік](https://polona.pl/item-view/9de0690d-e045-40db-a4ae-ed3735c8808c?page=50), 1889, кадр 51, «Orlikowski Stanisław, Fedorówka», [за 1894 рік](https://polona.pl/item-view/1e0a7155-5b41-4f66-8235-cc4bab82a96a?page=126), кадр 127, те саме ім’я і назва села. [*Lista Członków Założycieli Kasy Pomocy imienia D-ra J. Mianowskiego*](https://polona.pl/item-view/4530f64e-2f7d-463f-a9ce-a379aa309eaa?page=22), станом на 31 грудня 1894 року, с. 353, № 369. Село визначено за ім’ям і прізвищем землевласника у довіднику 1898 року. Звіт за 1888 рік містить скорочення «g. Podo».
+[^gazeta-rolnicza-fedorivka-1890]: [*Gazeta Rolnicza*](https://polona.pl/item-view/92b2ed4f-de30-4eb2-b724-7491e5fcae96?page=8), 15 березня 1890 року, № 11, кадр 9, «Do sprzedania», оголошення «Dom. Fedorówka st. Jaroszynka (gub. Podolska)».
+
 За виданням [Дворянский адрес-календарь на 1897 год](https://archive.org/details/ii-ii-1900/«Дворянскiй%20адресъ-календарь%20на%201897%20годъ»/) тут проживали такі дворяни:
 
 - Орликовский, Вацл. Тит.
