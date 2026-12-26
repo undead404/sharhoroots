@@ -185,7 +185,7 @@ export function getNextStepGuidance(
     case "no_result":
       return "Review the exhausted search and try again only through a materially different or newly available research route; change to in_progress when proceeding.";
     case "found":
-      return "Invoke the historical editor to review and disposition the recorded findings. The parent validates and integrates the result.";
+      return "For resource reconnaissance or systematic extraction, verify coverage first and resume unfinished research within scope. Once research is complete, invoke the historical editor to review the findings. The parent validates and integrates the result.";
     case "blocked":
       return "Resume this task when its named dependency is available. If user input is needed, ask for it and wait. Otherwise report what is blocking this task.";
     case "done":

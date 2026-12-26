@@ -11,6 +11,8 @@ Read when coordinating substantive historical research, article creation or revi
 
 ## Research handoff
 
+Pass the research mode and completion criterion with the assignment. For resource mapping or systematic extraction, apply the [coverage check](../skills/research-facts/references/task-lifecycle.md#research-mode-and-coverage) before accepting the outcome or moving to editorial work. Have the researcher update the exploration log and the parent summarize it in the checkpoint. For standalone exploration return the saved log path and remaining scope.
+
 Give the researcher the question, permitted tools and sources or ranges, current checkpoint and known evidence paths. Assign one writer per note. The researcher reads the [research skill](../skills/research-facts/SKILL.md), records source material separately from interpretation, and saves material sidenotes in the same task. Findings stay available after an editorial exclusion. Source records describe actual sources used and their inspected passages. For a standalone investigation without a task, update reusable source records and return the cross-source answer to the requester. `tasks/` and `sources/` are public on GitHub. Keep sensitive or restricted detail in appropriate local storage and record only safe references in tracked files.
 
 The parent verifies the research outcome and owns `status`, `targets`, and queue follow-ups. Use `found` when saved findings still await in-scope editorial disposition. A later run can resume that phase using the collected evidence. Complete research-only work against its own criterion. A gap supported by inspected records can be a finding. A bounded search with no useful supported result and no essential check pending uses `no_result`.

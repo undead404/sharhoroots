@@ -1,6 +1,6 @@
 ---
 name: research-facts
-description: "Investigate an authorized Sharhoroots history or genealogy question and record verifiable evidence."
+description: "Investigate an authorized history or genealogy question, map a resource or systematically extract relevant material for Sharhoroots."
 ---
 
 # Research sourced local-history facts
@@ -9,7 +9,10 @@ Apply [research authorization](../../../AGENTS.md#research-authorization) and th
 
 ## Search and interpret
 
-Define the place, period, subjects, and answer sought. Reuse relevant task checkpoints, source records, local copies, established readings and exact passages. Check [source discovery](references/search-procedure.md) before external work, including language coverage and any authorized narrower method. Seek meaningful coverage until a concrete route can no longer materially improve the answer. A source record points to evidence. Record which original or retained passage you actually inspected.
+Define the place, period, subjects and expected outcome. Reuse relevant task checkpoints, source records, local copies, established readings and exact passages. Check [source discovery](references/search-procedure.md) before external work, including language coverage and any authorized narrower method. Record which original or retained passage you actually inspected.
+
+- **Investigation** resolves a specific question. Continue until no concrete route can materially improve the answer. A named source alone adds no inventory requirement.
+- **Reconnaissance** maps a resource's contents and capabilities. **Systematic extraction** screens a defined corpus for relevant material. For either, follow [source exploration](references/source-exploration.md) through coverage verification and return the saved log, gaps and next unit with the evidence.
 
 Extract and transcribe as authorized. Establish chronology, relevant people, places, institutions and relationships. Distinguish recorded assertions, transcription confidence, historical conclusions and hypotheses. Assess provenance, author competence, independence, contradictions and gaps using [claim-level source criticism](references/evidence-and-application.md#assess-claims). Preserve material for the assigned question and plausible sidenotes on their evidential merits.
 

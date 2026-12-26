@@ -8,6 +8,12 @@ Read when creating, selecting, resuming, updating, or closing a research task. T
 - For an independent question with a concrete clue and a plausible article change, use [create-research-task](../../create-research-task/SKILL.md). Include the exact locator, uncertainty and potential target. Link the new or matching task in `## Поточний стан`. Its investigation needs its own pickup.
 - Keep `targets` as a YAML sequence of affected article paths. Treat it as provisional routing, and update it after checking existing pages. Use an empty sequence if the target is still unknown. Standalone work without an article outcome goes in the answer and applicable source records.
 
+## Research mode and coverage
+
+Read the objective and completion criterion even for older notes headed «Критерій завершення». Infer missing mode from the intended outcome. Use investigation for a specific answer, reconnaissance for a resource map and systematic extraction for discovery across a corpus. For either source mode, apply [source exploration](source-exploration.md). Record the mode and measurable boundary before dispatch. Reconcile existing logs first. Treat undocumented coverage as outstanding. Preserve explicit limits and resolve consequential scope ambiguity with the user.
+
+Before editorial handoff, `found`, `done` or `no_result`, verify the assigned inventory against the saved log. A vague request for useful findings or a report still requires coverage. Continue independent units while possible. Keep actionable gaps `in_progress` and apply dependency or failure statuses for essential unresolved obstacles. Only an explicitly bounded assignment can close on batch coverage. For a larger assignment keep the next batch in the same task. Verify the remaining scope and continuation link where applicable before closing a batch. Then apply the ordinary evidence and editorial checks.
+
 ## Status and resumption
 
 The parent owns transitions. Keep the [task template](../../../../tasks/TEMPLATE.md) checkpoint up to date.

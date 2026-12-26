@@ -15,8 +15,8 @@ Read the selected task and its checkpoint before dispatch. If the next step requ
 
 ## Dispatch the phase
 
-- For a research action, confirm work can begin, set `in_progress`, and invoke the historical researcher with the question, permitted scope, and checkpoint. Review the recorded outcome before moving the task to `found`, closing it, or recording a blocker.
-- For article follow-through, invoke the historical editor with the existing evidence and candidate destinations. A `found` task starts here. Apply and verify the supported patch or record the editorial disposition. Ask before creating a new article unless its creation was expressly authorized.
+- Apply the [mode and coverage check](../../.agents/skills/research-facts/references/task-lifecycle.md#research-mode-and-coverage) on pickup and before accepting a handoff, including an older `found` task with unfinished exploration. For authorized research, confirm work can begin, set `in_progress`, and give the researcher the objective, mode, permitted scope, criterion, checkpoint and any coverage log. Resume outstanding units until the criterion is met or work is blocked.
+- For article follow-through, invoke the historical editor with the existing evidence and candidate destinations. A verified `found` task starts here. Apply and verify the supported patch or record the editorial disposition. Ask before creating a new article unless its creation was expressly authorized.
 - The parent manages status, `targets`, and the checkpoint. Preserve `article_value` on existing tasks unless the user requests a change. Apply the lifecycle's retry rules to the selected task.
 
-Report the selected task, phase and status, findings, edited articles, follow-up links, and material blockers.
+Report the selected task, phase and status, findings, edited articles, follow-up links, and material blockers. For exploration include the coverage log, completed and remaining scope and next unit.

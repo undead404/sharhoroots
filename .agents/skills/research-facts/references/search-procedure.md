@@ -1,6 +1,6 @@
 # Historical search procedure
 
-Read before selecting searches for a new investigation or a substantive coverage gap. Reuse completed coverage on continuation.
+Read before selecting searches for any research mode or a substantive coverage gap. Reuse completed coverage on continuation. For [source exploration](source-exploration.md), use the resource objective in step 1 and test complementary discovery paths inside the permitted scope. The single best route rule below applies to investigations.
 
 Before selecting external searches, read the trigger/priority section of the [specialist database registry](specialist-databases.md), then only its applicable resource sections. For archival case discovery or relevant person-index searches, also read [Search services and human search handoff](search-services.md). Use applicable services alongside web search; choose the highest-value route for the specific question, follow original references, and add another route only for a material coverage gap, different source corpus or access need. Reuse recorded coverage and check current browser access rather than treating a past retrieval error as permanent inaccessibility. Apply the registry's place-name/jurisdiction fallback and deduplicate underlying sources, not merely result URLs.
 
