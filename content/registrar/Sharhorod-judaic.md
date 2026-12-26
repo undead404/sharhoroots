@@ -269,6 +269,12 @@ type: Organization
 [^sharhorod-jhe-restoration-stages-2018]: [«Ukraine: Progress on restoration of magnificent Great Synagogue in Sharhorod»](https://jewish-heritage-europe.eu/2018/12/03/ukraine-progress-on-restoration-of-great-synagogue-in-sharhorod/). *Jewish Heritage Europe*, 3 грудня 2018 року, повідомлення організаторів про виконані роботи й чотири заплановані етапи.
 [^sharhorod-interior-photos-2026]: Sashe.ph. Фото від 26 жовтня 2026 року. [«Синагога 2026 30.jpg»](https://commons.wikimedia.org/wiki/File:Синагога_2026_30.jpg) показує купол, [«Синагога 2026 35.jpg»](https://commons.wikimedia.org/wiki/File:Синагога_2026_35.jpg) — опори верхнього рівня, [«Синагога 2026 43.jpg»](https://commons.wikimedia.org/wiki/File:Синагога_2026_43.jpg) — нижній рівень та міжповерхове перекриття.
 
+#### Стара синагога в енциклопедії Зиґмунта Ґлоґера
+
+У першому томі енциклопедії Зиґмунта Ґлоґера 1900 року вміщено зображення старої синагоги в Шаргороді. Ґлоґер описав її як велику муровану споруду.[^gloger-boznica-199]
+
+[^gloger-boznica-199]: Зиґмунт Ґлоґер. [«Bożnica»](https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Bożnica). *Encyklopedja staropolska ilustrowana*. Варшава, 1900, т. I, [с. 199](https://pl.wikisource.org/wiki/Strona:PL_Gloger-Encyklopedja_staropolska_ilustrowana_T.1_199.jpg), підпис «Stara bożnica w Szarogrodzie podolskim» і текст поруч.
+
 #### Листівка й фотографії Великої синагоги
 
 Велика синагога зображена на фотолистівці зі збірки родини Ґросс. Рік видання листівки невідомий. Каталог Центру єврейського мистецтва називає її друкарем М. Ґрейма.[^cja-sharhorod-postcard-43542] У каталозі є також фотосерії синагоги з різних десятиліть, від знімків Бориса Хаймовича 1993 року до знімків Віталія Камозіна 2023 року.[^cja-sharhorod-photo-series]

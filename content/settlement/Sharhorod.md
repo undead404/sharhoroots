@@ -491,6 +491,12 @@ type: Place
 [^agad-s7-sharhorod-94]: Г. Боряк, Н. Яковенко, В. Кравченко, Л. Демченко, К. Вислобоков (упоряд.). [*Wpisy dotyczące czterech województw: bracławskiego, czernihowskiego, kijowskiego i wołyńskiego z lat 1569–1673 wniesione do ksiąg Metryki Koronnej*](https://www.agad.gov.pl/inwentarze/MR2.xml). Регест від 30 вересня 1663 року, Шаргород. Головний архів давніх актів у Варшаві, Коронна метрика, книги печатних регестів, S 7, арк. 94, [галерея книги](http://agadd.home.net.pl/metrykalia/4/3/sygn.%207/).
 [^czermak-jan-kazimierz-letter-2]: Ян II Казимир, лист до Марії Людвіки від 16 вересня 1663 року // [*Listy Jana Kazimierza do Maryi Ludwiki z lat 1663–1665*](https://wolnelektury.pl/katalog/lektura/listy-jana-kazimierza-do-maryi-ludwiki-z-lat-1663-1665.html) / упорядкування й переклад Віктора Чермака. Львів: Історичне товариство у Львові, 1891. Лист № 2, с. 25, 29 — італійський текст, с. 30, 35 — польський переклад.
 
+### 1664 — облогове спорядження з Шаргорода
+
+За Міхалом Димітром Краєвським, 1664 року з Шаргорода привезли спорядження для облоги Ставищ.[^krajewski-1859-173]
+
+[^krajewski-1859-173]: Міхал Димітр Краєвський. [*Historya Stefana na Czarncy Czarnieckiego*](https://pl.wikisource.org/wiki/Strona:Historya_Stefana_na_Czarncy_Czarnieckiego.pdf/173). Краків, 1859, ч. III, с. 171–175, згадка про спорядження на с. 173, датування за [с. 175](https://pl.wikisource.org/wiki/Strona:Historya_Stefana_na_Czarncy_Czarnieckiego.pdf/175).
+
 ### 1667 — зіткнення з татарами поблизу Шаргорода
 
 За звісткою з Гданська від 7 вересня 1667 року, польські вояки заскочили татар поблизу **Шаргорода** під час набігу, що сягнув воріт Кам’янця-Подільського. Автор звістки повідомив про визволення понад 1500 християн, яких нападники вели в неволю.[^nouvelles-ordinaires-1667-sharhorod]
@@ -1366,6 +1372,12 @@ type: Place
 
 [^zemledelcheskaia-gazeta-1877-01-15-p10]: [*Земледѣльческая газета*](https://gpa.eastview.com/crl/irn/newspapers/zemg18770115-01.1.10), 15 січня 1877 року ст. ст., с. 10 за GPA, абзац про спостереження 1871 року на шаргородських плантаціях. Читання за машинним текстом GPA.
 
+### 1875 — табун Любомирських у поясненнях до поеми «Могорт»
+
+Вінцентій Поль у поясненнях до поеми «Могорт» згадує табун Любомирських у Шаргороді. Серед тих, хто розповідав йому про кінські табуни, він називає пана Ксаверія та князя Євстахія Сангушка. За словами Поля, табун Любомирських згодом розпродали частинами. Часу розпродажу він не вказав.[^pol-mohort-1875-136]
+
+[^pol-mohort-1875-136]: Вінцентій Поль. [*Mohort*, «Objaśnienia»](https://pl.wikisource.org/wiki/Mohort/Objaśnienia). *Dzieła Wincentego Pola wierszem i prozą*. Львів, 1875, т. III, [с. 136](https://pl.wikisource.org/wiki/Strona:PL_Pol-Dzieła_wierszem_i_prozą.djvu/330), кадр DjVu 330, прим. 33.
+
 ### 1874–1912 — католицькі епітафії
 
 Дати й родинні відомості наведено за шаргородськими надгробними написами, які опублікувала Олена Гаврилюк.
@@ -1382,6 +1394,12 @@ type: Place
 [^havryliuk-2026-sharhorod-p103]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=103). *Studia Slavica*, 2026, т. XXX, № 1, с. 103 (PDF-сторінка 103), напис `Wacław Sommerfeld`.
 [^havryliuk-2026-sharhorod-p97]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=97). *Studia Slavica*, 2026, т. XXX, № 1, с. 97 (PDF-сторінка 97), напис `Władysław Sommerfeld`.
 [^havryliuk-2026-sharhorod-p103-104]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=103). *Studia Slavica*, 2026, т. XXX, № 1, с. 103–104 (PDF-сторінки 103–104), абзац про пам’ятник Юзефи Кваснєвської з Бєрнацьких і фрагмент її епітафії.
+
+### 1876 — передплатники збірки польських переказів
+
+Анджей Ольшевський і Матильда фон Вальдофф згадані як передплатники з Шаргорода у списку до збірки «Klechdy» Казімежа Владислава Вуйціцького. Обидва прізвища подано за попереднім читанням польської транскрипції.[^klechdy-1876-sharhorod]
+
+[^klechdy-1876-sharhorod]: Казімеж Владислав Вуйціцький. [*Klechdy, starożytne podania i powieści ludowe*](<https://pl.wikisource.org/wiki/Klechdy,_starożytne_podania_i_powieści_ludowe_(Wóycicki,_1876)/Lista_Prenumeratorów>). 3-тє видання. Варшава, 1876, *Lista Prenumeratorów*. Кадри DjVu [292](https://pl.wikisource.org/wiki/Strona:PL_Wójcicki_-_Klechdy.djvu/292) і [296](https://pl.wikisource.org/wiki/Strona:PL_Wójcicki_-_Klechdy.djvu/296). За транскрипцією польських Вікіджерел «Olszewski Andrzej, z Szarogrodu» та «von Waldoff Matylda, z Szarogrodu».
 
 ### 1878
 

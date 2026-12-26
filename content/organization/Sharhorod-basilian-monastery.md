@@ -81,6 +81,12 @@ type: Organization
 
 У викладі пізнішої [[Sharhorod-orthodox-monastery#1855–1856: межі колишніх монастирських земель|межової справи]] згадано опис меж 1783 року, складений за розпорядженням Сосновського під час передачі Калинівки духовенству.[^dahmo-315-1-4384-appeal]
 
+### XVIII століття — викладання й учні
+
+За церковною енциклопедією 1873 року, до скасування ордену єзуїтів шаргородські базиліани утримували публічну школу богослов’я. Про пізніший період у тій самій енциклопедії сказано, що в школі базиліан у Шаргороді бувало по 600 учнів. Року підрахунку не вказано.[^bazyljanie-1873-79-80]
+
+До шаргородських базиліан віддали на навчання й майбутнього генерала Гжегожа Юзефа Хлопіцького, як пише його біограф Зиґмунт Ґлоґер.[^gloger-chlopicki-1901-186]
+
 ### 1787 — публічне випробування учнів
 
 Для публічного випробування учнів шаргородської василіянської школи 1787 року надрукували програму з присвятою Теклі Сосновській.[^jbc-popis-1787]
@@ -111,3 +117,6 @@ type: Organization
 [^troitsky-1873-182-183]: П. Троїцький. [*Подольскія епархіальныя вѣдомости*](https://archive.org/details/podillya_vidomosti/PEV.1873/page/n610/mode/2up), 1873, № 5, неофіційна частина, с. 182–183. Виклад листування Синоду з Тутолміним і затвердження пропозицій.
 [^pentiuk-2014-254]: Борис Пентюк. [«До питання про відродження Шаргородського Свято-Миколаївського чоловічого монастиря та його перших настоятелів»](https://dspace.vspu.edu.ua/server/api/core/bitstreams/670d745a-321b-4f69-bcfb-3dc09a9a4f77/content#page=254), 2014, с. 254, посилання на джерело № 4 на с. 257. Лист Брацлавської духовної консисторії до Подільської казенної палати, 1801 рік, ЦДІАК, ф. 126, оп. 9, спр. 6, арк. 4, за публікацією Пентюка.
 [^jbc-popis-1787]: [*Popis Szlachetney Młodzi Edukuiącey się w Szkołach Publicznych Szarogrodzkich Zgromadzenia XX. Bazylianów*](https://www.europeana.eu/en/item/456/_nnm2dv3). Василіянська друкарня, 1787. Ягеллонська бібліотека, BJ St. Dr. 103343 I, NDIGSTDR014984. Назва, рік і адресатка присвяти за каталогом. [Цифрова копія, титульний аркуш (кадр 5)](https://jbc.bj.uj.edu.pl/Content/309038/PDF/NDIGSTDR014984.pdf#page=5).
+
+[^bazyljanie-1873-79-80]: [«Bazyljanie»](https://pl.wikisource.org/wiki/Encyklopedja_Kościelna/Bazyljanie). *Encyklopedja Kościelna*, за ред. Міхала Новодворського. Варшава, 1873, т. II, [с. 79–80](https://pl.wikisource.org/wiki/Strona:PL_Nowodworski-Encyklopedia_koscielna_T.2_086.jpeg), [прим. 1 на с. 80](https://pl.wikisource.org/wiki/Strona:PL_Nowodworski-Encyklopedia_koscielna_T.2_087.jpeg).
+[^gloger-chlopicki-1901-186]: Зиґмунт Ґлоґер. [«Jenerał Grzegorz Józef Chłopicki»](https://pl.wikisource.org/wiki/Album_biograficzne_zasłużonych_Polaków_i_Polek_wieku_XIX/Jenerał_Grzegorz_Józef_Chłopicki). *Album biograficzne zasłużonych Polaków i Polek wieku XIX*. Варшава, 1901, т. I, [кадр DjVu 186](https://pl.wikisource.org/wiki/Strona:Album_zasłużonych_Polaków_wieku_XIX_t.1.djvu/186), перший абзац.
