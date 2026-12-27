@@ -87,6 +87,16 @@ type: Place
 
 [^b9-bratslav-verbivka]: [*Carte de la Russie Européenne en LXXVII feuilles*, аркуш B9 «Брацлав»](https://easteurotopo.org/indices/zoom/zoomviewertif.php?indexname=CREindex&displayname=Bratslav&attribution=BNF.tif&year=1812&fileurl=B9_Bratslav_1812_BNF.tif&coordinates=B9). Париж, 1812–1814 (серія), 1:500 000. Аркуш у каталозі датовано 1812 роком. Місцевий сектор, підпис Ксьондзівки в місцевості сучасної Вербівки.
 
+### 1881–1885 — назви села й католицька парафія
+
+У статті про Великі Голинчинці Ямпільського повіту польський географічний словник 1881 року подає дві назви нинішньої Вербівки — Малі Голинчинці й Ксьондзівка. За словником, Великі й Малі Голинчинці колись належали мурафським домініканцям.[^sgkp-ii-verbivka-666]
+
+[^sgkp-ii-verbivka-666]: [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://polona.pl/item-view/b6bc8a10-d0dc-4e72-95a8-0a811cc81d70?page=671). Т. II. Варшава, 1881. С. 666, стаття про Великі Голинчинці Ямпільського повіту, за розпізнаним текстом Polona, кадр 671.
+
+У томі за 1885 рік укладачі словника зарахували Ксьондзівку до Мурафської римо-католицької парафії та згадали, що раніше в селі була каплиця.[^sgkp-vi-verbivka-666]
+
+[^sgkp-vi-verbivka-666]: [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://polona.pl/item-view/84d2b646-1e9c-44d0-9f9b-c2f90c47d68f?page=669). Т. VI. Варшава, 1885. С. 666, стаття про Мурафу, опис католицької парафії, за розпізнаним текстом Polona, кадр 669.
+
 ### 1913 — відомість про сільські громади
 
 У [[Murafa-volost#1913 рік — сільські громади|відомості Мурафської волості]] від 11 листопада 1913 року для Ксьондзівської громади зазначено 256 дворів.[^dakhmo-233-1-513-18]
