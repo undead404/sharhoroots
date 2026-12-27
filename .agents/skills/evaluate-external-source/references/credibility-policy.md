@@ -11,9 +11,15 @@ The following publications are editorially excluded, regardless of author, insti
 
 Domain exclusions apply regardless of language or date. Mirrors and translations of an excluded publication inherit the exclusion. Russian-language searches remain permitted. When an eligible publication merely repeats an excluded source’s unsupported assertion, use the repetition as a lead. Assess an identifiable underlying document separately.
 
+## Archival references
+
+Articles may identify Russian archives, describe documented holdings, and cite archival codes such as `РГИА-821-8-36` regardless of document age. Preserve the attested code even when the catalogue is on an excluded domain. A code identifies the material. Claims about its contents require supporting evidence.
+
+Never cite or link to a `.ru` site in an article, even when the document itself qualifies under the historical-document exception. Cite the document by archival reference and include the folio or entry when known.
+
 ## Historical-document exception
 
-The sole exception allows unchanged textual historical documents at least **75 years old** to be used and cited at the established locator. Scans are preferred, and faithful, unaltered transcriptions also qualify. Measure age from the original document's date to the date of use. Establish the original's identity, age, locator, and reproduction fidelity under the [document exception procedure](../SKILL.md#establish-any-document-exception). The host's own text remains excluded. Use excluded material as a research lead only.
+The sole exception allows unchanged textual historical documents at least **75 years old** to be used and cited at the established locator, subject to the [article link restriction](#archival-references). Scans are preferred, and faithful, unaltered transcriptions also qualify. Measure age from the original document's date to the date of use. Establish the original's identity, age, locator, and reproduction fidelity under the [document exception procedure](../SKILL.md#establish-any-document-exception). The host's own text remains excluded. Use excluded material as a research lead only.
 
 ## Wikipedia
 
