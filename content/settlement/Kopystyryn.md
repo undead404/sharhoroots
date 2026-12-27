@@ -553,6 +553,7 @@ type: Place
 
 ## Посилання та література
 
+- Routes to Roots Foundation. [*Archive Database*](https://www.rtrfoundation.org/search.php). За назвою `KOPYSTYRIN` покажчик згадує матеріали перепису за 1856 і 1859 роки (Кам’янець, `226/5/670,671;226/2/168`, [RIN 17246](https://www.rtrfoundation.org/results.php?rin=17246&testing=0)). У картці не вказано, які з трьох справ відповідають кожному року.
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=798). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 798.
 
 - [Жіноча сорочка з Копистирина](https://krovets.ua/item/kro-3189) в каталозі музею «Кровець».
