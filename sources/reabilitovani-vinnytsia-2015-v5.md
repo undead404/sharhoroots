@@ -9,8 +9,11 @@ language: "українська"
 url: "https://resource.history.org.ua/item/0013064"
 local_copy: "books/reabilitovani-vinnytsia-2015-v5.pdf"
 access: open
-last_checked: "2026-12-21"
+last_checked: "2026-12-27"
 inspected:
+  - locator: "С. 194, абзац про Франца Івановича Барановського до прим. 4"
+    basis: source_text
+    note: "Текстовий шар. Рахни-Лісові як місце проживання рахівника, постанова 09.09.1937 і реабілітація 16.02.1990."
   - locator: "С. 194 і 197–198 (ці самі PDF-сторінки), нарис Тетяни Пірус «Справи сільські…»"
     basis: source_text
     note: "Перевірено заголовок, довідку про Григорія Савчишина та примітки на с. 198. Є точні посилання на аркуші слідчих справ про місцевих жителів."
@@ -35,3 +38,5 @@ inspected:
 ## Пов’язані дослідження
 
 [Пошук у колекціях Інституту історії України](../tasks/research-sharhorod-area-site-history-institute.md).
+
+[Зіставлення з картками Національного банку репресованих](../tasks/research-sharhorod-area-site-reabit.md#місцеві-знахідки).

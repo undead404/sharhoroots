@@ -9,8 +9,11 @@ language: "українська"
 url: "https://resource.history.org.ua/item/0009820"
 local_copy: "books/reabilitovani-vinnytsia-2010-v3.pdf"
 access: open
-last_checked: "2026-12-21"
+last_checked: "2026-12-27"
 inspected:
+  - locator: "С. 597, права колонка, Василь Андрійович Малицький"
+    basis: source_text
+    note: "Текстовий шар. Стрільники, посада помічника начальника залізничної станції Деребчин, дати арешту, постанови, розстрілу й реабілітації."
   - locator: "С. 68 / PDF 68, «Особливості книги»"
     basis: source_text
     note: "Опрацьовано редакційне пояснення охоплення й будови біографічних довідок."
@@ -35,3 +38,5 @@ inspected:
 ## Пов’язані дослідження
 
 [Пошук у колекціях Інституту історії України](../tasks/research-sharhorod-area-site-history-institute.md).
+
+[Зіставлення з картками Національного банку репресованих](../tasks/research-sharhorod-area-site-reabit.md#місцеві-знахідки).
