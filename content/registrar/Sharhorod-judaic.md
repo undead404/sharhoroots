@@ -1115,6 +1115,13 @@ type: Organization
 - Комітет єврейських делегацій. [*The pogroms in the Ukraine under the Ukrainian governments (1917–1920): historical survey with documents and photographs*](https://www.bibliotheque-numerique-aiu.org/idurl/1/16904). Лондон, Дж. Бейл і Даніельссон, 1927. Англомовне видання збірника про погроми. Шаргород — [с. 85, кадр 106](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000106&q=Shargorod) і [с. 87, кадр 108](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000108&q=Shargorod). [Додаток №42, кадри 240–241](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000240&q=Shargorod).
 - [*Эхо*](https://www.epaveldas.lt/static/lnb-bucket/LIBIS000000320564/LIBIS000000320564-1927-Nr243/original/0002-LIBIS000000320564-1927-Nr243.jpg), № 243 (2229), 26 жовтня 1927 року. С. 2, кадр 0002, кінець другої й початок третьої колонки. Шаргородський епізод у газетному висвітленні процесу Шварцбарда в Парижі.
 
+### Фотографії синагоги й житлових будинків
+
+- Шаргородська синагога. [Фронтальний вигляд](https://www.pslava.info/ShargorodM_Synagoga_Shargorod24,341814.html), [портал](https://www.pslava.info/ShargorodM_Synagoga_Shargorod26,341812.html), [стовпи й склепіння](https://www.pslava.info/ShargorodM_Synagoga_Shargorod27,341811.html), [кафедра проповідника](https://www.pslava.info/ShargorodM_Synagoga_Shargorod30,341808.html), [світильник](https://www.pslava.info/ShargorodM_Synagoga_Shargorod32,341806.html) і [рельєф із семисвічником](https://www.pslava.info/ShargorodM_Synagoga_Shargorod33,341805.html).
+- [Єврейська житлова забудова Шаргорода](https://www.pslava.info/ShargorodM_JevrejskiZhytloviBudynky_Shargorod05,341833.html) та [окремий будинок](https://www.pslava.info/ShargorodM_JevrejskiZhytloviBudynky_Shargorod09,341829.html).
+
+«Прадідівська слава» приписує ці фотографії Стефанові Таранушенку й Павлові Жолтовському та попередньо датує їх 1920-ми роками.
+
 ### Газетні матеріали
 
 - Шаргород у звіті про розподіл книжок і навчальних посібників. Дві публікації того самого звіту — [*Разсвѣтъ*, 23 вересня 1880 року, сторінка 7 у переглядачі](https://www.nli.org.il/en/newspapers/razvet/1880/09/23/01/article/4) та [*РУССКІЙ ЕВРЕЙ*, 10 листопада 1880 року, сторінка 18 у переглядачі](https://www.nli.org.il/en/newspapers/russki/1880/11/10/01/article/16).

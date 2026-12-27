@@ -1902,6 +1902,8 @@ type: Place
 
 ## Посилання та література
 
+- М. І. Жарких. Колишній домініканський монастир у Мурафі. [Загальний вигляд із південного заходу](https://www.pslava.info/MurafaS_CloisterDominikanciv_889-1920,265526.html), [бічний фасад костелу й келії](https://www.pslava.info/MurafaS_CloisterDominikanciv_889-27,265540.html), [брама](https://www.pslava.info/MurafaS_CloisterDominikanciv_889-22,265541.html), [наріжна башта](https://www.pslava.info/MurafaS_CloisterDominikanciv_889-23,265542.html). «Прадідівська слава», 9 липня 1996 року.
+
 - *Genealogie Kresowe*. У покажчиках до списків шляхти Подільської губернії 1840 року виберіть «Murafa (miasteczko)». У справі [ЦДІАК-481-1-63](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-63-gubernia-podolska-1840-i-rodzaj/) це запис № 2 (кадр 160), у справі [ЦДІАК-481-1-64](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-64-gubernia-podolska-1840-i-i-ii-rodzaj/) — № 3 (кадр 6), № 3 (кадр 156), № 21 (кадр 178) і № 28 (кадр 184). Останній запис можна знайти й за назвою [[Nova-Murafa|Нової Мурафи]].
 
 - [«שטעדט און שטעדטלעך»](https://www.nli.org.il/en/newspapers/unzerleben/1915/02/05/01/article/19). *אונזער לעבען*, № 20, 5 лютого 1915 року, с. 3. У рубриці є кореспонденція про військовослужбовця з Мурафи.

@@ -142,3 +142,7 @@ type: PlaceOfWorship
 Нинішня однойменна церква належить до російської православної церкви.
 
 [^szady-2010-dzhuryn-pokrova]: Богуміл Шади. [*Geografia struktur religijnych i wyznaniowych w Koronie w II połowie XVIII w.*](https://www.academia.edu/6466617/Geografia_struktur_religijnych_i_wyznaniowych_w_Koronie_w_II_po%C5%82owie_XVIII_w). Люблін, Видавництво Люблінського католицького університету, 2010. ISBN 978-83-7702-095-1. Додаток, с. 370, Покровська церква Джурина (Чурилова). Шади покликається на Вітольда Колбука, с. 105, і видання обліку 1782 року Маріана Радвана, с. 46.
+
+## Посилання та література
+
+- [Покровська церква в Джурині](https://www.pslava.info/DzhurynS_CerkvaPokrovy,265434.html). «Прадідівська слава» приписує фотографію Стефанові Таранушенку й Павлові Жолтовському та попередньо датує її 1920-ми роками.

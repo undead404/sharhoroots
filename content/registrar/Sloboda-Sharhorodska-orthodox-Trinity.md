@@ -169,3 +169,8 @@ type: PlaceOfWorship
 [^dakhmo-315-1-9325-memo]: ДАХмО, ф. 315, оп. 1, спр. 9325. Доповідна Іоанна Марценка від 8 червня 1918 року, кадри 5 і 6, с. 4. [FamilySearch, DGS 119291057](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119291057).
 
 [^dakhmo-315-1-9325-petitions]: ДАХмО, ф. 315, оп. 1, спр. 9325. Акт пастирських зборів від 14 червня 1918 року, кадр 4, с. 3. Клопотання Захарії Васильковського від 15 червня 1918 року, кадр 3, с. 2. [FamilySearch, DGS 119291057](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119291057).
+
+## Посилання та література
+
+- [Троїцька церква й дзвіниця](https://www.pslava.info/SlobodaShargorodskaS_CerkvaSvTrijci_002-1,265407.html) в Слободі-Шаргородській. «Прадідівська слава», ілюстрація з книжки Г. Павлуцького 1905 року.
+- [Загальний вигляд храму](https://www.pslava.info/SlobodaShargorodskaS_CerkvaSvTrijci_SlobodaShargorod2,341876.html), [дзвіниця](https://www.pslava.info/SlobodaShargorodskaS_CerkvaSvTrijci_SlobodaShargorod3,341875.html) та [колона Святої Трійці на тлі церкви](https://www.pslava.info/SlobodaShargorodskaS_SygnalnaBashta_SlobodaShargorod4,341874.html). «Прадідівська слава» приписує ці фотографії Стефанові Таранушенку й Павлові Жолтовському та попередньо датує їх 1920-ми роками.

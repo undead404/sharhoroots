@@ -151,3 +151,7 @@ type: PlaceOfWorship
 > Причтові будівлі дерев'яні, збудовані парафіянами, старі.
 
 Нова Мурафа. Церква: орієнтація вівтаря 63°, в центрі села, до головної вулиці – С3. *Спостереження М.І.Жарких, 9 липня 1996 р*.
+
+## Посилання та література
+
+- М. І. Жарких. Успенська церква в Новій Мурафі. Загальний вигляд з позицій [А3](https://www.pslava.info/MurafaS_CerkvaUspinnja_889-14,265548.html), [С3](https://www.pslava.info/MurafaS_CerkvaUspinnja_889-16,265549.html) та А4 ([№ 889-17](https://www.pslava.info/MurafaS_CerkvaUspinnja_889-17,265550.html) і [№ 889-18](https://www.pslava.info/MurafaS_CerkvaUspinnja_889-18,265551.html)). «Прадідівська слава», 9 липня 1996 року.

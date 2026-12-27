@@ -3257,6 +3257,12 @@ type: Place
 
 - **«Жайвір».** Зведений покажчик незалежної преси описує газету Шаргородської районної організації Руху, видану в Шаргороді 1992 року. За покажчиком, № 3 за 1992 рік був у фондах бібліотеки імені В. І. Вернадського, нині НБУВ. [Запис № 857 і легенда кодів комплектів](https://guides.loc.gov/ukrainian-independent-press-1988-1992/list-of-publications#s-lib-ctab-32446298-6).
 
+### План і краєвиди міста
+
+- Дмитро Вортман. [План Шаргорода](https://www.pslava.info/ShargorodM_ShargorodVortman,318301.html). «Прадідівська слава», опубліковано 14 лютого 2014 року.
+- М. І. Жарких. Панорами Шаргорода [з півдня](https://www.pslava.info/ShargorodM_888-201,265300.html) та зі сходу ([негатека № 889-11+2](https://www.pslava.info/ShargorodM_889-112,265304.html) і [№ 889-13](https://www.pslava.info/ShargorodM_889-13a,265303.html)), [Миколаївський монастир](https://www.pslava.info/ShargorodM_888-22,265301.html) і [костел святого Флоріана](https://www.pslava.info/ShargorodM_888-21a,265302.html) в міській забудові. «Прадідівська слава», 9 липня 1996 року.
+- [Панорама із заходу](https://www.pslava.info/ShargorodM_Shargorod14,341824.html), [заїзд](https://www.pslava.info/ShargorodM_Zajizd_Shargorod03,341835.html) та його [інтер’єр](https://www.pslava.info/ShargorodM_Zajizd_Shargorod04,341834.html), [торговельні ряди](https://www.pslava.info/ShargorodM_TorgRjady,341836.html) й [колона Святої Трійці](https://www.pslava.info/ShargorodM_ColumnStTrinity,341837.html). «Прадідівська слава» приписує ці фотографії Стефанові Таранушенку й Павлові Жолтовському та попередньо датує їх 1920-ми роками.
+
 ### Історичні карти
 
 - Околиці Шаргорода на двоверстовій карті (1:84 000). [Аркуш XXXVII–25 «Чернівці»](https://easteurotopo.org/indices/view/view.php?map=s84index&section=Chernevtsy).

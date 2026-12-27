@@ -282,6 +282,8 @@ type: Place
 
 ## Посилання та література
 
+- М. І. Жарких. [Каплиця в Новій Мурафі при дорозі на Джурин](https://www.pslava.info/MurafaS_889-30,265552.html). «Прадідівська слава», 9 липня 1996 року, негатека № 889-30.
+
 - *Genealogie Kresowe*. У [покажчику до списків шляхти Подільської губернії 1840 року](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-64-gubernia-podolska-1840-i-i-ii-rodzaj/) (ЦДІАК-481-1-64) виберіть «Nowa Murafa». Запис № 28 (кадр 184) є також під назвою «Murafa (miasteczko)».
 
 - [Географічна картотека ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_). Рубрика «Нова Мурафа» у папці `058-с. Немерче-Новокостянтинів/22` (ярлик `22.txt`).
