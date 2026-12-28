@@ -347,7 +347,7 @@ type: Place
 [^davio-r4422-1-42-nosykivka-p8]: ДАВіО, ф. Р-4422, оп. 1, спр. 42, [друга повоєнна довідка Носиківської сільради](https://drive.google.com/file/d/1bUTG9wVarFYYd8ar57LsGs4_dnR-G1wd/view), с. 8, кадр `00011.JPG`, пункти а–г.
 [^davio-r4422-1-42-nosykivka-summary]: ДАВіО, ф. Р-4422, оп. 1, спр. 42, [районне зведення](https://inspector.duckarchive.com/archives/%D0%94%D0%90%D0%92%D1%96%D0%9E/%D0%A04422/1/42), с. 3, кадр `00005.JPG`, № 17.
 [^halchak-2005-107]: Сергій Гальчак. [*Визволення Вінниччини від нацистських загарбників*](https://dspace.vspu.edu.ua/server/api/core/bitstreams/91fe0a24-b6dc-4df6-86e4-8d67b9be87e2/content#page=107). Вінниця, 2005. С. 107.
-[^halchak-2005-57]: Сергій Гальчак. [*Визволення Вінниччини від нацистських загарбників*](https://dspace.vspu.edu.ua/server/api/core/bitstreams/91fe0a24-b6dc-4df6-86e4-8d67b9be87e2/content#page=57). Вінниця, 2005. С. 57, прим. 65 на с. 68 (ЦДАГОУ, ф. 76, оп. 1, спр. 1, арк. 28).
+[^halchak-2005-57]: Сергій Гальчак. [*Визволення Вінниччини від нацистських загарбників*](https://dspace.vspu.edu.ua/server/api/core/bitstreams/91fe0a24-b6dc-4df6-86e4-8d67b9be87e2/content#page=57). Вінниця, 2005. С. 57, прим. 65 на с. 68. Гальчак посилається на ЦДАГОУ, ф. 76, оп. 1, [спр. 1](https://e.tsdahou.archives.gov.ua/files/331/), арк. 28.
 
 ### Червень 1942 — імовірна згадка про єврейських депортованих
 
