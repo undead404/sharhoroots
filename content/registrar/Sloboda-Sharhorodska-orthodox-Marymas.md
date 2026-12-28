@@ -30,30 +30,32 @@ type: PlaceOfWorship
 
 | Роки      | Архівна справа   | Посилання                                                                                                                                                                              | Примітка |
 | --------- | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1735-1787 | ЦДІАК-224-2-190  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/115838/), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=110175444) |          |
+| 1735-1787 | ЦДІАК-224-2-190  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/115838/), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=110175444), [UaRoots](https://uaroots.com.ua/record/14472) | 134 арк. За каталогом ЦДІАК — містечко Шаргород Летичівського повіту. Належність книги до парафії Слободи-Шаргородської непевна[^tsdiak-224-2-190] |
 | 1790-1811 | ІР НБУВ-28-1-726 |                                                                                                                                                                                        |          |
 | 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                                                                              | Підшивка |
 | 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643)                                                                              | Підшивка |
 | 1807      | ДАХмО-315-1-6874 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926757)                                                                              | Підшивка |
-| 1811      | ДАХмО-315-1-6944 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929669)                                                                              | Підшивка |
-| 1812      | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929799)                                                                              | Підшивка |
+| 1811      | ДАХмО-315-1-6944 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929669), [UaRoots](https://uaroots.com.ua/record/34679)                              | Підшивка |
+| 1812      | ДАХмО-315-1-6961 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929799), [UaRoots](https://uaroots.com.ua/record/34688)                              | Підшивка |
 | 1851-1862 | ДАХмО-315-1-8169 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115627015)                                                                              |          |
-| 1859      | ДАХмО-315-1-8468 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8468), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459641)        | Підшивка |
+| 1859      | ДАХмО-315-1-8468 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8468), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459641), [UaRoots](https://uaroots.com.ua/record/34766) | Підшивка |
 | 1863-1874 | ДАВіО-904-26-17  |                                                                                                                                                                                        |          |
 | 1885-1895 | ДАВіО-904-26-80  |                                                                                                                                                                                        |          |
 | 1896-1906 | ДАВіО-904-26-138 |                                                                                                                                                                                        |          |
 | 1907-1913 | ДАВіО-904-26-209 |                                                                                                                                                                                        |          |
 | 1914-1921 | ДАВіО-904-26-249 |                                                                                                                                                                                        |          |
 
+[^tsdiak-224-2-190]: ЦДІАК, ф. 224, оп. 2, спр. 190. [Картка справи](https://archium.cdiak.archives.gov.ua/files/115838/), заголовок і кількість аркушів.
+
 ## Сповідні розписи
 
 | Роки | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
 | :--- | :--------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :------- |
-| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082085) | Підшивка |
-| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082120) | Підшивка |
-| 1825 | ДАХмО-315-1-7257 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083862) | Підшивка |
-| 1834 | ДАХмО-315-1-7401 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848) | Підшивка |
-| 1840 | ДАХмО-315-1-7515 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120) | Підшивка |
+| 1820 | ДАХмО-315-1-7071 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7071), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082085), [UaRoots](https://uaroots.com.ua/record/28521) | Підшивка |
+| 1823 | ДАХмО-315-1-7195 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7195), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115082120), [UaRoots](https://uaroots.com.ua/record/28523) | Підшивка |
+| 1825 | ДАХмО-315-1-7257 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083862), [UaRoots](https://uaroots.com.ua/record/28524) | Підшивка |
+| 1834 | ДАХмО-315-1-7401 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848), [UaRoots](https://uaroots.com.ua/record/28532) | Підшивка |
+| 1840 | ДАХмО-315-1-7515 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120), [UaRoots](https://uaroots.com.ua/record/28533) | Підшивка |
 | 1848 | ДАХмО-315-1-7966 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324273) | Підшивка |
 
 ## Дотичні справи

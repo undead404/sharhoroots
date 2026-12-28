@@ -21,8 +21,8 @@ type: PlaceOfWorship
 
 | Роки                 | Архівна справа   | Посилання                                                                                                                                                                       | Примітка |
 | -------------------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1799                 | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929552) | Підшивка |
-| 1802                 | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929781) | Підшивка |
+| 1799                 | ДАХмО-315-1-6750 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6750), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929552), [UaRoots](https://uaroots.com.ua/record/34661) | Підшивка |
+| 1802                 | ДАХмО-315-1-6813 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/6813), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929781), [UaRoots](https://uaroots.com.ua/record/34669) | Підшивка |
 | 1822-1862            | ДАХмО-315-1-7104 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115010569)                                                                       |          |
 | 1831                 | ДАХмО-315-1-7354 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115086145)                                                                       |          |
 | 1835                 | ДАВіО-513-1-184а | [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/17n6FkYi7t1mTiha3doh980xZFuyFJoxC?usp=drive_link)                                                     | Підшивка |
@@ -39,9 +39,9 @@ type: PlaceOfWorship
 
 | Роки | Архівна справа    | Посилання                                                                                                                                                                        | Примітка |
 | ---- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083862)  | Підшивка |
-| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848)  | Підшивка |
-| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120)  | Підшивка |
+| 1825 | ДАХмО-315-1-7257  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7257), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083862), [UaRoots](https://uaroots.com.ua/record/28524) | Підшивка |
+| 1834 | ДАХмО-315-1-7401  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7401), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115083848), [UaRoots](https://uaroots.com.ua/record/28532) | Підшивка |
+| 1840 | ДАХмО-315-1-7515  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7515), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115206120), [UaRoots](https://uaroots.com.ua/record/28533) | Підшивка |
 | 1848 | ДАХмО-315-1-7966  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/7966), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115324273)  | Підшивка |
 | 1870 | ДАХмО-315-1-11818 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/11818), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119644156) | Підшивка |
 

@@ -41,7 +41,7 @@ type: Organization
 | 1839      | ДАХмО-227-1-3635 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/227/1/3635) | Підшивка. Народження, шлюби, розлучення, смерті[^zkmk-2013-sharhorod-1839-1840] |
 | 1840      | ДАХмО-227-1-3388 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/227/1/3388) | Підшивка. Народження, шлюби, розлучення, смерті[^zkmk-2013-sharhorod-1839-1840] |
 | 1842-1880 | ДАВіО-904-26-1   | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАВіО/904/26/1)                                                                                                                                | Смерть               |
-| 1844      | ДАХмО-227-1-57   | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/277/1/57)                                                                              | Підшивка             |
+| 1844      | ДАХмО-277-1-57   | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/277/1/57)                                                                              | Підшивка[^zkmk-sharhorod-1844] |
 | 1844      | ДАХмО-277-1-57а  | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/277/1/57%D0%B0)                                                                        | Підшивка             |
 | 1844      | ДАХмО-277-1-57б  | [ВікіДжерела](https://uk.wikisource.org/wiki/%D0%90%D1%80%D1%85%D1%96%D0%B2:%D0%94%D0%90%D0%A5%D0%BC%D0%9E/277/1/57%D0%B1)                                                                        | Підшивка             |
 | 1844-1871 | ДАВіО-904-26-2   | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАВіО/904/26/2)                                                                                                                                | Шлюб                 |
@@ -56,11 +56,13 @@ type: Organization
 | 1872-1894 | ДАВіО-904-26-41  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАВіО/904/26/41), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/144mE5vYc0bdA3UXf61Mla6xQcJ-jf2Ip?usp=drive_link)  | Шлюб                 |
 | 1885-1900 | ДАВіО-904-26-82  | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАВіО/904/26/82), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1H-A7yeRcBnURBImrs5mRjHKNqaHQ1EX5?usp=drive_link)  | Народження           |
 | 1885-1917 | ДАВіО-904-26-165 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАВіО/904/26/165), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1t6Y67PyhYlZElxsfx2oFlPc_gxiAlSAk?usp=drive_link) | Смерть               |
-| 1901-1917 | ДАВіО-904-26-174 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАВіО/904/26/174), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1jkfVORiybJHZLxJhRGl37fZos2oyn6D2?usp=drive_link) | Народження           |
+| 1901-1917 | ДАВіО-904-26-174 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАВіО/904/26/174), [Сергій Фазульянов - Google Drive](https://drive.google.com/drive/folders/1jkfVORiybJHZLxJhRGl37fZos2oyn6D2?usp=drive_link), [UaRoots](https://uaroots.com.ua/record/288) | Народження           |
 
 [^zkmk-2013-sharhorod-1839-1840]: [*Зведений каталог метричних книг, що зберігаються в державних архівах України*](https://resource.history.org.ua/cgi-bin/eiu/history.exe?C21COM=2&I21DBN=ELIB&IMAGE_FILE_DOWNLOAD=0&Image_file_name=book%2F0013671.pdf&P21DBN=ELIB#page=275). Упорядники С. Зворський і В. Патик. Київ, 2013. Т. 8, кн. 2. Метричні книги у фондах Державного архіву Хмельницької області. С. 275, рубрика «Синагога, м-ко Шаргород Могилівського пов. Шаргородської вол.», пп. 5–8.
 
 [^jewishgen-shargorod-births-1838-m1]: JewishGen, [*Ukraine Births, Group 3*, запис М1](https://www.jewishgen.org/search/record-list.php?rec=b677b88f-242d-45e5-9e25-73d3466a387b_0012255), місце й рік реєстрації `Shargorod / 1838`, ДАХмО-227-1-3083, [зображення 397](https://data.jewishgen.org/imagedata/ukraine/Podolia_province/227-1-3083/397.jpg).
+
+[^zkmk-sharhorod-1844]: [*Зведений каталог метричних книг, що зберігаються в державних архівах України*](https://resource.history.org.ua/cgi-bin/eiu/history.exe?C21COM=2&I21DBN=ELIB&IMAGE_FILE_DOWNLOAD=0&Image_file_name=book%2F0013671.pdf&P21DBN=ELIB#page=275). Упорядники С. Зворський і В. Патик. Київ, 2013. Т. 8, кн. 2. Метричні книги у фондах Державного архіву Хмельницької області. С. 275, Шаргородський рабинат, пп. 5–8. Усі чотири види записів за 1844 рік подано під одним шифром без поділу на літерні частини.
 
 ## Переписи та ревізії
 
