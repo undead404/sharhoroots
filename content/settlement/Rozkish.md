@@ -123,6 +123,15 @@ type: Place
 
 [^moryc-calvary-site]: Януш Ципріан Мориць. [*Sztuka w służbie „geografii zbawienia” — uwagi o projekcie i początkach budowy kalwarii plenerowej w Szarogrodzie na Podolu*](https://bibliotekanauki.pl/articles/1807084.pdf#page=8). *Roczniki Kulturoznawcze*, 2017, т. 8, № 4, с. 152 (PDF-сторінка 8), абзац про вибір місця.
 
+### 2023–2024 — волонтери в колишній школі
+
+У будівлі колишньої школи в Розкоші місцеві жительки плели маскувальні сітки. За спогадами настоятеля [[Sharhorod-catholic|парафії святого Флоріана]] о. Пасхаліса, поки будували храм, у цьому приміщенні відправляли богослужіння.[^suspilne-rozkish-school]
+
+Марія Дядюк разом із матір’ю згуртувала односельців, а священник надав приміщення й облаштував опалення. За словами Людмили Тютюник, матеріали постачав центр «Шаргород оперативний». Від грудня 2023 року до серпня 2024 року волонтерки передали військовим понад 150 сіток.[^suspilne-rozkish-nets]
+
+[^suspilne-rozkish-school]: Юлія Ковалишена. [Репортаж про плетіння сіток у Розкоші](https://suspilne.media/vinnytsia/811707-zitelki-sela-na-vinniccini-peredali-zahisnikam-150-maskuvalnih-sitok/). Суспільне Вінниця, 12 серпня 2024 року, передостанній абзац зі словами о. Пасхаліса.
+[^suspilne-rozkish-nets]: Юлія Ковалишена. [Репортаж про плетіння сіток у Розкоші](https://suspilne.media/vinnytsia/811707-zitelki-sela-na-vinniccini-peredali-zahisnikam-150-maskuvalnih-sitok/). Суспільне Вінниця, 12 серпня 2024 року, вступ, слова Людмили Тютюник і розповідь Марії Дядюк після слів «Зорганізували місцевих».
+
 ## Дотичні справи
 
 | Час       | Архівна справа   | Назва                                                                                                                | Посилання                                                                                                                   | Примітка                                            |
