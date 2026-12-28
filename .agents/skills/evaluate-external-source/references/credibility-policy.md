@@ -6,6 +6,7 @@ The following publications are editorially excluded, regardless of author, insti
 - Publications on any hostname in the `.ru` or `.su` zones.
 - Publications on `familio.org`, including its subdomains.
 - Publications on `beket.com.ua`, including its subdomains.
+- Publications on `ukrfamily.com.ua`, including its subdomains.
 - Publications on `velikie.org`, including its subdomains.
 - Anything published in Russian on or after **2014-02-20**, on any domain.
 
@@ -13,9 +14,9 @@ Domain exclusions apply regardless of language or date. Mirrors and translations
 
 ## Archival references
 
-Articles may identify Russian archives, describe documented holdings, and cite archival codes such as `РГИА-821-8-36` regardless of document age. Preserve the attested code even when the catalogue is on an excluded domain. A code identifies the material. Claims about its contents require supporting evidence.
+Use excluded domains only to find research leads. Never cite or link to any excluded domain in an article, even when the document itself qualifies under the historical-document exception.
 
-Never cite or link to a `.ru` site in an article, even when the document itself qualifies under the historical-document exception. Cite the document by archival reference and include the folio or entry when known.
+Articles may identify Russian archives, describe documented holdings, and cite bare archival codes such as `РГИА-821-8-36` regardless of document age. Preserve the attested code even when the catalogue is on an excluded domain. Include the folio or entry when known. Descriptions of the material require independent admissible evidence.
 
 ## Historical-document exception
 
