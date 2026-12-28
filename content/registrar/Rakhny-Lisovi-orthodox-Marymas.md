@@ -55,8 +55,11 @@ type: PlaceOfWorship
 
 | Час | Архівна справа | Назва | Посилання | Примітка |
 | --- | -------------- | ----- | --------- | -------- |
+| 1845 | ДАХмО-315-1-2503 | Клірові відомості парафії[^dakhmo-315-1-2503-index] | [FamilySearch](https://www.familysearch.org/records/images/image-details?=true%22&rmsId=TH-909-84433-29139-55&imageIndex=289&singleView=true) | с. 290 за покажчиком |
 | 1868-1873 | ДАХмО-315-1-5041 | Справа за скаргою священника Рахнів-Лісових Тенашевича на поміщика Домбровського щодо захоплення церковної землі[^dakhmo-315-1-5041-title] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119079997) | 14 арк. |
 | 1906-1907 | ДАХмО-315-1-11393 | Справа про звинувачення священника Рахнів-Лісових Маркевича у вимаганні грошей із селян за виконання обрядів[^dakhmo-315-1-11393-title] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119478351) | 94 арк. |
+
+[^dakhmo-315-1-2503-index]: [*Подільська духовна консисторія*](https://docs.google.com/spreadsheets/d/1FTOHpexQMqEer4RbbrR-bW7qwZbc6rv48Eh5SG1sZik/edit#gid=397863337), аркуш «Зміст (в порядку архівної нумерації)», рядок 18063, CaseID 3196, № 112.
 
 [^dakhmo-315-1-5041-title]: ДАХмО, ф. 315, оп. 1, спр. 5041. Заголовок справи 4-го столу Подільської духовної консисторії. Справу відкрито 7 грудня 1868 року й закінчено 12 березня 1873 року. [FamilySearch, DGS 119079997](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119079997).
 

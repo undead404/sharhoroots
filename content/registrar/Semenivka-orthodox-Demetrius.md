@@ -44,6 +44,14 @@ type: PlaceOfWorship
 
 [^topohrafichnyi-opys-1799-210]: [Топографічний опис Подільської губернії 1799 р. Вінницький, Ямпільський, Брацлавський повіти](https://arhivevin.cz5.quickconnect.to/d/s/tuj5qyK9RnPeOpbZIdzAhfwdoN75ToPn/xR7Q9mM-za87rjoX_OIueORaSA4OcedP-wr1A3q4lgQo) / за ред. Ю. В. Легуна. Вінниця: ТОВ «Нілан-ЛТД», 2017. 396 с., іл. ISBN 978-966-924-616-5. С. 210, зокрема примітки редактора про власників і річку.
 
+## Дотичні справи
+
+| Час | Архівна справа | Назва | Посилання | Примітка |
+| --- | -------------- | ----- | --------- | -------- |
+| 1800 | ДАХмО-315-1-6757 | Клірові відомості парафії[^dakhmo-315-1-6757-index] | [FamilySearch](https://www.familysearch.org/records/images/image-details?=true%22&rmsId=TH-7722-133021-1163-34&imageIndex=231&singleView=true) | с. 232 за покажчиком |
+
+[^dakhmo-315-1-6757-index]: [*Подільська духовна консисторія*](https://docs.google.com/spreadsheets/d/1FTOHpexQMqEer4RbbrR-bW7qwZbc6rv48Eh5SG1sZik/edit#gid=397863337), аркуш «Зміст (в порядку архівної нумерації)», рядок 31380, CaseID 8578, № 113.
+
 ## Історія
 
 ### 1799

@@ -55,6 +55,14 @@ type: PlaceOfWorship
 | 1859 | ДАХмО-315-1-8469 | [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8469), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459655) | Підшивка |
 | 1861 | ДАХмО-315-1-8563 | [Корені](https://koreni.org.ua/DAKhmO-315-1-8563-Zvedenivka/1/), [ВікіДжерела](https://uk.wikisource.org/wiki/Архів:ДАХмО/315/1/8563), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=115459870) | Підшивка, с. 810–819 за покажчиком Зведенівки й Юліямполя |
 
+## Дотичні справи
+
+| Час | Архівна справа | Назва | Посилання | Примітка |
+| --- | -------------- | ----- | --------- | -------- |
+| 1845 | ДАХмО-315-1-2503 | Клірові відомості парафії[^dakhmo-315-1-2503-index] | [FamilySearch](https://www.familysearch.org/records/images/image-details?=true%22&rmsId=TH-909-84433-29139-55&imageIndex=267&singleView=true) | с. 268 за покажчиком |
+
+[^dakhmo-315-1-2503-index]: [*Подільська духовна консисторія*](https://docs.google.com/spreadsheets/d/1FTOHpexQMqEer4RbbrR-bW7qwZbc6rv48Eh5SG1sZik/edit#gid=397863337), аркуш «Зміст (в порядку архівної нумерації)», рядок 18052, CaseID 3196, № 101.
+
 ## Історія
 
 ### 1757

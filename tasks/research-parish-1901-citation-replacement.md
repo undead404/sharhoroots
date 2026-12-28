@@ -5,6 +5,10 @@ status: queued
 created: 2026-12-08
 article_value: high
 targets:
+  - content/registrar/Derebchyn-orthodox-Michael-Miracle.md
+  - content/registrar/Derebchyn-orthodox-Michael-Sobor.md
+  - content/registrar/Pasynky-orthodox-Marymas.md
+  - content/registrar/Sapizhanka-orthodox-John-Theologian.md
   - content/registrar/Biliany-orthodox-John-Theologian.md
   - content/registrar/Dzhuryn-orthodox-Intercession.md
   - content/registrar/Dzhuryn-orthodox-Marymas.md
@@ -13,7 +17,9 @@ targets:
   - content/registrar/Kalynivka-orthodox-Onuphrius.md
   - content/registrar/Kalytynka-orthodox-Demetrius.md
   - content/registrar/Khomenky-orthodox-Mary-Conception.md
+  - content/registrar/Klekotyna-orthodox-Nicholas.md
   - content/registrar/Kopystyryn-orthodox-Paraskeva.md
+  - content/registrar/Kopystyryn-orthodox-Intercession.md
   - content/registrar/Krasne-catholic.md
   - content/registrar/Lopatyntsi-orthodox-Intercession.md
   - content/registrar/Lozova-orthodox-Nicholas.md
@@ -95,6 +101,11 @@ targets:
 
 | Стаття | Локатор і використання посилання |
 | --- | --- |
+| [Пасинки](../content/registrar/Pasynky-orthodox-Marymas.md#історія) | Звірити за виданням 1901 року відомості про приписку до церков Мовчан і школу грамоти, наведені з посиланнями на Вікіпедію. |
+| [Сапіжанка](../content/registrar/Sapizhanka-orthodox-John-Theologian.md#історія) | Установити сторінки видання для наведених через Вікіпедію відомостей про храм, дзвіницю, шкільні та причтові будівлі й цитати за 1901 рік. |
+| [Деребчин, Чудо Михаїла](../content/registrar/Derebchyn-orthodox-Michael-Miracle.md#історія), [Собор Михаїла](../content/registrar/Derebchyn-orthodox-Michael-Sobor.md#історія) | Звірити кожний поклик через Вікіпедію на єпархіальне видання з окремими описами храмів, зокрема дати спорудження й перебудов, відомості про причт і межі парафій. |
+| [Покровська церква Копистирина](../content/registrar/Kopystyryn-orthodox-Intercession.md#історія) | Звірити з виданням 1901 року посилання на Вікіпедію щодо будівництва храмів, переказу про гайдамаків, школи й дарунка Кохановського, об’єднання парафій, приміщень і складу причту. |
+| [Миколаївська церква Нової Мурафи](../content/registrar/Klekotyna-orthodox-Nicholas.md#історія) | Звірити цитату з посиланням на українську Вікіпедію з текстом видання 1901 року. Встановити сторінку для згадки про Слободу, перерозподіл парафіян у 1830–1831 роках, існування храму в 1706 році, його закриття й передачу майна в 1875 році. |
 | [Церква Покрови Богородиці, Джурин](../content/registrar/Dzhuryn-orthodox-Intercession.md) | Підрозділи 1764, 1868, 1894, 1899 і 1901 років. Храм, школа, причт і цитований опис |
 | [Церква Різдва Богородиці, Джурин](../content/registrar/Dzhuryn-orthodox-Marymas.md) | Цитата про передмістя, відокремлення парафії, храм, причт і школу |
 | [Церква Святого Димитрія, Голинчинці](../content/registrar/Holynchyntsi-orthodox-Demetrius.md) | Підрозділи 1866, 1868, 1873, 1883 і 1901 років. Храм, причтові будинки й школа |

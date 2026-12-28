@@ -46,8 +46,11 @@ type: PlaceOfWorship
 
 | Час | Архівна справа | Назва | Посилання | Примітка |
 | --- | -------------- | ----- | --------- | -------- |
+| 1800 | ДАХмО-315-1-6757 | Клірові відомості парафії[^dakhmo-315-1-6757-index] | [FamilySearch](https://www.familysearch.org/records/images/image-details?=true%22&rmsId=TH-7722-133021-1163-34&imageIndex=181&singleView=true) | с. 182 за покажчиком |
 | 1834-1835 | ДАХмО-315-1-3849 | Справа про ймовірне захоплення церковної землі Пасинок священником Григорієм Танашевичем[^dakhmo-315-1-3849-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118892499) | 26 арк. за обкладинкою, 34 арк. за внутрішнім заголовком. |
 | 1860-1861 | ДАХмО-315-1-5614 | Справа щодо звинувачення священника Пасинок Городецького у вимаганні грошей із селян за релігійні обряди[^dakhmo-315-1-5614-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119080724) | 80 арк. |
+
+[^dakhmo-315-1-6757-index]: [*Подільська духовна консисторія*](https://docs.google.com/spreadsheets/d/1FTOHpexQMqEer4RbbrR-bW7qwZbc6rv48Eh5SG1sZik/edit#gid=397863337), аркуш «Зміст (в порядку архівної нумерації)», рядок 31355, CaseID 8578, № 88.
 
 ## Історія
 

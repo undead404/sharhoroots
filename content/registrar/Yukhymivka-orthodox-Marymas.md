@@ -58,9 +58,15 @@ type: PlaceOfWorship
 
 | Час  | Архівна справа  | Назва                                                                                      | Посилання | Примітка |
 | ---- | --------------- | ------------------------------------------------------------------------------------------ | --------- | -------- |
+| 1800 | ДАХмО-315-1-6757 | Клірові відомості Богородичної церкви в Юхимівці[^dakhmo-315-1-6757-index] | [FamilySearch](https://www.familysearch.org/records/images/image-details?=true%22&rmsId=TH-7722-133021-1163-34&imageIndex=85&singleView=true) | с. 86 за покажчиком |
 | 1822-1824 | ДАХмО-315-1-1818 | Справа про рукоположення Якова Звенигродського на священника Юхимівки[^dakhmo-315-1-1818-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118775221) | 84 арк. |
 | 1843-1868 | ДАХмО-196-1-12183 | Апеляційна справа щодо ймовірного захоплення поміщиком Жабоклицьким земель і лісу парафіяльної церкви Юхимівки[^dakhmo-196-1-12183-case] | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=125008539) |  |
+| 1845 | ДАХмО-315-1-2503 | Клірові відомості Богородичної церкви в Юхимівці[^dakhmo-315-1-2503-index] | [FamilySearch](https://www.familysearch.org/records/images/image-details?=true%22&rmsId=TH-909-84433-29139-55&imageIndex=154&singleView=true) | с. 155 за покажчиком |
 | 1863 | ДАВіО-474-3-126 | Справа про зрубування лісу в Єфимівській державній дачі парафіяльним священником Зіневичем |           |          |
+
+[^dakhmo-315-1-2503-index]: [*Подільська духовна консисторія*](https://docs.google.com/spreadsheets/d/1FTOHpexQMqEer4RbbrR-bW7qwZbc6rv48Eh5SG1sZik/edit#gid=397863337), аркуш «Зміст (в порядку архівної нумерації)», рядок 18011, CaseID 3196, № 60.
+
+[^dakhmo-315-1-6757-index]: [*Подільська духовна консисторія*](https://docs.google.com/spreadsheets/d/1FTOHpexQMqEer4RbbrR-bW7qwZbc6rv48Eh5SG1sZik/edit#gid=397863337), аркуш «Зміст (в порядку архівної нумерації)», рядок 31307, CaseID 8578, № 40.
 
 ## Історія
 
