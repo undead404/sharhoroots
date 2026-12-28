@@ -119,6 +119,10 @@ type: Organization
 
 Імператорським указом осідок архієпископа визначили в [Кам'янці](https://uk.wikipedia.org/wiki/Кам%27янець-Подільський), тож єпископ Іоанникій переїхав туди із Шаргорода ([П.Є.В. (1863) № 14](https://archive.org/details/podillya_vidomosti/PEV.1863/page/n709/mode/2up), [П.Є.В. (1865) № 20](https://archive.org/details/podillya_vidomosti/PEV.1865/page/869/mode/2up)).
 
+За Кшиштофом Рафалом Прокопом, єпископ Іоанникій Полонцький до переїзду в Кам’янець 1799 року мешкав у Шаргороді в колишньому [[Sharhorod-basilian-monastery|василіянському монастирі]].[^prokop-325]
+
+[^prokop-325]: Кшиштоф Рафал Прокоп. [*Biskupi kamienieccy od średniowiecza do współczesności. Szkice biograficzne*](https://sbc.org.pl/Content/458924/PDF/BISKUPI%20KAMIENIECCY.pdf#page=329). Biały Dunajec–Ostróg, 2007, с. 325–326 (PDF 329–330).
+
 ### 1800
 
 Архімандрита Гавриїла звільнили від управління Шаргородським монастирем першого класу за синодальним указом від 10 квітня 1800 року, призначивши пенсію 300 рублів на рік ([ЦДІАК, ф. 127, оп. 215, спр. 25, арк. 6, кадр 7](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114182274)). Цього ж року він [[Sharhorod-theological-seminary#Ректори й префекти|залишив посаду ректора семінарії]].[^seminary-leadership-1865]

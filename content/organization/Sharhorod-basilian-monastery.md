@@ -61,6 +61,12 @@ type: Organization
 [^stetsyk-krasytskyi-223]: Юрій Стецик. [«Монахи Люблінського василіанського монастиря (1748–1779 рр.): біографічні відомості»](https://bibliotekanauki.pl/articles/607650.pdf#page=16). *Annales Universitatis Mariae Curie-Skłodowska. Sectio F*, 2017, т. 72, с. 222–223, біограма Сильвана Красицького.
 [^stetsyk-konskyi-221]: Юрій Стецик. [«Монахи Люблінського василіанського монастиря (1748–1779 рр.): біографічні відомості»](https://bibliotekanauki.pl/articles/607650.pdf#page=15). *Annales Universitatis Mariae Curie-Skłodowska. Sectio F*, 2017, т. 72, с. 221, біограма Атанасія Конського.
 
+### До 1763 року — навчання Олексія Анджейовського
+
+За біографією Олексія Анджейовського, яку написав Міхал Ковалюк, майбутній унійний священник навчався у василіян у Шаргороді. 1763 року він уже став парохом. Років навчання Ковалюк не вказує.[^kowaluk-58]
+
+[^kowaluk-58]: Міхал Ковалюк. [«Andrzejowski Aleksy»](https://sbc.org.pl/Content/359310/PDF/78.pdf#page=59). *Materiały do wołyńskiego słownika biograficznego*, за редакцією Вітольда Юзефа Коваліва. Biały Dunajec–Ostróg, 2012, с. 58–59 (PDF 59–60).
+
 ### 1765 — міська парафія
 
 За Беатою Лоренс, 1765 року шаргородська парафія, якою опікувалися базиліани при [[Sharhorod-orthodox-John-Forerunner|церкві Івана Предтечі]], налічувала 392 вірних.[^lorens-sharhorod-parish-1765]
