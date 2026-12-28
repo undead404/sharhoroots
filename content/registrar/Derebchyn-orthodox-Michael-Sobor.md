@@ -22,7 +22,7 @@ type: PlaceOfWorship
 
 | Роки                                   | Архівна справа    | Посилання                                                                                                                                                                       | Примітка |
 | -------------------------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1770-1805                              | ЦДІАК-224-1-308   | [FamilySearch](https://www.familysearch.org/records/images/search-results?imageGroupNumbers=4810519)                                                                            |          |
+| 1770-1805 | ЦДІАК-224-1-308 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/51376#file-1439313), [FamilySearch](https://www.familysearch.org/records/images/search-results?imageGroupNumbers=4810519) | Церква Святого Архангела Михаїла, 73 арк.[^tsdiak-224-1-308] |
 | 1796                                   | ДАХмО-315-1-6679  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114926675)                                                                       | Підшивка |
 | 1798                                   | ДАХмО-315-1-6735  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929549)                                                                       | Підшивка |
 | 1800                                   | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                                                                       | Підшивка |
@@ -41,6 +41,8 @@ type: PlaceOfWorship
 | 1895-1902                              | ДАВіО-904-26-133  |                                                                                                                                                                                 |          |
 | 1907-1913                              | ДАВіО-904-26-206  |                                                                                                                                                                                 |          |
 | 1914, 1916-1918                        | ДАВіО-904-26-243  |                                                                                                                                                                                 |          |
+
+[^tsdiak-224-1-308]: ЦДІАК, ф. 224, оп. 1, спр. 308. [Картка справи](https://archium.cdiak.archives.gov.ua/files/51376/), заголовок, крайні дати й обсяг.
 
 ## Сповідні розписи
 

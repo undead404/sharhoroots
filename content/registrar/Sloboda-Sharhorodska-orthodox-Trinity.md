@@ -26,9 +26,12 @@ type: PlaceOfWorship
 
 ## Метричні книги
 
+У каталозі ЦДІАК одну метричну книгу церкви Пресвятої Трійці віднесено до села Шаргородська Слобода, а іншу — до містечка Шаргород. За самими назвами місць важко встановити, чи обидві книги вели в одній парафії.[^tsdiak-224-1-1432][^tsdiak-224-1-1436]
+
 | Роки      | Архівна справа   | Посилання                                                                                                                                                                       | Примітка                                           |
 | --------- | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| 1790-1795 | ЦДІАК-224-1-1436 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=110170033)                                                                       |                                                    |
+| 1764-1809 | ЦДІАК-224-1-1432 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52510#file-1522036) | Село Шаргородська Слобода, 83 арк.[^tsdiak-224-1-1432] |
+| 1790-1795 | ЦДІАК-224-1-1436 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52514#file-1523629), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=110170033) | Містечко Шаргород, 16 арк.[^tsdiak-224-1-1436] |
 | 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929501)                                                                       | Підшивка. Шлюб, смерть                             |
 | 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                                                                       | Підшивка                                           |
 | 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643)                                                                       | Підшивка                                           |
@@ -42,6 +45,10 @@ type: PlaceOfWorship
 | 1897-1902 | ДАВіО-904-26-141 |                                                                                                                                                                                 |                                                    |
 | 1903-1909 | ДАВіО-904-26-184 |                                                                                                                                                                                 |                                                    |
 | 1910-1921 | ДАВіО-904-26-218 |                                                                                                                                                                                 |                                                    |
+
+[^tsdiak-224-1-1432]: ЦДІАК, ф. 224, оп. 1, спр. 1432. [Картка справи](https://archium.cdiak.archives.gov.ua/files/52510/), заголовок, крайні дати й обсяг.
+
+[^tsdiak-224-1-1436]: ЦДІАК, ф. 224, оп. 1, спр. 1436. [Картка справи](https://archium.cdiak.archives.gov.ua/files/52514/), заголовок, крайні дати й обсяг.
 
 ## Сповідні розписи
 

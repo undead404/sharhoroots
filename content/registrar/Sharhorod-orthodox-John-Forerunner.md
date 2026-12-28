@@ -46,9 +46,9 @@ type: PlaceOfWorship
 
 | Роки      | Архівна справа   | Посилання                                                                                                                                                                                | Примітка               |
 | --------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
-| 1749-1759 | ЦДІАК-224-1-1431 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52509/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110648177)  |                        |
+| 1749-1759 | ЦДІАК-224-1-1431 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52509/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110648177) | 27 арк. У каталозі ЦДІАК — церква Святого Архангела Михаїла. Належність до парафії Івана Предтечі непевна[^tsdiak-224-1-1431] |
 | 1760-1784 | ЦДІАК-224-2-191  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/119205/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110650928) |                        |
-| 1787-1796 | ЦДІАК-224-1-1435 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52513/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110169786)  |                        |
+| 1787-1796 | ЦДІАК-224-1-1435 | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52513/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110169786) | 56 арк. У каталозі ЦДІАК — церква Святого Архангела Михаїла. Належність до парафії Івана Предтечі непевна[^tsdiak-224-1-1435] |
 | 1798      | ДАХмО-315-1-6728 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929501)                                                                                | Шлюб, смерть. Підшивка |
 | 1800      | ДАХмО-315-1-6773 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                                                                                | Підшивка               |
 | 1806      | ДАХмО-315-1-6859 | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643)                                                                                | Підшивка               |
@@ -65,6 +65,10 @@ type: PlaceOfWorship
 | 1901-1904 | ДАВіО-904-26-162 |                                                                                                                                                                                          |                        |
 | 1905-1907 | ДАВіО-904-26-187 |                                                                                                                                                                                          |                        |
 | 1911-1915 | ДАВіО-904-26-220 |                                                                                                                                                                                          |                        |
+
+[^tsdiak-224-1-1435]: ЦДІАК, ф. 224, оп. 1, спр. 1435. [Картка справи](https://archium.cdiak.archives.gov.ua/files/52513/), заголовок і кількість аркушів.
+
+[^tsdiak-224-1-1431]: ЦДІАК, ф. 224, оп. 1, спр. 1431. [Картка справи](https://archium.cdiak.archives.gov.ua/files/52509/), заголовок і кількість аркушів.
 
 ## Сповідні розписи
 
