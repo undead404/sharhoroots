@@ -152,6 +152,35 @@ type: Organization
 
 Для мікрофільмів 23, 25 і 26 покажчик подає кількість імен лише для списків або добірок загалом.
 
+У 1990–1993 роках чернівецька організація євреїв, які пережили Голокост, зібрала заяви для отримання виплат. У [покажчику заяв](https://collections.ushmm.org/findingaids/RG-31.020_01_fnd_en.pdf#page=4) назву `Shargorod` можна знайти в графі `Description`. Частина записів повторюється в описах мікрофіш 21 і 22. У списку перед тире вказано мікрофішу й теку (`Microfiche/Folder`), після тире — номери заяв.[^ushmm-rg31020-sharhorod]
+
+- 4/3 — 61, 67, 75.
+- 5/3 — 91, 92, 93, 95, 96.
+- 5/4 — 104, 106, 107.
+- 6/4 — 114.
+- 8/6 — 190.
+- 10/1 — 222.
+- 10/2 — 235.
+- 14/5 — 342, 343.
+- 15/6 — 361.
+- 18/1 — 418.
+- 18/2 — 432, 438.
+- 19/3 — 466.
+- 20/3 — 475, 482, 483.
+- 21/4 або 22/4 — 513.
+- 24/6 — 578.
+- 29/3 — 717.
+- 30/1 — 753.
+- 31/1 — 763, 765.
+- 32/2 — 802, 809.
+- 33/2 — 812.
+- 33/3 — 828, 829, 840, 841.
+- 35/3 — 878, 894.
+
+В описі заяви № 488 (20/3, с. 18) є також назва `Shragorod`. Її варто звірити із заявою.
+
+[^ushmm-rg31020-sharhorod]: Меморіальний музей Голокосту США. [*Chernivtsi Jewish Survivors Organization affidavits*](https://collections.ushmm.org/findingaids/RG-31.020_01_fnd_en.pdf), RG-31.020, с. 1–2 (походження збірки) і 4–32 (описи заяв).
+
 | Час | Архівна справа | Назва | Посилання | Примітка |
 | --- | --- | --- | --- | --- |
 | 1753-1767 | ЦДІАЛ-181-2-991 | Податкове зобов’язання та матеріали про рабинів.[^jewishgen-project-796] | | Шаргород згадано в описі матеріалів про рабинів. |
@@ -171,8 +200,15 @@ type: Organization
 | 1918-1920 | ДАВіО-Р4155-1-40 | Документи івритом.[^jewishgen-project-1072] | | Звернення громади Шаргорода по допомогу у відкритті школи з викладанням івритом і звернення організації «Кадіма» до міста. |
 | 1919 | ДАВіО-Р4155-1-20а | Листування та оголошення з фонду Могилів-Подільської єврейської громадської управи.[^jewishgen-project-1452] | | Матеріали про організацію громадських управ Шаргорода й Джурина. |
 | 1919      | ЦДАВО-3301-2-42  | Телеграма голови **єврейської громади** про погроми у м. Шаргород і м. Мурафа                                                                        | [ЦДАВО - Архіум](https://e-resource.tsdavo.gov.ua/file-viewer/21604/) |  |
-| 1940-1944 | USHMM RG-25.021M, File III-373 | Матеріали про табори в Могилеві, Шаргороді, Лучинці й Тульчині та дітей із Трансністрії |  | Підшивка. [Опис в Archival.name](https://archival.name/archives/inventories/?pl=%C8%98argorod). |
-| 1942-1944 | USHMM RG-25.021M, File III-689A | Допомога євреям, депортованим до Шаргорода |  | Відділ допомоги Центрального бюро румунських євреїв. [Опис в Archival.name](https://archival.name/archives/inventories/?pl=Sharhorod). |
+| 1940-1944 | USHMM RG-25.021M, File III-373 | Матеріали про табори в Могилеві, Шаргороді, Лучинці й Тульчині та про дітей із Трансністрії[^ushmm-rg25021m-iii-373] |  | Мікрофільм 15, 126 с. Підшивка. [Опис в Archival.name](https://archival.name/archives/inventories/?pl=%C8%98argorod). |
+| 1941-1944 | USHMM RG-15.084M, 3016847 | Відомості про діяльність підпільної організації у Шаргородському гетто[^ushmm-rg15084m-6847] |  | У покажчику замість імені стоїть N. N. |
+| 1942-1944 | USHMM RG-25.021M, File III-689A | Допомога євреям, депортованим до Шаргорода[^ushmm-rg25021m-iii-689a] |  | Мікрофільм 49, 338 с. Відділ допомоги Єврейського центру Румунії (CER). [Опис в Archival.name](https://archival.name/archives/inventories/?pl=Sharhorod). |
+
+[^ushmm-rg25021m-iii-373]: Меморіальний музей Голокосту США. [*Selected records relating to the Holocaust in Romania*](https://collections.ushmm.org/findingaids/RG-25.021M_01_fnd_en.pdf#page=22), RG-25.021M, с. 22, мікрофільм 15, опис справи III-373.
+
+[^ushmm-rg25021m-iii-689a]: Меморіальний музей Голокосту США. [*Selected records relating to the Holocaust in Romania*](https://collections.ushmm.org/findingaids/RG-25.021M_01_fnd_en.pdf#page=53), RG-25.021M, с. 53, мікрофільм 49, опис справи III-689A. [С. 54](https://collections.ushmm.org/findingaids/RG-25.021M_01_fnd_en.pdf#page=54), пояснення абревіатури CER на початку опису мікрофільму 51.
+
+[^ushmm-rg15084m-6847]: Меморіальний музей Голокосту США. [Польськомовний покажчик](https://collections.ushmm.org/findingaids/RG-15.084M_02_nam_pl.pdf#page=626), RG-15.084M, с. 626, № 6847, 3016847, N. N.
 
 [^jewishgen-collection-1977]: JewishGen Ukraine Research Division, [колекція 1977](https://www.jewishgen.org/Ukraine/RES_collection.asp?id=1977), поля «Description» і «Time frame», CAHJP HM2/9380.1, 1854–1855. [проєкт 662](https://www.jewishgen.org/Ukraine/RES_project.asp?id=662) подає ті самі роки, [проєкт 660](https://www.jewishgen.org/Ukraine/RES_project.asp?id=660) під тим самим шифром вказує 1838 рік.
 
@@ -1146,12 +1182,16 @@ type: Organization
 - Комітет єврейських делегацій. [*The pogroms in the Ukraine under the Ukrainian governments (1917–1920): historical survey with documents and photographs*](https://www.bibliotheque-numerique-aiu.org/idurl/1/16904). Лондон, Дж. Бейл і Даніельссон, 1927. Англомовне видання збірника про погроми. Шаргород — [с. 85, кадр 106](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000106&q=Shargorod) і [с. 87, кадр 108](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000108&q=Shargorod). [Додаток №42, кадри 240–241](https://www.bibliotheque-numerique-aiu.org/viewer/16904/?medianame=FR_AIU_L_U1857_000240&q=Shargorod).
 - [*Эхо*](https://www.epaveldas.lt/static/lnb-bucket/LIBIS000000320564/LIBIS000000320564-1927-Nr243/original/0002-LIBIS000000320564-1927-Nr243.jpg), № 243 (2229), 26 жовтня 1927 року. С. 2, кадр 0002, кінець другої й початок третьої колонки. Шаргородський епізод у газетному висвітленні процесу Шварцбарда в Парижі.
 
-### Фотографії синагоги й житлових будинків
+- Макс Ґлюкман. Рукопис про Шаргород *Skizzen fin Sargorod*. Меморіальний музей Голокосту США, [опис збірки](https://collections.ushmm.org/search/catalog/irn513171), RG-68.029M, розділ *Local stories*.
+
+### Світлини синагоги й житлової забудови
 
 - Шаргородська синагога. [Фронтальний вигляд](https://www.pslava.info/ShargorodM_Synagoga_Shargorod24,341814.html), [портал](https://www.pslava.info/ShargorodM_Synagoga_Shargorod26,341812.html), [стовпи й склепіння](https://www.pslava.info/ShargorodM_Synagoga_Shargorod27,341811.html), [кафедра проповідника](https://www.pslava.info/ShargorodM_Synagoga_Shargorod30,341808.html), [світильник](https://www.pslava.info/ShargorodM_Synagoga_Shargorod32,341806.html) і [рельєф із семисвічником](https://www.pslava.info/ShargorodM_Synagoga_Shargorod33,341805.html).
 - [Єврейська житлова забудова Шаргорода](https://www.pslava.info/ShargorodM_JevrejskiZhytloviBudynky_Shargorod05,341833.html) та [окремий будинок](https://www.pslava.info/ShargorodM_JevrejskiZhytloviBudynky_Shargorod09,341829.html).
 
 «Прадідівська слава» приписує ці фотографії Стефанові Таранушенку й Павлові Жолтовському та попередньо датує їх 1920-ми роками.
+
+- Рита Островська. [*Jews in the Ukraine : 1989-1994 : shtetls*](https://collections.ushmm.org/search/catalog/bib91683), розділ *Shargorod, 1989–1992*. Меморіальний музей Голокосту США, [*Juden in der Ukraine : 1989-1994 : Städtl*](https://collections.ushmm.org/search/catalog/bib23959).
 
 ### Газетні матеріали
 

@@ -1684,11 +1684,21 @@ type: Place
 
 Джо Лейнбурд із Сучави згадував, як ішов із Могилева-Подільського до Мурафи разом із батьками Натаном і Леєю, братом Джейкобом та дядьком. За його спогадом, у колоні було близько 250 євреїв із різних міст. Дорога тривала щонайменше три дні. Люди ночували в полі, їм не видавали їжі й води, забороняли зупинятися й допомагати тим, хто відставав.[^murafa-leinburd-march]
 
+Сильвія Лавон згадувала, що її родина винаймала в Мурафі будинок разом з іншими сім’ями. Свій куток кожна сім’я відгороджувала ковдрами або одягом. Мати Сильвії шила взуття з капелюхів і цупкого матеріалу, а підошви робила з мотузки. Місцевий столяр виготовляв для неї дерев’яні клинці для підборів. Сама Сильвія продавала взуття селянам.[^ushmm-lavon-murafa]
+
+[^ushmm-lavon-murafa]: Сильвія Лавон. [Інтерв’ю від 7 серпня 1984 року](https://collections.ushmm.org/search/catalog/irn505026), Меморіальний музей Голокосту США, RG-50.091.0085. [Резюме, с. 1](https://collections.ushmm.org/oh_findingaids/RG-50.091.0085_sum_en.pdf#page=1), [перша частина, с. 3](https://collections.ushmm.org/oh_findingaids/RG-50.091.0085_01_trs_en.pdf#page=3) (оренда й пошиття взуття) та [с. 9–10](https://collections.ushmm.org/oh_findingaids/RG-50.091.0085_01_trs_en.pdf#page=9) (назва села). За автоматичною транскрипцією 3Play Media, без звірки з аудіозаписом.
+
 [^murafa-ushmm-population]: Овідіу Крянґе. «Murafa» // [*The United States Holocaust Memorial Museum Encyclopedia of Camps and Ghettos, 1933–1945. Volume III: Camps and Ghettos under European Regimes Aligned with Nazi Germany*](https://polejeanmoulin.com/resources/USHMM-Encyclopedia-Camps-Ghettos-Vol-III-2.pdf). Редактор тому Джозеф Р. Вайт. Видавництво Індіанського університету, 2018. С. 721, абзаци про створення гетто, прибуття та розселення депортованих.
 
 [^murafa-rosen-arrival]: Сара Розен. [*Surviving in Murafa Ghetto: A Case Study of One Ghetto in Transnistria*](https://www.eylonconsulting.com/bukovina/blog/wp-content/uploads/2017/04/Murafa-Ghetto-14.7.pdf). С. 6–7, розділ про прибуття депортованих. Свідчення цитовані опосередковано за дослідженням.
 
 [^murafa-leinburd-march]: Джо Лейнбурд. [«Joe Leinburd»](https://memoirs.azrielifoundation.org/exhibits/sustaining-memories/joe-leinburd/#marching-through-terror). Фундація Азріелі, проєкт *Sustaining Memories*, запис підготовлено в співпраці з Мішель Кестен. «Marching through Terror», абзаци про шлях до Мурафи. Імена рідних наведено в «Suceava before the War», в абзаці про батькову крамницю й підписі до родинної світлини (Сучава, близько 1925 року).
+
+За біографічним описом Меморіального музею Голокосту США, Мойссі Брандманн та його родина після депортації перебували в Мурафі від листопада 1941 до березня 1944 року.[^ushmm-brandmann-murafa] За даними того ж музею, Авраам Ґетман після втечі з Любомля 1942 року був ув’язнений у Мурафі до березня 1944 року.[^ushmm-getman-murafa]
+
+[^ushmm-brandmann-murafa]: Меморіальний музей Голокосту США, [портрет Мойссі Брандманна](https://collections.ushmm.org/search/catalog/pa1118080), 30 жовтня 1941 року, поле *Biography*, абзац про депортацію до Мурафи.
+
+[^ushmm-getman-murafa]: Меморіальний музей Голокосту США, [збірка Авраама Ґетмана](https://collections.ushmm.org/search/catalog/irn514815), 2003.447.1, поле *Biography*, абзац про втечу з Любомля.
 
 У щоденнику за 26 грудня 1941 року Міріам Корбер записала, що Бонді знову пішов [[Dzhuryn-judaic#1941 — помешкання родини Міріам Корбер|із Джурина до Мурафи]], щоб заробити кілька рублів.[^korber-1941-12-26]
 
@@ -1967,6 +1977,27 @@ type: Place
 
 У покажчику мікрофільмів Меморіального музею Голокосту США до збірки документів ДАВіО за 1941–1943 роки Мурафа зазначена серед поселень, охоплених квитанціями одержувачів допомоги від Центрального бюро румунських євреїв (мікрофільми 14 і 15) та іменним списком (другий список на мікрофільмі 23).[^ushmm-rg31011m-reels14-15-23] На мікрофільмі 26 описано окрему добірку іменних квитанцій євреїв із Мурафи, [[Dzhuryn|Джурина]], [[Sharhorod|Шаргорода]] й Могилева-Подільського. У покажчику кількість імен наведено для цілих добірок без розподілу за поселеннями.[^ushmm-rg31011m-reel26]
 
+У покажчику Меморіального музею Голокосту США Мурафу вказано як місце народження в записі про людину 1919 року народження.[^ushmm-murafa-birthplace]
+
+[^ushmm-murafa-birthplace]: Меморіальний музей Голокосту США, [покажчик RG-31.027](https://collections.ushmm.org/findingaids/RG-31.027_01_fnd_en.pdf#page=25), с. 25, графа *Place of Birth*, запис близько 2003 року, `Murafa, Ukraine`.
+
+У 1990–1993 роках чернівецька організація євреїв, які пережили Голокост, зібрала заяви для отримання виплат. У [покажчику заяв](https://collections.ushmm.org/findingaids/RG-31.020_01_fnd_en.pdf#page=4) назву `Murafa` можна знайти в графі `Description`. Частина записів повторюється в описах мікрофіш 21 і 22. У списку перед тире вказано мікрофішу й теку (`Microfiche/Folder`), після тире — номери заяв.[^ushmm-rg31020-murafa]
+
+- 19/3 — 455, 464.
+- 21/4 або 22/4 — 504, 505, 520.
+- 23/5 — 556, 565.
+- 25/1 — 612.
+- 26/2 — 631.
+- 27/3 — 665, 666.
+- 29/3 — 702.
+- 30/1 — 731.
+- 32/2 — 794.
+- 34/3 — 872.
+
+За самими заявами варто перевірити ще три написання з покажчика — `Murafe` (5/3, № 101), `Muraf` (17/6, № 402) і `Murafy` (22/5, № 545).
+
+[^ushmm-rg31020-murafa]: Меморіальний музей Голокосту США. [*Chernivtsi Jewish Survivors Organization affidavits*](https://collections.ushmm.org/findingaids/RG-31.020_01_fnd_en.pdf), RG-31.020, с. 1–2 (походження збірки) і 4–32 (описи заяв).
+
 [^ushmm-rg31011m-reels14-15-23]: Меморіальний музей Голокосту США. [*Vinnitsa Oblast Archive Records*, RG-31.011M](https://collections.ushmm.org/findingaids/RG-31.011M_01_fnd_en.pdf#page=10), с. 10, мікрофільми 14 і 15, мікрофільм 23, другий список. Крайні дати збірки — на с. 1, умови перегляду — у [картці збірки](https://collections.ushmm.org/search/catalog/irn508288).
 
 [^ushmm-rg31011m-reel26]: Меморіальний музей Голокосту США. [*Vinnitsa Oblast Archive Records*, RG-31.011M](https://collections.ushmm.org/findingaids/RG-31.011M_01_fnd_en.pdf#page=11), с. 11, мікрофільм 26, квитанції.
@@ -2009,6 +2040,7 @@ type: Place
 | 1939 | ДАВіО-Р3966-1-12 | Відомості про роботу водяного млина в Старій Мурафі |  | Арк. 99 за [карткою Географічної картотеки ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_), `077-с. Станіславчик-Степанівка/05/0501.jpg`. |
 | 1941 | ДАВіО-Р2355-2-13 | Відомості про земельну площу колгоспів «Іскра» та «8-го березня» в Старій Мурафі |  | Арк. 81 за [карткою Географічної картотеки ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_), `077-с. Станіславчик-Степанівка/05/0503.jpg`. |
 | 1942 | Національні архіви Румунії, спр. 166/42 | Звіти Генерального інспекторату жандармерії[^ushmm-rg25002m-file166] |  | У звіті про Могилівський повіт за описом згадано виявлення в Мурафі комуністичного осередку. |
+| 1942-1944 | USHMM RG-25.021M, File III-702 | Розподіл допомоги Єврейського центру Румунії (CER) в окрузі Могилів, іменні списки й особисті прохання про допомогу[^ushmm-rg25021m-iii-702] |  | Мікрофільм 50, 585 с. У списках є Джурин і Мурафа. |
 | 1943-1944 | ДАВіО-Р4897-1-33 | Річний статистичний звіт неповної середньої школи Старої Мурафи |  | Звіт від 26 липня 1944 року. Арк. 171 за [карткою Географічної картотеки ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_), `077-с. Станіславчик-Степанівка/05/0507.jpg`. |
 | 1944 | ДАВіО-Р1683-1-22 | Відомості про суму збитків, завданих окупантами колгоспу в Старій Мурафі |  | Арк. 145 за [карткою Географічної картотеки ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_), `077-с. Станіславчик-Степанівка/05/0515.jpg`. |
 | 1944 | ДАВіО-Р4897-1-10 | Відомості про стан школи в Старій Мурафі |  | Арк. `54-и`, `54-к` за [карткою Географічної картотеки ДАВіО](https://arhivevin.quickconnect.to/d/s/604510990779853039/ppYA4DOWfXARrIPxkOHgveN1qX3r5r05-G7.A1sWoYwg_), `077-с. Станіславчик-Степанівка/05/0511.jpg`. |
@@ -2028,6 +2060,8 @@ type: Place
 [^jewishgen-project-1077]: JewishGen Ukraine Research Division, [проєкт 1077](https://www.jewishgen.org/Ukraine/RES_project.asp?id=1077), поле «Description». Опис картки згадує відомості з Мурафи про кількість родин і наявність єврейської школи. Для копії вказано два можливі шифри CAHJP, HM2/9944.1 і HM2/9944.2.
 
 [^jewishgen-project-1452]: JewishGen Ukraine Research Division, [проєкт 1452](https://www.jewishgen.org/Ukraine/RES_project.asp?id=1452), поле «Description». Опис картки називає матеріали про організацію управ Джурина й Шаргорода та звернення громади Мурафи. Копія CAHJP HM2/9944.3. Для цієї справи [запис 166285 у покажчику USHMM RG-31.075](https://collections.ushmm.org/search/catalog/irn36894?rsc=166285&cv=0) описує листування й оголошення Могилів-Подільської єврейської громади.
+
+[^ushmm-rg25021m-iii-702]: Меморіальний музей Голокосту США. [*Selected records relating to the Holocaust in Romania*](https://collections.ushmm.org/findingaids/RG-25.021M_01_fnd_en.pdf#page=54), RG-25.021M, с. 54, мікрофільм 50, опис справи III-702 та пояснення абревіатури CER на початку опису мікрофільму 51.
 
 [^ushmm-rg25002m-file166]: Меморіальний музей Голокосту США. [*Selected Records from the Romanian National Archives, 1939–1946*, RG-25.002M](https://collections.ushmm.org/findingaids/RG-25.002M_01_fnd_en.pdf#page=39), с. 39, мікрофільм 31, спр. 166/42, 1942, 97 с. [Каталожний опис справи у фонді Міністерства внутрішніх справ](https://portal.ehri-project.eu/units/ro-003174-ministry_interior-dosar_file_166_42).
 
@@ -2062,6 +2096,9 @@ type: Place
   - [Роза С., HVT 3295](https://fortunoff.aviaryplatform.com/r/5m6251fp5k) ([опис EHRI](https://portal.ehri-project.eu/units/us-005583-hvt_3295)).
 
 - Клара Шехтер. [*Was ich durchgemacht habe*](https://books.google.com/books/about/Was_ich_durchgemacht_habe.html?id=0D0pAQAAMAAJ). За редакцією Ергарда Роя Віна. Hartung-Gorre, 1996. 133 с. ISBN 9783896490780. За анотацією Google Books, на с. 22–107 уміщено лист із Мурафського гетто за 1943 рік у латинській транскрипції з їдишу та в німецькому перекладі.
+- [*The Holocaust and local history*](https://collections.ushmm.org/search/catalog/bib221228), розділ про виживання в Мурафському гетто за змістом у каталозі Меморіального музею Голокосту США.
+- [*A light in the clouds*](https://collections.ushmm.org/search/catalog/bib284706). Спогади зі згадкою про Мурафу за анотацією музею.
+
 - Йосиф Кац. [*Iosif Kats memoir*](https://collections.ushmm.org/search/catalog/irn502040). Меморіальний музей Голокосту США, 2006.140. За описом музею, в рукописі автор згадує, як у березні 1944 року дістався Мурафи й зустрів там батька.
 - [Особові документи Михайла й Абрама Гершманів](https://portal.ehri-project.eu/units/il-002798-4019581-o_32_2). Яд Вашем, O.32/2. Каталожний опис згадує документ про участь Абрама Гершмана в підпіллі в Мурафі Вінницької області.
 
