@@ -21,6 +21,8 @@ The parent verifies the research outcome and owns `status`, `targets`, and queue
 
 Give the editor the scope and constraints, existing article or candidate paths, entry points to the notes, supplied evidence if any, and an ignored draft path. The editor follows [edit-historical-prose](../skills/edit-historical-prose/SKILL.md) and independently searches original records in `tasks/` and `sources/`. Identified notes, aliases and previous findings are starting points. An ingestion or other narrowly scoped command still limits what can be added to the article and which operations are authorized.
 
+On both first review and resumption, apply the current [editorial selection policy](../../EDITORIAL.md#відбір-історичних-відомостей) to pending findings. An older task asking for article additions requires editorial review even when the outcome is no change. Check that the editor accounted for material findings and that the evidence supports the decisions, including any exclusions or requests for further investigation. If no patch is warranted, skip the prose and patch checks and record the disposition before the completion check.
+
 When the editor identifies a material evidence gap, ask for the affected claim, what the current record supports and what would resolve it. Send in-scope research back to the researcher. Keep an out-of-scope lead in the existing task when there is one. Queue a grounded follow-up only when it could improve an article. Proceed with independently supported passages. An outstanding need for a new page leaves the finding `found`. Obtain authorization before creating the page and check its directory's schema.
 
 ## Validate and integrate

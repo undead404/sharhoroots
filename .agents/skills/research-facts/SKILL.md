@@ -11,6 +11,8 @@ Apply [research authorization](../../../AGENTS.md#research-authorization) and th
 
 Define the place, period, subjects and expected outcome. Reuse relevant task checkpoints, source records, local copies, established readings and exact passages. Check [source discovery](references/search-procedure.md) before external work, including language coverage and any authorized narrower method. Record which original or retained passage you actually inspected.
 
+Follow the discovery and verification stages of the [editorial policy](../../../EDITORIAL.md#відбір-історичних-відомостей). Screen for evidence relevant to the research question, including distinct claims within an otherwise routine report. Anticipated publication decisions never justify skipping a source, reducing verification or ending a search.
+
 - **Investigation** resolves a specific question. Continue until no concrete route can materially improve the answer. A named source alone adds no inventory requirement.
 - **Reconnaissance** maps a resource's contents and capabilities. **Systematic extraction** screens a defined corpus for relevant material. For either, follow [source exploration](references/source-exploration.md) through coverage verification and return the saved log, gaps and next unit with the evidence.
 
