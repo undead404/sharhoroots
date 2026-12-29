@@ -16,6 +16,7 @@ type: Place
 
 - православним – у Шаргороді [[Sharhorod-orthodox-John-Forerunner|Церква Івана Предтечі]][^shostakivka-orthodox-registers]
 - католикам – у Шаргороді [[Sharhorod-catholic|Костел Святого Флоріана]][^shostakivka-catholic-registers]
+- [[Shostakivka-civil|Шостаківська сільрада]]
 
 [^shostakivka-orthodox-registers]: [*Зведений каталог метричних книг, що зберігаються в державних архівах України*](https://undiasd.archives.gov.ua/doc/metric-books/mbv8-b1.pdf) / упоряд. С. Зворський, В. Патик. Київ, 2013. Т. 8, кн. 1, с. 517. Шостаківку наведено серед присілків у рубриці церкви.
 [^shostakivka-catholic-registers]: [*Державний архів Вінницької області: Каталог метричних книг*](https://davio.gov.ua/pub/book/davio-mk-2012.pdf) / наук. ред. Ю. Легун. Вінниця, 2012. С. 486. Шостаківку наведено серед поселень парафії.

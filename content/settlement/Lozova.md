@@ -19,6 +19,7 @@ type: Place
   - [[Lozova-orthodox-Intercession|Церква Покрови Богородиці]]
   - [[Lozova-orthodox-Nicholas|Церква Святого Миколая]]
 - католикам – у Шаргороді [[Sharhorod-catholic|Костел Святого Флоріана]]
+- [[Lozova-civil|Лозівська сільрада]]
 
 ## Адміністративна належність
 
@@ -655,7 +656,6 @@ type: Place
 | ДАВіО | Р4656 | Сільськогосподарська артіль імені Шевченка | 1944-1949 | 11 | [^davio-fond-r-4656] |
 | ДАВіО | Р4667 | Сільськогосподарська артіль «Прогрес» | 1944-1949 | 10 | Однойменний колгосп мав окремий фонд у [[Khomenky\|Хоменках]].[^davio-guide-2015-315] |
 | ДАВіО | Р4668 | Сільськогосподарська артіль імені Сталіна | 1944-1949 | 5 | [^davio-fond-r-4668] |
-| ДАВіО | Р5620 | Виконавчий комітет Лозовської сільської ради депутатів трудящих | 1944-1968 | 190 | [^davio-fond-r-5620] |
 
 ## Дотичні справи
 
@@ -771,7 +771,6 @@ type: Place
 
 [^dakhmo-230-1-44-61v]: ДАХмО, ф. 230, оп. 1, спр. 44, [родові списки дворян Могилівського повіту за 1802 рік](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128615923), арк. 61 зв., кадр 64, родинний запис Станіслава Злотковського; цифрова копія FamilySearch, DGS 128615923.
 
-
 [^dakhmo-230-1-5-date]: Марцін Коваль, [«04 WYKAZY I REJESTRY SZLACHTY»](https://www.genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/podolska-deputacja-szlachecka/04-wykazy-i-rejestry-szlachty/04-wykazy-i-rejestry-szlachty), 06.09.2024, рядок 0230-01-0005: 1801 рік, 65 аркушів. Датування наведено за описом справи.
 
 [^dakhmo-230-1-5-18v]: ДАХмО, ф. 230, оп. 1, спр. 5, [родові списки дворян Могилівського повіту](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=128611169), арк. 18 зв., кадр 20, запис Міхала Яворського; цифрова копія FamilySearch, DGS 128611169.
@@ -804,8 +803,6 @@ type: Place
 [^rizzi-zannoni-1772-sheet19]: Джованні Антоніо Ріцці-Дзанноні. [Карта Поділля](https://sbc.org.pl/Content/37480/PDF/37480.pdf#page=1). Париж, 1772. Сілезька бібліотека, O 1508 VI, арк. 19, східна частина між Дністром і Південним Бугом.
 [^wilbrecht-1800-sheet40]: Олександр Вільбрехт. [Карта Подільської губернії](https://www.davidrumsey.com/rumsey/download.pl?image=/213/15850045.jp2), 1800. Арк. 40, колекція Рамзі, 15850.045, ділянка довкола Шаргорода, Мурафи й Джурина.
 [^ekster-1800-sheet1]: Карл Екстер. Карта Подільської губернії, рукопис, 1800. Російська державна бібліотека, КГР, Ко 111/I-25, [цифрова копія, арк. 1](https://viewer.rsl.ru/ru/rsl01009628153?page=1&rotate=0&theme=black&inversion=off), ділянка довкола Шаргорода й Мурафи.
-
-[^davio-fond-r-5620]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=118), 2015, с. 118, запис Р-5620. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-5620.
 
 [^davio-fond-r-4656]: ДАВіО. [*Державний архів Вінницької області. Путівник*](https://davio.gov.ua/pub/book/DAViO_Gude.pdf#page=315), 2015, с. 315, запис Р-4656. [Електронний перелік фондів «Р» ДАВіО](https://davio.gov.ua/group_fund/r___fondi_radyanskogo_periodu_ta_nezalezhnoyi_ukrayini), запис Р-4656.
 

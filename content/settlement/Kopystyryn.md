@@ -19,6 +19,7 @@ type: Place
   - [[Kopystyryn-orthodox-Paraskeva|Церква Святої Параскеви]]
   - [[Kopystyryn-orthodox-Intercession|Церква Покрови Богородиці]]
 - католикам – у Мовчанах [[Movchany-catholic|Костел Святого Войцеха]]
+- [[Kopystyryn-civil|Копистиринська сільрада]]
 
 ## Адміністративна належність
 

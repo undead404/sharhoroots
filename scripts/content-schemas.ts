@@ -15,7 +15,13 @@ export interface ContentSchema {
 export const contentSchemas: ReadonlyMap<string, ContentSchema> = new Map([
   [
     "administrative-division",
-    { sections: ["Переписи та ревізії", ...sharedSections] },
+    {
+      sections: [
+        "Актові записи (РАЦС)",
+        "Переписи та ревізії",
+        ...sharedSections,
+      ],
+    },
   ],
   ["organization", { sections: sharedSections }],
   [

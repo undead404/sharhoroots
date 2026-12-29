@@ -22,6 +22,7 @@ type: Place
   - до 1829 – [[Rekechyntsi-orthodox-Nicholas|Церква Святого Миколая]]
   - опісля, а з 1835 р. офіційно – в Хоменках [[Khomenky-orthodox-Mary-Conception|Церква Зачаття Святої Анни]]
 - католикам – ?
+- [[Rekechyntsi-civil|Рекечинецька сільрада]]
 
 ## Переписи та ревізії
 

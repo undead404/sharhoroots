@@ -20,7 +20,7 @@ Settlement pages (`content/settlement/`) cover the whole place and all its inhab
 - General administrative, economic, industrial, and social history, including residents' activities when ethnicity or religion is incidental.
 - Events affecting the settlement collectively, including the local effects of wars and reforms and significant developments in local institutions.
 
-Place universal civil registration and general population records in the settlement or with the responsible civil institution, with access from the settlement page.
+Place universal civil registration and general population records in the settlement or with the responsible civil institution, with access from the settlement page. Index district registry bureau records on the [corresponding raion page](../../../ADMINISTRATIVE-AREAS.md). In mixed cases route each council's part to its own registrar.
 
 Institutional pages cover the following when supported.
 

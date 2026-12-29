@@ -13,7 +13,11 @@ const sharedSections = [
 const withSections = (...headings: string[]) =>
   headings.map((heading) => `## ${heading}\n\nТекст.\n`).join("\n");
 const expectedSections = {
-  "administrative-division": ["Переписи та ревізії", ...sharedSections],
+  "administrative-division": [
+    "Актові записи (РАЦС)",
+    "Переписи та ревізії",
+    ...sharedSections,
+  ],
   organization: sharedSections,
   registrar: [
     "Територія",

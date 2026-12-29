@@ -16,6 +16,7 @@ type: Place
 
 - православним – [[Perepilchyntsi-orthodox-Nicholas|Церква Святого Миколая]]
 - католикам – у Шаргороді [[Sharhorod-catholic|Костел Святого Флоріана]]
+- [[Perepilchyntsi-civil|Перепільчинецька сільрада]]
 
 ## Адміністративна належність
 

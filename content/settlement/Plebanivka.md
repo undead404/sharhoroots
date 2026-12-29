@@ -16,6 +16,7 @@ type: Place
 
 - православним – [[Plebanivka-orthodox-Intercession|Церква Покрови Богородиці]]
 - католикам – у Шаргороді [[Sharhorod-catholic|Костел Святого Флоріана]]
+- [[Plebanivka-civil|Плебанівська сільрада]]
 
 ## Адміністративна належність
 
