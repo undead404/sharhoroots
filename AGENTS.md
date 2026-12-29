@@ -41,7 +41,7 @@ Project skills live in `.agents/skills/`. Read their `SKILL.md` directly if omit
 | Edit article YAML | [content-frontmatter](.agents/skills/content-frontmatter/SKILL.md) |
 | Edit citations, quotations, footnotes, notes, or cited passages | [citations-and-notes](.agents/skills/citations-and-notes/SKILL.md) |
 | Choose destinations or cross-references | [content-placement](.agents/skills/content-placement/SKILL.md) |
-| Work with Jewish people, names, communities, records, Judaism, or `*-judaic.md` and `*-jewish.md` articles | [jewish-history](.agents/skills/jewish-history/SKILL.md) |
+| Work with Jewish people, names, communities, records, Judaism, or `*-judaic.md` or `*-jewish-civil.md` articles | [jewish-history](.agents/skills/jewish-history/SKILL.md) |
 | Work with the Kingdom of Poland, the Polish–Lithuanian Commonwealth, Polish people, institutions or forces, Roman Catholicism, or the local period before 1793 | [polish-history](.agents/skills/polish-history/SKILL.md) |
 | Work on the Russian Empire, its actors, institutions or records, or on local history and genealogy in 1793–1917 | [russian-imperial-history](.agents/skills/russian-imperial-history/SKILL.md) |
 | Work with German people, institutions or forces, Austrian subjects or forces, Lutheranism, or the Mahs (Мас) family | [german-lutheran-history](.agents/skills/german-lutheran-history/SKILL.md) |

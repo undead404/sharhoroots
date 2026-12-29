@@ -1,6 +1,6 @@
 # Place Jewish community material
 
-Apply the [general content-placement rules](../../content-placement/SKILL.md) alongside this reference when routing or extracting material, including from `*-judaic.md` or `*-jewish.md`. For community and council records check the [registrar boundaries and suffixes](../../../../REGISTRARS.md) before assigning a separate home.
+Apply the [general content-placement rules](../../content-placement/SKILL.md) alongside this reference when routing or extracting material, including from `*-judaic.md` or `*-jewish-civil.md`. For community and council records check the [registrar boundaries and suffixes](../../../../REGISTRARS.md) before assigning records. Keep religious communities and Soviet Jewish national councils separate by default. Identify the creator and dated jurisdiction even for a list restricted to Jewish residents.
 
 ## Choose the primary article
 
@@ -8,14 +8,14 @@ Articles titled «Єврейське товариство …» cover Jewish com
 
 - Confession-specific vital registration before universal secular civil registration, including Jewish metrical books and their archival holdings. Include population lists and other genealogical sources specific to Jews.
 - Religious life, including synagogues, prayer houses, rabbis, religious education, cemeteries, and burial societies.
-- Communal organization, self-government, charities and associations, secular education, cultural activities, and political organizations. Include Jewish national administrative entities, agricultural communes, and other specifically Jewish collective institutions.
+- Communal organization, self-government, charities and associations, secular education, cultural activities, and political organizations. Include agricultural communes, and other specifically Jewish collective institutions.
 - The treatment of Jews as a distinct legal, administrative, ethnic, religious, or cultural group, including privileges, restrictions, obligations, taxation, and discrimination.
 - Antisemitic persecution, pogroms, ghettos, deportations, and the Holocaust.
 - The community's formation, development, transformation, decline, and disappearance.
 
 Keep settlement-wide history in the settlement article, including demographic breakdowns and activities of Jewish residents when their identity is incidental to the documented subject. Place universal civil registration and general population records under the general rules.
 
-When an institution already has a dedicated page, use it for the institution's detailed history and records. Give the Jewish community article the relevant context and a link. Apply the general extraction criteria to schools, synagogues, Jewish national village councils, communes, ghettos, and other distinct entities. Keep community-specific institutional detail in the community article while a dedicated institutional page is unwarranted.
+When an institution already has a dedicated page, use it for the institution's detailed history and records. Give the Jewish community article the relevant context and a link. Apply the general extraction criteria to schools, synagogues, Jewish national village councils, communes, ghettos, and other distinct entities. Until a council has its own page, keep its attributable records with the settlement under the general rules and link relevant context from the community. Keep other community-specific institutional detail in the community article while a dedicated institutional page is unwarranted.
 
 ## Keep both contexts useful
 

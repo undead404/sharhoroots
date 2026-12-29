@@ -88,7 +88,7 @@ separately by `npm run lint:frontmatter`.
 
 A [composite registrar](REGISTRARS.md#назва-й-метадані) uses the same
 directory order and required first H2. Religious and civil indexes can coexist.
-Registrar aliases belong to the WebPage, while the named council or eldership is a `GovernmentOrganization` in [structured data](quartz/components/StructuredData.tsx).
+Registrar aliases belong to the WebPage, while the named council or executive body is a `GovernmentOrganization` in [structured data](quartz/components/StructuredData.tsx).
 Review provenance, dates and institutional links editorially.
 
 | Directory under `content/` | H2 headings in order                                                                                                                                                                                  | Contributor guide                               |

@@ -5,7 +5,7 @@ description: "Investigate an authorized history or genealogy question, map a res
 
 # Research sourced local-history facts
 
-For registration, institutional coverage or record provenance across any era, including contemporary administration, follow the [registrar search protocol](../../../REGISTRARS.md#пошук-і-атрибуція) alongside the applicable period skills. Carry dated evidence and unresolved links into the handoff even when the institution predates the page title or belongs to another category.
+For registration, institutional coverage or record provenance across any era, including contemporary administration, follow the [registrar search protocol](../../../REGISTRARS.md#пошук-і-атрибуція) alongside the applicable period skills. For proposed combinations, report the [scope comparison](../../../REGISTRARS.md#межі-статті) for each institution and the record series a family researcher could trace across them. Carry dated evidence and unresolved links into the handoff even when the institution predates the page title or belongs to another category.
 
 Apply [research authorization](../../../AGENTS.md#research-authorization) and the [shared evidence rules](../../../AGENTS.md#language-and-evidence) before new lookup or source inspection. Use [the coordination workflow](../../references/research-editorial-workflow.md) for delegation and handoff. This skill governs evidence discovery, interpretation and recording.
 
