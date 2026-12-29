@@ -2501,6 +2501,11 @@ type: Place
 
 За енциклопедією таборів і гетто Меморіального музею Голокосту США, після початку війни частина єврейських мешканців виїхала вглиб Радянського Союзу. Числа тих, хто залишив містечко, енциклопедія не подає.[^sharhorod-ushmm752-flight]
 
+Мешканців Шаргорода згадано у двох списках евакуйованих. За іменним покажчиком Яд Вашем, до списку евакуйованих у Тамалу Пензенської області, складеного 21 липня 1941 року, внесли людину, яка народилася в Гомелі й постійно жила в Шаргороді.[^yv-tamala-12617612] У списку за 1942 рік є запис про евакуацію мешканки Шаргорода до Красноуфімського району Свердловської області.[^yv-krasnoufimsk-7665110]
+
+[^yv-tamala-12617612]: Яд Вашем, [картка № 12617612](https://collections.yadvashem.org/en/names/12617612), місце народження, постійного проживання й перебування під час війни. *List of residents evacuated to Tamala, compiled 21 July 1941*.
+[^yv-krasnoufimsk-7665110]: Яд Вашем, [картка № 7665110](https://collections.yadvashem.org/en/names/7665110), місце постійного проживання й перебування під час війни, [опис списку № 6687523](https://collections.yadvashem.org/en/documents/6687523).
+
 [^sharhorod-nahrebetskyi-1941]: Анатолій Нагребецький. [*Лозова – моя річка і рідне село*](https://library.vn.ua/elbooks/kray/nagrebeczkij-lozova-moya-richka-i-ridne-selo.pdf#page=247). Вінниця: Меркьюрі-Поділля, 2025, с. 247, абзац про авіанальоти.
 [^sharhorod-ushmm752-flight]: [*Encyclopedia of Camps and Ghettos, 1933–1945*, т. III](https://polejeanmoulin.com/resources/USHMM-Encyclopedia-Camps-Ghettos-Vol-III-2.pdf#page=278), «Şargorod», с. 752 (PDF-стор. 278), вступний абзац.
 
@@ -3300,6 +3305,9 @@ type: Place
 [^jdc-ussr-parcels-list72]: [Картка JDC Archives, Item 449962](https://search.archives.jdc.org/notebook_ext.asp?item=449962&lang=ENG&menu=1&site=ideaalm) датує документ 27 червня 1944 року. У списку № 72 заголовок «NAMES AND ADDRESSES OF PERSONS IN USSR», адреса в записі № 6261 — «Vinnitskaya obl., m-ko Shargorod».
 
 ## Посилання та література
+
+- Яд Вашем. За [назвою Шаргорода](https://collections.yadvashem.org/en/names/search-results-names?page=1&gn_place=Shargorod&gnt_place=yvSynonym#victim) можна знайти відомості про депортації з інших країн. Так, у [картці № 16485839](https://collections.yadvashem.org/en/names/16485839) Шаргород зазначено як місце народження, а [транспорт № 69](https://collections.yadvashem.org/en/deportations/5092640) відправили з Дрансі 7 березня 1944 року.
+- [[Sharhorod-judaic#Посилання та література|Районний список загиблих євреїв і аркуші свідчень родичів у Яд Вашем]].
 
 - Routes to Roots Foundation. [*Archive Database*](https://www.rtrfoundation.org/search.php). За назвою `SHARGOROD` покажчик згадує матеріали про рекрутів за 1845, 1871 і 1915 роки (Кам’янець, `226/79/5077,6574;112/2/15741`, [RIN 5664](https://www.rtrfoundation.org/results.php?rin=5664&testing=0)), про рекрутів за 1848 рік (Вінниця, `804/1/1`, [RIN 5665](https://www.rtrfoundation.org/results.php?rin=5665&testing=0)), про податки за 1856 рік (Кам’янець, `227/1.3/4665`, [RIN 17138](https://www.rtrfoundation.org/results.php?rin=17138&testing=0)). У першій картці роки подано разом для трьох справ.
 - *Genealogie Kresowe*. У польських покажчиках до списків шляхти Подільської губернії 1840 року шукайте «Szarogród (miasteczko)». У справі [ЦДІАК-481-1-62](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-62-gubernia-podolska-1840-ii-rodzaj/) за фільтром «pow. jampolski» є записи № 317 (кадр 160) і № 437 (кадр 220), у справі [ЦДІАК-481-1-63](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-63-gubernia-podolska-1840-i-rodzaj/) за фільтром «pow. mohylowski» — № 2 (кадр 110), № 77 (кадр 282) і № 84 (кадр 284). У покажчику до справи [ЦДІАК-481-1-64](https://genealogie-kresowe.pl/genealogie/genealogie-szlacheckie/komisja-rewizyjna/481-1-64-gubernia-podolska-1840-i-i-ii-rodzaj/) є також гасло «Futor Szarogrodzki» (№ 15, кадр 84).
