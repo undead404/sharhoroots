@@ -323,6 +323,12 @@ type: Place
 
 [^suspilne-ivashkivtsi-wall]: [Репортаж про розписи Любові Здирко в Івашківцях](https://suspilne.media/vinnytsia/1383430-roblu-ak-pidkazue-moe-serce-na-vinniccini-vcitelka-prikrasae-selo-ukrainskim-ornamentom/). Суспільне Вінниця, 22 серпня, вступ і абзац після підпису про розписану хату.
 
+### 2025 — обряд «Масляна»
+
+В Івашківцях обряд «Масляна» виконує ансамбль «Берегиня». У червні 2025 року Вінницька обласна рада повідомила, що експертна рада вирішила включити цей обряд до обласного переліку нематеріальної культурної спадщини.[^vinrada-ivashkivtsi-masliana]
+
+[^vinrada-ivashkivtsi-masliana]: Вінницька обласна рада. [Повідомлення про «Масляну» в Івашківцях](https://vinrada.gov.ua/do-pereliku-nematerialnoi-kulturnoi-spadschini-vinnichchini-dodali-novij-element-–-obryadove-dijstvo-maslyana.htm). 23 червня 2025 року, абз. 1–4, за відомостями міського відділу культури й туризму.
+
 ## Дотичні справи
 
 | Час | Архівна справа | Назва | Посилання | Примітка |

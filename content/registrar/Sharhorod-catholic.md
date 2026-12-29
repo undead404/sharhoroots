@@ -652,6 +652,10 @@ type: PlaceOfWorship
 
 [^credo-sharhorod-shroud-2024]: Ігор Богомолов. [«Це місце показує, що Європа — християнська». Представлення копії Туринської плащаниці у Шаргороді](https://credo.pro/2024/03/364323). CREDO, 23 березня 2024 року, вступ і абзаци про початок Меси.
 
+У червні 2024 року Вінницька обласна рада повідомила, що в костелі Святого Флоріана підписали фундаційну буллу. За словами міського голови Володимира Барецького, нунцій освятив першу чергу Шаргородської Кальварії.[^vinrada-calvary-2024]
+
+[^vinrada-calvary-2024]: Вінницька обласна рада. [Повідомлення про підписання фундаційної булли та посвячення Кальварії в Шаргороді](https://vinrada.gov.ua/na-vinnichchini-v-shargorodi-vidbulosya-pidpisannya-fundacijnoi-bulli-ta-posvyachennya-kalvarii.htm). 26 червня 2024 року, абз. 1–2 і 7, слова міського голови про перший етап.
+
 ## Посилання та література
 
 - *Directorium Officii Divini ac Missarum ad usum Diæcesis Camenecensis*. Для пошуку запису «Szarogród» в таблицях парафій Кам’янецької дієцезії — [випуск на 1859 рік, кадри n99–n100](https://archive.org/details/dlibra.kul.pl.25097_V-6859_Directorium-Officii-/page/n100/mode/1up) і [випуск на 1860 рік, кадри n103–n104](https://archive.org/details/dlibra.kul.pl.25099_V-6859_Directorium-Officii-/page/n103/mode/2up).
