@@ -836,6 +836,8 @@ type: Place
 
 ## Посилання та література
 
+- Стара дерев’яна Покровська церква в Лозовій. [Вигляд із південного заходу](https://commons.wikimedia.org/?curid=33296632) на світлині Миколи Жарких від 9 липня 1996 року. Вікісховище.
+- [Миколаївська церква](https://commons.wikimedia.org/?curid=200737087) на світлині від 28 вересня 2025 року. Вікісховище, Oleksandr Malyon.
 - [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/765). Варшава, т. V, с. 765, гасло «Łozowa», п. 1, про село Сербівської волості.
 
 - [*Національна Книга пам’яті жертв Голодомору 1932–1933 рр. в Україні. Вінницька область*](https://holodomormuseum.org.ua/wp-content/uploads/2026/08/vinnicka_obl.pdf#page=801). Вінниця, 2008. Початок місцевої рубрики мартирологу на с. 801.

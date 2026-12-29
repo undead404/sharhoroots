@@ -12,6 +12,10 @@ tags:
 title: Церква Покрови Богородиці (Лозова)
 type: PlaceOfWorship
 ---
+> [!figure]
+> ![[lozova-intercession-2014.jpg]]
+> _Дерев’яна Покровська церква та дзвіниця в Лозовій, 7 жовтня 2014 року. Фото Earanta. [Вікісховище](https://commons.wikimedia.org/?curid=36171810), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Розмір зменшено._
+
 ## Територія
 
 - [[Lozova|Лозова]] (південна частина)

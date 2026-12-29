@@ -2016,6 +2016,7 @@ type: Place
 
 ## Посилання та література
 
+- [Пам’ятник ксьондзу Антонію Хоміцькому на цвинтарі в Мурафі](https://commons.wikimedia.org/?curid=20602820). Світлина Пйотра Хоміцького від 10 серпня 2012 року. Вікісховище.
 - Routes to Roots Foundation. [*Archive Database*](https://www.rtrfoundation.org/search.php). За назвою `MURAFA` покажчик згадує матеріали про податки за 1852 і 1878 роки (Кам’янець, `226/79/5435;227/1.3/13044`, [RIN 4042](https://www.rtrfoundation.org/results.php?rin=4042&testing=0)), про місцеве управління за 1876 рік (Кам’янець, `228/1/5560`, [RIN 15104](https://www.rtrfoundation.org/results.php?rin=15104&testing=0)). У картках не уточнено, які документи стосуються Старої Мурафи, а які — Нової.
 - М. І. Жарких. Колишній домініканський монастир у Мурафі. [Загальний вигляд із південного заходу](https://www.pslava.info/MurafaS_CloisterDominikanciv_889-1920,265526.html), [бічний фасад костелу й келії](https://www.pslava.info/MurafaS_CloisterDominikanciv_889-27,265540.html), [брама](https://www.pslava.info/MurafaS_CloisterDominikanciv_889-22,265541.html), [наріжна башта](https://www.pslava.info/MurafaS_CloisterDominikanciv_889-23,265542.html). «Прадідівська слава», 9 липня 1996 року.
 

@@ -499,4 +499,6 @@ type: Place
 
 ## Посилання та література
 
+- Церква Різдва Богородиці на світлинах [Михайла Потупчика від 12 травня 2009 року](https://commons.wikimedia.org/?curid=176203405) та [Secret ua від 28 червня 2014 року](https://commons.wikimedia.org/?curid=176247345). У назві другого знімка згадано добудовану дзвіницю. Вікісховище.
+- [«Так званий Турецький стовп»](https://commons.wikimedia.org/?curid=138732760). Світлина Posterrr від 19 вересня 2018 року. Вікісховище.
 - [*Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich*](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_XI/803). Варшава, т. XI, с. 803, гасло «Szarogród», запис про Слободу-Шаргородську з Барабаївкою.

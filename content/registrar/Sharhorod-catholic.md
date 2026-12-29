@@ -677,6 +677,7 @@ type: PlaceOfWorship
 
 ## Посилання та література
 
+- Світлини Sashe.ph від 24 жовтня 2026 року у Вікісховищі. За підписами автора, у костелі святого Флоріана сфотографовано [пам’ятну дошку отцю Максиміліану Туровському та парафіянам](https://commons.wikimedia.org/?curid=202215151), [релікварій блаженної Марти Вєцької](https://commons.wikimedia.org/?curid=202214357) й [копію Туринської плащаниці](https://commons.wikimedia.org/?curid=202213883).
 - *Directorium Officii Divini ac Missarum ad usum Diæcesis Camenecensis*. Для пошуку запису «Szarogród» в таблицях парафій Кам’янецької дієцезії — [випуск на 1859 рік, кадри n99–n100](https://archive.org/details/dlibra.kul.pl.25097_V-6859_Directorium-Officii-/page/n100/mode/1up) і [випуск на 1860 рік, кадри n103–n104](https://archive.org/details/dlibra.kul.pl.25099_V-6859_Directorium-Officii-/page/n103/mode/2up).
 
 [^kowal-szarogrod-1852]: Marcin Kowal, [*Genealogie Kresowe*, Szarogród](https://genealogie-kresowe.pl/genealogie/ksiegi-metrykalne/gubernia-podolska/dekanat-mohylowski/szarogrod/), 1852, «Śluby». Шифр наведено за каталогом і назвами файлів у збірці копій (`685-2-957_0061.JPG`–`685-2-957_0079.JPG`).

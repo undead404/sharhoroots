@@ -11,6 +11,10 @@ tags:
 title: Федорівка (Мурафська)
 type: Place
 ---
+> [!figure]
+> ![[fedorivka-park-2019.jpg]]
+> _Будівля у Федорівському парку, 4 вересня 2019 року. Фото PhotoDocumentalist. [Вікісховище](https://commons.wikimedia.org/?curid=82598247), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Розмір зменшено._
+
 ## Реєстратори
 
 - православним – [[Fedorivka-orthodox-Marymas|Церква Різдва Богородиці]]
