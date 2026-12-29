@@ -5,6 +5,8 @@ description: "Define, review, and edit semantic YAML frontmatter under content/.
 
 # Maintain article frontmatter
 
+For registrars apply the [registrar guide](../../../REGISTRARS.md) before the field defaults below. Its composite-page rules govern title, aliases, type, dates and `defunct`. Check the alias redirect routes before publishing.
+
 Use this skill whenever creating or editing YAML frontmatter in `content/`. Frontmatter is structured metadata about the entity or page, not a place to infer facts that the article does not establish.
 
 ## General rules
@@ -17,7 +19,7 @@ Use this skill whenever creating or editing YAML frontmatter in `content/`. Fron
 
 ## Field meanings and editing rules
 
-- `aliases` (optional): other names of this entity. Include only genuine alternate names, not descriptions or unrelated nearby entities.
+- `aliases` (optional): other names of this entity or documented registrar entry points under the exception above. Include only genuine alternate names, not descriptions or unrelated nearby entities.
 - `containedInPlace` (optional): the entity this one merged into, when applicable; otherwise, the settlement, administrative area, or state in which it is or was located. Use the existing plain-string style and name the supported entity; do not turn this into an unsupported relationship or add a link syntax that nearby frontmatter does not use.
 - `coordinates` (optional): precise or approximate coordinates for where the entity is or was located. For an administrative area, use its latest known administrative center. Add coordinates only when supported; do not estimate them by guesswork.
 - `description` (optional): a short, accurate Ukrainian announcement for Quartz preview images and other previews. Summarize the page's subject and scope, preserve uncertainty, and keep it concise (aim for about 150 characters or fewer). Don't duplicate the `title` field here.

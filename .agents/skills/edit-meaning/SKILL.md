@@ -39,10 +39,7 @@ Use this skill to decide what the article covers and organize the material it ca
 
 Apply the applicable [directory guide and canonical section order](../../../QUARTZ.md#content-schema-validation) in registered directories. Use the [shared editorial rules](../../../EDITORIAL.md#структура-статей) for chronological history, archival discovery, and preservation during restructuring.
 
-- **`## Реєстратори`** — on settlement pages, list documented religious and civil registrars before the census and archival sections. Use Markdown bullets with wikilinks labelled by institution name.
-  - For a religious registrar, begin with the community in the dative, such as `православним` or `католикам`, followed by ` – `, the locality if different, and the linked institution name. Group multiple registrars for one community under its label using nested bullets.
-  - List each civil registrar as a separate bullet.
-  - Keep citations with the entries they support, and state documented periods and limits of coverage where relevant.
+- For settlement registrar entries follow [the dated bullet and link rules](../../../SETTLEMENTS.md#реєстратори). Check each institution and record series against the [registrar guide](../../../REGISTRARS.md) before excluding earlier material or combining inventories.
 - On settlement pages, check that dated administrative affiliations remain discoverable and that each known applicable genealogical record category has a direct route from the page. Use [content-placement](../content-placement/SKILL.md) to decide when a local table or a descriptive link to an institutional inventory serves readers.
 
 Create a research task for a missing section only when there is a worthwhile, concrete, non-duplicate question grounded in an actual clue.

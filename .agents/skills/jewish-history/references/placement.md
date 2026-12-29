@@ -1,6 +1,6 @@
 # Place Jewish community material
 
-Apply the [general content-placement rules](../../content-placement/SKILL.md) alongside this reference when routing or extracting material, including from an existing `*-judaic.md` article.
+Apply the [general content-placement rules](../../content-placement/SKILL.md) alongside this reference when routing or extracting material, including from `*-judaic.md` or `*-jewish.md`. For community and council records check the [registrar boundaries and suffixes](../../../../REGISTRARS.md) before assigning a separate home.
 
 ## Choose the primary article
 

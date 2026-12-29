@@ -32,6 +32,26 @@ function graph(input: QuartzComponentProps) {
   ] as Record<string, any>[];
 }
 
+test("registrar predecessors name the page without renaming the council", () => {
+  const aliases = ["Колишня громада", "Колишня управа"];
+  const nodes = graph(
+    props("registrar/example-civil", {
+      title: "Прикладова міська рада",
+      type: "GovernmentOrganization",
+      aliases,
+    }),
+  );
+  const page = nodes.find((node) => node["@type"] === "WebPage")!;
+  const council = nodes.find(
+    (node) => node["@type"] === "GovernmentOrganization",
+  )!;
+  assert.deepEqual(page.alternateName, aliases);
+  assert.equal(page.mainEntity["@id"], council["@id"]);
+  assert.equal(council.alternateName, undefined);
+  assert.equal(council.foundingDate, undefined);
+  assert.equal(council.dissolutionDate, undefined);
+});
+
 test("canonicals follow sitemap index, Unicode, case and subpath conventions", () => {
   for (const [slug, expected] of [
     ["index", "/"],

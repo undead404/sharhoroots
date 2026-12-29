@@ -86,6 +86,11 @@ directory's schema. Root-level content files and unregistered directories are
 outside this validator's scope. YAML `type` describes the entity and is checked
 separately by `npm run lint:frontmatter`.
 
+A [composite registrar](REGISTRARS.md#назва-й-метадані) uses the same
+directory order and required first H2. Religious and civil indexes can coexist.
+Registrar aliases belong to the WebPage, while the named council or eldership is a `GovernmentOrganization` in [structured data](quartz/components/StructuredData.tsx).
+Review provenance, dates and institutional links editorially.
+
 | Directory under `content/` | H2 headings in order                                                                                                                                                                                  | Contributor guide                               |
 | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
 | `administrative-division/` | Переписи та ревізії → Дотичні фонди → Дотичні справи → Історія → Посилання та література                                                                                                              | [Administrative areas](ADMINISTRATIVE-AREAS.md) |

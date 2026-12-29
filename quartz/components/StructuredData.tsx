@@ -49,7 +49,11 @@ export const StructuredData: QuartzComponent = ({
     const description = fm.description;
     const explicitType = fm.type;
 
-    const alternateName = fm.aliases?.find((alias) => alias !== title);
+    // A registrar page may also be found by the names of distinct predecessors.
+    const aliases = fm.aliases?.filter((alias) => alias !== title);
+    const registrar = fileData.slug.startsWith("registrar/");
+    if (registrar && aliases?.length) page.alternateName = aliases;
+    const alternateName = registrar ? undefined : aliases?.[0];
 
     // 2. Build Schema base structure
     const schema: Record<string, unknown> = {
