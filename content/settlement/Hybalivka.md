@@ -322,6 +322,13 @@ type: Place
 
 [^vinrada-hybalivka-2021]: Вінницька обласна рада. [Повідомлення про робочу поїздку на Шаргородщину](https://vinrada.gov.ua/robocha-poizdka-golovi-oblasnoi-radi-vyacheslava-sokolovogo-na-shargorodschinu-dityachij-sportkompleks-dorogi-miskij-skver-hresna-doroga.htm). 7 квітня 2021 року, абзац про Хресну дорогу від костелу до пагорбів Гибалівки.
 
+### 2022–2024 — ліцензія школи
+
+У листопаді 2022 року Вінницька ОВА розпорядилася переоформити ліцензію Гибалівського ліцею на початкову, базову та профільну середню освіту.[^vin-2622] 8 лютого 2024 року обласна адміністрація назвала цей заклад гімназією й наказала обмежити його ліцензію двома рівнями освіти — початковою та базовою середньою.[^vin-71]
+
+[^vin-2622]: Вінницька ОВА. [Наказ № 2622 від 28 листопада 2022 року](https://vin.gov.ua/oda/normatyvno-pravovi-dokumenty/794-nakazy-nachalnyka-oblasnoi-viiskovoi-administratsii/51123-nakaz-2622-vid-28-lystopada-2022-roku), перший перелік, № 2, код 13330288.
+[^vin-71]: Вінницька ОВА. [Наказ № 71 від 8 лютого 2024 року](https://vin.gov.ua/oda/normatyvno-pravovi-dokumenty/931-nakazy-nachalnyka-oblasnoi-viiskovoi-administratsii-za-2024-rik/60519-nakaz-71-vid-08-liutoho-2024-roku), перший перелік, № 7, код 13330288.
+
 ### 2025 — соняшник і озимий ячмінь
 
 У вересні 2025 року в Гибалівці на полях агропідприємства «Україна» збирали соняшник. За словами Володимира Павельського, ним засіяли 195 га.[^suspilne-hybalivka-sunflower] Наприкінці місяця в господарстві сіяли озимий ячмінь.[^suspilne-hybalivka-barley]
