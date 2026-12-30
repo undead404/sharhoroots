@@ -3,6 +3,7 @@ article_value: high
 title: Що містить справа про реєстрацію євреїв Шаргородського району для переходу до землеробства?
 type: ResearchTask
 status: blocked
+article_value: high
 retry_ready: true
 created: 2026-10-14
 targets:

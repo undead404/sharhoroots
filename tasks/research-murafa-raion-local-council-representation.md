@@ -2,6 +2,7 @@
 title: Що відомо про місцеві ради та виборчі матеріали Мурафського району у 1927–1929 роках?
 type: ResearchTask
 status: blocked
+article_value: high
 retry_ready: true
 created: 2026-10-14
 targets:

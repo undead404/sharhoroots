@@ -2,6 +2,7 @@
 title: Що встановлює справа про переселення євреїв Мурафського району до землеробства?
 type: ResearchTask
 status: blocked
+article_value: high
 retry_ready: true
 created: 2026-10-14
 targets:

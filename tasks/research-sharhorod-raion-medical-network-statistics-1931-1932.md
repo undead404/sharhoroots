@@ -2,6 +2,7 @@
 title: "На яку дату обліковано медичну мережу Шаргородського району в довіднику за 1931–1932 роки?"
 type: ResearchTask
 status: blocked
+article_value: high
 retry_ready: true
 created: 2026-12-06
 article_value: high
