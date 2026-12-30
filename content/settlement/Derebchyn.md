@@ -835,6 +835,12 @@ type: Place
 
 [^jewishgen-cdp-ua01300101]: International Jewish Cemetery Project, [«DEREBCHIN»](https://cdp.jewishgen.org/eastern-europe/ukraine/derebchin), код UA01300101, опис огорожі, позначення ділянки та заключний абзац із датою огляду. У зведенні *Jewish Cemeteries, Synagogues, and Mass Grave Sites in Ukraine* (2005), [с. 120, PDF 129](https://www.jewishgen.org/bessarabia/files/JewishHistory/survey_ukraine_2005.pdf#page=129), цей код стоїть у рядку «Derebchyn».
 
+### 2004 — цукровий завод
+
+27 жовтня 2004 року в ЄДР зареєстрували припинення Деребчинського цукрового заводу у зв’язку з визнанням підприємства банкрутом.[^yc-00371630]
+
+[^yc-00371630]: YouControl, [відомості ЄДР про Деребчинський цукровий завод](https://youcontrol.com.ua/catalog/company_details/00371630/), код ЄДРПОУ 00371630, запис № 1 172 117 0002 000009.
+
 ### 2017 — Леонід Стрельник
 
 У Деребчині похований письменник і літературний критик **Леонід Петрович Стрельник**. Він помер 1 листопада 2017 року у Вінниці.[^esu-strelnyk]
