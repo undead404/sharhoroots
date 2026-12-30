@@ -5,7 +5,6 @@ status: blocked
 article_value: high
 retry_ready: true
 created: 2026-12-06
-article_value: high
 targets:
   - content/administrative-division/Sharhorod-raion.md
 ---
