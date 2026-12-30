@@ -654,6 +654,15 @@ type: Place
 
 [^orlowskyi-sharhorod-1675]: Михайло Орловський, нарис про Шаргород // [*Подольскія Епархіальныя Вѣдомости*](https://archive.org/details/podillya_vidomosti/PEV.1863/page/n708/mode/2up), 1863, № 14, неофіційна частина, с. 555–556, кадри n707–n708, прим. 38. Орловський посилається на львівське видання *Lwowianin* 1840 року.
 
+### 1676–1678 — охорона міста
+
+У звіті для коронаційного сейму 1676 року йдеться про оборону **Шаргорода** та інших міст у перші два роки правління Яна III Собеського. За цим звітом, їх охороняли панцерні хоругви королівського полку під командуванням Вроновського.[^wolinski-1676-sharhorod]
+
+За описом посольства Яна Гнінського до Османської імперії 1677–1678 років, Шаргород охороняв молодший Астаматій. Його згадано серед козаків під час суперечки посла з ханом про межі Поділля.[^gninski-1677-sharhorod]
+
+[^wolinski-1676-sharhorod]: Януш Волінський, [«Relacja na sejm koronacyjny 1676 r. o pierwszym dwuleciu rządów Jana III»](https://www.wbc.poznan.pl/dlibra/publication/104278/edition/124759/content). *Przegląd Historyczno-Wojskowy*, 1938, т. X, з. 1, с. 129, кадр 142, абзац після «Tamże z ordą białogrodzką». Попереднє машинне читання.
+[^gninski-1677-sharhorod]: [*Źródła do poselstwa Jana Gnińskiego wojewody chełmińskiego do Turcyi w latach 1677–1678*, видав Franciszek Pułaski, Варшава, 1907](https://www.wbc.poznan.pl/dlibra/publication/90589/edition/114610/content), с. 71, кадр 156, «Astamaty młody», та варіант унизу сторінки. Попереднє машинне читання.
+
 ### 1679 — шаргородянин у молдавській угоді
 
 В угоді від 20 вересня 1679 року про продаж пасіки в межах Грозештів Бакеуського цинуту серед присутніх названо Манію Шаргородянина. У примітці до видання його названо купцем із Шаргорода.[^revista-istorica-1916-p145-manija]
@@ -1042,7 +1051,11 @@ type: Place
 
 ### 1793 — зміна влади й військові частини
 
-До війни 1792 року в **Шаргороді** стояла 7-ма бригада народової кавалерії Речі Посполитої під командуванням Рафала Дзєржека. Броніслав Ґембажевський після війни розміщує її у Звенигородці й околицях. За Влодзімєжем Дзвонковським, ця бригада присягнула в Лисянці й 6 (17) травня 1793 року увійшла до російського війська під назвою Брацлавської.[^gembarzewski-1925-p9][^dzwonkowski-1913-p107-109]
+До війни 1792 року в **Шаргороді** містилася головна квартира 7-ї бригади народової кавалерії Речі Посполитої під командуванням Рафала Дзєржека.[^gembarzewski-1925-p9][^gorski-sharhorod-1792] За К. Ґурським, шість ескадронів Дзєржека стояли вздовж кордону від Могилева до Ягорлика. Чисельності залоги самого міста він не вказав.[^gorski-sharhorod-1792]
+
+[^gorski-sharhorod-1792]: К. Ґурський. [«Wojna 1792 r.»](https://www.wbc.poznan.pl/dlibra/publication/84503/edition/98290/content). *Przewodnik Naukowy i Literacki. Dodatek do Gazety Lwowskiej*. Львів, 1895, р. XXIII, ч. 4, с. 298 (кадр 6), абзац «Przed rozpoczęciem wojny». Попереднє машинне читання.
+
+Після війни Броніслав Ґембажевський розміщує бригаду Дзєржека у Звенигородці й околицях. За Влодзімєжем Дзвонковським, ця бригада присягнула в Лисянці й 6 (17) травня 1793 року увійшла до російського війська під назвою Брацлавської.[^gembarzewski-1925-p9][^dzwonkowski-1913-p107-109]
 
 За пізнішим описом у *Gazeta Lwowska*, наприкінці жовтня 1792 року в Шаргороді стала на постій бригада Францішека Ксаверія Лазнінського.[^sharhorod-gazeta-lwowska-1792]
 
@@ -1629,6 +1642,12 @@ type: Place
 [^havryliuk-2026-sharhorod-p103]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=103). *Studia Slavica*, 2026, т. XXX, № 1, с. 103 (PDF-сторінка 103), напис `Wacław Sommerfeld`.
 [^havryliuk-2026-sharhorod-p97]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=97). *Studia Slavica*, 2026, т. XXX, № 1, с. 97 (PDF-сторінка 97), напис `Władysław Sommerfeld`.
 [^havryliuk-2026-sharhorod-p103-104]: Олена Гаврилюк. [*Nawiązania intertekstualne w katolickich inskrypcjach z Podola XIX – początku XX wieku jako ślady tożsamości Polaków na Kresach Południowych*](https://dokumenty.osu.cz/ff/journals/studiaslavica/30-1/SS_30_1_Fulltext.pdf#page=103). *Studia Slavica*, 2026, т. XXX, № 1, с. 103–104 (PDF-сторінки 103–104), абзац про пам’ятник Юзефи Кваснєвської з Бєрнацьких і фрагмент її епітафії.
+
+### 1875 — ярмарок і помешкання в замку за спогадами Хлопіцького
+
+У спогадах, надрукованих 1875 року, Едвард Хлопіцький описав, як приїхав із [[Pasynky|Пасинок]] до **Шаргорода** у неділю під час ярмарку. Він згадував осінні продукти на ярмарку й вози перед [[Sharhorod-catholic|парафіяльним костелом]]. У замку зі старими укріпленнями, за словами мандрівника, мешкали службовці князя Романа Сангушка.[^chlopicki-1875-sharhorod]
+
+[^chlopicki-1875-sharhorod]: Едвард Хлопіцький, [«Od Buga do Bohu. Wspomnienia z podróży»](https://www.wbc.poznan.pl/dlibra/publication/110890/edition/121880/content). *Kłosy*, т. XXI, № 547, 11 (23) грудня 1875, с. 411, кадр 11, «Do odległego o wiorst kilkanaście Szarogrodu» та «Pomiędzy jej budynkami». Попереднє машинне читання. Дата поїздки невідома.
 
 ### 1875–1876 — пошта й крамниця
 
