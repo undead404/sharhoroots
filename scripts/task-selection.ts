@@ -29,7 +29,7 @@ export interface TaskRecord {
 }
 
 export interface EvaluatedTask extends TaskRecord {
-  priority: number; // 1 to 5, or Infinity
+  priority: number; // 1 to 4, or Infinity
   isDue: boolean;
   isFutureDeferred: boolean;
   eligibilityMessage?: string;
@@ -248,12 +248,13 @@ export function evaluateTask(
     } else {
       priority = Infinity;
     }
-  } else if (task.status === "queued") {
+  } else if (
+    task.status === "queued" ||
+    (task.status === "blocked" && task.retryReady)
+  ) {
     priority = 3;
   } else if (task.status === "fail" && task.retryReady) {
     priority = 4;
-  } else if (task.status === "blocked" && task.retryReady) {
-    priority = 5;
   }
 
   const guidance = getNextStepGuidance(

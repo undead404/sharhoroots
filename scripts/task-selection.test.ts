@@ -314,8 +314,11 @@ ${status === "deferred" ? 'not_before: "2026-11-23T10:00:00Z"' : ""}
   assert.equal(result.selected?.status, "found");
   assert.deepEqual(
     result.candidates.map((task) => task.status),
-    ["found", "deferred", "in_progress", "queued", "fail", "blocked"],
+    ["found", "deferred", "in_progress", "blocked", "queued", "fail"],
   );
+  const priorityFor = (status: string) =>
+    result.candidates.find((task) => task.status === status)?.priority;
+  assert.equal(priorityFor("blocked"), priorityFor("queued"));
 });
 
 test("automatic selection skips exhausted and unready tasks but explicit lookup retains them", async (t) => {
