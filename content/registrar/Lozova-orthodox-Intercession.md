@@ -170,5 +170,7 @@ type: PlaceOfWorship
 
 ## Посилання та література
 
+- [Листівка із зображенням Покровської церкви й дзвіниці](https://castles.com.ua/fileadmin/_processed_/csm_lozova_01_27be4e852c.png). У [нарисі про Лозову](https://castles.com.ua/lozowa.html) на сайті «Замки і храми України» Ірина Пустиннікова відносить листівку до радянського часу й приписує знімок Р. Биковій.
+
 - [Покровська церква в Лозовій](https://www.pslava.info/LozovaS_CerkvaPokrovy_Lozova,342283.html). «Прадідівська слава» приписує фотографію Стефанові Таранушенку й Павлові Жолтовському та попередньо датує її 1920-ми роками.
 - М. І. Жарких. [Церква з південного сходу](https://www.pslava.info/LozovaS_CerkvaPokrovy_887-2930,265479.html), [бабинець і нава](https://www.pslava.info/LozovaS_CerkvaPokrovy_887-34,265487.html), [нава й вівтар](https://www.pslava.info/LozovaS_CerkvaPokrovy_887-33,265488.html). «Прадідівська слава», 9 липня 1996 року.

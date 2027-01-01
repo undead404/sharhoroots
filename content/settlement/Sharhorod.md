@@ -3653,6 +3653,8 @@ type: Place
 
 ### Світлини синагоги й житлової забудови
 
+- [Синагога у виданні XIX століття](https://castles.com.ua/fileadmin/_processed_/csm_ti1872s_23c721d305.png). На початку [нарису про Шаргород](https://castles.com.ua/shargorod.html) Ірина Пустиннікова зіставляє світлину синагоги 2006 року із зображенням, яке приписує журналу *Tygodnik Ilustrowany* за 1872 рік.
+
 - Шаргородська синагога. [Фронтальний вигляд](https://www.pslava.info/ShargorodM_Synagoga_Shargorod24,341814.html), [портал](https://www.pslava.info/ShargorodM_Synagoga_Shargorod26,341812.html), [стовпи й склепіння](https://www.pslava.info/ShargorodM_Synagoga_Shargorod27,341811.html), [кафедра проповідника](https://www.pslava.info/ShargorodM_Synagoga_Shargorod30,341808.html), [світильник](https://www.pslava.info/ShargorodM_Synagoga_Shargorod32,341806.html) і [рельєф із семисвічником](https://www.pslava.info/ShargorodM_Synagoga_Shargorod33,341805.html).
 - [Єврейська житлова забудова Шаргорода](https://www.pslava.info/ShargorodM_JevrejskiZhytloviBudynky_Shargorod05,341833.html) та [окремий будинок](https://www.pslava.info/ShargorodM_JevrejskiZhytloviBudynky_Shargorod09,341829.html).
 
@@ -3679,6 +3681,8 @@ type: Place
 [^fortunoff-newsletter-1996-ukraine]: Архів відеосвідчень про Голокост Фортунова. [Бюлетень за літо 1996 року](https://fortunoff.library.yale.edu/wp-content/uploads/2018/10/Newsletter_1996.pdf#page=3), PDF-с. 3, права колонка, підрозділ «Україна», абзац про двотижневу експедицію й перелік місць зйомок.
 
 ### План і краєвиди міста
+
+- [Краєвид Шаргорода](https://castles.com.ua/fileadmin/_processed_/csm_Klosy543z25.11.1875_01_0d5447a611.png). У [нарисі Ірини Пустиннікової](https://castles.com.ua/shargorod.html) у розділі «Історія і сучасність Шаргорода» в описі репродукції зазначено журнал *Kłosy* від 25 листопада 1875 року, № 543.
 
 - [Житлова кам’яниця замку](https://commons.wikimedia.org/?curid=94204983) на вулиці Героїв Майдану, 178, і [заїзд](https://commons.wikimedia.org/?curid=94202878) на Свято-Миколаївській, 33. Світлини Posterrr від 19 вересня 2018 року. Вікісховище.
 - Будинок на Свято-Миколаївській, 70. На світлинах Sashe.ph від 1 лютого 2026 року — [головний фасад із галереєю](https://commons.wikimedia.org/?curid=202345672) та [бічний фасад із заскленою верандою](https://commons.wikimedia.org/?curid=202345673) будинку, який автор називає «будинком тітки Клари». Вікісховище.

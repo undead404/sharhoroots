@@ -535,6 +535,12 @@ type: PlaceOfWorship
 
 [^zowczak-p87]: Magdalena Zowczak. «Z badań kultury religijnej wschodniego Podola. Refleksje wokół kościoła w Murafie» // [*Перша Шаргородська наукова історико-краєзнавча конференція*](https://dspace.vspu.edu.ua/server/api/core/bitstreams/670d745a-321b-4f69-bcfb-3dc09a9a4f77/content#page=87). Вінниця, 2014. С. 87, опис інтер’єру й прим. 12.
 
+### 2017 — поновлення розписів
+
+За свідченням Ірини Пустиннікової, у серпні 2017 року художник Михайло акриловими фарбами поновлював у костелі свої давніші розписи.[^castles-murafa-artist]
+
+[^castles-murafa-artist]: Ірина Пустиннікова. [«Мурафа»](https://castles.com.ua/murafa.html). «Замки і храми України», підпис про пана Михайла після згадки про літографію та описи [першої](https://castles.com.ua/fileadmin/_processed_/csm_artist-mykhailo_bb1eaa8251.png) і [другої](https://castles.com.ua/fileadmin/_processed_/csm_novi_dfa2494a7d.png) світлин.
+
 ### 2018 — духовий оркестр при костелі
 
 За Магдаленою Зовчак, духовий оркестр у Мурафі організував ксьондз Йосип Свидницький.[^zowczak-p92]
@@ -552,6 +558,8 @@ type: PlaceOfWorship
 [^chernivecka-vinnychchyna-awards-2023]: Чернівецька селищна рада. [«На сесії обласної Ради Вячеслав Соколовий вручив Почесні відзнаки “За заслуги перед Вінниччиною”»](https://chernivecka-gromada.gov.ua/news/1693211107/), 25 серпня 2023 року, перший абзац і поз. 3 у списку нагороджених.
 
 ## Посилання та література
+
+- [Гравюра із зображенням костелу](https://castles.com.ua/fileadmin/_processed_/csm_Klosy543Murafa11.1875_4d0b6b69c0.png). У [нарисі про Мурафу](https://castles.com.ua/murafa.html) Ірина Пустиннікова під репродукцією вказує журнал *Kłosy* від 25 листопада 1875 року, № 543, с. 352.
 
 - *Directorium Officii Divini ac Missarum ad usum Diæcesis Camenecensis*. Для пошуку запису «Morachwa» в таблицях парафій Кам’янецької дієцезії — [випуск на 1859 рік, кадри n99–n100](https://archive.org/details/dlibra.kul.pl.25097_V-6859_Directorium-Officii-/page/n100/mode/1up) і [випуск на 1860 рік, кадри n103–n104](https://archive.org/details/dlibra.kul.pl.25099_V-6859_Directorium-Officii-/page/n103/mode/2up).
 
