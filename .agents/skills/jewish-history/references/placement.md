@@ -1,32 +1,31 @@
 # Place Jewish community material
 
-Apply the [general content-placement rules](../../content-placement/SKILL.md) alongside this reference when routing or extracting material, including from `*-judaic.md` or `*-jewish-civil.md`. For community and council records check the [registrar boundaries and suffixes](../../../../REGISTRARS.md) before assigning records. Keep religious communities and Soviet Jewish national councils separate by default. Identify the creator and dated jurisdiction even for a list restricted to Jewish residents.
+Apply the [general content-placement rules](../../content-placement/SKILL.md) alongside this reference when routing or extracting material, including from `*-judaic.md` or `*-jewish-civil.md`. For community and council records check the [registrar boundaries and suffixes](../../../../REGISTRARS.md) before assigning records.
 
 ## Choose the primary article
 
-Articles titled «Єврейське товариство …» cover Jewish communities as historical entities across religious and secular life. Apply this scope across periods and governing authorities, including communities without formal legal recognition. Preserve the existing titles, filenames, and public URLs. Use the community article as the primary home for the following subjects.
+Keep the established «Єврейське товариство …» titles, filenames and public URLs. Apply the [same transition as for Orthodox and Catholic parishes](../../../../REGISTRARS.md#межі-статті). Use circa 1920 as a starting point for the Sharhorod area. Check who actually kept the register for that place, period and event. If the transfer date is unclear, state the uncertainty and distinguish religious practice from civil authority.
 
-- Confession-specific vital registration before universal secular civil registration, including Jewish metrical books and their archival holdings. Include population lists and other genealogical sources specific to Jews.
-- Religious life, including synagogues, prayer houses, rabbis, religious education, cemeteries, and burial societies.
-- Communal organization, self-government, charities and associations, secular education, cultural activities, and political organizations. Include agricultural communes, and other specifically Jewish collective institutions.
-- The treatment of Jews as a distinct legal, administrative, ethnic, religious, or cultural group, including privileges, restrictions, obligations, taxation, and discrimination.
-- Antisemitic persecution, pogroms, deportations, and the Holocaust as they affected the community. For a documented ghetto with a substantial account, put its history, records, victim lists and testimony in a [dedicated place article](../../../../ORGANIZATIONS.md). Keep a sourced summary and link in the community and settlement. Keep incidents outside the ghetto with their documented subjects.
-- The community's formation, development, transformation, decline, and disappearance.
+- **While the community was a registrar**, keep its religious and wider communal history, including kahal administration, obligations, communal aid, education and persecution affecting the community. Establish the population covered. Keep Jewish metrical books and their inventories here even after custody changes.
+- **After the transfer**, keep only religious life in `*-judaic.md`: worship, rabbis, religious instruction, rites, burial, congregational organization, restrictions on worship and the community’s use or loss of premises. A religious wedding can be documented here even when the civil marriage record belongs elsewhere. A later source can still document the earlier period.
+- **Secular life after the transfer** belongs in the settlement chronology or with the documented institution. This includes relief, secular schools, culture, political activity, emigration, discrimination and violence even when specifically directed at Jews. Summarize and link from the religious article only when the evidence shows an effect on religious life. Split mixed accounts by claim and preserve citations, qualifications and access to lists.
 
-Keep settlement-wide history in the settlement article, including demographic breakdowns and activities of Jewish residents when their identity is incidental to the documented subject. Place universal civil registration and general population records under the general rules.
+Route general population figures and demographic breakdowns to the settlement. Attribute civil acts and lists to their dated creator and jurisdiction even when every person listed is Jewish. Keep the settlement’s links to Jewish metrical books and other relevant inventories.
 
-When an institution already has a dedicated page, use it for the institution's detailed history and records. Give the Jewish community article the relevant context and a link. Apply the general extraction criteria to schools, synagogues, Jewish national village councils, communes, and other distinct entities. Until a council has its own page, keep its attributable records with the settlement under the general rules and link relevant context from the community. Keep other community-specific institutional detail in the community article while a dedicated institutional page is unwarranted.
+## Distinguish institutions and places
 
-## Keep both contexts useful
-
-When an event matters to both the settlement and the Jewish community, keep a concise, sourced summary in both contexts. Link any summary outside the primary article to the detailed account. Name Jewish metrical books and other relevant Jewish-specific record categories on the settlement page and link to the corresponding inventory or section where practical.
+- Keep individual synagogues and prayer houses with the congregation. Describe later unrelated uses of the building in the settlement or occupying institution. Link back where a closure, loss or return affected worship.
+- For a Jewish organization or local branch, apply the [extraction criteria](../../content-placement/SKILL.md#decide-whether-to-extract) to that body. Look for documented local work, officers, membership or records. A parent organization’s history alone cannot establish a branch. Use an existing organization page when it fits. Otherwise keep local detail in the settlement until there is enough evidence for a useful article. A building address or a single mention of a beneficiary does not establish a branch.
+- Keep Soviet Jewish national councils separate from congregations. Link to the responsible council article when available. Until then, keep the decision to establish a council and any attributable records with the settlement. Distinguish a decision from evidence of operation or registration.
+- For a substantial ghetto account, put the history, victim lists, records and testimony in the [dedicated place article](../../../../ORGANIZATIONS.md). Keep a sourced summary and link in the settlement. Apply the religious-life test to the congregation’s account.
 
 ## Placement examples
 
 Paths are relative to `content/`.
 
-- In `settlement/Sharhorod.md`, keep city population figures and their demographic breakdowns. Put kahal counts covering attached settlements in `registrar/Sharhorod-judaic.md` and label their coverage. A resident's property dispute with the monastery can inform both city life and the monastery's property history. Consider the community article if the dispute also concerns the Jewish community as such.
-- For `settlement/Murafa.md` and `settlement/Nova-Murafa.md`, retain sourced summaries of locally significant pogroms. Put detailed accounts and victim lists in the relevant community article when its coverage is established. Check which place and community the source documents before assigning earlier events to later communities or using proprietary divisions to infer registrar jurisdiction.
+- In `settlement/Sharhorod.md`, keep city population figures and their demographic breakdowns. Put kahal counts covering attached settlements in `registrar/Sharhorod-judaic.md` and label their coverage.
+- In `registrar/Dzhuryn-judaic.md`, keep post-transition prayer meetings. Put the Soviet council’s delegates and records in `registrar/Dzhuryn-jewish-civil.md`. A secular relief committee’s repair advance belongs with the committee or the settlement even if its intended recipient represented Jewish residents.
+- For pogroms around the transition, establish the date and population affected before assigning the detailed account. Keep a sourced summary and link in the settlement when detail lives elsewhere. Check which place and community the source documents before assigning earlier events to later communities or using proprietary divisions to infer registrar jurisdiction.
 
 ## Article metadata
 
