@@ -62,7 +62,9 @@ type: Place
 
 ### 1604 — дві назви села
 
-У переліку поселень Шаргородського маєтку за 1604 рік Олександр Тарнавський подає для Плебанівки дві назви — *Kniazia Łuka* і *Plebanówka*.[^tarnawski-1604-plebanivka]
+Міхал Ролле розрізняв дві Луки в Шаргородському ключі. Він припускав, що Княжа Лука згодом звалася Карачовою, потім Шаргородською, а після купівлі села Тржецькими разом із Мовчанами стала Лукою Мовчанською.[^rolle-1895-plebanivka] Натомість у переліку поселень Шаргородського маєтку за 1604 рік Олександр Тарнавський подає для **Плебанівки** дві назви — *Kniazia Łuka* і *Plebanówka*.[^tarnawski-1604-plebanivka]
+
+[^rolle-1895-plebanivka]: Міхал Ролле. [«Okręg rowski — Starostwo Barskie (Przyczynek do geografii historycznej Podola)»](https://www.wbc.poznan.pl/dlibra/publication/84502/edition/98289/content). *Przewodnik Naukowy i Literacki. Dodatek do Gazety Lwowskiej*. Львів, 1895, р. XXIII, ч. 3, с. 232–233 (кадр 21), перелік двох Лук і реконструкція назв на с. 233. У [другому числі](https://www.wbc.poznan.pl/dlibra/publication/84501/edition/98288/content), с. 144 (кадр 25), автор сформулював це припущення умовно. Попереднє машинне читання.
 
 [^tarnawski-1604-plebanivka]: Олександр Тарнавський. [*Działalność gospodarcza Jana Zamoyskiego, kanclerza i hetmana w. kor. (1572–1605)*](https://polona.pl/item-view/1ee122f9-7c75-487e-b359-13338bb74a5a?page=119), 1935, с. 102–103, таблиця *Majętność szarogrodzka (1604)*, [с. 103](https://polona.pl/item-view/1ee122f9-7c75-487e-b359-13338bb74a5a?page=120), № 28. Попереднє машинне читання Polona.
 

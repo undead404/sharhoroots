@@ -101,6 +101,12 @@ type: Organization
 
 [[Sharhorod-basilian-monastery#1794|Училище базиліан]] скасували, а їхній монастир перетворили на православний монастир першого класу.[^monastery-1794]
 
+### 1795 — тимчасова резиденція єпископа
+
+За оглядом, який надрукував 1880 року Антоній Й., колишній [[Sharhorod-basilian-monastery|монастир василіян]] у Шаргороді призначили тимчасовою резиденцією брацлавського й подільського єпископа Іоаникія. Коли в жовтні 1795 року єпископ прибув до Шаргорода, він уже не застав тут василіян.[^wbc-sharhorod-residence-1795]
+
+[^wbc-sharhorod-residence-1795]: [Antoni J., *Polonica. Materyjały do dziejów Polski w pismach rosyjskich*, *Rozprawy i Sprawozdania z Posiedzeń Wydziału Historyczno-Filozoficznego Akademii Umiejętności*, т. XII, Краків, 1880](https://www.wbc.poznan.pl/dlibra/publication/169637/edition/172000/content), с. 366, кадр 369, абзац про тимчасову резиденцію єпископа. Попереднє машинне читання.
+
 ### 1797
 
 За єпархіальним нарисом, подільський єпископ Іоанникій відкрив у монастирському корпусі [[Sharhorod-theological-seminary|початкові класи Подільської духовної семінарії]].[^seminary-opening-1797]

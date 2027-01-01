@@ -151,6 +151,12 @@ type: Place
 
 [^lobko-2008-sloboda]: Оксана Лобко. [«Еволюція маєткового комплексу графів Потоцьких (герб Пилява) у Правобережній Україні 1830–1917 рр.»](https://ekmair.ukma.edu.ua/bitstreams/118a2d54-cba8-41de-b9ed-54a5a9e799ec/download#page=17). *Дух і Літера*. 2008. № 20. С. 29 (PDF-стор. 17), [прим. 157–159 на с. 43](https://ekmair.ukma.edu.ua/bitstreams/118a2d54-cba8-41de-b9ed-54a5a9e799ec/download#page=31). Після загальної площі маєтку авторка посилається на ЦДІАК України, ф. 487, оп. 12, спр. 1653, арк. 1.
 
+### 1884 — кам’яний стовп біля церкви
+
+У нарисі про [[Sharhorod|Шаргород]], надрукованому 1884 року в тижневику *Kłosy*, доктор Антоній Й. згадує біля церкви на Слободі чотиригранний кам’яний стовп заввишки 12–14 ліктів. Якої саме церкви стосується опис, автор не уточнив.[^klosy-sharhorod-pillars]
+
+[^klosy-sharhorod-pillars]: [Dr Antoni J., «Po małych drogach», IV, *Kłosy*, т. XXXVIII, № 980, 10.04.1884](https://www.wbc.poznan.pl/dlibra/publication/170076/edition/168765/content), с. 238, кадр 13, абзац про кам’яні стовпи й кінець колонки перед приміткою. Попереднє машинне читання.
+
 ### 1885
 
 > [!quote] ["Волости и важнейшие селения Евр. России, вып. III" (1885)](https://archive.org/details/MostImportantVillagesEuropeanRussia/1885.Vivser_Vyp_3_Gubernii_Malorossiyskie_I_Yugo-Zapadnye_1885/page/n143/mode/2up) – № 1065

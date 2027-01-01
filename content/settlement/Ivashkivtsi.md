@@ -161,6 +161,12 @@ type: Place
 
 [^pisanki-1890-7-9]: Зиґмунт Вольський і Тадеуш Довґірд. [*Pisanki, jajka malowane wielkanocne*](https://pl.wikisource.org/wiki/Pisanki,_jajka_malowane_wielkanocne). Варшава, 1890, відбитка з т. IV «Wisły». Польські Вікіджерела, [кадри 7–9 PDF](https://pl.wikisource.org/wiki/Strona:Wolski_Zygmunt,_Dowgird_Tadeusz_-_Pisanki,_jajka_malowane_wielkanocne.pdf/7), перелік місцевостей Подільської губернії, перший рядок кадру 9.
 
+### 1895 — Івашківці Шаргородської парафії
+
+Міхал Ролле розрізняв на Поділлі чотири поселення з назвою Івашківці. У статті 1895 року він записав **Івашківці** Могилівського повіту як власність Дембіцького й відніс село до Шаргородської парафії.[^rolle-ivashkivtsi-1125]
+
+[^rolle-ivashkivtsi-1125]: Міхал Ролле. [«Okręg rowski — Starostwo Barskie (Przyczynek do geografii historycznej Podola)»](https://www.wbc.poznan.pl/dlibra/publication/84511/edition/98298/content). *Przewodnik Naukowy i Literacki. Dodatek do Gazety Lwowskiej*. Львів, 1895, р. XXIII, ч. 12, с. 1125 (кадр 35), абзац про історію Івашківців, прим. 3. У примітці наведено лише прізвище власника. Попереднє машинне читання.
+
 ### 1898 — землеволодіння
 
 Гульдман записує маєток в Івашківцях за спадкоємцями подільського дворянина Романа Денбіцького й подає позначку про римо-католицьке віросповідання. Власники жили в маєтку й самі провадили господарство. Маєток представляв Гілярій Романович Денбіцький. Поштовою адресою був [[Sharhorod|Шаргород]]. У довіднику наведено загальну площу 858 десятин.[^guldman-land-1898-mogilev-29]
