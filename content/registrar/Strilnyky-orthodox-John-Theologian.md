@@ -24,8 +24,8 @@ type: PlaceOfWorship
 
 | Роки      | Архівна справа    | Посилання                                                                                                                                                                               | Примітка |
 | --------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 1740-1765 | ЦДІАК-224-1-1234  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52312/), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=110623181)   |          |
-| 1763-1795 | ЦДІАК-224-1-1235  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52313/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110011266) |          |
+| 1740-1765 | ЦДІАК-224-1-1234  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52312/), [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=110623181)   | За каталогом 1740–1762 рр., за географічним покажчиком 1740–1765 рр.[^cards-metrics] |
+| 1763-1795 | ЦДІАК-224-1-1235  | [ЦДІАК - Архіум](https://archium.cdiak.archives.gov.ua/file-viewer/52313/), [FamilySearch](https://www.familysearch.org/records/images/beta/search-results?imageGroupNumbers=110011266) | 102 арк. За географічним покажчиком 1763–1796 рр.[^cards-metrics] |
 | 1796 | ДАХмО-315-1-6690 | [FamilySearch, народження](https://www.familysearch.org/records/images/image-details?=true%22&rmsId=TH-7720-133021-314-85&imageIndex=401&singleView=true), [FamilySearch, шлюби](https://www.familysearch.org/records/images/image-details?=true%22&rmsId=TH-7720-133021-314-85&imageIndex=405&singleView=true), [UaRoots](https://uaroots.com.ua/record/34651) | Народження, с. 402 і шлюби, с. 406 за покажчиком[^dakhmo-315-1-6690-index] |
 | 1800      | ДАХмО-315-1-6773  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929778)                                                                               | Підшивка |
 | 1806      | ДАХмО-315-1-6859  | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=114929643)                                                                               | Підшивка |
@@ -60,12 +60,17 @@ type: PlaceOfWorship
 | 1852-1866 | ДАХмО-196-6-843   | Справа Подільської палати цивільного суду про відторгнення церковної землі в селі Стрільник дворянином Оссовським                                          | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=126146783) |          |
 | 1857      | ДАХмО-315-1-4469  | Межова книга на церковну землю села Стрільника Ямпільського повіту                                                                                         | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=118892182) |          |
 | 1861      | ДАХмО-315-1-4747  | Відношення Ямпільського повітового голови дворянства та журнал засідання консисторії щодо отримання планів і межової книги на церковні землі с. Стрільник. | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119158809) |          |
+| 1865-1889 | ЦДІАК-442-575-8 | Відомості про наявність церкви у Стрільниках Ямпільського повіту[^cards-1865] | | Арк. 101. Роки за карткою |
 | 1871      | ДАХмО-315-1-10262 | Справа про заміну ділянки церковної землі с. Стрільника Ямпільського повіту на ділянку землі поміщика                                                      | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=119296998) |          |
 | 1885      | ДАХмО-281-1-90    | Справа прокурора Кам'янець-Подільського окружного суду щодо звинувачення сел. Пелагеї Рантової у вступі в другий шлюб.                                     | [FamilySearch](https://www.familysearch.org/uk/records/images/search-results?imageGroupNumbers=121306574) |          |
+
+[^cards-metrics]: Каталожні картки ЦДІАК про Стрільники, 1.pdf, с. 1. Середня картка за 1740–1795 роки й нижня за 1740–1762 роки вказують ф. 224, оп. 1, спр. 1234–1235. [Каталог Duck Inspector](https://inspector.duckarchive.com/search?archive=ЦДІАК&fond=224&inventory=1) датує першу справу 1740–1762 роками, другу — 1763–1795 роками. Географічний покажчик у Нишпорці дає пізніші кінцеві дати. Наявність записів за 1763–1765 роки в першій книзі й за 1796 рік у другій потребує звірки із самими книгами.
 
 [^dakhmo-315-1-6690-index]: [*Подільська духовна консисторія*](https://docs.google.com/spreadsheets/d/1FTOHpexQMqEer4RbbrR-bW7qwZbc6rv48Eh5SG1sZik/edit#gid=397863337), аркуш «Зміст (в порядку архівної нумерації)», рядки 22237–22238, CaseID 8515, № 205–206.
 
 [^dakhmo-315-1-2503-index]: [*Подільська духовна консисторія*](https://docs.google.com/spreadsheets/d/1FTOHpexQMqEer4RbbrR-bW7qwZbc6rv48Eh5SG1sZik/edit#gid=397863337), аркуш «Зміст (в порядку архівної нумерації)», рядок 18062, CaseID 3196, № 111.
+
+[^cards-1865]: Каталожна картка ЦДІАК про Стрільники Ямпільського повіту, 5.pdf, с. 1, середня картка. Ф. 442, оп. 575, спр. 8, арк. 101. У графі дати події зазначено 1865–1889 роки. Посвяти й конфесії церкви в картці не вказано.
 
 ## Історія
 
