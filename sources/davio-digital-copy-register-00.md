@@ -8,8 +8,11 @@ language: "українська"
 url: "https://arhivevin.quickconnect.to/d/s/15bAunuHhC7xGWqzhk0aaTdCFfZPB3iS/asLA6PriVKU73qYFBnljlNew85_vMi2L-V77AB_4Ysww"
 access: open
 local_copy: "books/davio-digital-copy-register-00.xlsx"
-last_checked: "2026-12-16"
+last_checked: "2027-01-01"
 inspected:
+  - locator: "00.xlsx, A17653, A17682, A17692, A17754"
+    basis: catalog
+    note: "У шляхах і відносних посиланнях зазначено відповідно Р-4954-1-41, 27, 19, 42. Доступні інші локатори тих самих шифрів у USHMM. Покадрову тотожність копій не перевірено."
   - locator: "00.xlsx, аркуш 2026-06-01_11-04-19, A16502–A16620, зокрема A16526 та A16608"
     basis: catalog
     note: "Розділ 0489 містить 118 шляхів до папок справ фонду Р-489, зокрема 92 з опису 1. У розділі є справи 391 і 1091. Справ 246 і 948 у значеннях комірок та адресах гіперпосилань книги не виявлено. Цифрові копії справ не переглядалися."
